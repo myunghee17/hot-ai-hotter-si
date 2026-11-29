@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
   <meta name="color-scheme" content="light dark" />
   <link rel="icon" href="data:," />
-  <title>AI Hardware Daily — November 28, 2026</title>
+  <title>AI Hardware Daily — November 29, 2026</title>
   <style>
     @import url('https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600;700&family=Source+Serif+4:opsz,wght@8..60,500;8..60,650;8..60,750&display=swap');
 
@@ -748,6 +748,12 @@
 
 
 
+    /* November 29 AI Hardware daily edition (inline-styled; responsive overrides) */
+    @media (max-width: 640px) {
+      #hardwareDailyNov29 h1 { font-size: 28px !important; }
+      #hardwareDailyNov29 h2 { font-size: 21px !important; }
+    }
+
     /* November 28 AI Hardware daily edition (inline-styled; responsive overrides) */
     @media (max-width: 640px) {
       #hardwareDailyNov28 h1 { font-size: 28px !important; }
@@ -778,12 +784,6 @@
       #hardwareDailyNov24 h2 { font-size: 21px !important; }
     }
 
-    /* November 23 AI Hardware daily edition (inline-styled; responsive overrides) */
-    @media (max-width: 640px) {
-      #hardwareDailyNov23 h1 { font-size: 28px !important; }
-      #hardwareDailyNov23 h2 { font-size: 21px !important; }
-    }
-
 
 
     @media (prefers-reduced-motion: reduce) {
@@ -797,8 +797,8 @@
     <div class="issue-bar" aria-label="Section and edition navigation">
       <div class="issue-meta">
         <span class="signal" id="signalName">AI Trends</span>
-        <span id="issueDate">Saturday, November 28, 2026</span>
-        <span id="storyCount">6 stories</span>
+        <span id="issueDate">Sunday, November 29, 2026</span>
+        <span id="storyCount">7 stories</span>
       </div>
       <div class="section-switcher" role="group" aria-label="Choose a section">
         <button class="section-btn" type="button" data-section="hardware" aria-pressed="true">AI Hardware</button>
@@ -810,12 +810,12 @@
         <div class="edition-group">
           <span class="edition-label">Daily</span>
           <div class="archive-controls" role="group" aria-label="Choose a daily edition">
-            <button class="edition-btn" type="button" data-issue="2026-11-28" aria-pressed="true">Nov 28</button>
+            <button class="edition-btn" type="button" data-issue="2026-11-29" aria-pressed="true">Nov 29</button>
+            <button class="edition-btn" type="button" data-issue="2026-11-28" aria-pressed="false">Nov 28</button>
             <button class="edition-btn" type="button" data-issue="2026-11-27" aria-pressed="false">Nov 27</button>
             <button class="edition-btn" type="button" data-issue="2026-11-26" aria-pressed="false">Nov 26</button>
             <button class="edition-btn" type="button" data-issue="2026-11-25" aria-pressed="false">Nov 25</button>
             <button class="edition-btn" type="button" data-issue="2026-11-24" aria-pressed="false">Nov 24</button>
-            <button class="edition-btn" type="button" data-issue="2026-11-23" aria-pressed="false">Nov 23</button>
             
           </div>
         </div>
@@ -857,7 +857,85 @@
       <p>All information in this blog comes from publicly available sources and has not been independently verified. Please check the linked original sources before relying on it.</p>
     </aside>
 
-<div id="hardwareDailyNov28" aria-live="polite" style="background:#f8fafc;font-family:Georgia,'Times New Roman',serif;color:#334155;">
+<div id="hardwareDailyNov29" aria-live="polite" style="background:#f8fafc;font-family:Georgia,'Times New Roman',serif;color:#334155;">
+<div style="max-width:760px;margin:0 auto;padding:32px 20px 48px;">
+<p style="font-family:Arial,Helvetica,sans-serif;font-size:12px;letter-spacing:3px;text-transform:uppercase;color:#64748b;margin:0 0 8px;">AI Hardware Daily &nbsp;·&nbsp; Sunday, November 29, 2026</p>
+<h1 style="font-size:40px;line-height:1.1;color:#0f172a;margin:0 0 16px;">From 50% to zero</h1>
+<p style="font-size:17px;line-height:1.6;margin:0 0 28px;"><strong style="color:#0f172a;">Why it matters:</strong> The export wall keeps rising from a different direction: Nvidia's own resellers are now enforcing a total ban on buyers who rent any capacity to Chinese firms — stricter than Nvidia's own rule — while Huawei answers the squeeze with a homegrown HBM design that doubles the data pins. At the same time the contest is shifting from training to inference economics, where AMD is pressing Nvidia on tokens per dollar, and the physical buildout keeps accelerating with a 1.2-gigawatt campus breaking ground in Korea. Controls are biting, workarounds are closing, and everyone is building their own way around both.</p>
+
+<!-- HERO -->
+<div style="background:#ffffff;border-radius:16px;padding:28px;box-shadow:0 2px 12px rgba(15,23,42,0.06);margin-bottom:24px;">
+<p style="font-family:Arial,Helvetica,sans-serif;font-size:12px;letter-spacing:2px;text-transform:uppercase;color:#b45309;margin:0 0 10px;">Cover story</p>
+<h2 style="font-size:28px;line-height:1.2;color:#0f172a;margin:0 0 12px;">Nvidia's resellers go further than Nvidia: no chips for anyone renting capacity to China</h2>
+<p style="font-size:16px;line-height:1.65;margin:0 0 12px;">Resellers of Nvidia's AI chips have decided not to sell to cloud providers that rent out computing capacity to Chinese companies — even a fraction of it — CNBC reported on November 27, citing multiple sources, with the stance confirmed in November 29 coverage. Nvidia itself had applied an internal guideline barring sales only to customers that rent out more than half of their GPU capacity to Chinese firms; the distributors went a step further, to zero Chinese customers at all. The immediate trigger was the Commerce Department's interim final rule, announced November 16 and in effect since November 19, requiring strict licensing for China-linked companies seeking remote access to advanced US-made AI chips.</p>
+<p style="font-size:16px;line-height:1.65;margin:0 0 12px;">The market effects are already visible: GPUs that had been hard to obtain, such as the B300, have flooded the resale market as operators targeting Chinese leasing demand lost the volumes earmarked for them — the same B300 servers advertised in China this week at about $3 million, five times the US price. Nvidia has also warned that if the Remote Access Security Act takes effect, both the customers leasing compute to Chinese companies and the distributors supplying them could face penalties; the bill passed the House in January and still awaits a Senate vote. The squeeze is now enforced not just by Washington and by Nvidia, but by the middlemen who move the chips.</p>
+<div style="margin:4px 0 16px;">
+<span style="display:inline-block;font-family:Arial,Helvetica,sans-serif;font-size:13px;font-weight:bold;color:#0f172a;background:#f1f5f9;border:1px solid #e2e8f0;border-radius:999px;padding:6px 12px;margin:0 6px 6px 0;">50% → 0% &nbsp;·&nbsp; Chinese capacity tolerated, Nvidia's rule vs. resellers' ban</span>
+<span style="display:inline-block;font-family:Arial,Helvetica,sans-serif;font-size:13px;font-weight:bold;color:#0f172a;background:#f1f5f9;border:1px solid #e2e8f0;border-radius:999px;padding:6px 12px;margin:0 6px 6px 0;">Nov 19 &nbsp;·&nbsp; remote-access rule in effect</span>
+<span style="display:inline-block;font-family:Arial,Helvetica,sans-serif;font-size:13px;font-weight:bold;color:#0f172a;background:#f1f5f9;border:1px solid #e2e8f0;border-radius:999px;padding:6px 12px;margin:0 6px 6px 0;">~$3M &nbsp;·&nbsp; B300 resale price in China vs. ~$550K in the US</span>
+</div>
+<p style="font-family:Arial,Helvetica,sans-serif;font-size:13px;margin:0;"><a href="https://en.sedaily.com/world/2026/11/29/nvidia-resellers-bar-chip-sales-to-firms-renting-capacity" style="color:#2563eb;">Seoul Economic Daily, November 29, 2026 (reporting CNBC, November 27, 2026)</a> &nbsp;·&nbsp; <a href="https://www.koreajoongangdaily.com/business/us-shuts-chinas-back-door-to-nvidia-chips-but-could-open-one-for-huawei/12996269" style="color:#2563eb;">Korea JoongAng Daily, November 29, 2026</a></p>
+</div>
+
+<!-- 02 -->
+<div style="background:#ffffff;border-radius:16px;padding:28px;box-shadow:0 2px 12px rgba(15,23,42,0.06);margin-bottom:24px;">
+<p style="font-family:Arial,Helvetica,sans-serif;font-size:12px;letter-spacing:2px;text-transform:uppercase;color:#64748b;margin:0 0 10px;">02</p>
+<h2 style="font-size:24px;line-height:1.25;color:#0f172a;margin:0 0 12px;">Huawei answers the memory squeeze with a custom HBM design that doubles the data pins</h2>
+<p style="font-size:16px;line-height:1.65;margin:0 0 12px;">Huawei researchers have designed a custom high-bandwidth memory with 4,096 data pins across 64 channels — twice the data-pin density of the HBM Samsung and SK Hynix mass-produce today — Bloomberg reported on November 27. The paper, scheduled for presentation at the IEEE International Solid-State Circuits Conference in San Francisco on February 16, 2027, describes five-layer wafer-on-wafer hybrid bonding and integrated memory controllers to push more data between memory and AI processors. It is a direct answer to the choke point in China's AI buildout: US export rules bar Samsung, SK Hynix and Micron from selling advanced HBM to Chinese customers, and Huawei's Ascend accelerators depend on that memory.</p>
+<p style="font-size:16px;line-height:1.65;margin:0 0 12px;">Keep the scale in view: this is an accepted academic paper, not a product. No capacity, data-transfer rate, power consumption, yield or production timeline has been disclosed, and Bloomberg said Huawei's progress toward commercial production remains unclear. The incumbents are not standing still either — SK Hynix began mass shipments of HBM4 in the second quarter of 2026 and expects it to pass HBM3E in volume and revenue this quarter, while Samsung, SK Hynix and Micron together held over 80% of global HBM revenue in the second quarter. Huawei is widening the interface because it cannot shrink the silicon; whether that detour works at scale is a February question, not a November answer.</p>
+<p style="font-family:Arial,Helvetica,sans-serif;font-size:13px;margin:0;"><a href="https://www.thestreet.com/technology/huawei-coming-for-hbm-memory-giants" style="color:#2563eb;">TheStreet, November 28, 2026 (reporting Bloomberg, November 27, 2026)</a> &nbsp;·&nbsp; <a href="https://opensight.ch/news/2026-11-28-huawei-readies-a-wider-hbm-memory-design/" style="color:#2563eb;">OpenSight, November 28, 2026</a></p>
+</div>
+
+<!-- 03 -->
+<div style="background:#ffffff;border-radius:16px;padding:28px;box-shadow:0 2px 12px rgba(15,23,42,0.06);margin-bottom:24px;">
+<p style="font-family:Arial,Helvetica,sans-serif;font-size:12px;letter-spacing:2px;text-transform:uppercase;color:#64748b;margin:0 0 10px;">03</p>
+<h2 style="font-size:24px;line-height:1.25;color:#0f172a;margin:0 0 12px;">AMD is coming for Nvidia's AI crown in 2027, analyst says — and the fight is now about inference</h2>
+<p style="font-size:16px;line-height:1.65;margin:0 0 12px;">Technology analyst Beth Kindig argues 2027 could mark a turning point in AMD's challenge to Nvidia, as both companies' next-generation platforms ramp up, Stocktwits reported on November 29. The case centers on inference economics: AMD's Helios rack-scale system, built to compete with Nvidia's Vera Rubin NVL72, packs about 31 terabytes of HBM4 across 72 GPUs against 20.7 terabytes for Nvidia's system, and AMD says Helios can deliver up to 30% more inference tokens per dollar than competing hardware. Kindig also cited EpochAI's Inference Performance Index, where AMD's MI455X scored 2.89 against 2.18 for Nvidia's Vera Rubin and 1.0 for the GB300 reference chip.</p>
+<p style="font-size:16px;line-height:1.65;margin:0 0 12px;">Nvidia's answer, in Kindig's telling, is tokens per watt: the company pairs Vera Rubin GPUs with specialized Groq 3 LPX racks and claims the combination delivers up to 35 times the throughput per megawatt of its previous GB200 NVL72 system. Scale still favors the incumbent — Kindig estimates Nvidia's supply-related commitments at $390 billion against $48.8 billion for AMD — and AMD trades at a roughly 47% premium on forward price-to-sales. All of these figures are analyst estimates and vendor claims, not independent benchmarks; the market's first verdict came Friday, with AMD up nearly 5% and Nvidia up about 1%. AMD management projects more than 80% growth in 2027.</p>
+<p style="font-family:Arial,Helvetica,sans-serif;font-size:13px;margin:0;"><a href="https://www.tradingview.com/news/stocktwits:dfeabf152094b:0-amd-versus-nvda-stock-amd-is-coming-for-nvidia-s-ai-crown-in-2027-says-beth-kindig-analyst-sees-two-chipmakers-heading-for-a-showdown/" style="color:#2563eb;">TradingView / Stocktwits, November 29, 2026</a></p>
+</div>
+
+<!-- 04 -->
+<div style="background:#ffffff;border-radius:16px;padding:28px;box-shadow:0 2px 12px rgba(15,23,42,0.06);margin-bottom:24px;">
+<p style="font-family:Arial,Helvetica,sans-serif;font-size:12px;letter-spacing:2px;text-transform:uppercase;color:#64748b;margin:0 0 10px;">04</p>
+<h2 style="font-size:24px;line-height:1.25;color:#0f172a;margin:0 0 12px;">OpenAI's 457 MW TensorWave deal could be worth up to $9.1B in AMD hardware, analysts estimate</h2>
+<p style="font-size:16px;line-height:1.65;margin:0 0 12px;">OpenAI's six-year agreement for 457 megawatts of AI computing capacity from AMD-backed cloud provider TensorWave could represent $4.6 billion to $9.1 billion in AMD hardware, analysts at IO Fund estimated in a note covered on November 28. The deal, announced November 16, will use AMD Instinct MI455X GPUs in Helios rack-scale systems across multiple US data centers, with capacity starting to come online in the first half of 2027 and full deployment targeted for early 2028. Neither OpenAI nor TensorWave has disclosed the contract's value, so the IO Fund figure is an estimate, not a confirmed order.</p>
+<p style="font-size:16px;line-height:1.65;margin:0 0 12px;">The estimate also carries an execution warning: TensorWave currently operates a cluster of about 8,000 GPUs and will need to scale substantially to deliver hundreds of megawatts on the targeted timeline. If it lands, it is another gigawatt-scale AMD commitment alongside Anthropic's expansion to 2 gigawatts — the kind of demand that underpins AMD's projected 80%-plus growth in 2027, and the kind of capacity OpenAI is locking up as it diversifies beyond Nvidia.</p>
+<p style="font-family:Arial,Helvetica,sans-serif;font-size:13px;margin:0;"><a href="https://stocktwits.com/news-articles/markets/equity/openai-tensorwave-deal-amd-9-1b-what-it-means-for-amd-stock/cNRRu5WR9Vw" style="color:#2563eb;">Stocktwits, November 28, 2026</a></p>
+</div>
+
+<!-- 05 -->
+<div style="background:#ffffff;border-radius:16px;padding:28px;box-shadow:0 2px 12px rgba(15,23,42,0.06);margin-bottom:24px;">
+<p style="font-family:Arial,Helvetica,sans-serif;font-size:12px;letter-spacing:2px;text-transform:uppercase;color:#64748b;margin:0 0 10px;">05</p>
+<h2 style="font-size:24px;line-height:1.25;color:#0f172a;margin:0 0 12px;">GS Group breaks ground on a 1.2 GW AI campus in Donghae, with South Korea's president in attendance</h2>
+<p style="font-size:16px;line-height:1.65;margin:0 0 12px;">GS Group broke ground on a large AI data center campus in Donghae, South Korea, on November 28, with President Lee Jae-myung attending the ceremony. The project is reported at 1.2 gigawatts of capacity with a 15 trillion won investment and a buildout running through 2029, though one outlet put the site at 2.4 gigawatts, so treat the capacity figure as reported rather than confirmed. The groundbreaking is the latest marker of how the AI buildout has become national industrial policy in Korea, not just a hyperscaler line item — and it lands in the same week that power and site availability, not chips alone, decided which projects move forward.</p>
+<p style="font-size:16px;line-height:1.65;margin:0 0 12px;">The same day's data-center news underlined the constraints: Robert Kraft's proposed $16 billion AI data center in Sutton, Massachusetts, faces a do-or-die town meeting, and Japan's largest power generator JERA is in talks with Anthropic and Meta over AI data center projects. Gigawatt campuses are now announced faster than grids and towns can approve them.</p>
+<p style="font-family:Arial,Helvetica,sans-serif;font-size:13px;margin:0;"><a href="https://www.vizmaya.fyi/ai-daily/doom-v-boom/2026-11-28" style="color:#2563eb;">AI Data Centers Daily (Vizmaya), November 28, 2026</a></p>
+</div>
+
+<!-- 06 -->
+<div style="background:#ffffff;border-radius:16px;padding:28px;box-shadow:0 2px 12px rgba(15,23,42,0.06);margin-bottom:24px;">
+<p style="font-family:Arial,Helvetica,sans-serif;font-size:12px;letter-spacing:2px;text-transform:uppercase;color:#64748b;margin:0 0 10px;">06</p>
+<h2 style="font-size:24px;line-height:1.25;color:#0f172a;margin:0 0 12px;">Nvidia investigates a supplier breach as a ransomware group leaks Rubin and Vera chip designs</h2>
+<p style="font-size:16px;line-height:1.65;margin:0 0 12px;">Ransomware group The Gentlemen published confidential Nvidia documents on Friday covering the company's next-generation Vera, Rubin, Rubin Ultra and Bianca chip platforms, BusinessSunTimes reported on November 29. The leaked material, which the group claims came from a supplier breach that penetrated Nvidia's internal network, includes cooling specifications, pricing strategies and defective shipment records, with screenshots showing documents marked "NVIDIA Confidential" — including a file on an "MGX Vera Rubin NVL144 Inner Manifold" and a liquid-cooling components guideline. The group had added Nvidia to its dark-web extortion site on November 18 with a countdown to a November 28 leak deadline, after previously listing Taiwanese supplier Jentech Precision Industrial in October, claiming more than 9 terabytes of stolen data.</p>
+<p style="font-size:16px;line-height:1.65;margin:0 0 12px;">Nvidia confirmed it is investigating a potential third-party partner incident and said it has found no indication that its own systems or networks were affected. The authenticity and completeness of the leaked documents have not been independently verified, and the group's claims about the breach's scope are its own — treat the incident as confirmed and the contents as alleged. The group also accused Nvidia of withholding material breach information from its November 17 earnings call. With Rubin ramping to full production and Huang set to testify before Congress on December 3, a supply-chain leak of next-generation designs is the last distraction Nvidia needs.</p>
+<p style="font-family:Arial,Helvetica,sans-serif;font-size:13px;margin:0;"><a href="https://businesssuntimes.com/nvidia-investigates-supplier-breach-as-ransomware-group-leaks-rubin-and-vera-chip-designs/" style="color:#2563eb;">BusinessSunTimes, November 29, 2026</a></p>
+</div>
+
+<!-- 07 -->
+<div style="background:#ffffff;border-radius:16px;padding:28px;box-shadow:0 2px 12px rgba(15,23,42,0.06);margin-bottom:24px;">
+<p style="font-family:Arial,Helvetica,sans-serif;font-size:12px;letter-spacing:2px;text-transform:uppercase;color:#64748b;margin:0 0 10px;">07</p>
+<h2 style="font-size:24px;line-height:1.25;color:#0f172a;margin:0 0 12px;">AI data centers are now competing with defense for chips, land and workers</h2>
+<p style="font-size:16px;line-height:1.65;margin:0 0 12px;">The US AI data-center buildout is now competing directly with the aerospace and defense industry for the same workers, land, power and components, the Financial Times reported on November 27. Aerospace Industries Association CEO Eric Fanning told the FT that "hyperscaling is sucking all the oxygen out of the room, whether it's workforce, land, energy, and raising the costs on supplies." Boeing is sitting on a record backlog of more than 6,300 unfilled commercial aircraft orders, and its recovery plan is running at least a year behind schedule, according to the FT report.</p>
+<p style="font-size:16px;line-height:1.65;margin:0 0 12px;">Memory is the sharpest edge of the fight: the Wall Street Journal reported on November 26 that some memory chip prices have risen as much as 10 times over the past year, with SK Hynix sold out of DRAM and high-bandwidth memory through 2029 and Micron having presold at least $150 billion of supply under multiyear contracts requiring 25% to 30% prepayment. Counterpoint Research expects industry-wide DRAM capacity to grow only 50% between 2026 and 2028 — nowhere near enough to close the gap hyperscaler demand has opened. The FT's framing of a defense-sector crowding-out rests largely on contractor and analyst interviews rather than measured cost data, so treat it as directionally real but not yet quantified the way the memory pricing is.</p>
+<p style="font-family:Arial,Helvetica,sans-serif;font-size:13px;margin:0;"><a href="https://temperature2.com/p/2026-11-28-ai-data-centers-crowd-out-aerospace-defense-chips/" style="color:#2563eb;">The Hardware Desk (Temperature2), November 28, 2026 (reporting the Financial Times, November 27, and the Wall Street Journal, November 26, 2026)</a></p>
+</div>
+
+<p style="font-family:Georgia,'Times New Roman',serif;font-style:italic;text-align:center;color:#64748b;font-size:15px;margin:28px 0 0;">by Your Tech Sommelier</p>
+</div>
+</div>
+
+<div id="hardwareDailyNov28" aria-live="polite" hidden style="background:#f8fafc;font-family:Georgia,'Times New Roman',serif;color:#334155;">
 <div style="max-width:760px;margin:0 auto;padding:32px 20px 48px;">
 <p style="font-family:Arial,Helvetica,sans-serif;font-size:12px;letter-spacing:3px;text-transform:uppercase;color:#64748b;margin:0 0 8px;">AI Hardware Daily &nbsp;·&nbsp; Saturday, November 28, 2026</p>
 <h1 style="font-size:40px;line-height:1.1;color:#0f172a;margin:0 0 16px;">The serial number tells the story</h1>
@@ -1169,63 +1247,6 @@
 <p style="font-size:16px;line-height:1.65;margin:0 0 12px;">Samsung Electronics finalized preparations on November 22 for follow-up executive appointments to overhaul its contract-manufacturing unit, targeting stabilization of its advanced 2-nanometer process to restore fabless customer confidence. Vice Chairman Jun Young-hyun stepped down from running the memory unit to direct divisional turnarounds, focusing on contract chipmaking, while Foundry President Han Jin-man was retained to preserve relationships with global chip designers, and Jong Myeong Lee was promoted to president and divisional chief technology officer on November 20.</p>
 <p style="font-size:16px;line-height:1.65;margin:0 0 12px;">The stakes are the foundry's credibility at the leading edge: Samsung says leading-edge 2-nanometer foundry order projects will more than double this year compared with 2025, and high-performance computing and AI chips will generate over 30% of contract revenue. Samsung installed initial cleanroom machinery at its Taylor, Texas facility in April, with pilot runs scheduled for late 2026 before commercial 2-nanometer output in 2027. TSMC still holds about 62% of the global foundry market, and Nvidia and Apple channel virtually all leading-edge wafer procurement to Taiwan — Samsung's 2nm ramp is its bid to change that.</p>
 <p style="font-family:Arial,Helvetica,sans-serif;font-size:13px;margin:0;"><a href="https://eastasiabrief.com/semiconductors/samsung-reshuffles-foundry-leaders-stabilize-2-nanometer-yields-1694" style="color:#2563eb;">East Asia Brief, November 23, 2026</a></p>
-</div>
-<p style="font-family:Georgia,'Times New Roman',serif;font-style:italic;text-align:center;color:#64748b;font-size:15px;margin:28px 0 0;">by Your Tech Sommelier</p>
-</div>
-</div>
-
-<div id="hardwareDailyNov23" aria-live="polite" hidden style="background:#f8fafc;font-family:Georgia,'Times New Roman',serif;color:#334155;">
-<div style="max-width:760px;margin:0 auto;padding:32px 20px 48px;">
-<p style="font-family:Arial,Helvetica,sans-serif;font-size:12px;letter-spacing:3px;text-transform:uppercase;color:#64748b;margin:0 0 8px;">AI Hardware Daily &nbsp;·&nbsp; Monday, November 23, 2026</p>
-<h1 style="font-size:40px;line-height:1.1;color:#0f172a;margin:0 0 16px;">The bounce meets the bottleneck</h1>
-<p style="font-size:17px;line-height:1.6;margin:0 0 28px;"><strong style="color:#0f172a;">Why it matters:</strong> Buyers stepped back into chip stocks on Monday after the PHLX's worst week since 2001 — but the day's hardware news is about allocation, not demand: export licenses deciding who gets servers, a Japanese builder's collapse rattling Taiwan's suppliers, and Seoul convening the industry because startups can't get HBM or substrates. The question is no longer whether the AI buildout continues, but who gets the parts.</p>
-<div style="background:#ffffff;border-radius:16px;padding:28px;box-shadow:0 2px 12px rgba(15,23,42,0.06);margin-bottom:24px;">
-<p style="font-family:Arial,Helvetica,sans-serif;font-size:12px;letter-spacing:2px;text-transform:uppercase;color:#b45309;margin:0 0 10px;">Cover story</p>
-<h2 style="font-size:28px;line-height:1.2;color:#0f172a;margin:0 0 12px;">Chip stocks snap back in premarket after the worst week since 2001</h2>
-<p style="font-size:16px;line-height:1.65;margin:0 0 12px;">Nvidia, Intel, Broadcom and AMD all rose in premarket trading on Monday as investors bought the dip after a brutal week: the iShares Semiconductor ETF (SOXX) dropped almost 14% over the last five trading days, and the Nasdaq posted its worst week since 2020. The sell-off was driven by doubts over data-center spending, post-IPO swings in Anthropic, Jensen Huang's exit and regulatory inquiries into possible diversion of advanced chips to China.</p>
-<p style="font-size:16px;line-height:1.65;margin:0 0 12px;">The bull case got a loud defender: Wedbush analyst Dan Ives said "there's no stopping the AI wave," pointing to roughly 160 GW of backlog and demand for power through 2029 against only 80–100 GW of capacity build-out planned over the next few years. Analysts still rate Broadcom and AMD Strong Buys and Nvidia a Moderate Buy, with Nvidia carrying an average price target of $230.57 — more than 80% above Friday's close. The open question remains leadership: the search for Nvidia's permanent CEO continues, with CFO Colette Kress serving as interim chief, and the board has said it has no plans to reinstate Huang despite President Trump's public urging.</p>
-<div style="margin:4px 0 16px;">
-<span style="display:inline-block;font-family:Arial,Helvetica,sans-serif;font-size:13px;font-weight:bold;color:#0f172a;background:#f1f5f9;border:1px solid #e2e8f0;border-radius:999px;padding:6px 12px;margin:0 6px 6px 0;">−14% &nbsp;·&nbsp; SOXX over the last five trading days</span>
-<span style="display:inline-block;font-family:Arial,Helvetica,sans-serif;font-size:13px;font-weight:bold;color:#0f172a;background:#f1f5f9;border:1px solid #e2e8f0;border-radius:999px;padding:6px 12px;margin:0 6px 6px 0;">160 GW &nbsp;·&nbsp; AI power backlog/demand through 2029 (Ives)</span>
-<span style="display:inline-block;font-family:Arial,Helvetica,sans-serif;font-size:13px;font-weight:bold;color:#0f172a;background:#f1f5f9;border:1px solid #e2e8f0;border-radius:999px;padding:6px 12px;margin:0 6px 6px 0;">$230.57 &nbsp;·&nbsp; average Nvidia price target, &gt;80% upside</span>
-<span style="display:inline-block;font-family:Arial,Helvetica,sans-serif;font-size:13px;font-weight:bold;color:#0f172a;background:#f1f5f9;border:1px solid #e2e8f0;border-radius:999px;padding:6px 12px;margin:0 6px 6px 0;">Worst week since 2020 &nbsp;·&nbsp; Nasdaq's five-day slide</span>
-</div>
-<p style="font-family:Arial,Helvetica,sans-serif;font-size:13px;margin:0;"><a href="https://www.tipranks.com/news/why-are-ai-chip-stocks-nvidia-intel-amd-are-surging-in-premarket-today-november-23" style="color:#2563eb;">TipRanks, November 23, 2026</a></p>
-</div>
-<div style="background:#ffffff;border-radius:16px;padding:28px;box-shadow:0 2px 12px rgba(15,23,42,0.06);margin-bottom:24px;">
-<p style="font-family:Arial,Helvetica,sans-serif;font-size:12px;letter-spacing:2px;text-transform:uppercase;color:#64748b;margin:0 0 10px;">02</p>
-<h2 style="font-size:24px;line-height:1.25;color:#0f172a;margin:0 0 12px;">Nvidia server partners halt Southeast Asia shipments under the new US rule</h2>
-<p style="font-size:16px;line-height:1.65;margin:0 0 12px;">At least two of Nvidia's server partners have stopped shipping AI servers to customers in Southeast Asia, after a new US Commerce Department rule announced November 16 — in effect around November 19–20 — began requiring export licenses for advanced chips headed to the region. The two partners, who were not named in the reporting, halted shipments for new orders effective November 20. The rule covers Singapore, Malaysia, Thailand, Indonesia and Brazil, which the US labels higher-risk destinations for advanced chip exports.</p>
-<p style="font-size:16px;line-height:1.65;margin:0 0 12px;">The stakes are large: a GB200 NVL72 rack-style server costs nearly $5 million, and these systems are popular with Southeast Asian clients. Shares of Southeast Asian data-center-related companies fell sharply after the announcement, with MN Holdings and Critical Holdings each dropping nearly 20%. At least one server maker is already shifting its focus away from Southeast Asia toward Japan and South Korea — the same redirection the licensing regime is effectively forcing on the whole supply chain.</p>
-<p style="font-family:Arial,Helvetica,sans-serif;font-size:13px;margin:0;"><a href="https://cryptonews.net/news/legal/33793247/" style="color:#2563eb;">CryptoNews, November 23, 2026</a></p>
-</div>
-<div style="background:#ffffff;border-radius:16px;padding:28px;box-shadow:0 2px 12px rgba(15,23,42,0.06);margin-bottom:24px;">
-<p style="font-family:Arial,Helvetica,sans-serif;font-size:12px;letter-spacing:2px;text-transform:uppercase;color:#64748b;margin:0 0 10px;">03</p>
-<h2 style="font-size:24px;line-height:1.25;color:#0f172a;margin:0 0 12px;">Datasection slashes its forecast by ~90%, rattling Taiwan's B200/B300 suppliers</h2>
-<p style="font-size:16px;line-height:1.65;margin:0 0 12px;">Japan's Datasection cut its full-year revenue forecast by 89.3% — from ¥162.2 billion to ¥17.3 billion — and now expects a net loss of ¥1.48 billion for the fiscal year ending March 2027, citing the cancellation of a ¥79.9 billion order and delays at one domestic and two overseas AI data centers that were due to begin phased operations in July 2026. One overseas facility owner gave notice on August 31 that it would terminate its lease after prolonged talks over revised terms, including a switch from Nvidia B200 to B300 servers.</p>
-<p style="font-size:16px;line-height:1.65;margin:0 0 12px;">The downgrade lands directly on Taiwan's server makers: Giga Computing won a 625-unit B200 order and ASRock Rack 587 units for a Thailand project, while Inventec landed 1,250 B300 units for a Sydney data center and Compal 635 units for a facility in Inzai, Chiba. The filing also revived scrutiny of Datasection's reported ties to Tencent — CEO Norihiko Ishihara declined to confirm or deny the relationship — after a December 2025 report that a Datasection data center near Osaka, equipped with 15,000 Blackwell B200 GPUs, was effectively dedicated to Tencent under a $1.2 billion deal. Tighter US rules add a separate risk: overseas data centers now need US approval before providing computing capacity above 12 million total processing performance to customers in mainland China and other restricted countries.</p>
-<p style="font-family:Arial,Helvetica,sans-serif;font-size:13px;margin:0;"><a href="https://www.trendforce.com/news/2026/11/23/news-datasection-slashes-forecast-nearly-90-raising-questions-over-taiwanese-suppliers-b200b300-orders/" style="color:#2563eb;">TrendForce, November 23, 2026</a></p>
-</div>
-<div style="background:#ffffff;border-radius:16px;padding:28px;box-shadow:0 2px 12px rgba(15,23,42,0.06);margin-bottom:24px;">
-<p style="font-family:Arial,Helvetica,sans-serif;font-size:12px;letter-spacing:2px;text-transform:uppercase;color:#64748b;margin:0 0 10px;">04</p>
-<h2 style="font-size:24px;line-height:1.25;color:#0f172a;margin:0 0 12px;">OpenAI says its models gave AMD's next chip "roughly an additional year of progress"</h2>
-<p style="font-size:16px;line-height:1.65;margin:0 0 12px;">OpenAI co-founder and president Greg Brockman said the company's models delivered "roughly an additional year of progress on AMD's chip achieved in less than 5 months," with some of the results included in a design that has recently been taped out. AMD CEO Lisa Su replied she was "proud of these fantastic results." OpenAI's accompanying report claims up to a 14% improvement in power-performance-area on the upcoming flagship GPU design from model-assisted circuit optimization.</p>
-<p style="font-size:16px;line-height:1.65;margin:0 0 12px;">The stakes for AMD are concrete: OpenAI has agreed to deploy up to 6 gigawatts of AMD GPUs and holds a warrant for up to 160 million AMD shares. The timing also matters — AMD shares sank 8% on a short seller's report about its China exposure before falling further in the broader chip sell-off. And the CUDA-moat pressure is building from a second direction: Anthropic has said its Claude Mythos model can get models running on AMD GPUs in two to three days, work that used to take a dozen engineers six to 12 months. Both claims come from the interested parties, not independent benchmarks — but if either holds, Nvidia's software lead is narrowing from both ends.</p>
-<p style="font-family:Arial,Helvetica,sans-serif;font-size:13px;margin:0;"><a href="https://www.tikr.com/blog/openais-greg-brockman-ai-delivered-roughly-an-additional-year-of-progress-on-amds-chip-in-under-5-months" style="color:#2563eb;">TIKR, November 22, 2026</a> &nbsp;·&nbsp; <a href="https://www.fool.com/investing/2026/11/21/billionaire-david-tepper-just-made-a-massive-ai-chip-rotation-will-it-pay-off/" style="color:#2563eb;">Motley Fool, November 21, 2026</a></p>
-</div>
-<div style="background:#ffffff;border-radius:16px;padding:28px;box-shadow:0 2px 12px rgba(15,23,42,0.06);margin-bottom:24px;">
-<p style="font-family:Arial,Helvetica,sans-serif;font-size:12px;letter-spacing:2px;text-transform:uppercase;color:#64748b;margin:0 0 10px;">05</p>
-<h2 style="font-size:24px;line-height:1.25;color:#0f172a;margin:0 0 12px;">SpaceX's AI compute rentals are now its biggest business — and it just priced a $44B chip financing</h2>
-<p style="font-size:16px;line-height:1.65;margin:0 0 12px;">SpaceX reported its first GAAP-profitable quarter, earning $4.4 billion on $14.58 billion in revenue, and AI compute rentals are now its largest business: its Super Intelligence segment, covering AI compute rentals, brought in $7.56 billion. Its largest customer supplied roughly 34.5% of quarterly revenue — about $5 billion — and Bloomberg has reported that customer is Anthropic, paying a reported $1.25 billion a month to rent Nvidia GPU capacity at SpaceX data centers in Memphis, with commitments that could reach $120.5 billion through 2029.</p>
-<p style="font-size:16px;line-height:1.65;margin:0 0 12px;">The financing behind the buildout is equally outsized: on November 20, Apollo Global Management and Goldman Sachs priced about $44 billion of notes to buy Nvidia Vera Rubin chips for SpaceX — Apollo called it the largest GPU financing executed to date — with the largest tranche, $25.17 billion of senior secured notes due April 2033, priced at 8.259%. SpaceX ended the third quarter with about 1.7 GW of AI computing capacity and aims for as much as 3 GW by year-end and 13 GW by the end of 2027. One caution in the fine print: Anthropic's prospectus lets either side end the compute deal on 90 days' notice once the first three months are up — the biggest revenue line in the AI buildout's newest landlord is not locked in.</p>
-<p style="font-family:Arial,Helvetica,sans-serif;font-size:13px;margin:0;"><a href="https://unbiasedheadlines.com/article/spacex-posts-44-billion-q3-profit-as-ai-compute-rentals-become-its-biggest" style="color:#2563eb;">Unbiased Headlines, November 22, 2026</a> &nbsp;·&nbsp; <a href="https://www.barrons.com/articles/spacex-stock-price-anthropic-ipo-0ea1c91b" style="color:#2563eb;">Barron's, November 20, 2026</a></p>
-</div>
-<div style="background:#ffffff;border-radius:16px;padding:28px;box-shadow:0 2px 12px rgba(15,23,42,0.06);margin-bottom:24px;">
-<p style="font-family:Arial,Helvetica,sans-serif;font-size:12px;letter-spacing:2px;text-transform:uppercase;color:#64748b;margin:0 0 10px;">06</p>
-<h2 style="font-size:24px;line-height:1.25;color:#0f172a;margin:0 0 12px;">Seoul convenes Nvidia, AMD and Intel as the HBM and substrate squeeze hits startups</h2>
-<p style="font-size:16px;line-height:1.65;margin:0 0 12px;">South Korea's Ministry of Science and ICT convened 24 companies on November 23 — the Korean offices of AMD, Nvidia and Intel, plus NPU startups FuriosaAI, Rebellions, HyperAccel, DeepX and Mobilint — to tackle supply instability in HBM, low-power DRAM and package substrates. The complaint from the floor: as AI data-center construction surges, startups and small fabless firms with low purchase volumes are struggling to secure components reliably and manage costs, while the big buyers lock up supply.</p>
-<p style="font-size:16px;line-height:1.65;margin:0 0 12px;">The meeting also showed how fast the cooperation side is moving: AMD signed an MOU this month with FuriosaAI and MangoBoost on open heterogeneous AI infrastructure, Nvidia agreed to work with SK Telecom and Rebellions on NVLink Fusion-based infrastructure, and Intel launched the K-AI Full-Stack Alliance with 23 domestic companies. Meanwhile Nvidia is securing more advanced substrate capacity through long-term supply agreements, according to Digitimes — the same capacity the startups say they can't get. Seoul plans to make the industry meeting a regular event.</p>
-<p style="font-family:Arial,Helvetica,sans-serif;font-size:13px;margin:0;"><a href="https://www.mt.co.kr/en/tech/2026/11/23/2026112120505620262" style="color:#2563eb;">MoneyToday, November 23, 2026</a> &nbsp;·&nbsp; <a href="https://www.digitimes.com/news/a20261123VL210/nvidia-capacity-substrate-ai-chip-data-center.html" style="color:#2563eb;">Digitimes, November 23, 2026</a></p>
 </div>
 <p style="font-family:Georgia,'Times New Roman',serif;font-style:italic;text-align:center;color:#64748b;font-size:15px;margin:28px 0 0;">by Your Tech Sommelier</p>
 </div>
@@ -2954,7 +2975,7 @@
       const item = issues[key];
       if (!item) return;
       currentIssue = key;
-      $('#hardwareDailyNov23').hidden = true;
+      $('#hardwareDailyNov29').hidden = true;
       $('#hardwareDailyNov28').hidden = true;
       $('#hardwareDailyNov27').hidden = true;
       $('#hardwareDailyNov26').hidden = true;
@@ -3010,19 +3031,19 @@
       window.scrollTo({ top: 0, behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth' });
     }
 
-    let currentIssue = '2026-11-28';
+    let currentIssue = '2026-11-29';
     let currentAiIssue = '2026-11-28';
     let currentSection = 'hardware';
 
     function renderHardwareIssue(key) {
       currentIssue = key;
       const hardwareIssues = {
+        '2026-11-29': { panel: '#hardwareDailyNov29', date: 'Sunday, November 29, 2026', stories: '7 stories', title: 'AI Hardware Daily — November 29, 2026' },
         '2026-11-28': { panel: '#hardwareDailyNov28', date: 'Saturday, November 28, 2026', stories: '6 stories', title: 'AI Hardware Daily — November 28, 2026' },
         '2026-11-27': { panel: '#hardwareDailyNov27', date: 'Friday, November 27, 2026', stories: '6 stories', title: 'AI Hardware Daily — November 27, 2026' },
         '2026-11-26': { panel: '#hardwareDailyNov26', date: 'Thursday, November 26, 2026', stories: '5 stories', title: 'AI Hardware Daily — November 26, 2026' },
         '2026-11-25': { panel: '#hardwareDailyNov25', date: 'Wednesday, November 25, 2026', stories: '6 stories', title: 'AI Hardware Daily — November 25, 2026' },
         '2026-11-24': { panel: '#hardwareDailyNov24', date: 'Tuesday, November 24, 2026', stories: '6 stories', title: 'AI Hardware Daily — November 24, 2026' },
-        '2026-11-23': { panel: '#hardwareDailyNov23', date: 'Monday, November 23, 2026', stories: '6 stories', title: 'AI Hardware Daily — November 23, 2026' },
       };
       const selected = hardwareIssues[key];
       if (!selected) {
@@ -3159,7 +3180,7 @@
         btn.setAttribute('aria-pressed', String(btn.dataset.section === section));
       });
       $('#issue').hidden = true;
-      $('#hardwareDailyNov23').hidden = true;
+      $('#hardwareDailyNov29').hidden = true;
       $('#hardwareDailyNov28').hidden = true;
       $('#hardwareDailyNov27').hidden = true;
       $('#hardwareDailyNov26').hidden = true;
@@ -3190,7 +3211,7 @@
       }
     }
 
-    renderHardwareIssue('2026-11-28');
+    renderHardwareIssue('2026-11-29');
   </script>
 </body>
 </html>
