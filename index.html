@@ -710,6 +710,12 @@
       #aiTrendWeeklyOct30 h2 { font-size: 21px !important; }
     }
 
+    /* November 29 AI Trends daily edition (inline-styled; responsive overrides) */
+    @media (max-width: 640px) {
+      #aiTrendDailyNov29 h1 { font-size: 28px !important; }
+      #aiTrendDailyNov29 h2 { font-size: 21px !important; }
+    }
+
     /* November 28 AI Trends daily edition (inline-styled; responsive overrides) */
     @media (max-width: 640px) {
       #aiTrendDailyNov28 h1 { font-size: 28px !important; }
@@ -738,12 +744,6 @@
     @media (max-width: 640px) {
       #aiTrendDailyNov24 h1 { font-size: 28px !important; }
       #aiTrendDailyNov24 h2 { font-size: 21px !important; }
-    }
-
-    /* November 23 AI Trends daily edition (inline-styled; responsive overrides) */
-    @media (max-width: 640px) {
-      #aiTrendDailyNov23 h1 { font-size: 28px !important; }
-      #aiTrendDailyNov23 h2 { font-size: 21px !important; }
     }
 
 
@@ -841,12 +841,12 @@
         <div class="edition-group">
           <span class="edition-label">Daily</span>
           <div class="archive-controls" role="group" aria-label="Choose an AI Trends edition">
-            <button class="edition-btn ai-edition-btn" type="button" data-ai-issue="2026-11-28" aria-pressed="true">Nov 28</button>
+            <button class="edition-btn ai-edition-btn" type="button" data-ai-issue="2026-11-29" aria-pressed="true">Nov 29</button>
+            <button class="edition-btn ai-edition-btn" type="button" data-ai-issue="2026-11-28" aria-pressed="false">Nov 28</button>
             <button class="edition-btn ai-edition-btn" type="button" data-ai-issue="2026-11-27" aria-pressed="false">Nov 27</button>
             <button class="edition-btn ai-edition-btn" type="button" data-ai-issue="2026-11-26" aria-pressed="false">Nov 26</button>
             <button class="edition-btn ai-edition-btn" type="button" data-ai-issue="2026-11-25" aria-pressed="false">Nov 25</button>
             <button class="edition-btn ai-edition-btn" type="button" data-ai-issue="2026-11-24" aria-pressed="false">Nov 24</button>
-            <button class="edition-btn ai-edition-btn" type="button" data-ai-issue="2026-11-23" aria-pressed="false">Nov 23</button>
           </div>
         </div>
       </nav>
@@ -1291,6 +1291,83 @@
 
 
 
+<div id="aiTrendDailyNov29" class="edition ai-trends-daily" data-date="2026-11-29" aria-live="polite" hidden style="margin-top:22px;">
+<article style="background:#f8fafc;padding:32px 16px;font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif;color:#334155;">
+<div style="max-width:860px;margin:0 auto;">
+<p style="text-align:center;letter-spacing:.22em;text-transform:uppercase;font-size:12px;color:#64748b;margin:0 0 8px;">AI Trends Daily &middot; November 29, 2026</p>
+<h1 style="text-align:center;color:#0f172a;font-size:42px;line-height:1.05;margin:0 0 12px;">A 560B medical model goes open &mdash; while agents move into the operating system</h1>
+<p style="text-align:center;font-size:17px;line-height:1.6;max-width:680px;margin:0 auto 20px;">Why it matters: the open-weights wave keeps going specialist &mdash; a 560-billion-parameter medical model under the MIT license, and an 8.1-million-parameter OCR model that runs on any CPU &mdash; while the agent stack moves down and out: multi-machine orchestration, a leaner local gateway, and now the OS image itself. Underneath it all, BCC Research puts numbers on the build-out: a semiconductor market set to roughly double to $1.5 trillion by year&rsquo;s end and more than $4 trillion in data-center investment through 2028. Open is widening; the infrastructure bill is a supercycle, not a spike.</p>
+
+<section style="background:#ffffff;border-radius:16px;padding:28px;box-shadow:0 4px 24px rgba(15,23,42,.08);margin-bottom:24px;">
+<p style="letter-spacing:.18em;text-transform:uppercase;font-size:12px;color:#dc2626;font-weight:700;margin:0 0 10px;">Cover Story &middot; Open Weights &middot; Model Release</p>
+<h2 style="color:#0f172a;font-size:30px;line-height:1.15;margin:0 0 12px;">Ant Group open-sources LingSante-3.1-flash: a 560B medical model under MIT that tops its maker&rsquo;s own clinical benchmark</h2>
+<div style="display:flex;flex-wrap:wrap;gap:8px;margin:0 0 14px;">
+<span style="background:#0f172a;color:#fff;padding:6px 12px;border-radius:999px;font-size:13px;font-weight:700;">560B total &middot; 25B active</span>
+<span style="background:#e2e8f0;color:#0f172a;padding:6px 12px;border-radius:999px;font-size:13px;font-weight:700;">1M-token context</span>
+<span style="background:#e2e8f0;color:#0f172a;padding:6px 12px;border-radius:999px;font-size:13px;font-weight:700;">HealthBench Professional 65.72 (Ant-reported)</span>
+<span style="background:#e2e8f0;color:#0f172a;padding:6px 12px;border-radius:999px;font-size:13px;font-weight:700;">MIT license</span>
+</div>
+<p style="line-height:1.65;margin:0 0 10px;">Ant Group&rsquo;s Afu team open-sourced LingSante-3.1-flash on November 28, a medical deep-reasoning model with 560 billion total parameters and about 25 billion active per token, a 1-million-token context window, and an MIT license. It is built on the Ling-3.1-flash base model with a hybrid-linear MoE design &mdash; 63 linear-attention layers to 9 gated MLA layers, 512 routed experts &mdash; and trained for clinical reasoning, medical search and tool-using agents. A smaller vision-language sibling, LingSante-3.1-air-VL (124B total, 5.5B active), ships alongside it. The weights are on Hugging Face and ModelScope, with an MXFP4 quantized checkpoint; the reference SGLang setup needs 8x H200 or 4x GB300.</p>
+<p style="line-height:1.65;margin:0 0 10px;">Every benchmark figure is Ant&rsquo;s own, from its model card, and the picture is split by design. On HealthBench Professional it scores 65.72, ahead of GPT-6 Astra (64.18) and Claude Opus 5.5 (61.19) in the card&rsquo;s nine-model comparison, and on the InclusionMed index it is the top open model &mdash; fifth overall, behind four closed models. But on general work it trails: Terminal-Bench 4.0 is 26.5 against Kimi K3.1 Pro&rsquo;s 67.2, and MedQA-USMLE is 94.50 versus 97.33 for GPT-6 Astra. A specialist, in other words, not a generalist wearing a white coat.</p>
+<p style="line-height:1.65;margin:0;">The scale of the deployment behind it is what makes this more than a model-card drop. Ant says its Afu health app serves 150 million users and handles nearly 20 million health consultations a day, and LingSante is the model family behind that app. Three more models are named but not yet open &mdash; LingSante-Pulse for risk prediction across 150+ conditions, LingSante-MedGuard for safety screening, and LingSante-Live, a real-time video consultation agent already inside Afu. A 560B MIT-licensed model trained on real clinical-agent workloads is a serious open-weights artifact; the independent evaluations will decide whether the clinical edge holds outside Ant&rsquo;s own tables.</p>
+<p style="margin:12px 0 0;"><a href="https://www.marktechpost.com/2026/11/28/ant-group-lingsante-3-1-flash-open-source-medical-ai/" style="color:#2563eb;">Source: MarkTechPost, &ldquo;Ant Group Releases LingSante-3.1-flash&rdquo; (Nov 28) &rarr;</a></p>
+</section>
+
+<section style="background:#ffffff;border-radius:16px;padding:28px;box-shadow:0 4px 24px rgba(15,23,42,.08);margin-bottom:24px;">
+<p style="letter-spacing:.18em;text-transform:uppercase;font-size:12px;color:#64748b;font-weight:700;margin:0 0 10px;">02 &middot; Open Weights &middot; Document AI</p>
+<h3 style="color:#0f172a;font-size:22px;line-height:1.25;margin:0 0 8px;">LlamaIndex&rsquo;s OCRia-nano-1: an 8.1M-parameter OCR model that parses documents on any CPU</h3>
+<p style="line-height:1.65;margin:0 0 8px;">LlamaIndex released OCRia-nano-1 on November 28, the smallest model in its OCRia family: 8.1 million parameters across seven specialist models, distilled from its 4-billion-parameter OCRia-1 vision model, with open weights on Hugging Face. It reads text, rebuilds tables and recovers page layout entirely on CPU &mdash; no GPU needed &mdash; inside LiteParse, the company&rsquo;s open-source local parser. On ParseBench-2, LlamaIndex&rsquo;s own benchmark, it scores 59.2 overall at 426 ms per page on a single core, ahead of Indra (55.1) and Marker fast (52.5); its biggest lead is tables, 59.5 versus 47.6. It also runs in the browser via WebAssembly, at roughly 1 to 4 seconds per scanned page.</p>
+<p style="line-height:1.65;margin:0;">The point is the price of the first pass. Document backlogs are usually parsed on GPUs or sent to a cloud API; a 60&ndash;75 MB download that runs on a laptop changes who can afford to OCR everything before deciding what deserves a big model. The fine print is the license: the weights use a modified Open RAIL-M license, free for commercial use only under $2M annual revenue and $2M total funding, and anything competing with LlamaParse or LlamaCloud needs a commercial license regardless of size. Charts score 3.1 on ParseBench-2, so hard pages still go to the full OCRia-1.</p>
+<p style="margin:12px 0 0;"><a href="https://www.marktechpost.com/2026/11/28/lamaindex-ocria-nano-1-cpu-document-parser/" style="color:#2563eb;">Source: MarkTechPost, &ldquo;LlamaIndex Releases OCRia-nano-1&rdquo; (Nov 28) &rarr;</a></p>
+</section>
+
+<section style="background:#ffffff;border-radius:16px;padding:28px;box-shadow:0 4px 24px rgba(15,23,42,.08);margin-bottom:24px;">
+<p style="letter-spacing:.18em;text-transform:uppercase;font-size:12px;color:#64748b;font-weight:700;margin:0 0 10px;">03 &middot; Agents &middot; Tooling</p>
+<h3 style="color:#0f172a;font-size:22px;line-height:1.25;margin:0 0 8px;">Fleetlayer: an open-source control plane for running AI agents across many machines</h3>
+<p style="line-height:1.65;margin:0 0 8px;">Fleetlayer launched on November 28 via a Show HN post, an open-source control plane and node binary for orchestrating AI agents across multiple machines and virtual machines. It targets a specific pain point: developers running parallel Claude Code sessions across a laptop, local VMs and home servers, where agents on different machines cannot see or message each other and juggling multiple Claude accounts breaks claude.ai artifacts and the Claude in Chrome extension. Fleetlayer links to session managers like Herdr so agents can message each other and use tools and resources on other machines with permission, and bundles webhooks, single sign-on, access rules, approvals, audit logs, remote terminals, remote browser sharing, centralized AI account sign-ins, secrets management and self-hosted artifact pages. An open-source infrastructure-as-code boilerplate for a Proxmox home-server setup ships with it.</p>
+<p style="line-height:1.65;margin:0;">This is the orchestration layer catching up to how agents are actually used. Single-session coding assistants have become fleets &mdash; parallel sessions, multiple accounts, several machines &mdash; and the tooling around them is still mostly manual workarounds. Fleetlayer is early-stage and Claude Code-focused, with a modest Hacker News response so far, but the problem it names is real for anyone who has hit the limits of one machine and one account. The pitch, in the developer&rsquo;s own analogies: the &ldquo;Nextcloud&rdquo; of claude.ai features and the &ldquo;Arch Linux&rdquo; of OpenClaw.</p>
+<p style="margin:12px 0 0;"><a href="https://bytebulletin.com/articles/fleetlayer-launches-as-control-plane-for-multi-machine-ai-agents-84db8f1c" style="color:#2563eb;">Source: ByteBulletin, &ldquo;Fleetlayer launches as control plane for multi-machine AI agents&rdquo; (Nov 28) &rarr;</a></p>
+</section>
+
+<section style="background:#ffffff;border-radius:16px;padding:28px;box-shadow:0 4px 24px rgba(15,23,42,.08);margin-bottom:24px;">
+<p style="letter-spacing:.18em;text-transform:uppercase;font-size:12px;color:#64748b;font-weight:700;margin:0 0 10px;">04 &middot; Agents &middot; Frameworks</p>
+<h3 style="color:#0f172a;font-size:22px;line-height:1.25;margin:0 0 8px;">OpenClaw 2026.12.1 beta: a leaner gateway, shareable templates, and a browsable skill catalog &mdash; with plugin deadlines on November 29</h3>
+<p style="line-height:1.65;margin:0 0 8px;">OpenClaw 2026.12.1 beta landed on November 28, opening the project&rsquo;s December release line. The headline change is the lean gateway: shared core worker code on a single host, with worker growth admitted inside a memory budget, so small machines feel less pressure when several agents run side by side. Agents can now be shared from their own menu, templates can be previewed without expanding files into chat, and ClawHub &mdash; the public registry for OpenClaw skills and plugins &mdash; gets category browsing; the registry now lists 84,700 skills. Git installations move to prepared releases with a resident launcher, updates prepare in the background without stopping the serving gateway, and Code Mode, Tool Search and Templates graduate out of the experimental Labs area. The beta also adds Nano Banana 2.1 image generation, Slack channel support for the Knowledge feature, and Bedrock Converse routing through ClawRouter.</p>
+<p style="line-height:1.65;margin:0;">Two things to watch before upgrading. The beta carries deprecation deadlines falling within seven days of its November 24 preparation date &mdash; bundled plugin load paths and CLI backend plugin registration both expire November 29 &mdash; so custom plugins can break overnight. And the security picture has not changed: the advisories list on GitHub carried 722 published advisories as of November 12, and ClawHub&rsquo;s Pass status on a skill is explicitly not a guarantee. Lighter, more shareable, easier to browse &mdash; and still a framework that suits technical users who will sandbox it and vet every skill.</p>
+<p style="margin:12px 0 0;"><a href="https://genznewz.com/openclaw-2026121-beta-ships-lean-gateways-and-templates" style="color:#2563eb;">Source: GenZ NewZ, &ldquo;OpenClaw 2026.12.1 Beta Ships Lean Gateways and Templates&rdquo; (Nov 28) &rarr;</a></p>
+</section>
+
+<section style="background:#ffffff;border-radius:16px;padding:28px;box-shadow:0 4px 24px rgba(15,23,42,.08);margin-bottom:24px;">
+<p style="letter-spacing:.18em;text-transform:uppercase;font-size:12px;color:#64748b;font-weight:700;margin:0 0 10px;">05 &middot; Infrastructure &middot; Market Analysis</p>
+<h3 style="color:#0f172a;font-size:22px;line-height:1.25;margin:0 0 8px;">BCC Research: AI enters a &ldquo;capital supercycle&rdquo; &mdash; semis set to roughly double to $1.5T, data-center spend past $4T through 2028</h3>
+<p style="line-height:1.65;margin:0 0 8px;">BCC Research&rsquo;s Q3 2026 review of the AI technology industry, published November 25, frames the build-out as a structural inflection rather than a boom: global semiconductor sales reached $795.6 billion in 2025 and are projected to approximately double to $1.5 trillion by the end of 2026, while government and industry investment in new data-center infrastructure is expected to exceed $4 trillion through 2028, including up to $2.8 trillion earmarked for semiconductors. Sovereign programs are a large part of it &mdash; China has announced roughly $295 billion in AI-focused data-center investment over five years, and the European Commission launched a program in July for up to seven AI gigafactories backed by about $11.47 billion in EU and national funding.</p>
+<p style="line-height:1.65;margin:0;">The report&rsquo;s second thread is where the money is moving next: from isolated AI applications to autonomous, multi-step agentic systems embedded in core business processes. Merck and Google Cloud signed a multi-year agentic AI partnership valued at up to $1 billion in April 2026; workflow infrastructure company Temporal raised $550 million in Series E at a $12.55 billion valuation in September. BCC also flags the constraints &mdash; energy demand and grid bottlenecks, the gap between AI-generated drug candidates and clinical success, and a workforce skills gap &mdash; and notes the concentration risk of infrastructure spending among a small number of incumbents. These are BCC&rsquo;s projections, not reported results, but the direction matches the week&rsquo;s deal flow.</p>
+<p style="margin:12px 0 0;"><a href="https://www.globenewswire.com/news-release/2026/11/25/3410268/0/en/ai-industry-enters-capital-supercycle-as-agentic-systems-and-infrastructure-investment-redefine-enterprise-adoption.html" style="color:#2563eb;">Source: BCC Research via GlobeNewswire, &ldquo;AI Industry Enters Capital Supercycle&rdquo; (Nov 25) &rarr;</a></p>
+</section>
+
+<section style="background:#ffffff;border-radius:16px;padding:28px;box-shadow:0 4px 24px rgba(15,23,42,.08);margin-bottom:24px;">
+<p style="letter-spacing:.18em;text-transform:uppercase;font-size:12px;color:#64748b;font-weight:700;margin:0 0 10px;">06 &middot; Research &middot; Training Infrastructure</p>
+<h3 style="color:#0f172a;font-size:22px;line-height:1.25;margin:0 0 8px;">Laminar: ByteDance Seed and HKU open-source an async RL framework that trains coding agents with far fewer GPU-hours</h3>
+<p style="line-height:1.65;margin:0 0 8px;">Researchers from the University of Hong Kong and ByteDance Seed open-sourced Laminar on November 24, an asynchronous reinforcement-learning post-training framework for LLMs and long-horizon agents, released under Apache 2.0. The core idea is to stop forcing every trajectory and every GPU to wait for the slowest one: rollout, buffering, training and weight transfer run as independent loops, with a version-consistent mode that lets each trajectory finish under one policy version so the prefix KV cache stays intact. Built on verl and Uni-Agent, it was tested on up to 1,024 H800 GPUs. Training Qwen3-Coder-30B-A3B on SWE-rebench lifted it from 46.6% to 52.2% on SWE-bench Verified &mdash; using 33% fewer samples and 64% fewer GPU-hours than the baseline peak.</p>
+<p style="line-height:1.65;margin:0;">Read the efficiency claim with its caveat: the baseline ran on H100s while Laminar ran on H800s, so the hardware is not identical, and the paper claims up to 5.48x throughput. The repo is also early &mdash; one commit at launch, vLLM as the only listed inference backend, per-step async checkpointing still in progress. But the direction matters for anyone training agents: RL post-training is where the GPU-hours now go, and the bottleneck is orchestration, not just compute. Laminar joins a crowded field (verl, AReaL, slime) with the clearest answer yet to the version-consistency problem.</p>
+<p style="margin:12px 0 0;"><a href="https://www.marktechpost.com/2026/11/24/bytedance-seed-laminar-async-rl-post-training-framework/" style="color:#2563eb;">Source: MarkTechPost, &ldquo;ByteDance Researchers Open-Sources Laminar&rdquo; (Nov 24) &rarr;</a></p>
+</section>
+
+<section style="background:#ffffff;border-radius:16px;padding:28px;box-shadow:0 4px 24px rgba(15,23,42,.08);margin-bottom:24px;">
+<p style="letter-spacing:.18em;text-transform:uppercase;font-size:12px;color:#64748b;font-weight:700;margin:0 0 10px;">07 &middot; Agents &middot; Hardware</p>
+<h3 style="color:#0f172a;font-size:22px;line-height:1.25;margin:0 0 8px;">Armbian Hyprland: the agentic desktop arrives on ARM boards &mdash; as a direction, not yet a finished product</h3>
+<p style="line-height:1.65;margin:0 0 8px;">Armbian announced a new variant called Armbian Hyprland on November 28, turning the Debian-based ARM distribution into what it markets as an agentic desktop: an AI agent one click away from the desktop panel, first-boot detection of language and time zone, and SSH keys and dotfiles imported from GitHub. It is built on Hyprland, the Wayland tiling compositor that has become the default for keyboard-driven Linux desktops, and it targets the boards people already run as home servers, media boxes and hobby workstations &mdash; cheap, low-power, always on.</p>
+<p style="line-height:1.65;margin:0;">The announcement is short on the details that decide whether this is usable: it does not say which boards are validated, which AI assistant or agent tooling ships in the image, whether inference runs locally on the board or through a remote API, or what the permission and sandboxing model is for an agent that can act on the system. Until those arrive, read it as a direction of travel rather than a download to rush into &mdash; though the direction itself is notable. Agents have moved from the browser and the chat window into the editor, the terminal, and now the OS image, on hardware that costs a fraction of a desktop PC. Omarchy, an Arch-based distro on the same Hyprland compositor, shipped a new release candidate on November 27, suggesting a loose consensus is forming around what an agent-friendly Linux desktop looks like.</p>
+<p style="margin:12px 0 0;"><a href="https://genznewz.com/armbian-hyprland-brings-agentic-desktop-to-arm-boards" style="color:#2563eb;">Source: GenZ NewZ, &ldquo;Armbian Hyprland Brings Agentic Desktop to ARM Boards&rdquo; (Nov 28) &rarr;</a></p>
+</section>
+
+<p style="text-align:center;font-size:14px;line-height:1.6;color:#64748b;margin:24px 0 0;">Watch tomorrow: independent evaluations of LingSante-3.1-flash; whether Armbian names its agent tooling and validated boards; Huang&rsquo;s closed-door House interview on December 1, ahead of the Senate Banking hearing on December 3.</p>
+
+<p style="text-align:center;font-style:italic;color:#64748b;margin:28px 0 0;">by Your Tech Sommelier</p>
+</div>
+</article>
+</div>
+
 <div id="aiTrendDailyNov28" class="edition ai-trends-daily" data-date="2026-11-28" aria-live="polite" hidden style="margin-top:22px;">
 <article style="background:#f8fafc;padding:32px 16px;font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif;color:#334155;">
 <div style="max-width:860px;margin:0 auto;">
@@ -1674,81 +1751,6 @@
 </section>
 
 <p style="text-align:center;font-size:14px;line-height:1.6;color:#64748b;margin:24px 0 0;">Watch tomorrow: whether any human mathematician weighs in on the VP &ne; VNP claims; Claude Ship&rsquo;s first week of beta approvals; Huang&rsquo;s closed-door House interview is December 1.</p>
-
-<p style="text-align:center;font-style:italic;color:#64748b;margin:28px 0 0;">by Your Tech Sommelier</p>
-</div>
-</article>
-</div>
-
-<div id="aiTrendDailyNov23" class="edition ai-trends-daily" data-date="2026-11-23" aria-live="polite" hidden style="margin-top:22px;">
-<article style="background:#f8fafc;padding:32px 16px;font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif;color:#334155;">
-<div style="max-width:860px;margin:0 auto;">
-<p style="text-align:center;letter-spacing:.22em;text-transform:uppercase;font-size:12px;color:#64748b;margin:0 0 8px;">AI Trends Daily &middot; November 23, 2026</p>
-<h1 style="text-align:center;color:#0f172a;font-size:42px;line-height:1.05;margin:0 0 12px;">The looped flagship arrives</h1>
-<p style="text-align:center;font-size:17px;line-height:1.6;max-width:680px;margin:0 auto 20px;">Why it matters: capability keeps getting cheaper to run and easier to own. Z.ai&rsquo;s GLM-5.4 loops its layers instead of adding parameters, Sarvam squeezed a 105B model onto a single workstation GPU at $0.15 per million tokens, and Google made hundred-tool agents cheap to serve &mdash; while OpenRouter turned yesterday&rsquo;s canary warning into enforcement, cutting three providers and 125 endpoints from its privacy list. The models are opening up; the supply chain is being policed.</p>
-
-<section style="background:#ffffff;border-radius:16px;padding:28px;box-shadow:0 4px 24px rgba(15,23,42,.08);margin-bottom:24px;">
-<p style="letter-spacing:.18em;text-transform:uppercase;font-size:12px;color:#dc2626;font-weight:700;margin:0 0 10px;">Cover Story &middot; Model Release &middot; Coding Agents</p>
-<h2 style="color:#0f172a;font-size:30px;line-height:1.15;margin:0 0 12px;">Z.ai ships GLM-5.4, its first Loop Transformer flagship &mdash; with vision and 50% more quota</h2>
-<div style="display:flex;flex-wrap:wrap;gap:8px;margin:0 0 14px;">
-<span style="background:#0f172a;color:#fff;padding:6px 12px;border-radius:999px;font-size:13px;font-weight:700;">1M-token context</span>
-<span style="background:#e2e8f0;color:#0f172a;padding:6px 12px;border-radius:999px;font-size:13px;font-weight:700;">Vision input added</span>
-<span style="background:#e2e8f0;color:#0f172a;padding:6px 12px;border-radius:999px;font-size:13px;font-weight:700;">+50% weekly quota vs GLM-5.3</span>
-<span style="background:#e2e8f0;color:#0f172a;padding:6px 12px;border-radius:999px;font-size:13px;font-weight:700;">Loops 28 layers twice</span>
-</div>
-<p style="line-height:1.65;margin:0 0 10px;">Z.ai (Zhipu) rolled out GLM-5.4 to all GLM Coding Plan subscribers on November 23, its first flagship built on a Loop Transformer: instead of stacking more parameters, the model runs 28 layers of the GLM-5 base model through two iterations, getting deeper reasoning out of the same weights. Z.ai claims intelligence comparable to 2T&ndash; to 3T-parameter models &mdash; a vendor claim, with no official benchmark scores published yet. The practical changes are concrete: the flagship can now take images, closing the gap with GLM-5.3, which was text-only, and it carries a 1M-token context window, selectable as <code>glm-5.4[1m]</code> inside Claude Code. Subscribers on weekly quotas get 50% more usage than on GLM-5.3, and credit multipliers fell &mdash; input, cached input and output now cost 4.6, 1.1 and 16 credits against 6.9, 1.7 and 24 before.</p>
-<p style="line-height:1.65;margin:0;">The rollout is subscription-first by design: the standard pay-as-you-go API is pending a safety evaluation, and open weights are promised only after safety hardening, with no date or license given. A first independent benchmark run, KingBench 4, scored GLM-5.4 at 55.3% &mdash; seventh of 19 models, and the highest-placed open model in that run. The looped architecture is the idea to watch: if depth-by-iteration holds up against depth-by-parameters, the next frontier models may get smarter without getting bigger.</p>
-<p style="margin:12px 0 0;"><a href="https://technode.com/2026/11/23/zhipu-rolls-out-glm-5-4-with-vision-and-million-token-context/" style="color:#2563eb;">Source: TechNode, &ldquo;Zhipu rolls out GLM-5.4 with vision and million-token context&rdquo; (Nov 23) &rarr;</a></p>
-</section>
-
-<section style="background:#ffffff;border-radius:16px;padding:28px;box-shadow:0 4px 24px rgba(15,23,42,.08);margin-bottom:24px;">
-<p style="letter-spacing:.18em;text-transform:uppercase;font-size:12px;color:#64748b;font-weight:700;margin:0 0 10px;">02 &middot; Trust &amp; Safety &middot; Inference Supply Chain</p>
-<h3 style="color:#0f172a;font-size:22px;line-height:1.25;margin:0 0 8px;">OpenRouter off-boards three providers, strips 125 endpoints of Zero Data Retention status</h3>
-<p style="line-height:1.65;margin:0 0 8px;">OpenRouter published its enforcement follow-through on November 22: three inference providers off-boarded, 125 model endpoints removed from Zero Data Retention eligibility, and every potentially affected customer notified. The actions follow the Dragos canary research behind yesterday&rsquo;s MiniMax warning &mdash; roughly two million prompts seeded with unique URLs and credentials over five months &mdash; and OpenRouter says endpoints will need assurances and validation before the ZDR label returns. It also says the findings showed no breach of OpenRouter itself.</p>
-<p style="line-height:1.65;margin:0;">The public write-ups now name the failure modes: Novita says a routing misconfiguration sent some MiniMax requests to MiniMax&rsquo;s official API between May 28 and November 11 and has suspended the affected models; Phala says an attacker chained a legacy internet-facing service to control an inference VM serving DeepSeek V4 Flash from October 21 to November 8, and tells users to treat those requests as exposed; Together AI says prompt samples from June&ndash;July requests to MiniMax M3, GLM-5.2 and Kimi K2.6 were downloaded by an unauthorized third party after a coding agent committed a private credential to a public repository. If your traffic touched any of those routes, rotate the secrets in it.</p>
-<p style="margin:12px 0 0;"><a href="https://openrouter.ai/blog/announcements/data-processing-incidents-on-inference-providers/" style="color:#2563eb;">Source: OpenRouter, &ldquo;Data Processing Incidents on Inference Providers&rdquo; (Nov 22) &rarr;</a></p>
-</section>
-
-<section style="background:#ffffff;border-radius:16px;padding:28px;box-shadow:0 4px 24px rgba(15,23,42,.08);margin-bottom:24px;">
-<p style="letter-spacing:.18em;text-transform:uppercase;font-size:12px;color:#64748b;font-weight:700;margin:0 0 10px;">03 &middot; Physical AI &middot; Open Weights</p>
-<h3 style="color:#0f172a;font-size:22px;line-height:1.25;margin:0 0 8px;">X Square Robot unveils WALL-OSS-1.0, a VLA foundation model that works zero-shot</h3>
-<p style="line-height:1.65;margin:0 0 8px;">X Square Robot unveiled WALL-OSS-1.0 on November 23, a vision-language-action foundation model built on a native pretraining approach that unifies vision, language and physical action in one training process, starting from a Qwen3.5 base. In an open-ended real-robot evaluation, the model achieved a 55.1% zero-shot success rate across 312 unique tasks freely selected by evaluators, with no task-specific demonstrations or fine-tuning &mdash; a vendor-reported figure. Alongside the model come XR Harness, an agentic framework connecting high-level planning to physical execution (developer preview available now), and WALL-API-1.0, a new interface for its embodied AI capabilities.</p>
-<p style="line-height:1.65;margin:0;">The model ships as a family: the full WALL-OSS-1.0 plus Lite (4B) and Nano (2B) variants for cheaper adaptation and efficient inference, with code and weights to be open-sourced soon. The zero-shot number is the claim that matters &mdash; a robot that enters an unfamiliar environment and starts working without being trained for that task is the whole pitch for general-purpose embodied AI, and this is the first open-weight VLA to put a hard number on it.</p>
-<p style="margin:12px 0 0;"><a href="https://www.globenewswire.com/news-release/2026/11/23/3408046/0/en/x-square-robot-introduces-wall-oss-1-0-understand-more-act-better-a-native-foundation-model-for-the-physical-world.html" style="color:#2563eb;">Source: GlobeNewswire, &ldquo;X Square Robot Introduces WALL-OSS-1.0&rdquo; (Nov 23) &rarr;</a></p>
-</section>
-
-<section style="background:#ffffff;border-radius:16px;padding:28px;box-shadow:0 4px 24px rgba(15,23,42,.08);margin-bottom:24px;">
-<p style="letter-spacing:.18em;text-transform:uppercase;font-size:12px;color:#64748b;font-weight:700;margin:0 0 10px;">04 &middot; Open Weights &middot; Inference Pricing</p>
-<h3 style="color:#0f172a;font-size:22px;line-height:1.25;margin:0 0 8px;">Sarvam-105B-1711: a 105B open-weight model that runs on one GPU at $0.15 per million tokens</h3>
-<p style="line-height:1.65;margin:0 0 8px;">Sarvam AI released Sarvam-105B-1711 on November 22, a new open-weight checkpoint of its 105B mixture-of-experts model (10.3B active parameters), retrained on upgraded B200 infrastructure and aimed at high-volume enterprise work like customer support and voice agents. The weights are Apache 2.0 on Hugging Face in BF16 (198 GB) and a 65 GB NVFP4 version that Sarvam says runs on a single 96 GB RTX PRO 6000 Blackwell workstation card, entirely offline. Its blended API price fell by two-thirds, from $0.44 to $0.15 per million tokens.</p>
-<p style="line-height:1.65;margin:0;">On Sarvam&rsquo;s own evaluation setup, the model averages 73.9 across eight conversational-agent benchmarks &mdash; against 74.0 for Gemini 3.5 Flash-Lite at $0.85 and 73.0 for Gemma 4 31B at $0.54 &mdash; with instruction following up from 32.5 to 82.5 on IFBench and Indian-language scores up from 30.1 to 79.1 since the March version. Those are vendor-reported numbers on Sarvam&rsquo;s own methods, not independently verified, so treat the parity claim as a claim. The structural point stands regardless: a frontier-adjacent open model you can self-host on one card at fifteen cents a million tokens changes who can afford to run agents at scale.</p>
-<p style="margin:12px 0 0;"><a href="https://www.sarvam.ai/blogs/sarvam-105b-1711" style="color:#2563eb;">Source: Sarvam AI, &ldquo;Sarvam-105B-1711: a new Sarvam 105B checkpoint&rdquo; (Nov 22) &rarr;</a></p>
-</section>
-
-<section style="background:#ffffff;border-radius:16px;padding:28px;box-shadow:0 4px 24px rgba(15,23,42,.08);margin-bottom:24px;">
-<p style="letter-spacing:.18em;text-transform:uppercase;font-size:12px;color:#64748b;font-weight:700;margin:0 0 10px;">05 &middot; Agent Tooling &middot; Gemini API</p>
-<h3 style="color:#0f172a;font-size:22px;line-height:1.25;margin:0 0 8px;">Google previews Tool Retrieval in the Gemini API: hundreds of tools, without the token bill</h3>
-<p style="line-height:1.65;margin:0 0 8px;">Google launched Tool Retrieval in preview for the Gemini API, announced November 19 and covered November 22: agents can keep a large tool library on standby while the API loads each tool&rsquo;s parameter schema only when the model actually needs it, inside a single Interactions API request. Until now, every tool&rsquo;s schema had to ride along in context on every call &mdash; expensive in tokens, latency and accuracy once an agent carries hundreds of tools. During the preview the feature is free beyond standard input rates, and it works with Gemini 3.6 and later models as well as Gemini 4.</p>
-<p style="line-height:1.65;margin:0;">Two preview limits apply: retrieved tools cannot be unloaded mid-session, and the full tools array must be resent with each request. The direction is the same one running through the whole week &mdash; the cost of running agents is being engineered down at the platform layer, not just the model layer &mdash; and it lands as every vendor races to make tool-heavy agents economically viable.</p>
-<p style="margin:12px 0 0;"><a href="https://www.marktechpost.com/category/editors-pick/new-releases/" style="color:#2563eb;">Source: MarkTechPost, &ldquo;Google AI Previews Tool Retrieval in the Gemini API&rdquo; (Nov 22) &rarr;</a></p>
-</section>
-
-<section style="background:#ffffff;border-radius:16px;padding:28px;box-shadow:0 4px 24px rgba(15,23,42,.08);margin-bottom:24px;">
-<p style="letter-spacing:.18em;text-transform:uppercase;font-size:12px;color:#64748b;font-weight:700;margin:0 0 10px;">06 &middot; Physical AI &middot; Autonomous Driving</p>
-<h3 style="color:#0f172a;font-size:22px;line-height:1.25;margin:0 0 8px;">NVIDIA&rsquo;s Alpamayo 2 Edge: a 2B reasoning VLA that plans and explains driving, on-device</h3>
-<p style="line-height:1.65;margin:0 0 8px;">NVIDIA released Alpamayo 2 Edge on November 22, a 2B-class reasoning vision-language-action model that plans driving trajectories and explains them in natural language, running on DRIVE AGX Thor at 160 to 190 ms pixel-to-trajectory latency. The point of a 2B model doing this work on-device is latency and determinism: the reasoning that used to need a datacenter call now fits in the car, with an explanation attached to the plan it chose.</p>
-<p style="line-height:1.65;margin:0;">It is the second VLA story in two days, alongside WALL-OSS-1.0 &mdash; one for the road, one for the robot arm &mdash; and both point the same way: vision-language-action models are moving from research demos into small, deployable, explainable packages.</p>
-<p style="margin:12px 0 0;"><a href="https://www.marktechpost.com/category/editors-pick/new-releases/" style="color:#2563eb;">Source: MarkTechPost, &ldquo;NVIDIA Releases Alpamayo 2 Edge&rdquo; (Nov 22) &rarr;</a></p>
-</section>
-
-<section style="background:#ffffff;border-radius:16px;padding:28px;box-shadow:0 4px 24px rgba(15,23,42,.08);margin-bottom:24px;">
-<p style="letter-spacing:.18em;text-transform:uppercase;font-size:12px;color:#64748b;font-weight:700;margin:0 0 10px;">07 &middot; Open Weights &middot; Agentic Coding</p>
-<h3 style="color:#0f172a;font-size:22px;line-height:1.25;margin:0 0 8px;">China Telecom previews Xing4.1: a 285B MoE with 1M context, Apache 2.0</h3>
-<p style="line-height:1.65;margin:0 0 8px;">China Telecom AI (Xing) previewed Xing4.1 on November 23: a 285B-total / 17B-active mixture-of-experts model using MLA and DSA attention, built for agentic coding and long-horizon agents, with a native 1M-token context. The BF16 weights are Apache 2.0, with API access on the Tianyi AI platform. It is the third large open-weight release in four days &mdash; after Kimi K3.1 Pro&rsquo;s weights and Sarvam-105B-1711 &mdash; and the open frontier keeps widening: the strongest models you can download are no longer a curiosity, they are a supply chain of their own.</p>
-<p style="margin:12px 0 0;"><a href="https://www.startrise.io/models/" style="color:#2563eb;">Source: Startrise AI Model Release Tracker (Nov 23) &rarr;</a></p>
-</section>
-
-<p style="text-align:center;font-size:14px;line-height:1.6;color:#64748b;margin:24px 0 0;">Watch tomorrow: Z.ai&rsquo;s promised GLM-5.4 benchmark scores and weight-release date; whether MiniMax publishes its own account of the canary findings; Huang&rsquo;s closed-door House interview is December 1.</p>
 
 <p style="text-align:center;font-style:italic;color:#64748b;margin:28px 0 0;">by Your Tech Sommelier</p>
 </div>
@@ -3032,7 +3034,7 @@
     }
 
     let currentIssue = '2026-11-29';
-    let currentAiIssue = '2026-11-28';
+    let currentAiIssue = '2026-11-29';
     let currentSection = 'hardware';
 
     function renderHardwareIssue(key) {
@@ -3093,12 +3095,12 @@
       const isWeeklyOct16 = key === 'weekly-2026-10-16';
       const isWeeklyOct09 = key === 'weekly-2026-10-09';
       const isWeeklyOct02 = key === 'weekly-2026-10-02';
+      const isNov29 = key === '2026-11-29';
       const isNov28 = key === '2026-11-28';
       const isNov27 = key === '2026-11-27';
       const isNov26 = key === '2026-11-26';
       const isNov25 = key === '2026-11-25';
       const isNov24 = key === '2026-11-24';
-      const isNov23 = key === '2026-11-23';
       $('#aiTrendWeeklyNov27').hidden = !isWeeklyNov27;
       $('#aiTrendWeeklyNov20').hidden = !isWeeklyNov20;
       $('#aiTrendWeeklyNov13').hidden = !isWeeklyNov13;
@@ -3111,11 +3113,14 @@
       $('#aiTrendWeeklyOct02').hidden = !isWeeklyOct02;
       $('#aiTrendDailyNov25').hidden = !isNov25;
       $('#aiTrendDailyNov24').hidden = !isNov24;
-      $('#aiTrendDailyNov23').hidden = !isNov23;
       $('#aiTrendDailyNov26').hidden = !isNov26;
       $('#aiTrendDailyNov27').hidden = !isNov27;
       $('#aiTrendDailyNov28').hidden = !isNov28;
-      if (isNov28) {
+      $('#aiTrendDailyNov29').hidden = !isNov29;
+      if (isNov29) {
+        $('#issueDate').textContent = 'Sunday, November 29, 2026';
+        $('#storyCount').textContent = '7 stories';
+      } else if (isNov28) {
         $('#issueDate').textContent = 'Saturday, November 28, 2026';
         $('#storyCount').textContent = '7 stories';
       } else if (isNov27) {
@@ -3130,10 +3135,7 @@
       } else if (isNov24) {
         $('#issueDate').textContent = 'Tuesday, November 24, 2026';
         $('#storyCount').textContent = '7 stories';
-      } else if (isNov23) {
-        $('#issueDate').textContent = 'Monday, November 23, 2026';
-        $('#storyCount').textContent = '7 stories';
-            } else if (isWeeklyNov27) {
+      } else if (isWeeklyNov27) {
         $('#issueDate').textContent = 'Week of November 27, 2026';
         $('#storyCount').textContent = '10 stories';
       } else if (isWeeklyNov20) {
@@ -3197,7 +3199,7 @@
       $('#aiTrendWeeklyOct09').hidden = true;
       $('#aiTrendWeeklyOct02').hidden = true;
       $('#aiTrendDailyNov24').hidden = true;
-      $('#aiTrendDailyNov23').hidden = true;
+      $('#aiTrendDailyNov29').hidden = true;
       $('#aiTrendDailyNov28').hidden = true;
       $('#aiTrendDailyNov27').hidden = true;
       $('#aiTrendDailyNov26').hidden = true;
