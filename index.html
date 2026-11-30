@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
   <meta name="color-scheme" content="light dark" />
   <link rel="icon" href="data:," />
-  <title>AI Hardware Daily — November 29, 2026</title>
+  <title>AI Hardware Daily — November 30, 2026</title>
   <style>
     @import url('https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600;700&family=Source+Serif+4:opsz,wght@8..60,500;8..60,650;8..60,750&display=swap');
 
@@ -748,6 +748,12 @@
 
 
 
+    /* November 30 AI Hardware daily edition (inline-styled; responsive overrides) */
+    @media (max-width: 640px) {
+      #hardwareDailyNov30 h1 { font-size: 28px !important; }
+      #hardwareDailyNov30 h2 { font-size: 21px !important; }
+    }
+
     /* November 29 AI Hardware daily edition (inline-styled; responsive overrides) */
     @media (max-width: 640px) {
       #hardwareDailyNov29 h1 { font-size: 28px !important; }
@@ -778,12 +784,6 @@
       #hardwareDailyNov25 h2 { font-size: 21px !important; }
     }
 
-    /* November 24 AI Hardware daily edition (inline-styled; responsive overrides) */
-    @media (max-width: 640px) {
-      #hardwareDailyNov24 h1 { font-size: 28px !important; }
-      #hardwareDailyNov24 h2 { font-size: 21px !important; }
-    }
-
 
 
     @media (prefers-reduced-motion: reduce) {
@@ -797,7 +797,7 @@
     <div class="issue-bar" aria-label="Section and edition navigation">
       <div class="issue-meta">
         <span class="signal" id="signalName">AI Trends</span>
-        <span id="issueDate">Sunday, November 29, 2026</span>
+        <span id="issueDate">Monday, November 30, 2026</span>
         <span id="storyCount">7 stories</span>
       </div>
       <div class="section-switcher" role="group" aria-label="Choose a section">
@@ -810,12 +810,12 @@
         <div class="edition-group">
           <span class="edition-label">Daily</span>
           <div class="archive-controls" role="group" aria-label="Choose a daily edition">
-            <button class="edition-btn" type="button" data-issue="2026-11-29" aria-pressed="true">Nov 29</button>
+            <button class="edition-btn" type="button" data-issue="2026-11-30" aria-pressed="true">Nov 30</button>
+            <button class="edition-btn" type="button" data-issue="2026-11-29" aria-pressed="false">Nov 29</button>
             <button class="edition-btn" type="button" data-issue="2026-11-28" aria-pressed="false">Nov 28</button>
             <button class="edition-btn" type="button" data-issue="2026-11-27" aria-pressed="false">Nov 27</button>
             <button class="edition-btn" type="button" data-issue="2026-11-26" aria-pressed="false">Nov 26</button>
             <button class="edition-btn" type="button" data-issue="2026-11-25" aria-pressed="false">Nov 25</button>
-            <button class="edition-btn" type="button" data-issue="2026-11-24" aria-pressed="false">Nov 24</button>
             
           </div>
         </div>
@@ -857,7 +857,69 @@
       <p>All information in this blog comes from publicly available sources and has not been independently verified. Please check the linked original sources before relying on it.</p>
     </aside>
 
-<div id="hardwareDailyNov29" aria-live="polite" style="background:#f8fafc;font-family:Georgia,'Times New Roman',serif;color:#334155;">
+<div id="hardwareDailyNov30" aria-live="polite" style="background:#f8fafc;font-family:Georgia,'Times New Roman',serif;color:#334155;">
+<div style="max-width:760px;margin:0 auto;padding:32px 20px 48px;">
+<p style="font-family:Arial,Helvetica,sans-serif;font-size:12px;letter-spacing:3px;text-transform:uppercase;color:#64748b;margin:0 0 8px;">AI Hardware Daily &nbsp;·&nbsp; Monday, November 30, 2026</p>
+<h1 style="font-size:40px;line-height:1.1;color:#0f172a;margin:0 0 16px;">The stack breaks open</h1>
+<p style="font-size:17px;line-height:1.6;margin:0 0 28px;"><strong style="color:#0f172a;">Why it matters:</strong> Amazon is turning Trainium from an internal cost play into a direct Nvidia rival, with the first outside shipments due in late 2027 — just as Nvidia opens its biggest week of the year in Washington with its CEO on Capitol Hill instead of on stage. Around them, the binding constraints keep moving outward: network gear now takes up to 18 months to arrive, optical prices are up 50% this year, and China just showed a 285-billion-parameter model trained entirely on 8,192 domestic Huawei chips, with no Nvidia anywhere in the stack. The chip is no longer the whole story; the stack around it is.</p>
+<div style="background:#ffffff;border-radius:16px;padding:28px;box-shadow:0 2px 12px rgba(15,23,42,0.06);margin-bottom:24px;">
+<p style="font-family:Arial,Helvetica,sans-serif;font-size:12px;letter-spacing:2px;text-transform:uppercase;color:#b45309;margin:0 0 10px;">Cover story</p>
+<h2 style="font-size:28px;line-height:1.2;color:#0f172a;margin:0 0 12px;">Amazon takes Trainium outside the cloud — first direct chip sales due late 2027</h2>
+<p style="font-size:16px;line-height:1.65;margin:0 0 12px;">Amazon is preparing to sell its homegrown Trainium AI chips directly to outside customers, Bloomberg reported on November 29, turning custom silicon from an AWS-internal cost advantage into a head-on Nvidia rival. The company is already testing Trainium in data centers it does not own, checking compatibility with third-party networking gear, and plans to ship ready-to-use systems — not bare processors — with the first deliveries expected in late 2027. CEO Andy Jassy said on the October 29 earnings call that customers kept asking for Trainium outside AWS, and that Amazon would make it available "late in 2027." No buyer, price, volume or chip generation has been disclosed for the external sales.</p>
+<p style="font-size:16px;line-height:1.65;margin:0 0 12px;">The price gap is the pitch: research firm SemiAnalysis estimates a Trainium3 chip at $20,000–$25,000 against about $53,000 for Nvidia's comparable GB200 — an analyst estimate, not Amazon's price. The constraint is supply: Bloomberg, citing Amazon chip chief Peter DeSantis, said securing enough TSMC 3nm capacity is the key challenge, and Amazon has built two new software tools to smooth adoption — one for fine-grained control of chip operations and memory, another that converts PyTorch code into Trainium-compatible instructions automatically. Watch this week at AWS re:Invent, which opens today in Las Vegas and runs through December 4, where CEO Matt Garman's keynote on Tuesday features OpenAI's Sam Altman — OpenAI has committed about 2 gigawatts of Trainium capacity under its AWS deal.</p>
+<div style="margin:4px 0 16px;">
+<span style="display:inline-block;font-family:Arial,Helvetica,sans-serif;font-size:13px;font-weight:bold;color:#0f172a;background:#f1f5f9;border:1px solid #e2e8f0;border-radius:999px;padding:6px 12px;margin:0 6px 6px 0;">Late 2027 &nbsp;·&nbsp; first Trainium shipments outside AWS</span>
+<span style="display:inline-block;font-family:Arial,Helvetica,sans-serif;font-size:13px;font-weight:bold;color:#0f172a;background:#f1f5f9;border:1px solid #e2e8f0;border-radius:999px;padding:6px 12px;margin:0 6px 6px 0;">$20–25K vs ~$53K &nbsp;·&nbsp; Trainium3 vs GB200, SemiAnalysis estimate</span>
+<span style="display:inline-block;font-family:Arial,Helvetica,sans-serif;font-size:13px;font-weight:bold;color:#0f172a;background:#f1f5f9;border:1px solid #e2e8f0;border-radius:999px;padding:6px 12px;margin:0 6px 6px 0;">2 GW &nbsp;·&nbsp; OpenAI's Trainium capacity commitment</span>
+</div>
+<p style="font-family:Arial,Helvetica,sans-serif;font-size:13px;margin:0;"><a href="https://www.trendforce.com/news/2026/11/30/news-amazon-reportedly-pushes-direct-ai-chip-sales-to-rival-nvidia-tsmc-3nm-capacity-could-pose-a-challenge/" style="color:#2563eb;">TrendForce, November 30, 2026 (reporting Bloomberg, November 29, 2026)</a> &nbsp;·&nbsp; <a href="https://chipdispatch.com/articles/amazon-plans-late-trainium-system-shipments-outside-aws" style="color:#2563eb;">Chip Dispatch, November 30, 2026</a></p>
+</div>
+<div style="background:#ffffff;border-radius:16px;padding:28px;box-shadow:0 2px 12px rgba(15,23,42,0.06);margin-bottom:24px;">
+<p style="font-family:Arial,Helvetica,sans-serif;font-size:12px;letter-spacing:2px;text-transform:uppercase;color:#64748b;margin:0 0 10px;">02</p>
+<h2 style="font-size:24px;line-height:1.25;color:#0f172a;margin:0 0 12px;">Nvidia's GTC opens in Washington — with Huang on Capitol Hill instead of on stage</h2>
+<p style="font-size:16px;line-height:1.65;margin:0 0 12px;">Nvidia's GTC conference opens today in Washington, D.C., running November 30 to December 3, but the CEO who was supposed to give the keynote will be across town answering lawmakers' questions. Jensen Huang is scheduled for closed-door House interviews on December 1 — the day he had been slated to keynote — with the House Foreign Affairs Committee, the Select Committee on the Chinese Communist Party and the House Intelligence Committee, and Ian Buck, Nvidia's vice president of hyperscale and high-performance computing, is taking the keynote slot instead. Nvidia's general counsel Tim Teter faces House interviewers on December 2, and Huang's public Senate Banking hearing is confirmed for Thursday, December 3, at 10:00 AM ET.</p>
+<p style="font-size:16px;line-height:1.65;margin:0 0 12px;">The product story Nvidia wants told is Vera Rubin: the platform began shipping in its fiscal third quarter, and Microsoft and Alphabet are already running Rubin systems, with the company touting MLPerf inference wins and a sharp token-per-watt gain over Grace Blackwell. The week's agenda — AI factories, physical AI and open models, with a U.S. Department of Energy undersecretary among the speakers — is built to show the company as a pillar of American AI infrastructure. But with the CEO's testimony and the keynote colliding on the same day, the technology and the politics of Nvidia's year are now literally on the same schedule.</p>
+<p style="font-family:Arial,Helvetica,sans-serif;font-size:13px;margin:0;"><a href="https://www.fool.com/investing/2026/11/29/how-to-size-up-nvidia-as-gtc-opens-in-washington/" style="color:#2563eb;">Motley Fool, November 29, 2026</a> &nbsp;·&nbsp; <a href="https://www.fool.com/investing/2026/11/30/nvidia-stock-congress-and-gtc-collide-this-week/" style="color:#2563eb;">Motley Fool, November 30, 2026</a></p>
+</div>
+<div style="background:#ffffff;border-radius:16px;padding:28px;box-shadow:0 2px 12px rgba(15,23,42,0.06);margin-bottom:24px;">
+<p style="font-family:Arial,Helvetica,sans-serif;font-size:12px;letter-spacing:2px;text-transform:uppercase;color:#64748b;margin:0 0 10px;">03</p>
+<h2 style="font-size:24px;line-height:1.25;color:#0f172a;margin:0 0 12px;">AI data centers are pushing network gear lead times to 18 months — and optical prices up 50%</h2>
+<p style="font-size:16px;line-height:1.65;margin:0 0 12px;">Network operators are now waiting as long as 18 months for equipment as AI data centers snap up supplies, according to a white paper from UK network and colocation provider Retn covered by SDxCentral today. Typical lead times have stretched from three months to 12–15 months, and in some cases 18 months, as data-center demand crowds out telecom buyers. Optical network equipment prices have jumped about 50% in 2026 alone on surging demand for dense wavelength-division multiplexing gear, Retn said, and electroabsorption modulated lasers used in optical transceivers are among the components facing shortages beyond memory — alongside glass substrates for chip packaging and programmable logic for networking and storage controllers.</p>
+<p style="font-size:16px;line-height:1.65;margin:0 0 12px;">The squeeze is compounding the memory crunch: prior reports cited by SDxCentral say some equipment makers raised prices by as much as 45% months after contracts were signed. Retn's advice is to plan networks two to five years ahead of a site's turn-up rather than treating connectivity as a final-stage requirement — and it says it is already planning its own equipment needs for the second half of 2027. The AI race is usually described as a race for compute, chips, power and data; the network that stitches them together is now a lead-time problem of its own.</p>
+<p style="font-family:Arial,Helvetica,sans-serif;font-size:13px;margin:0;"><a href="https://www.sdxcentral.com/news/ai-data-centers-force-network-operators-to-wait-up-to-18-months-for-equipment/" style="color:#2563eb;">SDxCentral, November 30, 2026</a></p>
+</div>
+<div style="background:#ffffff;border-radius:16px;padding:28px;box-shadow:0 2px 12px rgba(15,23,42,0.06);margin-bottom:24px;">
+<p style="font-family:Arial,Helvetica,sans-serif;font-size:12px;letter-spacing:2px;text-transform:uppercase;color:#64748b;margin:0 0 10px;">04</p>
+<h2 style="font-size:24px;line-height:1.25;color:#0f172a;margin:0 0 12px;">China Telecom open-sources a 285B model trained on 8,192 Huawei chips — no Nvidia anywhere</h2>
+<p style="font-size:16px;line-height:1.65;margin:0 0 12px;">China Telecom released the open weights of Xing4.1-Preview on November 23 — a 285-billion-parameter mixture-of-experts model, with about 17 billion parameters active per token, a 45-layer backbone and a native 1-million-token context, under the Apache 2.0 license — and the hardware story is the point: the company says it was pretrained end to end on 8,192 Huawei Ascend 910C accelerators using Huawei's MindSpore framework, with no Nvidia GPUs and no CUDA anywhere in the stack. The technical report, posted to arXiv on November 17 and revised November 23, describes the run in detail; the lab says it is now training trillion-parameter models on Ascend clusters. Coverage of the release spread across Chinese and Hong Kong outlets on November 29–30.</p>
+<p style="font-size:16px;line-height:1.65;margin:0 0 12px;">Read the claims carefully: the lab's team put out-of-the-box Ascend 910C performance at about 60% of equivalent Nvidia computing power, with 93% training efficiency and cluster availability above 96% — its own figures, from a live broadcast, not independent measurement. And no benchmark scores were published with the preview; the model card says full results come with the official release, while the lab's own comparison table puts Xing4.1 behind DeepSeek and Z.ai's GLM on software-engineering tests. Even with those caveats, an 8,192-card domestic training run at this scale is the largest publicly documented proof that China's AI stack can now go from silicon to model without American hardware — which is exactly what the export controls were meant to prevent.</p>
+<p style="font-family:Arial,Helvetica,sans-serif;font-size:13px;margin:0;"><a href="https://eastfrontier.com/2026/11/30/china-telecom-releases-open-weights-for-a-285b-ai-model-trained-on-huawei-chips/" style="color:#2563eb;">EastFrontier, November 30, 2026 (weights released November 23, 2026)</a> &nbsp;·&nbsp; <a href="https://mlq.ai/news/china-telecom-open-sources-a-285b-ai-model-trained-on-8192-huawei-chips/" style="color:#2563eb;">MLQ.ai, November 29, 2026</a></p>
+</div>
+<div style="background:#ffffff;border-radius:16px;padding:28px;box-shadow:0 2px 12px rgba(15,23,42,0.06);margin-bottom:24px;">
+<p style="font-family:Arial,Helvetica,sans-serif;font-size:12px;letter-spacing:2px;text-transform:uppercase;color:#64748b;margin:0 0 10px;">05</p>
+<h2 style="font-size:24px;line-height:1.25;color:#0f172a;margin:0 0 12px;">Corsair teams with Nvidia on an 8-Blackwell server for enterprise XR and AI</h2>
+<p style="font-size:16px;line-height:1.65;margin:0 0 12px;">Corsair said today it is working with Nvidia to launch computing hardware for enterprise extended-reality and AI deployments, built around its FlexGrid VisionStream server. The system supports up to eight of Nvidia's Blackwell GPUs, with software-stack integration, GPU virtualization and NVIDIA CloudXR streaming configurations pre-tested and supported. It is a small deal next to the hyperscaler orders dominating the news, but it shows Blackwell moving into a new channel: packaged, pre-validated enterprise systems for immersive and AI workloads, sold by a company best known for gaming hardware.</p>
+<p style="font-family:Arial,Helvetica,sans-serif;font-size:13px;margin:0;"><a href="https://www.morningstar.com/news/dow-jones/202611303480/corsair-nvidia-work-together-on-computing-hardware-for-enterprise-xr-ai" style="color:#2563eb;">Morningstar / Dow Jones, November 30, 2026</a></p>
+</div>
+<div style="background:#ffffff;border-radius:16px;padding:28px;box-shadow:0 2px 12px rgba(15,23,42,0.06);margin-bottom:24px;">
+<p style="font-family:Arial,Helvetica,sans-serif;font-size:12px;letter-spacing:2px;text-transform:uppercase;color:#64748b;margin:0 0 10px;">06</p>
+<h2 style="font-size:24px;line-height:1.25;color:#0f172a;margin:0 0 12px;">FCC clears SpaceX to put a million data centers in orbit</h2>
+<p style="font-size:16px;line-height:1.65;margin:0 0 12px;">The Federal Communications Commission on November 25 granted the first authorization in US history for a constellation of data centers in space, clearing SpaceX to deploy up to 1 million orbital compute modules — its "Starmind" network — at altitudes of 500 to 1,002 kilometers. The authorization covers radio-frequency links for backup telemetry and control; the satellites would primarily communicate by laser. SpaceX told the FCC the satellites would harness near-constant solar power at little operating cost, and its CFO said last week the company plans to launch the first orbital data centers in 2027. The grant requires the first satellite in operation by November 2033, 10% of the constellation by November 2035 and the full million by 2040.</p>
+<p style="font-size:16px;line-height:1.65;margin:0 0 12px;">Treat this as a regulatory green light, not a product: no orbital data-center hardware is operating today, the FCC has not yet approved SpaceX's orbital-debris plan for satellites above 600 kilometers, and the approval came over objections from Amazon, Viasat and the American Astronomical Society. But the direction is unmistakable — with terrestrial power and permitting now the binding constraint on AI infrastructure, the industry's most ambitious builder just got permission to move the data center off the planet entirely.</p>
+<p style="font-family:Arial,Helvetica,sans-serif;font-size:13px;margin:0;"><a href="https://www.cnn.com/2026/11/26/business/spacex-satellites-space-data-centers-intl?cid=external-feeds_iluminar_meta" style="color:#2563eb;">CNN, November 26, 2026 (FCC authorization November 25, 2026)</a> &nbsp;·&nbsp; <a href="https://techcrunch.com/2026/11/25/fcc-approves-spacex-plan-to-put-ai-data-centers-in-space/" style="color:#2563eb;">TechCrunch, November 25, 2026</a></p>
+</div>
+<div style="background:#ffffff;border-radius:16px;padding:28px;box-shadow:0 2px 12px rgba(15,23,42,0.06);margin-bottom:24px;">
+<p style="font-family:Arial,Helvetica,sans-serif;font-size:12px;letter-spacing:2px;text-transform:uppercase;color:#64748b;margin:0 0 10px;">07</p>
+<h2 style="font-size:24px;line-height:1.25;color:#0f172a;margin:0 0 12px;">Kioxia and Nvidia stretch GPU memory past a petabyte with flash</h2>
+<p style="font-size:16px;line-height:1.65;margin:0 0 12px;">Kioxia and Nvidia announced on November 25 a proof of concept that uses flash storage to extend effective GPU memory beyond one petabyte. The setup pairs Nvidia's SCADA software — a library that lets GPUs reach NVMe SSDs at fine-grained, 512-byte accesses — with 144 Kioxia XD8 Series 7.68 TB E1.S SSDs inside an Nvidia GB200 NVL72 rack, giving about 1.1 petabytes of raw flash capacity, nearly 60 terabytes per node, and the potential to process a database of 2 trillion vectors. The target workloads are large-scale vector databases and graph neural networks, where datasets have outgrown the high-bandwidth memory packaged beside each GPU.</p>
+<p style="font-size:16px;line-height:1.65;margin:0 0 12px;">The important qualifier: this is a demonstration, not a product. Flash is far slower than HBM, so a petabyte of flash-backed memory is not a petabyte of HBM-equivalent memory, and neither company has said how fast each GPU can reach the flash, or when anything ships. But it is a serious answer to the memory wall — HBM is scarce, sold out for years at the big makers, and priced accordingly — and Kioxia is already building a dedicated line for it, announcing its GP2 Series Super High IOPS SSDs for direct GPU access on November 26. If SCADA works at scale, the cheapest way to feed a GPU may stop being more HBM.</p>
+<p style="font-family:Arial,Helvetica,sans-serif;font-size:13px;margin:0;"><a href="https://www.businesswire.com/news/home/20261125011118/en/Kioxia-and-NVIDIA-Collaborate-to-Expand-Effective-High-Bandwidth-Memory-Capacity-with-SSDs" style="color:#2563eb;">Business Wire / Kioxia, November 25, 2026</a></p>
+</div>
+<p style="font-family:Georgia,'Times New Roman',serif;font-style:italic;text-align:center;color:#64748b;font-size:15px;margin:28px 0 0;">by Your Tech Sommelier</p>
+</div>
+</div>
+
+<div id="hardwareDailyNov29" aria-live="polite" hidden style="background:#f8fafc;font-family:Georgia,'Times New Roman',serif;color:#334155;">
 <div style="max-width:760px;margin:0 auto;padding:32px 20px 48px;">
 <p style="font-family:Arial,Helvetica,sans-serif;font-size:12px;letter-spacing:3px;text-transform:uppercase;color:#64748b;margin:0 0 8px;">AI Hardware Daily &nbsp;·&nbsp; Sunday, November 29, 2026</p>
 <h1 style="font-size:40px;line-height:1.1;color:#0f172a;margin:0 0 16px;">From 50% to zero</h1>
@@ -1191,63 +1253,6 @@
 <p style="font-family:Arial,Helvetica,sans-serif;font-size:13px;margin:0;"><a href="https://www.barrons.com/articles/analog-devices-earnings-stock-price-9e5c04d1" style="color:#2563eb;">Barron's, November 24, 2026</a> &nbsp;·&nbsp; <a href="http://www.fool.com/investing/2026/11/24/why-analog-devices-stock-fell-nearly-20-today/" style="color:#2563eb;">The Motley Fool, November 24, 2026</a></p>
 </div>
 
-<p style="font-family:Georgia,'Times New Roman',serif;font-style:italic;text-align:center;color:#64748b;font-size:15px;margin:28px 0 0;">by Your Tech Sommelier</p>
-</div>
-</div>
-
-<div id="hardwareDailyNov24" aria-live="polite" hidden style="background:#f8fafc;font-family:Georgia,'Times New Roman',serif;color:#334155;">
-<div style="max-width:760px;margin:0 auto;padding:32px 20px 48px;">
-<p style="font-family:Arial,Helvetica,sans-serif;font-size:12px;letter-spacing:3px;text-transform:uppercase;color:#64748b;margin:0 0 8px;">AI Hardware Daily &nbsp;·&nbsp; Tuesday, November 24, 2026</p>
-<h1 style="font-size:40px;line-height:1.1;color:#0f172a;margin:0 0 16px;">The rally cools; the paperwork lands</h1>
-<p style="font-size:17px;line-height:1.6;margin:0 0 28px;"><strong style="color:#0f172a;">Why it matters:</strong> Monday's historic Nvidia surge — nearly $1 trillion of market value in a single session — is giving back some of its gains this morning, but the real hardware news is in the filings and the rulebook: AMD formalized the share warrants behind its OpenAI and Meta GPU deals, Washington blacklisted the firms at the center of the Nvidia chip-diversion probe, and Arm locked in its chief for seven more years. The euphoria is cooling; the contracts and the controls are what stick.</p>
-<div style="background:#ffffff;border-radius:16px;padding:28px;box-shadow:0 2px 12px rgba(15,23,42,0.06);margin-bottom:24px;">
-<p style="font-family:Arial,Helvetica,sans-serif;font-size:12px;letter-spacing:2px;text-transform:uppercase;color:#b45309;margin:0 0 10px;">Cover story</p>
-<h2 style="font-size:28px;line-height:1.2;color:#0f172a;margin:0 0 12px;">Chip stocks cool after Nvidia's record rally adds nearly $1 trillion in a day</h2>
-<p style="font-size:16px;line-height:1.65;margin:0 0 12px;">US stock futures fell on Tuesday as chip stocks gave back part of Monday's spectacular Nvidia-led rally, with investors turning to this week's inflation data — the final major clue on monetary policy before the Federal Reserve's December meeting. Nvidia surged 31.5% on Monday after the board reinstated Jensen Huang as CEO, adding nearly $1 trillion to the company's market value in a single session, but was down 4.4% in premarket trading on Tuesday.</p>
-<p style="font-size:16px;line-height:1.65;margin:0 0 12px;">The pullback was broad across the chip complex: Intel and Micron each dropped more than 6% in premarket trading, while Marvell shed 4.4%, Arm lost 4.1%, and AMD, Applied Materials and Lam Research each fell more than 3%. Monday had been the strongest session for US equities since April 2025 — the Nasdaq Composite climbed 6.51% and the S&amp;P 500 added 4.73% — and the rally showed just how central Nvidia has become to the AI trade, both as a chipmaker and as a funder of customers and suppliers. Before Monday's rebound, AI-linked stocks had struggled for weeks as investors questioned the sector's debt-fueled spending and the returns it would generate.</p>
-<div style="margin:4px 0 16px;">
-<span style="display:inline-block;font-family:Arial,Helvetica,sans-serif;font-size:13px;font-weight:bold;color:#0f172a;background:#f1f5f9;border:1px solid #e2e8f0;border-radius:999px;padding:6px 12px;margin:0 6px 6px 0;">+31.5% &nbsp;·&nbsp; Nvidia on Monday, adding nearly $1 trillion</span>
-<span style="display:inline-block;font-family:Arial,Helvetica,sans-serif;font-size:13px;font-weight:bold;color:#0f172a;background:#f1f5f9;border:1px solid #e2e8f0;border-radius:999px;padding:6px 12px;margin:0 6px 6px 0;">−4.4% &nbsp;·&nbsp; Nvidia in Tuesday premarket trading</span>
-<span style="display:inline-block;font-family:Arial,Helvetica,sans-serif;font-size:13px;font-weight:bold;color:#0f172a;background:#f1f5f9;border:1px solid #e2e8f0;border-radius:999px;padding:6px 12px;margin:0 6px 6px 0;">−6%+ &nbsp;·&nbsp; Intel and Micron in premarket trading</span>
-<span style="display:inline-block;font-family:Arial,Helvetica,sans-serif;font-size:13px;font-weight:bold;color:#0f172a;background:#f1f5f9;border:1px solid #e2e8f0;border-radius:999px;padding:6px 12px;margin:0 6px 6px 0;">+6.51% &nbsp;·&nbsp; Nasdaq on Monday, best session since April 2025</span>
-</div>
-<p style="font-family:Arial,Helvetica,sans-serif;font-size:13px;margin:0;"><a href="https://www.reuters.com/business/wall-st-futures-dip-chip-stocks-cool-after-nvidia-fueled-rally-2026-11-24/" style="color:#2563eb;">Reuters, November 24, 2026</a></p>
-</div>
-<div style="background:#ffffff;border-radius:16px;padding:28px;box-shadow:0 2px 12px rgba(15,23,42,0.06);margin-bottom:24px;">
-<p style="font-family:Arial,Helvetica,sans-serif;font-size:12px;letter-spacing:2px;text-transform:uppercase;color:#64748b;margin:0 0 10px;">02</p>
-<h2 style="font-size:24px;line-height:1.25;color:#0f172a;margin:0 0 12px;">AMD registers 337 million shares for resale tied to its OpenAI and Meta warrants</h2>
-<p style="font-size:16px;line-height:1.65;margin:0 0 12px;">AMD has registered up to 336.9 million shares of common stock for potential resale by existing shareholders and strategic partners, according to a regulatory filing on Monday. The bulk of the registered shares are warrants that allow OpenAI and Meta to acquire up to 160 million AMD shares each at an exercise price of $0.01 per share. Either company can exercise its warrants immediately, with shares vesting in tranches based on purchases of AMD GPUs and equipment — initial vesting tied to delivery of one gigawatt equivalent of AMD GPUs, and full vesting requiring purchases reaching six gigawatts.</p>
-<p style="font-size:16px;line-height:1.65;margin:0 0 12px;">AMD is not selling the shares itself and will not receive any proceeds from potential sales. The filing also covers stock issued for AMD's recent acquisitions: World Labs, completed November 13 in an all-stock deal valued at about $8.2 billion, and chipmaker Taalas, completed November 17 in a deal valued at about $2.9 billion including up to $1.4 billion in contingent payments. AMD stock dipped 1.1% in overnight trading after closing nearly 7% higher in Monday's regular session.</p>
-<p style="font-family:Arial,Helvetica,sans-serif;font-size:13px;margin:0;"><a href="https://www.tradingview.com/news/stocktwits:95c3158a0094b:0-amd-stock-dips-overnight-after-nvidia-triggered-rally-amd-registers-337m-shares-for-resale-tied-to-openai-meta-warrants/" style="color:#2563eb;">TradingView, November 24, 2026</a></p>
-</div>
-<div style="background:#ffffff;border-radius:16px;padding:28px;box-shadow:0 2px 12px rgba(15,23,42,0.06);margin-bottom:24px;">
-<p style="font-family:Arial,Helvetica,sans-serif;font-size:12px;letter-spacing:2px;text-transform:uppercase;color:#64748b;margin:0 0 10px;">03</p>
-<h2 style="font-size:24px;line-height:1.25;color:#0f172a;margin:0 0 12px;">US blacklists Megaspeed and six affiliates in the Nvidia chip-diversion probe</h2>
-<p style="font-size:16px;line-height:1.65;margin:0 0 12px;">The US Commerce Department's Bureau of Industry and Security added seven companies in Southeast Asia to its Entity List on Monday, including Singapore-based Megaspeed International — the cloud operator at the center of the investigation into whether Nvidia chips were diverted to China — and an Alibaba-linked subsidiary, Apex Enterprise Solutions. The companies, spread across Singapore, Malaysia and Thailand, are judged to pose a "significant risk" of diverting advanced computing products to unauthorized users, and license applications for any item subject to US export regulations will now face a presumption of denial. The final rule is scheduled for publication in the Federal Register on November 25.</p>
-<p style="font-size:16px;line-height:1.65;margin:0 0 12px;">The move follows a Commerce investigation opened in 2024; investigators sought Nvidia's sales records for Megaspeed in May 2025, and Nvidia put the firm on its internal do-not-sell list a month later, after which the Justice Department took over a criminal inquiry. The seven are the first additions to the Entity List since October 2025. One caveat, flagged by a former National Security Council technology official: the rule as written omits the foreign-direct-product provision that would reach Taiwan-made Nvidia chips, which could limit its practical bite — a point worth watching as the rule takes effect.</p>
-<p style="font-family:Arial,Helvetica,sans-serif;font-size:13px;margin:0;"><a href="https://invezz.com/ie/news/2026/11/24/alibaba-responds-to-chip-diversion-claims-as-us-blacklists-megaspeed-6-other-firms/" style="color:#2563eb;">Invezz, November 24, 2026</a> &nbsp;·&nbsp; <a href="https://interestingengineering.com/ai-robotics/us-blacklists-megaspeed" style="color:#2563eb;">Interesting Engineering, November 24, 2026</a></p>
-</div>
-<div style="background:#ffffff;border-radius:16px;padding:28px;box-shadow:0 2px 12px rgba(15,23,42,0.06);margin-bottom:24px;">
-<p style="font-family:Arial,Helvetica,sans-serif;font-size:12px;letter-spacing:2px;text-transform:uppercase;color:#64748b;margin:0 0 10px;">04</p>
-<h2 style="font-size:24px;line-height:1.25;color:#0f172a;margin:0 0 12px;">Arm's Rene Haas signs through 2033 and takes a SoftBank vice-chair role</h2>
-<p style="font-size:16px;line-height:1.65;margin:0 0 12px;">Arm CEO Rene Haas has signed a new agreement extending his contract through 2033, affirming his long-term commitment to lead the chip designer through its next phase of growth. Haas will also assume the role of vice chairman of SoftBank Group, Arm's majority owner, effective December 1, 2026. Arm shares jumped 16% on Monday on the news.</p>
-<p style="font-size:16px;line-height:1.65;margin:0 0 12px;">The timing closes a subplot of the Nvidia succession drama: Haas had been floated as a possible successor to Jensen Huang, and the Wall Street Journal had reported he was in contact with a search firm hunting for Huang's replacement. With Huang reinstated on Monday, that speculation is now moot — and Arm keeps the chief who has steered its AI-era expansion, now with a seat at the top of its parent as well.</p>
-<p style="font-family:Arial,Helvetica,sans-serif;font-size:13px;margin:0;"><a href="https://newsroom.arm.com/news/arm-ceo-rene-haas-long-term-commitment-to-lead-companys-next-phase-of-growth" style="color:#2563eb;">Arm Newsroom, November 23, 2026</a> &nbsp;·&nbsp; <a href="https://www.reuters.com/business/arm-holdings-haas-extends-contract-lead-chip-firm-through-2033-2026-11-23/" style="color:#2563eb;">Reuters, November 23, 2026</a></p>
-</div>
-<div style="background:#ffffff;border-radius:16px;padding:28px;box-shadow:0 2px 12px rgba(15,23,42,0.06);margin-bottom:24px;">
-<p style="font-family:Arial,Helvetica,sans-serif;font-size:12px;letter-spacing:2px;text-transform:uppercase;color:#64748b;margin:0 0 10px;">05</p>
-<h2 style="font-size:24px;line-height:1.25;color:#0f172a;margin:0 0 12px;">TSMC says no order cancellations under the expanded US export curbs</h2>
-<p style="font-size:16px;line-height:1.65;margin:0 0 12px;">TSMC senior vice president Cliff Hou said on November 23 that global customers have made no cancellations or order adjustments despite widening US export controls on advanced chipmaking. The Commerce Department's interim final rule, in effect since November 19, requires foundries using American software and equipment to obtain individual export licenses before supplying logic chips built at 16nm or smaller to Chinese customers — and TSMC and Samsung both suspended shipments to affected Chinese designers around November 19.</p>
-<p style="font-size:16px;line-height:1.65;margin:0 0 12px;">Hou said capacity freed up by the suspended Chinese designs was absorbed immediately by North American technology companies expanding their data-center accelerator orders, and that Taiwan's semiconductor production value will reach NT$9.19 trillion (about $280 billion) in 2026. TSMC also holds NT$234 billion (about $7.1 billion) in customer prepayments heading into the second half — a deep cushion against regional cancellations. The message to the market: the export-control shock is reallocating wafers, not idling them.</p>
-<p style="font-family:Arial,Helvetica,sans-serif;font-size:13px;margin:0;"><a href="https://eastasiabrief.com/trade-policy/tsmc-denies-order-cancellations-under-expanded-us-chip-export-1699" style="color:#2563eb;">East Asia Brief, November 23, 2026</a></p>
-</div>
-<div style="background:#ffffff;border-radius:16px;padding:28px;box-shadow:0 2px 12px rgba(15,23,42,0.06);margin-bottom:24px;">
-<p style="font-family:Arial,Helvetica,sans-serif;font-size:12px;letter-spacing:2px;text-transform:uppercase;color:#64748b;margin:0 0 10px;">06</p>
-<h2 style="font-size:24px;line-height:1.25;color:#0f172a;margin:0 0 12px;">Samsung reshuffles foundry leadership to stabilize 2-nanometer yields</h2>
-<p style="font-size:16px;line-height:1.65;margin:0 0 12px;">Samsung Electronics finalized preparations on November 22 for follow-up executive appointments to overhaul its contract-manufacturing unit, targeting stabilization of its advanced 2-nanometer process to restore fabless customer confidence. Vice Chairman Jun Young-hyun stepped down from running the memory unit to direct divisional turnarounds, focusing on contract chipmaking, while Foundry President Han Jin-man was retained to preserve relationships with global chip designers, and Jong Myeong Lee was promoted to president and divisional chief technology officer on November 20.</p>
-<p style="font-size:16px;line-height:1.65;margin:0 0 12px;">The stakes are the foundry's credibility at the leading edge: Samsung says leading-edge 2-nanometer foundry order projects will more than double this year compared with 2025, and high-performance computing and AI chips will generate over 30% of contract revenue. Samsung installed initial cleanroom machinery at its Taylor, Texas facility in April, with pilot runs scheduled for late 2026 before commercial 2-nanometer output in 2027. TSMC still holds about 62% of the global foundry market, and Nvidia and Apple channel virtually all leading-edge wafer procurement to Taiwan — Samsung's 2nm ramp is its bid to change that.</p>
-<p style="font-family:Arial,Helvetica,sans-serif;font-size:13px;margin:0;"><a href="https://eastasiabrief.com/semiconductors/samsung-reshuffles-foundry-leaders-stabilize-2-nanometer-yields-1694" style="color:#2563eb;">East Asia Brief, November 23, 2026</a></p>
-</div>
 <p style="font-family:Georgia,'Times New Roman',serif;font-style:italic;text-align:center;color:#64748b;font-size:15px;margin:28px 0 0;">by Your Tech Sommelier</p>
 </div>
 </div>
@@ -2977,12 +2982,12 @@
       const item = issues[key];
       if (!item) return;
       currentIssue = key;
+      $('#hardwareDailyNov30').hidden = true;
       $('#hardwareDailyNov29').hidden = true;
       $('#hardwareDailyNov28').hidden = true;
       $('#hardwareDailyNov27').hidden = true;
       $('#hardwareDailyNov26').hidden = true;
       $('#hardwareDailyNov25').hidden = true;
-      $('#hardwareDailyNov24').hidden = true;
       $('#issue').hidden = false;
       keepBlogTitle();
       $('#issueDate').textContent = item.date;
@@ -3033,19 +3038,19 @@
       window.scrollTo({ top: 0, behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth' });
     }
 
-    let currentIssue = '2026-11-29';
+    let currentIssue = '2026-11-30';
     let currentAiIssue = '2026-11-29';
     let currentSection = 'hardware';
 
     function renderHardwareIssue(key) {
       currentIssue = key;
       const hardwareIssues = {
+        '2026-11-30': { panel: '#hardwareDailyNov30', date: 'Monday, November 30, 2026', stories: '7 stories', title: 'AI Hardware Daily — November 30, 2026' },
         '2026-11-29': { panel: '#hardwareDailyNov29', date: 'Sunday, November 29, 2026', stories: '7 stories', title: 'AI Hardware Daily — November 29, 2026' },
         '2026-11-28': { panel: '#hardwareDailyNov28', date: 'Saturday, November 28, 2026', stories: '6 stories', title: 'AI Hardware Daily — November 28, 2026' },
         '2026-11-27': { panel: '#hardwareDailyNov27', date: 'Friday, November 27, 2026', stories: '6 stories', title: 'AI Hardware Daily — November 27, 2026' },
         '2026-11-26': { panel: '#hardwareDailyNov26', date: 'Thursday, November 26, 2026', stories: '5 stories', title: 'AI Hardware Daily — November 26, 2026' },
         '2026-11-25': { panel: '#hardwareDailyNov25', date: 'Wednesday, November 25, 2026', stories: '6 stories', title: 'AI Hardware Daily — November 25, 2026' },
-        '2026-11-24': { panel: '#hardwareDailyNov24', date: 'Tuesday, November 24, 2026', stories: '6 stories', title: 'AI Hardware Daily — November 24, 2026' },
       };
       const selected = hardwareIssues[key];
       if (!selected) {
@@ -3182,12 +3187,12 @@
         btn.setAttribute('aria-pressed', String(btn.dataset.section === section));
       });
       $('#issue').hidden = true;
+      $('#hardwareDailyNov30').hidden = true;
       $('#hardwareDailyNov29').hidden = true;
       $('#hardwareDailyNov28').hidden = true;
       $('#hardwareDailyNov27').hidden = true;
       $('#hardwareDailyNov26').hidden = true;
       $('#hardwareDailyNov25').hidden = true;
-      $('#hardwareDailyNov24').hidden = true;
       $('#aiTrendWeeklyNov27').hidden = true;
       $('#aiTrendWeeklyNov20').hidden = true;
       $('#aiTrendWeeklyNov13').hidden = true;
@@ -3213,7 +3218,7 @@
       }
     }
 
-    renderHardwareIssue('2026-11-29');
+    renderHardwareIssue('2026-11-30');
   </script>
 </body>
 </html>
