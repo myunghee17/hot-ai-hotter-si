@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
   <meta name="color-scheme" content="light dark" />
   <link rel="icon" href="data:," />
-  <title>AI Hardware Daily — December 1, 2026</title>
+  <title>AI Hardware Daily — December 2, 2026</title>
   <style>
     @import url('https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600;700&family=Source+Serif+4:opsz,wght@8..60,500;8..60,650;8..60,750&display=swap');
 
@@ -746,6 +746,12 @@
       #aiTrendDailyNov26 h2 { font-size: 21px !important; }
     }
 
+    /* December 2 AI Hardware daily edition (inline-styled; responsive overrides) */
+    @media (max-width: 640px) {
+      #hardwareDailyDec02 h1 { font-size: 28px !important; }
+      #hardwareDailyDec02 h2 { font-size: 21px !important; }
+    }
+
     /* December 1 AI Hardware daily edition (inline-styled; responsive overrides) */
     @media (max-width: 640px) {
       #hardwareDailyDec01 h1 { font-size: 28px !important; }
@@ -776,12 +782,6 @@
       #hardwareDailyNov27 h2 { font-size: 21px !important; }
     }
 
-    /* November 26 AI Hardware daily edition (inline-styled; responsive overrides) */
-    @media (max-width: 640px) {
-      #hardwareDailyNov26 h1 { font-size: 28px !important; }
-      #hardwareDailyNov26 h2 { font-size: 21px !important; }
-    }
-
 
 
     @media (prefers-reduced-motion: reduce) {
@@ -795,8 +795,8 @@
     <div class="issue-bar" aria-label="Section and edition navigation">
       <div class="issue-meta">
         <span class="signal" id="signalName">AI Trends</span>
-        <span id="issueDate">Tuesday, December 1, 2026</span>
-        <span id="storyCount">7 stories</span>
+        <span id="issueDate">Wednesday, December 2, 2026</span>
+        <span id="storyCount">8 stories</span>
       </div>
       <div class="section-switcher" role="group" aria-label="Choose a section">
         <button class="section-btn" type="button" data-section="hardware" aria-pressed="true">AI Hardware</button>
@@ -808,12 +808,12 @@
         <div class="edition-group">
           <span class="edition-label">Daily</span>
           <div class="archive-controls" role="group" aria-label="Choose a daily edition">
-            <button class="edition-btn" type="button" data-issue="2026-12-01" aria-pressed="true">Dec 1</button>
+            <button class="edition-btn" type="button" data-issue="2026-12-02" aria-pressed="true">Dec 2</button>
+            <button class="edition-btn" type="button" data-issue="2026-12-01" aria-pressed="false">Dec 1</button>
             <button class="edition-btn" type="button" data-issue="2026-11-30" aria-pressed="false">Nov 30</button>
             <button class="edition-btn" type="button" data-issue="2026-11-29" aria-pressed="false">Nov 29</button>
             <button class="edition-btn" type="button" data-issue="2026-11-28" aria-pressed="false">Nov 28</button>
             <button class="edition-btn" type="button" data-issue="2026-11-27" aria-pressed="false">Nov 27</button>
-            <button class="edition-btn" type="button" data-issue="2026-11-26" aria-pressed="false">Nov 26</button>
             
           </div>
         </div>
@@ -855,7 +855,78 @@
       <p>All information in this blog comes from publicly available sources and has not been independently verified. Please check the linked original sources before relying on it.</p>
     </aside>
 
-<div id="hardwareDailyDec01" aria-live="polite" style="background:#f8fafc;font-family:Georgia,'Times New Roman',serif;color:#334155;">
+<div id="hardwareDailyDec02" aria-live="polite" style="background:#f8fafc;font-family:Georgia,'Times New Roman',serif;color:#334155;">
+<div style="max-width:760px;margin:0 auto;padding:32px 20px 48px;">
+<p style="font-family:Arial,Helvetica,sans-serif;font-size:12px;letter-spacing:3px;text-transform:uppercase;color:#64748b;margin:0 0 8px;">AI Hardware Daily &nbsp;·&nbsp; Wednesday, December 2, 2026</p>
+<h1 style="font-size:40px;line-height:1.1;color:#0f172a;margin:0 0 16px;">The SRAM gambit</h1>
+<p style="font-size:17px;line-height:1.6;margin:0 0 28px;"><strong style="color:#0f172a;">Why it matters:</strong> December 1 was the day AWS re:Invent and GTC Washington overlapped, and both told the same story from opposite ends: the memory wall now decides the architecture. AWS split inference across two chips so model weights never leave SRAM; Nvidia put $390 billion of supply commitments behind HBM and substrates and took its flagship rack into orbit; and the challengers — AMD, Cerebras, HPE — all answered with racks and partnerships rather than single chips. The race is no longer about one accelerator; it is about who controls the system around it.</p>
+<div style="background:#ffffff;border-radius:16px;padding:28px;box-shadow:0 2px 12px rgba(15,23,42,0.06);margin-bottom:24px;">
+<p style="font-family:Arial,Helvetica,sans-serif;font-size:12px;letter-spacing:2px;text-transform:uppercase;color:#b45309;margin:0 0 10px;">Cover story</p>
+<h2 style="font-size:28px;line-height:1.2;color:#0f172a;margin:0 0 12px;">AWS splits inference in two: Trainium3SR pairs an SRAM decode chip with Trainium3</h2>
+<p style="font-size:16px;line-height:1.65;margin:0 0 12px;">Amazon Web Services used its re:Invent keynote on December 1 to attack the slowest step in AI inference. Trainium3SR pairs standard Trainium3 chips — which read the prompt — with a new SRAM-based chip that generates the reply token by token, keeping model weights in fast on-chip static memory instead of fetching them repeatedly from external high-bandwidth memory. AWS says the pairing lifts its new Ergo model from over 400 output tokens per second on Trainium3 alone to up to 2,200 tokens per second in preview "Turbo mode." The system is in limited preview now, with more capacity coming over the next few months.</p>
+<p style="font-size:16px;line-height:1.65;margin:0 0 12px;">The rest of the keynote filled in the dual-track strategy. Trainium4, due in the second half of 2027, now targets 10× the compute, 5× the memory bandwidth and 2× the memory capacity of Trainium3 — up from the 6× compute and 4× bandwidth goals set when it was first described in December 2025. AWS also launched six Graviton5 instances and the Nitro v7 card, rated at up to 1.6 terabits per second, four times the previous generation. And it is not walking away from Nvidia: EC2 P7 Vera Rubin UltraServers and P7-Rubin instances are now generally available, with AWS claiming 2.5× the inference performance of GB300 UltraServers, while it reaffirmed plans to deploy 2 million more Nvidia GPUs across 2027 and 2028 — a plan first announced on August 26, not a new commitment. AWS says its custom silicon business (Trainium, Graviton and Nitro) passed a $25 billion annual revenue run rate in the second quarter of 2026.</p>
+<div style="margin:4px 0 16px;">
+<span style="display:inline-block;font-family:Arial,Helvetica,sans-serif;font-size:13px;font-weight:bold;color:#0f172a;background:#f1f5f9;border:1px solid #e2e8f0;border-radius:999px;padding:6px 12px;margin:0 6px 6px 0;">2,200 tok/s &nbsp;·&nbsp; Ergo on Trainium3SR, vs 400+ on Trainium3</span>
+<span style="display:inline-block;font-family:Arial,Helvetica,sans-serif;font-size:13px;font-weight:bold;color:#0f172a;background:#f1f5f9;border:1px solid #e2e8f0;border-radius:999px;padding:6px 12px;margin:0 6px 6px 0;">10× &nbsp;·&nbsp; Trainium4 compute vs Trainium3, H2 2027</span>
+<span style="display:inline-block;font-family:Arial,Helvetica,sans-serif;font-size:13px;font-weight:bold;color:#0f172a;background:#f1f5f9;border:1px solid #e2e8f0;border-radius:999px;padding:6px 12px;margin:0 6px 6px 0;">1.6 Tbps &nbsp;·&nbsp; Nitro v7 card, 4× the prior generation</span>
+<span style="display:inline-block;font-family:Arial,Helvetica,sans-serif;font-size:13px;font-weight:bold;color:#0f172a;background:#f1f5f9;border:1px solid #e2e8f0;border-radius:999px;padding:6px 12px;margin:0 6px 6px 0;">$25B &nbsp;·&nbsp; AWS custom-silicon annual revenue run rate</span>
+</div>
+<p style="font-family:Arial,Helvetica,sans-serif;font-size:13px;margin:0;"><a href="https://www.technology.org/2026/12/02/aws-trainium3sr-sram-inference-trainium4-2027-reinvent/" style="color:#2563eb;">Technology.org, December 2, 2026</a> &nbsp;·&nbsp; <a href="https://the-decoder.com/amazon-is-building-its-own-faster-ai-chips-while-still-planning-to-add-two-million-nvidia-processors-by-late-2028/" style="color:#2563eb;">The Decoder, December 1, 2026</a> &nbsp;·&nbsp; <a href="https://www.techtimes.com/articles/331995/20261202/aws-reinvent-2026-garman-says-ai-agent-traffic-bursts-over-100-gbps-nitro-v7-card-hits-1600-gbps.htm" style="color:#2563eb;">Tech Times, December 2, 2026</a></p>
+</div>
+<div style="background:#ffffff;border-radius:16px;padding:28px;box-shadow:0 2px 12px rgba(15,23,42,0.06);margin-bottom:24px;">
+<p style="font-family:Arial,Helvetica,sans-serif;font-size:12px;letter-spacing:2px;text-transform:uppercase;color:#64748b;margin:0 0 10px;">02</p>
+<h2 style="font-size:24px;line-height:1.25;color:#0f172a;margin:0 0 12px;">Nvidia and SpaceX take Vera Rubin into orbit with Kyber Galaxy</h2>
+<p style="font-size:16px;line-height:1.65;margin:0 0 12px;">Nvidia announced its Space Computing platform at GTC Washington on December 1, built around Kyber Galaxy — a space-qualified version of the Vera Rubin NVL72 rack, codesigned with SpaceX. Each system packs 72 Rubin GPUs and 36 Vera CPUs into a single NVLink-connected system at roughly one-third the mass and volume of its terrestrial counterpart, about 500 kg, with radiation tolerance, single-event upset recovery and low-outgassing materials in a compact, cableless design. The systems are to be integrated with SpaceX's solar-powered Starmind satellites in low Earth orbit, processing Earth observation data where it is collected — for disaster response, climate monitoring and geospatial research — instead of beaming it all back down.</p>
+<p style="font-size:16px;line-height:1.65;margin:0 0 12px;">The economics hinge on Starship: Musk said full rocket reuse will make it possible to deliver Starmind satellites "with super-compute to orbit at a scale that was once unimaginable," and the FCC authorized SpaceX on November 25 to deploy up to a million Starmind satellites. Nvidia is targeting a first Kyber Galaxy flight in 2027, according to Reuters, and is publishing the design as a reference architecture so other space companies can build orbital infrastructure on it. Orbital data centers are still years from full operation, Reuters cautioned — but the compute layer is now formally part of the space race.</p>
+<p style="font-family:Arial,Helvetica,sans-serif;font-size:13px;margin:0;"><a href="https://nvidianews.nvidia.com/news/nvidia-launches-vera-rubin-nvl72-space-computing-platform-in-partnership-with-spacex" style="color:#2563eb;">Nvidia Newsroom, December 1, 2026</a> &nbsp;·&nbsp; <a href="https://www.techrepublic.com/article/news-nvidia-spacex-kyber-galaxy-orbital-ai/" style="color:#2563eb;">TechRepublic, December 1, 2026</a></p>
+</div>
+<div style="background:#ffffff;border-radius:16px;padding:28px;box-shadow:0 2px 12px rgba(15,23,42,0.06);margin-bottom:24px;">
+<p style="font-family:Arial,Helvetica,sans-serif;font-size:12px;letter-spacing:2px;text-transform:uppercase;color:#64748b;margin:0 0 10px;">03</p>
+<h2 style="font-size:24px;line-height:1.25;color:#0f172a;margin:0 0 12px;">Cerebras pairs with Nvidia on split inference — two weeks after its AMD deal</h2>
+<p style="font-size:16px;line-height:1.65;margin:0 0 12px;">Cerebras and Nvidia announced a multiyear collaboration on December 1 to split agentic inference across both companies' hardware: Nvidia GB300 NVL72 systems handle prompt processing while Cerebras CS-3 systems generate the output tokens, with Nvidia's open-source Dynamo software coordinating the handoff. The pitch is faster answers and more throughput per megawatt, especially for long-context agent work. The stack will be available in Cerebras Cloud this year, with customer data-center installs already starting, and the 2027 roadmap folds in Nvidia's next-generation Vera Rubin systems alongside Cerebras' CS-4 and CS-5 machines.</p>
+<p style="font-size:16px;line-height:1.65;margin:0 0 12px;">Cerebras shares closed near $116.77, up about 17%, on the news. The deal does not turn Cerebras into a second Nvidia — it rents Nvidia's brand, software and GPU density to sell a hybrid that still needs the wafer-scale engine for the token sprint. It does make Cerebras the Switzerland of accelerators: the Nvidia pairing came two weeks after a similar split-workload design with AMD, and the company is now positioned as the decode layer that works with whichever prefill giant a customer already owns.</p>
+<p style="font-family:Arial,Helvetica,sans-serif;font-size:13px;margin:0;"><a href="https://moneymorning.com/2026/12/02/cerebras-nvidia-inference-partnership-ipo-hangover-december-2026" style="color:#2563eb;">Money Morning, December 2, 2026</a> &nbsp;·&nbsp; <a href="https://www.datacenterdynamics.com/en/news/?term=the-compute-storage-and-networking-channel" style="color:#2563eb;">Data Center Dynamics, December 1, 2026</a></p>
+</div>
+<div style="background:#ffffff;border-radius:16px;padding:28px;box-shadow:0 2px 12px rgba(15,23,42,0.06);margin-bottom:24px;">
+<p style="font-family:Arial,Helvetica,sans-serif;font-size:12px;letter-spacing:2px;text-transform:uppercase;color:#64748b;margin:0 0 10px;">04</p>
+<h2 style="font-size:24px;line-height:1.25;color:#0f172a;margin:0 0 12px;">AMD's day: Waymo picks its chips, UBS hears the 80% growth case again, shares jump 8.4%</h2>
+<p style="font-size:16px;line-height:1.65;margin:0 0 12px;">AMD rose about 8.4% on December 1 to $463.70 on two fresh triggers. Waymo entered a multiyear partnership to use AMD embedded processors — including x86 chips — for onboard perception, planning and vehicle-control workloads in its autonomous-driving platform, announced November 30; Waymo keeps its own AI chips for the core stack, and no financial terms were disclosed. At the UBS Global Technology and AI Conference the same day, AMD management reiterated its outlook for revenue growth above 80% in 2027, with server revenue doubling, and said memory, substrate and packaging supply is secured for that ramp.</p>
+<p style="font-size:16px;line-height:1.65;margin:0 0 12px;">One label matters: the above-80% growth forecast was first given by CEO Lisa Su on the third-quarter earnings call on November 3 — the UBS appearance was a reiteration, not a new guide. The hardware underneath it keeps moving: AMD's first Helios rack-scale systems are now running customer workloads at Meta, Microsoft, OpenAI, Anthropic and Oracle, and AMD launched the Instinct MI350P, a PCIe card with 144 GB of HBM3E and 4 TB/s of bandwidth in a standard PCIe 5.0 x16 slot at up to 600 W — its first PCIe accelerator in four years, aimed at enterprise inference in ordinary servers rather than specialized eight-GPU platforms. Reported benchmarks put a single MI350P 36–38% ahead of the RTX PRO 6000 Blackwell in matrix math.</p>
+<p style="font-family:Arial,Helvetica,sans-serif;font-size:13px;margin:0;"><a href="https://moneyheap.ai/stocks/AMD" style="color:#2563eb;">MoneyHeap, December 1, 2026</a> &nbsp;·&nbsp; <a href="https://finance.biggo.com/news/d2a2c8bd-3e0b-42cc-89b8-59283266caf3" style="color:#2563eb;">BigGo Finance, December 1, 2026</a> &nbsp;·&nbsp; <a href="http://thevalue.engineering/news/amd-instinct-mi350p-pcie-ai-accelerator.html" style="color:#2563eb;">The Value Engineering, December 1, 2026</a></p>
+</div>
+<div style="background:#ffffff;border-radius:16px;padding:28px;box-shadow:0 2px 12px rgba(15,23,42,0.06);margin-bottom:24px;">
+<p style="font-family:Arial,Helvetica,sans-serif;font-size:12px;letter-spacing:2px;text-transform:uppercase;color:#64748b;margin:0 0 10px;">05</p>
+<h2 style="font-size:24px;line-height:1.25;color:#0f172a;margin:0 0 12px;">Nvidia's CFO puts a number on supply security: $390 billion in commitments</h2>
+<p style="font-size:16px;line-height:1.65;margin:0 0 12px;">Nvidia CFO Colette Kress laid out the company's medium- to long-term component procurement plan at the UBS Global Technology and AI Conference on December 1: Nvidia is pre-securing memory volumes on multi-year agreements and locking semiconductor substrates into contracts of up to five years. Its supply-securement commitments swelled roughly 40% in a single quarter, from $279 billion in the second quarter to $390 billion in the third, helped by the multi-year memory volume deals. Kress said AI chip demand still exceeds supply despite tighter export restrictions, and maintained the company's forecast of 75% revenue growth next year.</p>
+<p style="font-size:16px;line-height:1.65;margin:0 0 12px;">The same day, CEO Jensen Huang told House investigators in written remarks submitted ahead of his closed-door interview that excessive export controls could strengthen the technological competitiveness of Chinese companies. The procurement story and the politics story are the same story now: with HBM stacks per package set to double by 2029, whoever locks in memory and substrate capacity years ahead decides how many accelerators can ship at all.</p>
+<p style="font-family:Arial,Helvetica,sans-serif;font-size:13px;margin:0;"><a href="https://finance.biggo.com/news/1ae55ce6-6789-4f12-b2d2-0e8a46f80cac" style="color:#2563eb;">BigGo Finance, December 2, 2026 (reporting UBS conference, December 1)</a></p>
+</div>
+<div style="background:#ffffff;border-radius:16px;padding:28px;box-shadow:0 2px 12px rgba(15,23,42,0.06);margin-bottom:24px;">
+<p style="font-family:Arial,Helvetica,sans-serif;font-size:12px;letter-spacing:2px;text-transform:uppercase;color:#64748b;margin:0 0 10px;">06</p>
+<h2 style="font-size:24px;line-height:1.25;color:#0f172a;margin:0 0 12px;">HPE builds the rack around AMD Helios — networking, storage and agentic AIOps included</h2>
+<p style="font-size:16px;line-height:1.65;margin:0 0 12px;">HPE and AMD announced an expanded collaboration at HPE Discover Barcelona on December 2, built around the AMD Helios AI Rack by HPE. The package adds validated HPE Juniper Networking reference architectures — the QFX5252 switch for scale-up networks with AMD Vulcano network interface cards, and the QFX5250 series for scale-out — plus purpose-built agentic AIOps for networking, modular AI management software under the new Project Andiamo, and HPE Alletra Storage MP X10000 with high-capacity KIOXIA LC9 Series 245 TB SSDs, delivering nearly 100 petabytes in two racks for inference-optimized storage.</p>
+<p style="font-size:16px;line-height:1.65;margin:0 0 12px;">HPE also doubled its ProLiant Gen13 server portfolio with four systems powered by the latest AMD EPYC 9006 Series processors, which HPE says deliver 6× more performance per watt and 82% power savings over older servers — a vendor claim. And it supports the AMD Helion Agentic AI Rack, an Open Compute Project design: a CPU-only, liquid-cooled rack that offloads agent execution and token routing so GPU racks can specialize in frontier-scale training. The pattern is the day's theme in miniature: nobody is selling a chip; everyone is selling the rack around it.</p>
+<p style="font-family:Arial,Helvetica,sans-serif;font-size:13px;margin:0;"><a href="https://www.hpe.com/us/en/newsroom/press-release/2026/12/hpe-and-amd-accelerate-open-at-scale-ai-infrastructure-solutions.html" style="color:#2563eb;">HPE, December 2, 2026</a></p>
+</div>
+<div style="background:#ffffff;border-radius:16px;padding:28px;box-shadow:0 2px 12px rgba(15,23,42,0.06);margin-bottom:24px;">
+<p style="font-family:Arial,Helvetica,sans-serif;font-size:12px;letter-spacing:2px;text-transform:uppercase;color:#64748b;margin:0 0 10px;">07</p>
+<h2 style="font-size:24px;line-height:1.25;color:#0f172a;margin:0 0 12px;">Google defends selling TPUs to rivals: power, not silicon, is now the bottleneck</h2>
+<p style="font-size:16px;line-height:1.65;margin:0 0 12px;">Google's chief technology officer for AI infrastructure, Amin Vahdat, said on December 1 at the Reuters NEXT conference in New York that selling and leasing custom Tensor Processing Units to outside customers and competing AI labs has not slowed Google's internal frontier AI research. Google expects to sign more third-party distribution deals — after starting direct TPU sales into customer data centers in 2025, it has partnered with Oracle and Blackstone-backed Crux AI — and Vahdat said Google will not be the sole distributor of its TPU technology, while continuing to buy Nvidia GPUs at scale for GPU-suited workloads.</p>
+<p style="font-size:16px;line-height:1.65;margin:0 0 12px;">The more consequential line was about what actually limits scale now. Vahdat said silicon design is no longer the primary constraint on growing AI clusters: rapid model evolution has collided with 24-to-48-month construction and utility interconnection timelines, making electrical power delivery the central operational bottleneck. Google's TPU7x (Ironwood) pods expose up to 9,216 liquid-cooled chips in a single pod — the silicon can already be bought by the podful; the power to run it is the scarce part.</p>
+<p style="font-family:Arial,Helvetica,sans-serif;font-size:13px;margin:0;"><a href="https://casrai.org/news/google-defends-selling-ai-chips-tpu-rivals-research-leadership-2026" style="color:#2563eb;">CASRAI, December 2, 2026 (reporting Reuters NEXT, December 1)</a></p>
+</div>
+<div style="background:#ffffff;border-radius:16px;padding:28px;box-shadow:0 2px 12px rgba(15,23,42,0.06);margin-bottom:24px;">
+<p style="font-family:Arial,Helvetica,sans-serif;font-size:12px;letter-spacing:2px;text-transform:uppercase;color:#64748b;margin:0 0 10px;">08</p>
+<h2 style="font-size:24px;line-height:1.25;color:#0f172a;margin:0 0 12px;">TSMC roadmap points to 24 HBM stacks per AI package by 2029 — industry sources</h2>
+<p style="font-size:16px;line-height:1.65;margin:0 0 12px;">TSMC's CoWoS advanced-packaging roadmap raises the maximum number of HBM stacks per AI package from 12 in 2026 to 20 in 2028 and 24 in 2029, according to industry sources cited by Money Today on December 2. Treat the figure as a directional ceiling, not a product announcement: TSMC has not published the 24-stack number as an official specification. Counterpoint Research expects cumulative shipments of GPUs and AI ASICs using advanced-packaging memory to exceed 130 million units over the next five years.</p>
+<p style="font-size:16px;line-height:1.65;margin:0 0 12px;">Supply is not keeping pace with the stack count. Combined monthly HBM TSV production capacity at Samsung and SK hynix rises from 380,000 wafers at the end of 2026 to 540,000 by the end of 2027 — a 42% increase, per TrendForce figures cited in the report — while meaningful output from the memory makers' new fabs arrives only after 2028. Accelerator makers are simultaneously reviewing a cut in HBM stack height from 12 layers to 8 to control cost. The stack count per package is growing faster than the wafer capacity behind it, which is why the supply-locking in story 05 is the market's real news.</p>
+<p style="font-family:Arial,Helvetica,sans-serif;font-size:13px;margin:0;"><a href="https://www.vlsi.kr/en/tsmc-cowos-24-hbm-stacks-2029-en/" style="color:#2563eb;">VLSI.kr, December 2, 2026 (reporting Money Today, December 2; industry sources, not an official TSMC specification)</a></p>
+</div>
+<p style="font-family:Georgia,'Times New Roman',serif;font-style:italic;text-align:center;color:#64748b;font-size:15px;margin:28px 0 0;">by Your Tech Sommelier</p>
+</div>
+</div>
+
+<div id="hardwareDailyDec01" aria-live="polite" hidden style="background:#f8fafc;font-family:Georgia,'Times New Roman',serif;color:#334155;">
 <div style="max-width:760px;margin:0 auto;padding:32px 20px 48px;">
 <p style="font-family:Arial,Helvetica,sans-serif;font-size:12px;letter-spacing:3px;text-transform:uppercase;color:#64748b;margin:0 0 8px;">AI Hardware Daily &nbsp;·&nbsp; Tuesday, December 1, 2026</p>
 <h1 style="font-size:40px;line-height:1.1;color:#0f172a;margin:0 0 16px;">The tracked chip</h1>
@@ -1209,56 +1280,6 @@
 <p style="font-family:Arial,Helvetica,sans-serif;font-size:13px;margin:0;"><a href="https://compute.world/brief" style="color:#2563eb;">Compute Brief, November 26, 2026 (reporting a November 25 wire item)</a></p>
 </div>
 
-<p style="font-family:Georgia,'Times New Roman',serif;font-style:italic;text-align:center;color:#64748b;font-size:15px;margin:28px 0 0;">by Your Tech Sommelier</p>
-</div>
-</div>
-
-<div id="hardwareDailyNov26" aria-live="polite" hidden style="background:#f8fafc;font-family:Georgia,'Times New Roman',serif;color:#334155;">
-<div style="max-width:760px;margin:0 auto;padding:32px 20px 48px;">
-<p style="font-family:Arial,Helvetica,sans-serif;font-size:12px;letter-spacing:3px;text-transform:uppercase;color:#64748b;margin:0 0 8px;">AI Hardware Daily &nbsp;·&nbsp; Thursday, November 26, 2026</p>
-<h1 style="font-size:40px;line-height:1.1;color:#0f172a;margin:0 0 16px;">The $2.2 billion handshake</h1>
-<p style="font-size:17px;line-height:1.6;margin:0 0 28px;"><strong style="color:#0f172a;">Why it matters:</strong> Thanksgiving week is quiet on launches, but the money is moving to the plumbing around the GPU — a $2.2 billion optics deal, a $277 million bet on multi-silicon inference factories, and AMD's first Helios rack lighting up at Azure — while Nvidia's governance overhang keeps dragging the sector: the stock has surrendered nearly half of Monday's 31% rebound in two sessions, and Treasury's deadline for board answers passed Wednesday with no public reply. The through-line: the AI buildout's next bottleneck isn't the accelerator, it's everything that feeds it.</p>
-<div style="background:#ffffff;border-radius:16px;padding:28px;box-shadow:0 2px 12px rgba(15,23,42,0.06);margin-bottom:24px;">
-<p style="font-family:Arial,Helvetica,sans-serif;font-size:12px;letter-spacing:2px;text-transform:uppercase;color:#b45309;margin:0 0 10px;">Cover story</p>
-<h2 style="font-size:28px;line-height:1.2;color:#0f172a;margin:0 0 12px;">Optics cashes in: Applied Optoelectronics lands a $2.2B hyperscaler deal</h2>
-<p style="font-size:16px;line-height:1.65;margin:0 0 12px;">Applied Optoelectronics announced on November 24 a four-year long-term agreement with an unnamed Tier-1 hyperscale data-center customer, carrying about $2.2 billion in minimum purchase commitments: roughly $1.5 billion of 800G optical transceivers in 2027 and about $700 million of laser diodes across 2028 and 2029. The deal runs from December 2026 through December 2030, is AOI's second hyperscaler long-term agreement, and includes shipments of US-made products starting in the first quarter of 2027 and ramping through the year.</p>
-<p style="font-size:16px;line-height:1.65;margin:0 0 12px;">800G optics are the connective tissue of AI clusters — every GPU rack needs them — and hyperscalers are now locking in supply years ahead with minimum commitments rather than spot orders. AOI's CFO said the customer's own demand forecast points above $10 billion over the term, a company forecast that the release is explicit is not guaranteed, but the $2.2 billion floor is real money for a company of AOI's size, and shares climbed on the announcement. The catch: the customer put up no capital, so AOI carries the capacity-expansion risk, including a $2 million one-time qualification expense.</p>
-<div style="margin:4px 0 16px;">
-<span style="display:inline-block;font-family:Arial,Helvetica,sans-serif;font-size:13px;font-weight:bold;color:#0f172a;background:#f1f5f9;border:1px solid #e2e8f0;border-radius:999px;padding:6px 12px;margin:0 6px 6px 0;">$2.2B &nbsp;·&nbsp; minimum purchase commitments</span>
-<span style="display:inline-block;font-family:Arial,Helvetica,sans-serif;font-size:13px;font-weight:bold;color:#0f172a;background:#f1f5f9;border:1px solid #e2e8f0;border-radius:999px;padding:6px 12px;margin:0 6px 6px 0;">$1.5B &nbsp;·&nbsp; 800G transceivers in 2027</span>
-<span style="display:inline-block;font-family:Arial,Helvetica,sans-serif;font-size:13px;font-weight:bold;color:#0f172a;background:#f1f5f9;border:1px solid #e2e8f0;border-radius:999px;padding:6px 12px;margin:0 6px 6px 0;">$10B+ &nbsp;·&nbsp; customer demand forecast (company estimate, not guaranteed)</span>
-<span style="display:inline-block;font-family:Arial,Helvetica,sans-serif;font-size:13px;font-weight:bold;color:#0f172a;background:#f1f5f9;border:1px solid #e2e8f0;border-radius:999px;padding:6px 12px;margin:0 6px 6px 0;">Dec 2026–Dec 2030 &nbsp;·&nbsp; four-year term</span>
-</div>
-<p style="font-family:Arial,Helvetica,sans-serif;font-size:13px;margin:0;"><a href="https://dealroom.co/news/175857-applied-optoelectronics-lands-2-2b-hyperscaler-deal-eyes-10b-demand/" style="color:#2563eb;">Dealroom, November 24, 2026</a> &nbsp;·&nbsp; <a href="https://techblog.comsoc.org/2026/11/24/aois-multi-year-tier-1-hyperscaler-deal-with-forecasted-demand-exceeding-committed-volumes/" style="color:#2563eb;">IEEE ComSoc Technology Blog, November 24, 2026</a></p>
-</div>
-<div style="background:#ffffff;border-radius:16px;padding:28px;box-shadow:0 2px 12px rgba(15,23,42,0.06);margin-bottom:24px;">
-<p style="font-family:Arial,Helvetica,sans-serif;font-size:12px;letter-spacing:2px;text-transform:uppercase;color:#64748b;margin:0 0 10px;">02</p>
-<h2 style="font-size:24px;line-height:1.25;color:#0f172a;margin:0 0 12px;">Treasury's 10-day clock runs out — and Nvidia's board stays silent, in public</h2>
-<p style="font-size:16px;line-height:1.65;margin:0 0 12px;">The 10 days Treasury Secretary Scott Bessent gave Nvidia's board to answer questions about its China export-compliance culture ended Wednesday, November 25 — and by mid-afternoon there was no public response: no new Nvidia news release after the November 23 reinstatement announcement, no new SEC filing as of 2:30 p.m. ET, and no Treasury statement. Whether the board has answered privately is not known. Nvidia shares ended the day around $147.65, down 5.0% on the day and about 15% below the November 11 close — surrendering nearly half of Monday's 31% rebound in two sessions.</p>
-<p style="font-size:16px;line-height:1.65;margin:0 0 12px;">Bessent's November 15 demand — answers within 10 days, plus a call for an outside CEO — was a public request, not a binding legal order, and no wrongdoing has been established. But the calendar now does the talking: the board's independent investigation continues, its new National Security and Export Control Oversight Committee is in place, and Jensen Huang's closed-door House interview is scheduled for December 1, with the Senate Banking hearing requested for December 3. The governance overhang isn't lifting; it's just moving to the next date.</p>
-<p style="font-family:Arial,Helvetica,sans-serif;font-size:13px;margin:0;"><a href="https://www.techi.com/bessent-nvidia-board-10-day-deadline-ends-no-public-answer-huang/" style="color:#2563eb;">TECHi, November 25, 2026</a></p>
-</div>
-<div style="background:#ffffff;border-radius:16px;padding:28px;box-shadow:0 2px 12px rgba(15,23,42,0.06);margin-bottom:24px;">
-<p style="font-family:Arial,Helvetica,sans-serif;font-size:12px;letter-spacing:2px;text-transform:uppercase;color:#64748b;margin:0 0 10px;">03</p>
-<h2 style="font-size:24px;line-height:1.25;color:#0f172a;margin:0 0 12px;">AMD's TokenSpeed puts Meta's open agentic model on MI355X — at a new efficiency frontier</h2>
-<p style="font-size:16px;line-height:1.65;margin:0 0 12px;">AMD published new benchmark results on November 25 for TokenSpeed, its inference software stack, running Meta's open agentic model Muse Spark Open on AMD Instinct MI355X GPUs. On SemiAnalysis's InferenceX AgentX benchmark, updated November 25, TokenSpeed reached 644 output tokens per second per user at concurrency 6 on eight MI355X GPUs, and 48,868 total tokens per second per GPU at concurrency 40 on four GPUs — ahead of the published baseline on interactivity by 2.5–30% and on throughput by 0.5–13% at six matched operating points.</p>
-<p style="font-size:16px;line-height:1.65;margin:0 0 12px;">The numbers are SemiAnalysis's own testing, separate from AMD's internal measurements, and they land as AMD's software story catches up to its silicon: the MI355X's cost-per-token edge over Nvidia's Blackwell parts has been the headline all autumn, and TokenSpeed is the software layer that makes it usable for agentic workloads, where latency per user matters as much as raw throughput. The caveat is scope: these are benchmark operating points on one model, not production deployments — but the direction is unmistakable, and it is why hyperscalers keep giving AMD a seat at the table.</p>
-<p style="font-family:Arial,Helvetica,sans-serif;font-size:13px;margin:0;"><a href="https://www.amd.com/en/developer/resources/technical-articles/2026/advancing-muse-spark-open-agentic-inference-on-amd-gpus-with-tok.html" style="color:#2563eb;">AMD, November 25, 2026</a></p>
-</div>
-<div style="background:#ffffff;border-radius:16px;padding:28px;box-shadow:0 2px 12px rgba(15,23,42,0.06);margin-bottom:24px;">
-<p style="font-family:Arial,Helvetica,sans-serif;font-size:12px;letter-spacing:2px;text-transform:uppercase;color:#64748b;margin:0 0 10px;">04</p>
-<h2 style="font-size:24px;line-height:1.25;color:#0f172a;margin:0 0 12px;">Marlowe raises $277M at a $1.15B valuation to build inference factories without Nvidia (announced November 23)</h2>
-<p style="font-size:16px;line-height:1.65;margin:0 0 12px;">Marlowe, an AI infrastructure startup founded in May 2026, announced on November 23 a $277 million seed round at a $1.15 billion valuation, led by Accel with Bessemer, Altimeter, Atreides, Eclipse and others participating. The company designs, builds and operates what it calls multi-silicon AI factories — full-stack inference systems that match the chip to the workload — and runs on AMD and Etched silicon rather than Nvidia, for now.</p>
-<p style="font-size:16px;line-height:1.65;margin:0 0 12px;">The first site, built around Etched chips, is scheduled to go live in December for a large AI coding customer; a second, larger site using AMD's Helios rack systems is targeted for the second quarter of 2027. The round is the latest sign that the inference buildout is fragmenting: with memory prices squeezing server economics and Nvidia's lead narrowing on cost per token, the money is flowing to whoever can assemble a working alternative stack — chips, networking, power and software together.</p>
-<p style="font-family:Arial,Helvetica,sans-serif;font-size:13px;margin:0;"><a href="https://growthlist.co/?p=27701" style="color:#2563eb;">GrowthList, November 25, 2026</a></p>
-</div>
-<div style="background:#ffffff;border-radius:16px;padding:28px;box-shadow:0 2px 12px rgba(15,23,42,0.06);margin-bottom:24px;">
-<p style="font-family:Arial,Helvetica,sans-serif;font-size:12px;letter-spacing:2px;text-transform:uppercase;color:#64748b;margin:0 0 10px;">05</p>
-<h2 style="font-size:24px;line-height:1.25;color:#0f172a;margin:0 0 12px;">Microsoft switches on its first AMD Helios rack inside an Azure lab (announced November 23)</h2>
-<p style="font-size:16px;line-height:1.65;margin:0 0 12px;">AMD said on November 23 that Microsoft has powered up its first AMD Helios rack-scale system at an Azure research lab, where engineers from both companies are running early validation workloads. Each Helios rack packs 72 Instinct MI455X GPUs with 31TB of HBM4, alongside 6th-generation EPYC "Venice" CPUs, Pensando networking and the ROCm software stack, as Azure's ND MI455X v7 series — aimed squarely at AI inference.</p>
-<p style="font-size:16px;line-height:1.65;margin:0 0 12px;">It is a milestone, not a launch: neither company has announced a commercial timeline, pricing or independent benchmarks, and a single rack running validation workloads is a long way from production clusters. But it is the first Helios rack actually switched on at a hyperscaler, and AMD says it plans to begin shipping Helios systems to customers in the second half of 2026. For a platform announced in July, the hardware is now real enough to touch.</p>
-<p style="font-family:Arial,Helvetica,sans-serif;font-size:13px;margin:0;"><a href="https://newsroom.amd.com/news/microsoft-running-workload-validation-amd-helios-rackscale-solution/" style="color:#2563eb;">AMD Newsroom, November 23, 2026</a> &nbsp;·&nbsp; <a href="https://www.engineering.com/microsoft-powers-up-first-amd-helios-ai-rack-scale-system/" style="color:#2563eb;">Engineering.com, November 23, 2026</a></p>
-</div>
 <p style="font-family:Georgia,'Times New Roman',serif;font-style:italic;text-align:center;color:#64748b;font-size:15px;margin:28px 0 0;">by Your Tech Sommelier</p>
 </div>
 </div>
@@ -2999,12 +3020,12 @@
       const item = issues[key];
       if (!item) return;
       currentIssue = key;
+      $('#hardwareDailyDec02').hidden = true;
       $('#hardwareDailyDec01').hidden = true;
       $('#hardwareDailyNov30').hidden = true;
       $('#hardwareDailyNov29').hidden = true;
       $('#hardwareDailyNov28').hidden = true;
       $('#hardwareDailyNov27').hidden = true;
-      $('#hardwareDailyNov26').hidden = true;
       $('#issue').hidden = false;
       keepBlogTitle();
       $('#issueDate').textContent = item.date;
@@ -3055,19 +3076,19 @@
       window.scrollTo({ top: 0, behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth' });
     }
 
-    let currentIssue = '2026-12-01';
+    let currentIssue = '2026-12-02';
     let currentAiIssue = '2026-12-01';
     let currentSection = 'hardware';
 
     function renderHardwareIssue(key) {
       currentIssue = key;
       const hardwareIssues = {
+        '2026-12-02': { panel: '#hardwareDailyDec02', date: 'Wednesday, December 2, 2026', stories: '8 stories', title: 'AI Hardware Daily — December 2, 2026' },
         '2026-12-01': { panel: '#hardwareDailyDec01', date: 'Tuesday, December 1, 2026', stories: '7 stories', title: 'AI Hardware Daily — December 1, 2026' },
         '2026-11-30': { panel: '#hardwareDailyNov30', date: 'Monday, November 30, 2026', stories: '7 stories', title: 'AI Hardware Daily — November 30, 2026' },
         '2026-11-29': { panel: '#hardwareDailyNov29', date: 'Sunday, November 29, 2026', stories: '7 stories', title: 'AI Hardware Daily — November 29, 2026' },
         '2026-11-28': { panel: '#hardwareDailyNov28', date: 'Saturday, November 28, 2026', stories: '6 stories', title: 'AI Hardware Daily — November 28, 2026' },
         '2026-11-27': { panel: '#hardwareDailyNov27', date: 'Friday, November 27, 2026', stories: '6 stories', title: 'AI Hardware Daily — November 27, 2026' },
-        '2026-11-26': { panel: '#hardwareDailyNov26', date: 'Thursday, November 26, 2026', stories: '5 stories', title: 'AI Hardware Daily — November 26, 2026' },
       };
       const selected = hardwareIssues[key];
       if (!selected) {
@@ -3204,12 +3225,12 @@
         btn.setAttribute('aria-pressed', String(btn.dataset.section === section));
       });
       $('#issue').hidden = true;
+      $('#hardwareDailyDec02').hidden = true;
       $('#hardwareDailyDec01').hidden = true;
       $('#hardwareDailyNov30').hidden = true;
       $('#hardwareDailyNov29').hidden = true;
       $('#hardwareDailyNov28').hidden = true;
       $('#hardwareDailyNov27').hidden = true;
-      $('#hardwareDailyNov26').hidden = true;
       $('#aiTrendWeeklyNov27').hidden = true;
       $('#aiTrendWeeklyNov20').hidden = true;
       $('#aiTrendWeeklyNov13').hidden = true;
@@ -3235,7 +3256,7 @@
       }
     }
 
-    renderHardwareIssue('2026-12-01');
+    renderHardwareIssue('2026-12-02');
   </script>
 </body>
 </html>
