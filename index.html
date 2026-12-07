@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
   <meta name="color-scheme" content="light dark" />
   <link rel="icon" href="data:," />
-  <title>AI Hardware Daily — December 6, 2026</title>
+  <title>AI Hardware Daily — December 7, 2026</title>
   <style>
     @import url('https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600;700&family=Source+Serif+4:opsz,wght@8..60,500;8..60,650;8..60,750&display=swap');
 
@@ -753,6 +753,12 @@
     }
 
 
+    /* December 7 AI Hardware daily edition (inline-styled; responsive overrides) */
+    @media (max-width: 640px) {
+      #hardwareDailyDec07 h1 { font-size: 28px !important; }
+      #hardwareDailyDec07 h2 { font-size: 21px !important; }
+    }
+
     /* December 6 AI Hardware daily edition (inline-styled; responsive overrides) */
     @media (max-width: 640px) {
       #hardwareDailyDec06 h1 { font-size: 28px !important; }
@@ -783,11 +789,6 @@
       #hardwareDailyDec02 h2 { font-size: 21px !important; }
     }
 
-    /* December 1 AI Hardware daily edition (inline-styled; responsive overrides) */
-    @media (max-width: 640px) {
-      #hardwareDailyDec01 h1 { font-size: 28px !important; }
-      #hardwareDailyDec01 h2 { font-size: 21px !important; }
-    }
 
 
 
@@ -803,8 +804,8 @@
     <div class="issue-bar" aria-label="Section and edition navigation">
       <div class="issue-meta">
         <span class="signal" id="signalName">AI Trends</span>
-        <span id="issueDate">Sunday, December 6, 2026</span>
-        <span id="storyCount">6 stories</span>
+        <span id="issueDate">Monday, December 7, 2026</span>
+        <span id="storyCount">7 stories</span>
       </div>
       <div class="section-switcher" role="group" aria-label="Choose a section">
         <button class="section-btn" type="button" data-section="hardware" aria-pressed="true">AI Hardware</button>
@@ -816,12 +817,12 @@
         <div class="edition-group">
           <span class="edition-label">Daily</span>
           <div class="archive-controls" role="group" aria-label="Choose a daily edition">
-            <button class="edition-btn" type="button" data-issue="2026-12-06" aria-pressed="true">Dec 6</button>
+            <button class="edition-btn" type="button" data-issue="2026-12-07" aria-pressed="true">Dec 7</button>
+            <button class="edition-btn" type="button" data-issue="2026-12-06" aria-pressed="false">Dec 6</button>
             <button class="edition-btn" type="button" data-issue="2026-12-05" aria-pressed="false">Dec 5</button>
             <button class="edition-btn" type="button" data-issue="2026-12-04" aria-pressed="false">Dec 4</button>
             <button class="edition-btn" type="button" data-issue="2026-12-03" aria-pressed="false">Dec 3</button>
             <button class="edition-btn" type="button" data-issue="2026-12-02" aria-pressed="false">Dec 2</button>
-            <button class="edition-btn" type="button" data-issue="2026-12-01" aria-pressed="false">Dec 1</button>
             
           </div>
         </div>
@@ -863,7 +864,85 @@
       <p>All information in this blog comes from publicly available sources and has not been independently verified. Please check the linked original sources before relying on it.</p>
     </aside>
 
-<div id="hardwareDailyDec06" aria-live="polite" style="background:#f8fafc;font-family:Georgia,'Times New Roman',serif;color:#334155;">
+<div id="hardwareDailyDec07" aria-live="polite" style="background:#f8fafc;font-family:Georgia,'Times New Roman',serif;color:#334155;">
+<div style="max-width:760px;margin:0 auto;padding:32px 20px 48px;">
+<p style="font-family:Arial,Helvetica,sans-serif;font-size:12px;letter-spacing:3px;text-transform:uppercase;color:#64748b;margin:0 0 8px;">AI Hardware Daily &nbsp;·&nbsp; Monday, December 7, 2026</p>
+<h1 style="font-size:40px;line-height:1.1;color:#0f172a;margin:0 0 16px;">The probe goes to Taipei</h1>
+<p style="font-size:17px;line-height:1.6;margin:0 0 28px;"><strong style="color:#0f172a;">Why it matters:</strong> The Nvidia diversion probe crossed the Pacific this weekend: Taiwan said it is cooperating with U.S. investigators, and its stock market fell 5% on the news. The same weekend showed the other two faces of the AI hardware story — a GPU driver flaw was exploited to breach a Korean cloud data center, and the money machine kept running, with Foxconn's record AI-server month and SpaceX's $51 billion GPU lease now priced to the decimal.</p>
+
+<!-- HERO -->
+<div style="background:#ffffff;border-radius:16px;padding:28px;box-shadow:0 2px 12px rgba(15,23,42,0.06);margin-bottom:24px;">
+<p style="font-family:Arial,Helvetica,sans-serif;font-size:12px;letter-spacing:2px;text-transform:uppercase;color:#b45309;margin:0 0 10px;">Cover story</p>
+<h2 style="font-size:28px;line-height:1.2;color:#0f172a;margin:0 0 12px;">Taiwan joins the Nvidia probe — and its market falls 5%</h2>
+<p style="font-size:16px;line-height:1.65;margin:0 0 12px;">Taiwan's benchmark Taiex fell as much as 5% on Monday, December 7, after the island's Ministry of Economic Affairs said it was cooperating with U.S. authorities investigating AI servers allegedly rerouted to China. The ministry said several cases have already entered judicial investigation and that it is studying an expansion of its own export controls. The probe is about transshipment: a server ships to an approved destination, then changes direction — and Taiwan is where most of the world's AI servers are built.</p>
+<p style="font-size:16px;line-height:1.65;margin:0 0 12px;">The visible evidence is small but specific. Bloomberg traced a Gigabyte-made GB300 NVL72 rack — 72 Blackwell chips — to a Shanghai data center linked to Alice Huang, the businesswoman at the center of the affair that briefly cost Nvidia chief executive Jensen Huang his job. Gigabyte says it shipped the rack legally to a Malaysian customer that signed a no-resale undertaking, and that it does not know how it reached Shanghai. The channel behind it is far bigger: Megaspeed, the Singapore firm once controlled by Alice Huang, recorded about $13.3 billion in contracts for Nvidia hardware subject to export controls, according to internal records reviewed by Reuters. In August, Taiwanese prosecutors indicted nine people, including employees of Nvidia and Super Micro, over the illegal export of AI servers to China.</p>
+<p style="font-size:16px;line-height:1.65;margin:0 0 12px;">The market reaction is the tell: two days earlier Foxconn reported record November sales, up 49.3% year over year, on AI-server demand — demand is not the problem, paperwork is. Since November 19, U.S. rules have required licenses for advanced AI chips going to five countries, including Malaysia and Singapore, that serve as transshipment hubs, and Nikkei Asia reported Nvidia told its server suppliers and manufacturing partners to halt shipments immediately. Nvidia's own filing is narrower: it says it is "re-evaluating certain shipments of controlled products in Taiwan." The probe now touches the factory floor, not just the boardroom — and with Huang's classified House Intelligence Committee hearing set for December 10 and the delayed 10-Q due December 9, the week ahead is crowded.</p>
+<div style="margin:4px 0 16px;">
+<span style="display:inline-block;font-family:Arial,Helvetica,sans-serif;font-size:13px;font-weight:bold;color:#0f172a;background:#f1f5f9;border:1px solid #e2e8f0;border-radius:999px;padding:6px 12px;margin:0 6px 6px 0;">-5% &nbsp;·&nbsp; Taiex fell as much as 5% on Monday</span>
+<span style="display:inline-block;font-family:Arial,Helvetica,sans-serif;font-size:13px;font-weight:bold;color:#0f172a;background:#f1f5f9;border:1px solid #e2e8f0;border-radius:999px;padding:6px 12px;margin:0 6px 6px 0;">$13.3B &nbsp;·&nbsp; Megaspeed contracts for export-controlled Nvidia hardware (Reuters)</span>
+<span style="display:inline-block;font-family:Arial,Helvetica,sans-serif;font-size:13px;font-weight:bold;color:#0f172a;background:#f1f5f9;border:1px solid #e2e8f0;border-radius:999px;padding:6px 12px;margin:0 6px 6px 0;">9 people &nbsp;·&nbsp; indicted in Taiwan in August over illegal AI-server exports</span>
+<span style="display:inline-block;font-family:Arial,Helvetica,sans-serif;font-size:13px;font-weight:bold;color:#0f172a;background:#f1f5f9;border:1px solid #e2e8f0;border-radius:999px;padding:6px 12px;margin:0 6px 6px 0;">72 chips &nbsp;·&nbsp; in the GB300 NVL72 rack traced to Shanghai</span>
+</div>
+<p style="font-family:Arial,Helvetica,sans-serif;font-size:13px;margin:0;"><a href="https://www.ainvest.com/news/taiwan-joined-the-nvidia-probe-watch-the-28-percent-not-the-8-percent-2612/" style="color:#2563eb;">AInvest, December 7, 2026</a></p>
+</div>
+
+<!-- 02 -->
+<div style="background:#ffffff;border-radius:16px;padding:28px;box-shadow:0 2px 12px rgba(15,23,42,0.06);margin-bottom:24px;">
+<p style="font-family:Arial,Helvetica,sans-serif;font-size:12px;letter-spacing:2px;text-transform:uppercase;color:#64748b;margin:0 0 10px;">02</p>
+<h2 style="font-size:24px;line-height:1.25;color:#0f172a;margin:0 0 12px;">An Nvidia GPU driver flaw was exploited to breach a Korean cloud data center</h2>
+<p style="font-size:16px;line-height:1.65;margin:0 0 12px;">South Korea's NHN Cloud said on December 6 that a cyberattack on its Gwangju data center exploited a vulnerability in an Nvidia GPU driver to gain access to a container and execute malicious code. The breach occurred on November 29, according to a report by Chosunbiz: the attackers used the driver flaw to reach the container, and the compromised hypervisor — the software that splits one physical server into virtual machines — communicated with an external system, implying customer services running on the server were exposed.</p>
+<p style="font-size:16px;line-height:1.65;margin:0 0 12px;">NHN Cloud isolated and blocked the affected node, and its preliminary investigation found no evidence of personal data exposure. The Korea Internet &amp; Security Agency (KISA) notified customers and opened a channel for compensation claims. The incident is a reminder that the GPU driver is now part of the data-center attack surface: the same software stack that moves models between memory and compute can also be the way in, and a flaw in it can hand an attacker the hypervisor — the layer below every tenant on the machine.</p>
+<p style="font-family:Arial,Helvetica,sans-serif;font-size:13px;margin:0;"><a href="https://www.digit.in/news/general/nvidia-gpu-flaw-exploited-to-breach-ai-data-center-and-run-malicious-code-what-you-need-to-know.html/amp/" style="color:#2563eb;">Digit, December 6, 2026 (reporting Chosunbiz)</a></p>
+</div>
+
+<!-- 03 -->
+<div style="background:#ffffff;border-radius:16px;padding:28px;box-shadow:0 2px 12px rgba(15,23,42,0.06);margin-bottom:24px;">
+<p style="font-family:Arial,Helvetica,sans-serif;font-size:12px;letter-spacing:2px;text-transform:uppercase;color:#64748b;margin:0 0 10px;">03 &nbsp;·&nbsp; December 4</p>
+<h2 style="font-size:24px;line-height:1.25;color:#0f172a;margin:0 0 12px;">SpaceX's $51.3 billion GPU lease is now priced: 8.28%, $12.5 billion a year in rent</h2>
+<p style="font-size:16px;line-height:1.65;margin:0 0 12px;">SpaceX filed the definitive terms of its GPU lease on December 4: an entity managed by an Apollo Global Management affiliate will buy GPU pods and related equipment for up to about $51.3 billion and lease them to SpaceX, under a master lease signed December 1. The filing prices what October's commitment letter left open — $43.6 billion financed at a weighted-average rate of about 8.28%, with SpaceX paying 15% of each tranche (about $7.7 billion in total) as initial rent before the lessor buys the equipment. Each batch leases for about five years, and once all the equipment is delivered the rent comes to roughly $12.5 billion in the first full year.</p>
+<p style="font-size:16px;line-height:1.65;margin:0 0 12px;">The pods carry Nvidia Vera Rubin chips, SpaceX said when it announced the commitment in October, with deliveries and lease starts expected in the first half of 2027. Apollo and Goldman Sachs sold about $44 billion of notes on November 20 to fund the purchase — Apollo called it the largest GPU financing to date. The filing does not name a GPU count, a data center, or a delivery schedule, and the all-in bill approaches $60 billion once interest is counted. But the number that matters for the rest of the industry is now on the public record: 8.28% is the price of borrowing to buy AI compute at this scale, and every would-be GPU borrower after SpaceX will be measured against it.</p>
+<p style="font-family:Arial,Helvetica,sans-serif;font-size:13px;margin:0;"><a href="https://www.tikr.com/blog/spacex-is-leasing-51-3-billion-of-nvidia-gpus-at-8-28-heres-the-rent-it-has-to-earn" style="color:#2563eb;">TIKR, December 6, 2026</a> &nbsp;·&nbsp; <a href="https://chipdispatch.com/articles/spacex-signs-lease-for-up-to-51-3-billion-of-ai-compute-gear" style="color:#2563eb;">Chip Dispatch, December 4, 2026</a></p>
+</div>
+
+<!-- 04 -->
+<div style="background:#ffffff;border-radius:16px;padding:28px;box-shadow:0 2px 12px rgba(15,23,42,0.06);margin-bottom:24px;">
+<p style="font-family:Arial,Helvetica,sans-serif;font-size:12px;letter-spacing:2px;text-transform:uppercase;color:#64748b;margin:0 0 10px;">04 &nbsp;·&nbsp; December 5</p>
+<h2 style="font-size:24px;line-height:1.25;color:#0f172a;margin:0 0 12px;">Foxconn's November sales hit a record NT$1.26 trillion — up 49% on AI servers</h2>
+<p style="font-size:16px;line-height:1.65;margin:0 0 12px;">Hon Hai Precision Industry, known as Foxconn, reported record November sales of NT$1.26 trillion (about $38.1 billion) on Saturday, December 5, up 49.33% from a year earlier. It was the third straight month above NT$1 trillion, and cloud and networking — the division that includes AI server racks — was the only one of the four product divisions to post meaningful sequential growth, which Foxconn attributed to continued "pull-in momentum for AI products." Sales for the first 11 months reached NT$10.24 trillion, up 41.44% year over year.</p>
+<p style="font-size:16px;line-height:1.65;margin:0 0 12px;">Foxconn builds the racks Nvidia's chips ship in, so its monthly sales are one of the earliest public reads on AI hardware shipments — and the read is unambiguous: the AI-server line is carrying the quarter while consumer products and computing slipped from October. The company expects fourth-quarter sales to grow significantly from both the prior quarter and a year earlier. The caveat is in Foxconn's own word, "pull-in": orders brought forward lift today's months at the expense of later ones, and the company does not break out AI servers on their own. But paired with Monday's Taiwan probe news, the same numbers tell a second story: the demand is real, and the fight is now over where the racks are allowed to go.</p>
+<p style="font-family:Arial,Helvetica,sans-serif;font-size:13px;margin:0;"><a href="https://www.techtimes.com/articles/332290/20261207/foxconn-november-sales-hit-record-analyst-consensus-implies-december-nearly-20-below-november.htm" style="color:#2563eb;">TechTimes, December 7, 2026</a> &nbsp;·&nbsp; <a href="https://fourweekmba.com/ai-foxconns-november-sales-jump-49-on-ai-server-demand/" style="color:#2563eb;">FourWeekMBA, December 5, 2026</a></p>
+</div>
+
+<!-- 05 -->
+<div style="background:#ffffff;border-radius:16px;padding:28px;box-shadow:0 2px 12px rgba(15,23,42,0.06);margin-bottom:24px;">
+<p style="font-family:Arial,Helvetica,sans-serif;font-size:12px;letter-spacing:2px;text-transform:uppercase;color:#64748b;margin:0 0 10px;">05</p>
+<h2 style="font-size:24px;line-height:1.25;color:#0f172a;margin:0 0 12px;">Attorney General Blanche: "no evidence" Nvidia committed any crimes</h2>
+<p style="font-size:16px;line-height:1.65;margin:0 0 12px;">U.S. Attorney General Todd Blanche appeared on multiple Sunday news shows on December 6 to declare he has seen no evidence that Nvidia committed any crimes. "I've said it repeatedly, and I'll say it again this morning: We don't have evidence that Nvidia is violating our criminal laws, and we do view them as a good corporate citizen," Blanche said on Meet the Press. Asked about Jensen Huang, he added: "I mean, no. Not based on watching the hearing" — and on Alice Huang, the Megaspeed executive with whom Huang confessed to an affair: "I don't even know that she is a spy, right?"</p>
+<p style="font-size:16px;line-height:1.65;margin:0 0 12px;">The remarks land the day after Huang's Senate Banking testimony and the release of the 253-page transcript of his closed-door House interview — and they cut against the week's congressional tone, with House chairs calling Huang's testimony "willful blindness" and Senator Elizabeth Warren raising a perjury referral. Blanche, who was previously a defense lawyer for Donald Trump, also qualified his own statement: "If that changes tomorrow... we'll act accordingly." It is not an exoneration, and the Justice Department's criminal investigation into Megaspeed continues, with subpoenas to Nvidia and some employees — but it is the first time the country's top law-enforcement official has said publicly that the company is not, on current evidence, a criminal target.</p>
+<p style="font-family:Arial,Helvetica,sans-serif;font-size:13px;margin:0;"><a href="https://techcrunch.com/2026/12/06/attorney-general-todd-blanche-doesnt-think-nvidia-committed-any-crimes/" style="color:#2563eb;">TechCrunch, December 6, 2026</a></p>
+</div>
+
+<!-- 06 -->
+<div style="background:#ffffff;border-radius:16px;padding:28px;box-shadow:0 2px 12px rgba(15,23,42,0.06);margin-bottom:24px;">
+<p style="font-family:Arial,Helvetica,sans-serif;font-size:12px;letter-spacing:2px;text-transform:uppercase;color:#64748b;margin:0 0 10px;">06 &nbsp;·&nbsp; December 3</p>
+<h2 style="font-size:24px;line-height:1.25;color:#0f172a;margin:0 0 12px;">Intel launches its first "Super" GPU — a 32GB workstation card for local AI inference</h2>
+<p style="font-size:16px;line-height:1.65;margin:0 0 12px;">Intel launched the Arc Pro B65 Super on December 3, its first graphics card carrying the Super branding — beating Nvidia to the name. The workstation GPU builds on the existing Arc Pro B65, keeping its 20 Xe2 cores and 32GB of GDDR6 memory on a 256-bit bus (608 GB/s bandwidth) while raising the maximum clock from 2.4 GHz to 2.75 GHz and the total board power from 200W to 260W. It is aimed squarely at workstation users running AI inference locally, where memory capacity — not core count — is usually the binding constraint for running large models.</p>
+<p style="font-size:16px;line-height:1.65;margin:0 0 12px;">The headline number is Intel's own claim: the company says the B65 Super can deliver up to 91% of the Arc Pro B70's AI inference performance despite having 37.5% fewer Xe2 cores, based on its internal testing on four models (Qwen3-14B, Qwen3-8B, OpenAI's gpt-oss-20b and Gemma 4 E4B) — treat it as a vendor figure until independent benchmarks land. The card is available now through board partners, with no official suggested retail price; Intel is leaving pricing to its partners. It is a modest, firmware-driven upgrade rather than new silicon, but it fills a real gap: a 32GB card for local inference without the flagship's price tag, in a market where memory keeps deciding who can run what.</p>
+<p style="font-family:Arial,Helvetica,sans-serif;font-size:13px;margin:0;"><a href="https://technologistmag.com/nvidia-look-away-intel-just-launched-a-super-gpu-before-you-did/" style="color:#2563eb;">Technologist Magazine, December 6, 2026</a></p>
+</div>
+
+<!-- 07 -->
+<div style="background:#ffffff;border-radius:16px;padding:28px;box-shadow:0 2px 12px rgba(15,23,42,0.06);margin-bottom:24px;">
+<p style="font-family:Arial,Helvetica,sans-serif;font-size:12px;letter-spacing:2px;text-transform:uppercase;color:#64748b;margin:0 0 10px;">07</p>
+<h2 style="font-size:24px;line-height:1.25;color:#0f172a;margin:0 0 12px;">Edgecore and PANTHEON.tech ship an open SONiC fabric for AI data centers — 800G today, 1.6T next</h2>
+<p style="font-size:16px;line-height:1.65;margin:0 0 12px;">Edgecore Networks and PANTHEON.tech announced a joint enterprise-ready SONiC data center network fabric on December 6, pairing PANTHEON.tech's SandWork intent-based orchestration with Edgecore's open bare-metal switches — from 10G leaf to 800G AI spine, with a path to 1.6T. The pitch is a verified, vendor-neutral fabric with no proprietary lock-in at either layer: every Edgecore switch ships with ONIE, so the choice of network operating system stays with the customer, and the switches, transceivers and cables are tested together as one known-good connection path.</p>
+<p style="font-size:16px;line-height:1.65;margin:0 0 12px;">The AI-fabric hardware is the headline: the AIS800-64O switch offers 64 x 800G OSFP800 ports — 51.2 Tbps — on Broadcom's Tomahawk 5 silicon, with each port breaking out to 2 x 400G, 4 x 200G or 8 x 100G. SandWork adds high-frequency gNMI "push" telemetry, the real-time visibility large AI training clusters need. It is a partnership announcement, not a product launch with named customers — but it is one more sign that the AI fabric market is opening up: open SONiC networking, once a hyperscaler-only game, is now being packaged for enterprises that want 800G AI back-ends without buying into a proprietary stack.</p>
+<p style="font-family:Arial,Helvetica,sans-serif;font-size:13px;margin:0;"><a href="https://www.businesswire.com/news/home/20261206103737/en/Edgecore-Networks-and-PANTHEON.tech-Partner-to-Deliver-an-Enterprise-Ready-Open-SONiC-Data-Center-Network" style="color:#2563eb;">Business Wire, December 6, 2026</a></p>
+</div>
+
+<p style="font-family:Georgia,'Times New Roman',serif;font-style:italic;text-align:center;color:#64748b;font-size:15px;margin:32px 0 0;">by Your Tech Sommelier</p>
+</div>
+</div><div id="hardwareDailyDec06" aria-live="polite" hidden style="background:#f8fafc;font-family:Georgia,'Times New Roman',serif;color:#334155;">
 <div style="max-width:760px;margin:0 auto;padding:32px 20px 48px;">
 <p style="font-family:Arial,Helvetica,sans-serif;font-size:12px;letter-spacing:3px;text-transform:uppercase;color:#64748b;margin:0 0 8px;">AI Hardware Daily &nbsp;·&nbsp; Sunday, December 6, 2026</p>
 <h1 style="font-size:40px;line-height:1.1;color:#0f172a;margin:0 0 16px;">The $100 billion asterisk</h1>
@@ -1233,84 +1312,6 @@
 <p style="font-size:16px;line-height:1.65;margin:0 0 12px;">Supply is not keeping pace with the stack count. Combined monthly HBM TSV production capacity at Samsung and SK hynix rises from 380,000 wafers at the end of 2026 to 540,000 by the end of 2027 — a 42% increase, per TrendForce figures cited in the report — while meaningful output from the memory makers' new fabs arrives only after 2028. Accelerator makers are simultaneously reviewing a cut in HBM stack height from 12 layers to 8 to control cost. The stack count per package is growing faster than the wafer capacity behind it, which is why the supply-locking in story 05 is the market's real news.</p>
 <p style="font-family:Arial,Helvetica,sans-serif;font-size:13px;margin:0;"><a href="https://www.vlsi.kr/en/tsmc-cowos-24-hbm-stacks-2029-en/" style="color:#2563eb;">VLSI.kr, December 2, 2026 (reporting Money Today, December 2; industry sources, not an official TSMC specification)</a></p>
 </div>
-<p style="font-family:Georgia,'Times New Roman',serif;font-style:italic;text-align:center;color:#64748b;font-size:15px;margin:28px 0 0;">by Your Tech Sommelier</p>
-</div>
-</div>
-
-<div id="hardwareDailyDec01" aria-live="polite" hidden style="background:#f8fafc;font-family:Georgia,'Times New Roman',serif;color:#334155;">
-<div style="max-width:760px;margin:0 auto;padding:32px 20px 48px;">
-<p style="font-family:Arial,Helvetica,sans-serif;font-size:12px;letter-spacing:3px;text-transform:uppercase;color:#64748b;margin:0 0 8px;">AI Hardware Daily &nbsp;·&nbsp; Tuesday, December 1, 2026</p>
-<h1 style="font-size:40px;line-height:1.1;color:#0f172a;margin:0 0 16px;">The tracked chip</h1>
-<p style="font-size:17px;line-height:1.6;margin:0 0 28px;"><strong style="color:#0f172a;">Why it matters:</strong> Nvidia stops asking and starts requiring: every non-U.S. cloud provider renting its chips must now prove where they are, one day before Jensen Huang faces House interviewers — the same morning Reuters put a $13.3 billion number on China-linked chip deals, with no evidence the hardware ever arrived. Meanwhile the physical build-out keeps hitting its limits: SpaceX is planning 4.3 gigawatts of fuel-cell power for a Texas AI data center, Micron is rationing DRAM, and HBM makers are prepaying TSMC for foundry lines. The AI race is now governed as much by ledgers, permits and audits as by silicon.</p>
-
-<!-- HERO -->
-<div style="background:#ffffff;border-radius:16px;padding:28px;box-shadow:0 2px 12px rgba(15,23,42,0.06);margin-bottom:24px;">
-<p style="font-family:Arial,Helvetica,sans-serif;font-size:12px;letter-spacing:2px;text-transform:uppercase;color:#b45309;margin:0 0 10px;">Cover story</p>
-<h2 style="font-size:28px;line-height:1.2;color:#0f172a;margin:0 0 12px;">Nvidia makes chip tracking mandatory for overseas clouds — a day before Huang faces Congress</h2>
-<p style="font-size:16px;line-height:1.65;margin:0 0 12px;">Nvidia announced on November 30 an expansion of its national security and export-control compliance programs, headlined by a mandate: non-U.S. "neocloud" providers — companies that rent out AI compute — must now use its Fleet Intelligence tool, which verifies the identity and location of Nvidia products for audits by the Commerce Department's Bureau of Industry and Security. The tool, introduced in 2025, already covers more than 100,000 data-center GPUs in the field. Nvidia will also keep conducting post-shipment verifications at customer sites and is implementing the Commerce Department's new remote-access rules worldwide.</p>
-<p style="font-size:16px;line-height:1.65;margin:0 0 12px;">The company is also building a compliance bench to match: a new chief compliance officer reporting to the CEO and the board, a chief security officer reporting directly to the CEO, and a vice president of global intelligence and national security to lead a new national-security team. The timing is deliberate — the announcement landed one day before Huang's closed-door House interviews on December 1. The backdrop is concrete: Gigabyte said on November 30 that its AI servers found in Shanghai had originally been delivered to a buyer in Malaysia in late 2025, and the Commerce Department added Megaspeed and six other entities to its export blacklist a week earlier. Tracking where a chip is has become part of the product.</p>
-<div style="margin:4px 0 16px;">
-<span style="display:inline-block;font-family:Arial,Helvetica,sans-serif;font-size:13px;font-weight:bold;color:#0f172a;background:#f1f5f9;border:1px solid #e2e8f0;border-radius:999px;padding:6px 12px;margin:0 6px 6px 0;">100,000+ &nbsp;·&nbsp; data-center GPUs already under Fleet Intelligence</span>
-<span style="display:inline-block;font-family:Arial,Helvetica,sans-serif;font-size:13px;font-weight:bold;color:#0f172a;background:#f1f5f9;border:1px solid #e2e8f0;border-radius:999px;padding:6px 12px;margin:0 6px 6px 0;">3 &nbsp;·&nbsp; new senior compliance and security roles</span>
-<span style="display:inline-block;font-family:Arial,Helvetica,sans-serif;font-size:13px;font-weight:bold;color:#0f172a;background:#f1f5f9;border:1px solid #e2e8f0;border-radius:999px;padding:6px 12px;margin:0 6px 6px 0;">Dec 1 &nbsp;·&nbsp; Huang's closed-door House interviews</span>
-</div>
-<p style="font-family:Arial,Helvetica,sans-serif;font-size:13px;margin:0;"><a href="https://www.nextgov.com/artificial-intelligence/2026/11/nvidia-announces-expanded-export-control-and-national-security-programs/417456/" style="color:#2563eb;">Nextgov, November 30, 2026</a> &nbsp;·&nbsp; <a href="https://www.morningstar.com/news/dow-jones/202611304739/nvidia-expands-national-security-export-controls-compliance-programs" style="color:#2563eb;">Morningstar / Dow Jones, November 30, 2026</a></p>
-</div>
-
-<!-- 02 -->
-<div style="background:#ffffff;border-radius:16px;padding:28px;box-shadow:0 2px 12px rgba(15,23,42,0.06);margin-bottom:24px;">
-<p style="font-family:Arial,Helvetica,sans-serif;font-size:12px;letter-spacing:2px;text-transform:uppercase;color:#64748b;margin:0 0 10px;">02</p>
-<h2 style="font-size:24px;line-height:1.25;color:#0f172a;margin:0 0 12px;">Reuters: $13.3 billion in China-linked Nvidia chip deals — but no evidence the hardware got there</h2>
-<p style="font-size:16px;line-height:1.65;margin:0 0 12px;">A Reuters review identified $13.3 billion in Nvidia chip deals with links to Chinese entities, but found no evidence that any of that hardware actually reached China. The distinction matters: the figure covers deals with a connection to Chinese entities, not confirmed deliveries. A related Reuters analysis found more than $3 billion in planned AI projects inside China that depend on restricted Nvidia chips — again with no confirmed evidence of delivery. Documents from the House Foreign Affairs Committee show the Commerce Department approved licenses for nearly 880,000 advanced AI chips — Nvidia and AMD models, including H200s — to companies with ties to China from late 2025 through mid-2026, with Tencent at 150,000 chips, Alibaba at 75,000 and Baidu at 43,000.</p>
-<p style="font-size:16px;line-height:1.65;margin:0 0 12px;">The money trail complicates the picture: Nvidia's revenue from China and Hong Kong-based customers reached $11.05 billion in the quarter ending October 2026, up from $2.97 billion a year earlier, and recent investigations found U.S.-based "preferred partners" buying chips controlled by Chinese entities — the buyer on the invoice may be American while the party in control is not. Nvidia has said these shipments are limited and come with conditions, and it stopped sending H200 chips to China as of November 2026. The House Foreign Affairs Committee has opened probes into whether the licensing process itself was legitimate and how much due diligence purchasers actually performed.</p>
-<p style="font-family:Arial,Helvetica,sans-serif;font-size:13px;margin:0;"><a href="https://cryptobriefing.com/nvidia-china-linked-chip-deals-scrutiny/" style="color:#2563eb;">Crypto Briefing, December 1, 2026 (reporting Reuters)</a></p>
-</div>
-
-<!-- 03 -->
-<div style="background:#ffffff;border-radius:16px;padding:28px;box-shadow:0 2px 12px rgba(15,23,42,0.06);margin-bottom:24px;">
-<p style="font-family:Arial,Helvetica,sans-serif;font-size:12px;letter-spacing:2px;text-transform:uppercase;color:#64748b;margin:0 0 10px;">03</p>
-<h2 style="font-size:24px;line-height:1.25;color:#0f172a;margin:0 0 12px;">SpaceX plans 4.3 gigawatts of fuel cells to power its Texas AI data center</h2>
-<p style="font-size:16px;line-height:1.65;margin:0 0 12px;">SpaceX plans to use Bloom Energy fuel-cell systems to power a large AI data center at its Starbase site in Texas, Bloomberg reported on November 30, citing a Texas air-quality permit filing. The planned installation would have roughly 4.3 gigawatts of generating capacity, according to the November 13 permit application filed with the Texas Commission on Environmental Quality. The data center would be used to train an AI model for SpaceX's planned Starmind orbital data-center satellite network — the same constellation the FCC authorized last week. Bloom's fuel cells use natural gas to generate electricity through an electrochemical process rather than combustion, which the company says uses less water and produces less noise and air pollution than conventional gas turbines.</p>
-<p style="font-size:16px;line-height:1.65;margin:0 0 12px;">The plan lands as power, not chips, becomes the binding constraint on AI build-outs. Elon Musk said recently that "even our rocket scientists find it challenging to stand up gigawatts of new powered computers," and UBS estimates AI compute will need 76 gigawatts of data-center capacity by 2028 against 50 gigawatts of available power — an analyst estimate, not a measured shortfall. Oracle's off-grid New Mexico campus for OpenAI, set to run on its own 2.45-gigawatt Bloom fuel-cell plant, is already waiting on an air permit and a gas pipeline. If the power doesn't arrive, the GPUs wait — or never get ordered.</p>
-<p style="font-family:Arial,Helvetica,sans-serif;font-size:13px;margin:0;"><a href="https://www.reuters.com/business/energy/spacex-use-bloom-fuel-cells-texas-ai-data-center-bloomberg-news-reports-2026-11-30/" style="color:#2563eb;">Reuters, November 30, 2026 (reporting Bloomberg)</a> &nbsp;·&nbsp; <a href="https://www.tikr.com/blog/nvidia-ai-power-shortage-musk-compute-warning" style="color:#2563eb;">TIKR, November 30, 2026 (UBS estimate, labeled)</a></p>
-</div>
-
-<!-- 04 -->
-<div style="background:#ffffff;border-radius:16px;padding:28px;box-shadow:0 2px 12px rgba(15,23,42,0.06);margin-bottom:24px;">
-<p style="font-family:Arial,Helvetica,sans-serif;font-size:12px;letter-spacing:2px;text-transform:uppercase;color:#64748b;margin:0 0 10px;">04</p>
-<h2 style="font-size:24px;line-height:1.25;color:#0f172a;margin:0 0 12px;">Memory is the new choke point: Micron is rationing DRAM, and HBM makers are prepaying TSMC</h2>
-<p style="font-size:16px;line-height:1.65;margin:0 0 12px;">Micron's Japan chief told Nikkei over the weekend that customers are getting only about half the DRAM they ask for this year, that Micron's 2027 supply is reportedly sold out, and that he expects 2027 and 2028 to be tighter still. The allocation is the visible edge of a memory market where AI demand has overwhelmed supply: server makers were already repricing signed AI-server deals by up to 45% on memory inflation of more than 400% since early 2024, as reported in last week's editions.</p>
-<p style="font-size:16px;line-height:1.65;margin:0 0 12px;">On the high-bandwidth memory front, the squeeze is pushing the supply chain into new territory. Starting with HBM4, makers must abandon legacy memory processes for the base die — the foundation chip routing signals between stacked DRAM and the host processor — and build it on 12-nanometer or 5-nanometer foundry logic instead, competing directly with GPU designers for TSMC's leading-edge lines. Memory makers are now prepaying TSMC to lock in that capacity, according to a November 30 report; SK hynix has already formalized an alliance with TSMC to fabricate its HBM4 base dies, and has signed long-term sales pacts covering more than half its production through 2028. HBM4 doubles the bus width to 2,048 interconnect channels — and the base die alone now costs three to four times a DRAM core die.</p>
-<p style="font-family:Arial,Helvetica,sans-serif;font-size:13px;margin:0;"><a href="https://daily.semidoped.com/p/daily-update-november-30th-2026" style="color:#2563eb;">Semi Doped, November 30, 2026 (reporting Nikkei)</a> &nbsp;·&nbsp; <a href="https://eastasiabrief.com/semiconductors/memory-makers-prepay-tsmc-lock-12nm-5nm-logic-lines-1907" style="color:#2563eb;">East Asia Brief, November 30, 2026</a></p>
-</div>
-
-<!-- 05 -->
-<div style="background:#ffffff;border-radius:16px;padding:28px;box-shadow:0 2px 12px rgba(15,23,42,0.06);margin-bottom:24px;">
-<p style="font-family:Arial,Helvetica,sans-serif;font-size:12px;letter-spacing:2px;text-transform:uppercase;color:#64748b;margin:0 0 10px;">05</p>
-<h2 style="font-size:24px;line-height:1.25;color:#0f172a;margin:0 0 12px;">Investors fund the layer beyond GPUs: Nuvacore raises $200M+, Riverlane $140M</h2>
-<p style="font-size:16px;line-height:1.65;margin:0 0 12px;">Chip startup Nuvacore raised more than $200 million at a $2.2 billion valuation to build a new central processor for AI data centers, Reuters reported on November 30. The round was led by Coatue and included a strategic investment from Arm Holdings; Nuvacore was founded by engineers behind Nuvia, the Arm-based chip team Qualcomm acquired. The bet is that the AI data-center stack needs more than accelerators — CPUs still do the orchestration, networking and storage work around the GPUs, and a purpose-built AI data-center CPU is a gap the incumbents have left open.</p>
-<p style="font-size:16px;line-height:1.65;margin:0 0 12px;">The same day, UK quantum-error-correction company Riverlane announced a $140 million Series D valuing it at more than $1.2 billion, led by Planet First Partners with participation from Nvidia, AMD Ventures and Rigetti Computing. Quantum error correction — detecting and repairing quantum errors in real time — is the main obstacle to reliable quantum computers, and the two biggest GPU makers buying in says they see it as a strategic extension of the AI infrastructure market rather than a side bet.</p>
-<p style="font-family:Arial,Helvetica,sans-serif;font-size:13px;margin:0;"><a href="https://www.thecodew.com/2026/12/daily-tech-briefing-december1.html" style="color:#2563eb;">The CODEW, December 1, 2026 (reporting Reuters and Riverlane, November 30, 2026)</a></p>
-</div>
-
-<!-- 06 -->
-<div style="background:#ffffff;border-radius:16px;padding:28px;box-shadow:0 2px 12px rgba(15,23,42,0.06);margin-bottom:24px;">
-<p style="font-family:Arial,Helvetica,sans-serif;font-size:12px;letter-spacing:2px;text-transform:uppercase;color:#64748b;margin:0 0 10px;">06</p>
-<h2 style="font-size:24px;line-height:1.25;color:#0f172a;margin:0 0 12px;">SK hynix previews 3D DRAM for future HBM: 2.3× throughput, up to 22% less energy</h2>
-<p style="font-size:16px;line-height:1.65;margin:0 0 12px;">SK hynix, Georgia Tech and UC San Diego will present a system-technology co-optimization platform for next-generation high-bandwidth memory at IEDM 2026 on December 15, the first paper of the conference's memory session. The study evaluates three monolithic 3D DRAM cell designs — silicon 3D DRAM, amorphous oxide semiconductor (AOS) 3D DRAM, and AOS 3D FeRAM — as a 16-high HBM stack, scoring them on server-scale LLM serving rather than device specs alone. The headline results, from the program abstract: capacity-dense AOS FeRAM achieves 2.3× throughput for large-batch serving, and faster AOS 3D DRAM cuts memory-subsystem energy by up to 22% for small-batch premium services.</p>
-<p style="font-size:16px;line-height:1.65;margin:0 0 12px;">Read it as a roadmap, not a product: these are simulation results, calibrated against device models, for HBM generations that do not exist yet — no connection to SK hynix's shipping HBM4 has been disclosed. But it shows where the memory makers think the next leap comes from: not another stack height, but rethinking the memory cell itself, measured by what an LLM serving fleet actually feels.</p>
-<p style="font-family:Arial,Helvetica,sans-serif;font-size:13px;margin:0;"><a href="https://www.vlsi.kr/en/skhynix-hbm-stco-iedm-en/" style="color:#2563eb;">VLSI.kr, December 1, 2026 (IEDM 2026 paper, presented December 15, 2026)</a></p>
-</div>
-
-<!-- 07 -->
-<div style="background:#ffffff;border-radius:16px;padding:28px;box-shadow:0 2px 12px rgba(15,23,42,0.06);margin-bottom:24px;">
-<p style="font-family:Arial,Helvetica,sans-serif;font-size:12px;letter-spacing:2px;text-transform:uppercase;color:#64748b;margin:0 0 10px;">07</p>
-<h2 style="font-size:24px;line-height:1.25;color:#0f172a;margin:0 0 12px;">Today in Washington: Buck keynotes GTC while Huang faces the House</h2>
-<p style="font-size:16px;line-height:1.65;margin:0 0 12px;">Today is the day Nvidia's two fronts collide. Ian Buck, vice president of hyperscale and high-performance computing, delivers the GTC keynote at 2:00 PM ET on physical AI and the Vera Rubin platform, in the slot Jensen Huang was originally scheduled to take. At the same time Huang sits for closed-door, transcribed interviews with the House Foreign Affairs, Intelligence, and Select Committee on the Chinese Communist Party — the first of three days of congressional questioning that continues with general counsel Tim Teter on December 2 and a public Senate Banking hearing, with Huang as sole witness, on Thursday, December 3 at 10:00 AM ET.</p>
-<p style="font-size:16px;line-height:1.65;margin:0 0 12px;">The keynote is the product story Nvidia wants told this week: Rubin began shipping in its fiscal third quarter, Microsoft and Alphabet are already running Rubin systems, and the conference agenda — AI factories, physical AI, open models — is built to present the company as a pillar of American AI infrastructure. Watch whether Buck gives new detail on Rubin shipment cadence and customer deployments, and whether anything from the closed-door interviews leaks into the public debate before Thursday's hearing.</p>
-<p style="font-family:Arial,Helvetica,sans-serif;font-size:13px;margin:0;"><a href="http://www.fool.com/investing/2026/11/30/nvidia-stock-congress-and-gtc-collide-this-week/" style="color:#2563eb;">Motley Fool, November 30, 2026</a></p>
-</div>
-
 <p style="font-family:Georgia,'Times New Roman',serif;font-style:italic;text-align:center;color:#64748b;font-size:15px;margin:28px 0 0;">by Your Tech Sommelier</p>
 </div>
 </div>
@@ -3057,12 +3058,12 @@
       const item = issues[key];
       if (!item) return;
       currentIssue = key;
+      $('#hardwareDailyDec07').hidden = true;
       $('#hardwareDailyDec06').hidden = true;
       $('#hardwareDailyDec05').hidden = true;
       $('#hardwareDailyDec04').hidden = true;
       $('#hardwareDailyDec03').hidden = true;
       $('#hardwareDailyDec02').hidden = true;
-      $('#hardwareDailyDec01').hidden = true;
       $('#issue').hidden = false;
       keepBlogTitle();
       $('#issueDate').textContent = item.date;
@@ -3113,19 +3114,19 @@
       window.scrollTo({ top: 0, behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth' });
     }
 
-    let currentIssue = '2026-12-06';
+    let currentIssue = '2026-12-07';
     let currentAiIssue = '2026-12-06';
     let currentSection = 'hardware';
 
     function renderHardwareIssue(key) {
       currentIssue = key;
       const hardwareIssues = {
+        '2026-12-07': { panel: '#hardwareDailyDec07', date: 'Monday, December 7, 2026', stories: '7 stories', title: 'AI Hardware Daily — December 7, 2026' },
         '2026-12-06': { panel: '#hardwareDailyDec06', date: 'Sunday, December 6, 2026', stories: '6 stories', title: 'AI Hardware Daily — December 6, 2026' },
         '2026-12-05': { panel: '#hardwareDailyDec05', date: 'Saturday, December 5, 2026', stories: '7 stories', title: 'AI Hardware Daily — December 5, 2026' },
         '2026-12-04': { panel: '#hardwareDailyDec04', date: 'Friday, December 4, 2026', stories: '7 stories', title: 'AI Hardware Daily — December 4, 2026' },
         '2026-12-03': { panel: '#hardwareDailyDec03', date: 'Thursday, December 3, 2026', stories: '7 stories', title: 'AI Hardware Daily — December 3, 2026' },
         '2026-12-02': { panel: '#hardwareDailyDec02', date: 'Wednesday, December 2, 2026', stories: '8 stories', title: 'AI Hardware Daily — December 2, 2026' },
-        '2026-12-01': { panel: '#hardwareDailyDec01', date: 'Tuesday, December 1, 2026', stories: '7 stories', title: 'AI Hardware Daily — December 1, 2026' },
       };
       const selected = hardwareIssues[key];
       if (!selected) {
@@ -3262,12 +3263,12 @@
         btn.setAttribute('aria-pressed', String(btn.dataset.section === section));
       });
       $('#issue').hidden = true;
+      $('#hardwareDailyDec07').hidden = true;
       $('#hardwareDailyDec06').hidden = true;
       $('#hardwareDailyDec05').hidden = true;
       $('#hardwareDailyDec04').hidden = true;
       $('#hardwareDailyDec03').hidden = true;
       $('#hardwareDailyDec02').hidden = true;
-      $('#hardwareDailyDec01').hidden = true;
       $('#aiTrendWeeklyDec04').hidden = true;
       $('#aiTrendWeeklyNov27').hidden = true;
       $('#aiTrendWeeklyNov20').hidden = true;
@@ -3293,7 +3294,7 @@
       }
     }
 
-    renderHardwareIssue('2026-12-06');
+    renderHardwareIssue('2026-12-07');
   </script>
 </body>
 </html>
