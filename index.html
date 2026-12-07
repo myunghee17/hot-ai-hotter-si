@@ -716,6 +716,12 @@
       #aiTrendWeeklyOct30 h2 { font-size: 21px !important; }
     }
 
+    /* December 7 AI Trends daily edition (inline-styled; responsive overrides) */
+    @media (max-width: 640px) {
+      #aiTrendDailyDec07 h1 { font-size: 28px !important; }
+      #aiTrendDailyDec07 h2 { font-size: 21px !important; }
+    }
+
     /* December 6 AI Trends daily edition (inline-styled; responsive overrides) */
     @media (max-width: 640px) {
       #aiTrendDailyDec06 h1 { font-size: 28px !important; }
@@ -744,12 +750,6 @@
     @media (max-width: 640px) {
       #aiTrendDailyDec02 h1 { font-size: 28px !important; }
       #aiTrendDailyDec02 h2 { font-size: 21px !important; }
-    }
-
-    /* December 1 AI Trends daily edition (inline-styled; responsive overrides) */
-    @media (max-width: 640px) {
-      #aiTrendDailyDec01 h1 { font-size: 28px !important; }
-      #aiTrendDailyDec01 h2 { font-size: 21px !important; }
     }
 
 
@@ -848,12 +848,12 @@
         <div class="edition-group">
           <span class="edition-label">Daily</span>
           <div class="archive-controls" role="group" aria-label="Choose an AI Trends edition">
-            <button class="edition-btn ai-edition-btn" type="button" data-ai-issue="2026-12-06" aria-pressed="true">Dec 6</button>
+            <button class="edition-btn ai-edition-btn" type="button" data-ai-issue="2026-12-07" aria-pressed="true">Dec 7</button>
+            <button class="edition-btn ai-edition-btn" type="button" data-ai-issue="2026-12-06" aria-pressed="false">Dec 6</button>
             <button class="edition-btn ai-edition-btn" type="button" data-ai-issue="2026-12-05" aria-pressed="false">Dec 5</button>
             <button class="edition-btn ai-edition-btn" type="button" data-ai-issue="2026-12-04" aria-pressed="false">Dec 4</button>
             <button class="edition-btn ai-edition-btn" type="button" data-ai-issue="2026-12-03" aria-pressed="false">Dec 3</button>
             <button class="edition-btn ai-edition-btn" type="button" data-ai-issue="2026-12-02" aria-pressed="false">Dec 2</button>
-            <button class="edition-btn ai-edition-btn" type="button" data-ai-issue="2026-12-01" aria-pressed="false">Dec 1</button>
           </div>
         </div>
       </nav>
@@ -1355,6 +1355,83 @@
 
 
 
+<div id="aiTrendDailyDec07" class="edition ai-trends-daily" data-date="2026-12-07" aria-live="polite" hidden style="margin-top:22px;">
+<article style="background:#f8fafc;padding:32px 16px;font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif;color:#334155;">
+<div style="max-width:860px;margin:0 auto;">
+<p style="text-align:center;letter-spacing:.22em;text-transform:uppercase;font-size:12px;color:#64748b;margin:0 0 8px;">AI Trends Daily &middot; December 7, 2026</p>
+<h1 style="text-align:center;color:#0f172a;font-size:42px;line-height:1.05;margin:0 0 12px;">Agents get a voice, an ID card, and a home on your phone</h1>
+<p style="text-align:center;font-size:17px;line-height:1.6;max-width:680px;margin:0 auto 20px;">Why it matters: the agent stack is getting its infrastructure this week &mdash; a voice fast enough to hold a conversation, an identity system for agents doing enterprise work, open hands that browse by sight, and models small enough to live on a phone. The counterweight is DeepSeek, whose open-weights policy vanished from its website within a day of publication &mdash; a reminder that the open side of this stack is still conditional.</p>
+
+<section style="background:#ffffff;border-radius:16px;padding:28px;box-shadow:0 4px 24px rgba(15,23,42,.08);margin-bottom:24px;">
+<p style="letter-spacing:.18em;text-transform:uppercase;font-size:12px;color:#dc2626;font-weight:700;margin:0 0 10px;">Cover Story &middot; Voice &middot; Google</p>
+<h2 style="color:#0f172a;font-size:30px;line-height:1.15;margin:0 0 12px;">Gemini 4 Live answers in 0.39 seconds &mdash; fast enough to talk to</h2>
+<div style="display:flex;flex-wrap:wrap;gap:8px;margin:0 0 14px;">
+<span style="background:#0f172a;color:#fff;padding:6px 12px;border-radius:999px;font-size:13px;font-weight:700;">0.39s to first audio</span>
+<span style="background:#e2e8f0;color:#0f172a;padding:6px 12px;border-radius:999px;font-size:13px;font-weight:700;">79.6% Tau Voice v2 (vendor-reported)</span>
+<span style="background:#e2e8f0;color:#0f172a;padding:6px 12px;border-radius:999px;font-size:13px;font-weight:700;">70+ languages live-translated</span>
+<span style="background:#e2e8f0;color:#0f172a;padding:6px 12px;border-radius:999px;font-size:13px;font-weight:700;">2,000+ voices</span>
+</div>
+<p style="line-height:1.65;margin:0 0 10px;">On December 2, Google released Gemini 4 Live and Gemini 4 Live Translate, two native speech-to-speech models that cut the gap between you finishing a sentence and the model starting to answer to 0.39 seconds &mdash; more than three times faster than Gemini 3.8 Live, which took over a second. That number matters because it crosses the threshold of ordinary conversation: a voice agent that answers in under half a second stops feeling like a phone tree. The companion translation model starts speaking in under two seconds across more than 70 languages, down from over three, and both models ship with more than 2,000 production-ready voices, including local accents for the US, UK, India, Indonesia, South Korea and Brazil.</p>
+<p style="line-height:1.65;margin:0 0 10px;">The interesting engineering choice is adjustable thinking: at high thinking, Google reports 79.6% on the Tau Voice v2 spoken-agent benchmark, up from 65.1% for its predecessor, so the model can spend more time on hard tasks without slowing down easy ones. Gemini 4 Live also adds proactive video &mdash; it watches a live camera or screen feed and speaks up unprompted when the scene changes, which Google says is one of the hardest problems in live AI. The models are already in the Gemini app, Search Live, Google AI Studio and the Live API, and Gemini 4 Live will power Android XR audio glasses launching next week. Pricing is unchanged from 3.8 Live, at $3 per million audio input tokens and $12 per million output tokens.</p>
+<p style="line-height:1.65;margin:0;">Read the benchmark with the usual caution: the 79.6% is Google&rsquo;s own, and Artificial Analysis places it fourth among voice agents, behind Phonic 1.1 at 87.1%, LingX-Live-1 at 80.7% and GPT-Live-1 Astra at 80.4%. Speed is the real story here, not the leaderboard &mdash; and speed is what turns voice from a demo into the default interface for agents.</p>
+<p style="margin:12px 0 0;"><a href="https://9to5google.com/2026/12/02/gemini-4-live/" style="color:#2563eb;">Source: 9to5Google, &ldquo;Google announces Gemini 4 Live&rdquo; (Dec 2) &rarr;</a> &middot; <a href="https://www.techrepublic.com/article/news-google-gemini-4-live-live-translate/" style="color:#2563eb;">TechRepublic, &ldquo;Gemini 4 Live and Live Translate: Speed, Pricing, and Rollout&rdquo; &rarr;</a></p>
+</section>
+
+<section style="background:#ffffff;border-radius:16px;padding:28px;box-shadow:0 4px 24px rgba(15,23,42,.08);margin-bottom:24px;">
+<p style="letter-spacing:.18em;text-transform:uppercase;font-size:12px;color:#dc2626;font-weight:700;margin:0 0 10px;">02 &middot; Open Weights &middot; DeepSeek</p>
+<h2 style="color:#0f172a;font-size:26px;line-height:1.2;margin:0 0 12px;">DeepSeek&rsquo;s open-weight policy vanishes from its website &mdash; a day after it appeared</h2>
+<p style="line-height:1.65;margin:0 0 10px;">DeepSeek published a systemic risk management policy summary on December 3, a three-tier framework saying frontier-level models may not get open weights without a documented margin of safety across four risk areas &mdash; cyberattacks, chemical and biological threats, harmful manipulation, and loss of control. Within about 26 hours it was gone: the Wayback Machine shows the banner on DeepSeek&rsquo;s Transparency Center at 12:30 UTC on December 3 and absent by 14:36 UTC on December 4, and checks on December 6 found the policy PDF returning an HTTP 403 AccessDenied error while the V4 and V3.2 model-card PDFs on the same host still loaded normally. DeepSeek has said nothing about why it was removed, whether a revised version will follow, or whether the framework still applies internally.</p>
+<p style="line-height:1.65;margin:0;">This is the follow-up to Friday&rsquo;s story, when Bloomberg and the Wall Street Journal reported the policy could keep DeepSeek&rsquo;s strongest future models closed. A missing public page is not the same as a retracted policy &mdash; no model has been withheld under it, and the framework may yet be re-posted &mdash; but until DeepSeek explains, treat the policy as unconfirmed rather than in force. For anyone procuring open-weight models, the practical move is the one the trackers are already making: keep December 3 archives, screenshots and press copies, because the official discovery path is broken.</p>
+<p style="margin:12px 0 0;"><a href="https://fourweekmba.com/ai-deepseek-pulls-its-new-ai-risk-policy-from-its-website/" style="color:#2563eb;">Source: FourWeekMBA, &ldquo;DeepSeek Pulls Its New AI Risk Policy From Its Website&rdquo; (Dec 6) &rarr;</a> &middot; <a href="http://i10x.ai/news/deepseek-open-weights-risk-policy-withhold-models-three-tiers" style="color:#2563eb;">i10X News, &ldquo;DeepSeek Open Weights Policy: When Models Stay Closed&rdquo; &rarr;</a></p>
+</section>
+
+<section style="background:#ffffff;border-radius:16px;padding:28px;box-shadow:0 4px 24px rgba(15,23,42,.08);margin-bottom:24px;">
+<p style="letter-spacing:.18em;text-transform:uppercase;font-size:12px;color:#dc2626;font-weight:700;margin:0 0 10px;">03 &middot; Agents &middot; Salesforce</p>
+<h2 style="color:#0f172a;font-size:26px;line-height:1.2;margin:0 0 12px;">Salesforce gives every agent an ID card &mdash; general availability tomorrow</h2>
+<p style="line-height:1.65;margin:0 0 10px;">Agent Identity and Scoped Access, along with the Headless Toolkit for third-party agents, reach general availability on Tuesday, December 8, across all Salesforce editions at no additional cost. The idea is simple and overdue: today most agents act with the same login as the employee they work for, so their actions are indistinguishable from human ones in the audit trail. From tomorrow, each agent gets its own distinct identity, capped at the permissions of the employee it serves, and admins define exactly what each agent may see and do through Scoped Access. Existing personal agents must be registered by March 8, 2027.</p>
+<p style="line-height:1.65;margin:0;">Two scope notes. The December 8 release covers agents acting on behalf of a named individual employee; agents acting for the organization as a whole, and the Headless Toolkit for them, follow in early 2027. And the identity is also the meter: Salesforce will use the registered identity to count &mdash; and bill &mdash; the work each agent does. Agent Memory, Intelligent Context, Salesforce Catalog and Context Assembly, announced alongside, are already generally available. The pattern to watch is convergence: AWS shipped IAM for agents at re:Invent the same week, so every major platform now issues agent IDs, and the open question is who governs them across platforms.</p>
+<p style="margin:12px 0 0;"><a href="https://www.salesforce.com/uk/news/stories/aiforce-ecosystem-announcement/?bc=OTH" style="color:#2563eb;">Source: Salesforce, &ldquo;Salesforce Expands AIforce&rdquo; (Dec 3) &rarr;</a> &middot; <a href="https://www.cio.com/article/4256107/salesforce-releases-new-ai-agent-infrastructure-capabilities.html" style="color:#2563eb;">CIO, &ldquo;Salesforce releases new AI agent infrastructure capabilities&rdquo; &rarr;</a></p>
+</section>
+
+<section style="background:#ffffff;border-radius:16px;padding:28px;box-shadow:0 4px 24px rgba(15,23,42,.08);margin-bottom:24px;">
+<p style="letter-spacing:.18em;text-transform:uppercase;font-size:12px;color:#dc2626;font-weight:700;margin:0 0 10px;">04 &middot; Open Agents &middot; Ai2</p>
+<h2 style="color:#0f172a;font-size:26px;line-height:1.2;margin:0 0 12px;">MolmoWeb 2: open web agents that browse by sight &mdash; weights, data and code included</h2>
+<p style="line-height:1.65;margin:0 0 10px;">The Allen Institute for AI released MolmoWeb 2 on December 2, a family of open visual web agents in 4B, 9B and 27B sizes that browse live sites by reading screenshots &mdash; clicks, typing and scrolling, no DOM or accessibility tree needed &mdash; and shipped the whole recipe: weights, the ~34,000-trajectory MolmoWebMix 2 dataset, training code, data-generation pipeline and evaluation harness, under Apache 2.0. The 27B model, fine-tuned from Qwen3.5 with reinforcement learning on live websites, is Ai2&rsquo;s strongest reported result: 94.2% on WebVoyager, 75.3% task success on Online-Mind2Web, and 46.0% perfect completion on the long-horizon Odysseys benchmark, up from 37.8% after supervised fine-tuning alone. The 4B model fits in 16&ndash;24&nbsp;GB of GPU memory, putting a real browsing agent on a single consumer card.</p>
+<p style="line-height:1.65;margin:0;">One caveat travels with the headline: the benchmark judge was OpenAI&rsquo;s closed GPT-6 Luna model, which also supplied the reward signal during reinforcement learning &mdash; when the model grading the test also trained the student, the scores deserve a sceptical eye, even with the methodology published openly. Even so, this is the most complete open agent release of the month, and the second from Ai2 in two days after the DR Tulu 2 research agent. Browser agents are becoming something you can inspect, retrain and self-host, not just rent.</p>
+<p style="margin:12px 0 0;"><a href="https://explainx.ai/blog/allen-ai-molmoweb-2-open-visual-web-agents-december-2026" style="color:#2563eb;">Source: ExplainX, &ldquo;MolmoWeb 2: Ai2 Open Web Agent Models&rdquo; (Dec 2) &rarr;</a> &middot; <a href="https://www.marktechpost.com/2026/12/02/ai2-molmoweb-2-open-visual-web-agent/?amp=1" style="color:#2563eb;">MarkTechPost, &ldquo;Ai2 Releases MolmoWeb 2&rdquo; (Dec 3) &rarr;</a></p>
+</section>
+
+<section style="background:#ffffff;border-radius:16px;padding:28px;box-shadow:0 4px 24px rgba(15,23,42,.08);margin-bottom:24px;">
+<p style="letter-spacing:.18em;text-transform:uppercase;font-size:12px;color:#dc2626;font-weight:700;margin:0 0 10px;">05 &middot; Enterprise Agents &middot; UiPath</p>
+<h2 style="color:#0f172a;font-size:26px;line-height:1.2;margin:0 0 12px;">UiPath takes agentic AI to every self-hosted deployment</h2>
+<p style="line-height:1.65;margin:0 0 10px;">UiPath announced Automation Suite 2.2610 today, its 2026 long-term-support release, bringing the platform&rsquo;s agentic capabilities to every self-hosted deployment option. Google Kubernetes Engine, Rancher and Automation Suite on Linux (RKE2) are now generally available with this support, reaching feature parity with Azure Kubernetes Service and Amazon Elastic Kubernetes Service, and the release extends to AKS, EKS and Red Hat OpenShift as well. The agentic stack &mdash; Maestro orchestration, Agent Builder, context grounding and GenAI Activities &mdash; now runs on customer-managed infrastructure regardless of jurisdiction, so organizations keep process logic, agent configuration, grounded knowledge and audit trails inside their own walls.</p>
+<p style="line-height:1.65;margin:0;">Two new products ship with it: Conversational Agents, which let business users talk to agents grounded in internal documents indexed on customer infrastructure, and Delegate, a governed desktop agent that completes manual tasks across applications under the platform&rsquo;s unified identity and audit controls. The message is the enterprise mirror of Salesforce&rsquo;s: agents are moving into regulated environments, and the vendors winning there are the ones that let the agent live where the data already is.</p>
+<p style="margin:12px 0 0;"><a href="https://markets.financialcontent.com/smdailypress/article/bizwire-2026-12-7-uipath-brings-enterprise-agentic-ai-across-all-self-hosted-deployment-options-with-automation-suite-22610" style="color:#2563eb;">Source: Business Wire, &ldquo;UiPath Brings Enterprise Agentic AI Across All Self-Hosted Deployment Options&rdquo; (Dec 7) &rarr;</a></p>
+</section>
+
+<section style="background:#ffffff;border-radius:16px;padding:28px;box-shadow:0 4px 24px rgba(15,23,42,.08);margin-bottom:24px;">
+<p style="letter-spacing:.18em;text-transform:uppercase;font-size:12px;color:#dc2626;font-weight:700;margin:0 0 10px;">06 &middot; On-Device &middot; OpenBMB</p>
+<h2 style="color:#0f172a;font-size:26px;line-height:1.2;margin:0 0 12px;">MiniCPM5: a 15B agent model that runs on your phone</h2>
+<p style="line-height:1.65;margin:0 0 10px;">OpenBMB released MiniCPM5-15B-A2.5B on December 3, a sparse mixture-of-experts model built for on-device agents: 15 billion parameters stored, only about 2.5 billion active per token, a 524,288-token context window, and an Apache 2.0 licence. OpenBMB reports it decodes at 52 tokens per second on an iPhone 18 Pro Max with no memory constraint, and 30 tokens per second at about 3&nbsp;GB of memory &mdash; vendor figures, not independently reproduced, but the shape is what matters: memory follows the stored count and compute follows the active count, which is why a phone can run it at all. It ships in BF16, GGUF, GPTQ, MLX and LiteRT formats, loads in vLLM, SGLang, llama.cpp, Ollama and LM Studio, and is checked for compatibility with the Codex, Claude Code, DeepSeek Harness and WorkBuddy agent harnesses.</p>
+<p style="line-height:1.65;margin:0;">The pitch is an agent loop with the data never leaving the device: general work, coding, tool calling and reasoning under tight memory budgets, without an API call. Artificial Analysis gives it an Intelligence Index of 11 &mdash; a reminder that a 2.5B-active model is not competing with the frontier, and is not trying to. The week&rsquo;s other on-device signal points the same way: the firm&rsquo;s iPhone 18 Pro on-device tests put median inference about 50% faster than the previous generation. The agent future is not only bigger models in data centers; it is also small ones in pockets.</p>
+<p style="margin:12px 0 0;"><a href="https://gpujournal.ai/story/minicpm5-15b-a2-5b-dec-3" style="color:#2563eb;">Source: GPUJournal, &ldquo;OpenBMB opens MiniCPM5-15B-A2.5B&rdquo; (Dec 3) &rarr;</a> &middot; <a href="https://alphasignal.ai/news/openbmb-s-minicpm5-tops-all-open-models-running-under-4b-active-parameters" style="color:#2563eb;">AlphaSignal, &ldquo;OpenBMB&rsquo;s MiniCPM5 Tops All Open Models Running Under 4B Active Parameters&rdquo; &rarr;</a></p>
+</section>
+
+<section style="background:#ffffff;border-radius:16px;padding:28px;box-shadow:0 4px 24px rgba(15,23,42,.08);margin-bottom:24px;">
+<p style="letter-spacing:.18em;text-transform:uppercase;font-size:12px;color:#dc2626;font-weight:700;margin:0 0 10px;">07 &middot; Benchmarks &middot; TensorFeed / BenchLeader</p>
+<h2 style="color:#0f172a;font-size:26px;line-height:1.2;margin:0 0 12px;">December&rsquo;s scoreboard: Claude Opus 5.5 still leads, Gemini 4 Neon rules agents</h2>
+<p style="line-height:1.65;margin:0 0 10px;">The December leaderboards, updated today, show a stable top of the field with a shifting middle. On the TensorFeed Intelligence Index for December 2026, Claude Opus 5.5 leads at 94.7, ahead of Claude Sonnet 5.5 at 91.4 and Claude Fable 5.1 at 87.8, with Moonshot&rsquo;s Kimi K3.1 Pro fourth at 86.7. On BenchLeader&rsquo;s agent benchmarks, Google&rsquo;s Gemini 4 Neon leads with an agents score of 87.6, ahead of Claude Sonnet 5.5 at 85.8 and Gemini 4 Argon at 81.1 &mdash; and on the most-weighted live agent board, &tau;&#179;-Banking, Qwen3.8 Max leads at 51.3%.</p>
+<p style="line-height:1.65;margin:0;">Two cautions before citing any of it. BenchLeader itself warns that harness effects are large &mdash; the same model can move 10&ndash;20 percentage points with a different scaffold, prompt or tool set &mdash; and the December ShellBench update showed the same thing from the other side: the top three models were practically tied on pass rate, and the harness moved results by up to about 10 points. The scoreboard is a snapshot of a moving field, not a verdict.</p>
+<p style="margin:12px 0 0;"><a href="https://tensorfeed.ai/intelligence/2026-12" style="color:#2563eb;">Source: TensorFeed Intelligence Index, December 2026 &rarr;</a> &middot; <a href="https://www.benchleader.com/benchmarks/agents" style="color:#2563eb;">BenchLeader, &ldquo;AI agent benchmark leaderboard (December 2026)&rdquo; &rarr;</a></p>
+</section>
+
+<p style="text-align:center;font-size:14px;line-height:1.6;color:#64748b;margin:24px 0 0;">Watch tomorrow: Salesforce Agent Identity goes live on December 8; the Gemini-powered Gentle Monster glasses debut on December 10; whether DeepSeek re-posts its risk policy or explains why it vanished; independent benchmarks for Gemini 4 Live beyond Google&rsquo;s own numbers.</p>
+
+<p style="text-align:center;font-style:italic;color:#64748b;margin:28px 0 0;">by Your Tech Sommelier</p>
+</div>
+</article>
+</div>
+
 <div id="aiTrendDailyDec06" class="edition ai-trends-daily" data-date="2026-12-06" aria-live="polite" hidden style="margin-top:22px;">
 <article style="background:#f8fafc;padding:32px 16px;font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif;color:#334155;">
 <div style="max-width:860px;margin:0 auto;">
@@ -1755,92 +1832,6 @@
 
 
 <p style="text-align:center;font-size:14px;line-height:1.6;color:#64748b;margin:24px 0 0;">Watch tomorrow: the Senate Banking hearing on Thursday, December 3 (Huang, 10:00 AM ET, open session, webcast live); independent benchmarks of Ergo once evaluators run it outside Amazon&rsquo;s test set; the AWS Quick Docs preview in December; Nemotron 3.5 Decision due mid-December.</p>
-
-<p style="text-align:center;font-style:italic;color:#64748b;margin:28px 0 0;">by Your Tech Sommelier</p>
-</div>
-</article>
-</div>
-
-<div id="aiTrendDailyDec01" class="edition ai-trends-daily" data-date="2026-12-01" aria-live="polite" hidden style="margin-top:22px;">
-<article style="background:#f8fafc;padding:32px 16px;font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif;color:#334155;">
-<div style="max-width:860px;margin:0 auto;">
-<p style="text-align:center;letter-spacing:.22em;text-transform:uppercase;font-size:12px;color:#64748b;margin:0 0 8px;">AI Trends Daily &middot; December 1, 2026</p>
-<h1 style="text-align:center;color:#0f172a;font-size:42px;line-height:1.05;margin:0 0 12px;">The frontier hits pause &mdash; and the race moves to who governs the agents</h1>
-<p style="text-align:center;font-size:17px;line-height:1.6;max-width:680px;margin:0 auto 20px;">Why it matters: Anthropic delayed its next frontier model by at least six weeks to harden security and alignment, while Nvidia opened a new model family wrapped in risk tooling and Amazon took the office suite agent-native. The day&rsquo;s theme was not capability but control &mdash; who sets the terms on which models are trained, deployed, and allowed to touch your data.</p>
-
-<section style="background:#ffffff;border-radius:16px;padding:28px;box-shadow:0 4px 24px rgba(15,23,42,.08);margin-bottom:24px;">
-<p style="letter-spacing:.18em;text-transform:uppercase;font-size:12px;color:#dc2626;font-weight:700;margin:0 0 10px;">Cover Story &middot; Safety &middot; Frontier Models</p>
-<h2 style="color:#0f172a;font-size:30px;line-height:1.15;margin:0 0 12px;">Anthropic delays its next frontier Claude by at least six weeks &mdash; and asks rivals to slow down too</h2>
-<div style="display:flex;flex-wrap:wrap;gap:8px;margin:0 0 14px;">
-<span style="background:#0f172a;color:#fff;padding:6px 12px;border-radius:999px;font-size:13px;font-weight:700;">Pretraining: Nov &rarr; Jan 2027</span>
-<span style="background:#e2e8f0;color:#0f172a;padding:6px 12px;border-radius:999px;font-size:13px;font-weight:700;">18,000+ vulnerabilities fixed</span>
-<span style="background:#e2e8f0;color:#0f172a;padding:6px 12px;border-radius:999px;font-size:13px;font-weight:700;">100+ staff moved to safety teams</span>
-<span style="background:#e2e8f0;color:#0f172a;padding:6px 12px;border-radius:999px;font-size:13px;font-weight:700;">Shares +15.9% to $106.45</span>
-</div>
-<p style="line-height:1.65;margin:0 0 10px;">Anthropic CEO Dario Amodei announced on November 30 that pre-training of the company&rsquo;s next frontier Claude model will be pushed from November to January 2027 at the earliest &mdash; a delay of at least six weeks &mdash; to tighten security around model weights and give the company time to be sure the model behaves as intended. The company says it used the time to fix more than 18,000 vulnerabilities in its internal systems, reassign more than 100 employees to alignment, security, monitoring and safeguards teams, and adopt highly restricted computing clusters to protect models from theft. Amodei stressed the move is not a response to any security incident. As a first step against recursive self-improvement, Anthropic is adopting a 14-day waiting period between training a new model and using that model to improve future models &mdash; and Amodei&rsquo;s essay, &ldquo;We Must Pace the Frontier, Part 2,&rdquo; proposes lawmakers require a 60-to-90-day pause, alongside risk checks, testing, audits and tighter export controls on advanced chips.</p>
-<p style="line-height:1.65;margin:0 0 10px;">The market did not punish the delay: Anthropic shares closed Monday at $106.45, up 15.9% on the day, their first close above $100 since the November 19 IPO. The same day Anthropic also shipped Claude Fable 5.2 and Claude Mythos 5.2, with improvements in coding, reasoning and vision. Amodei acknowledged the competitive cost openly &mdash; U.S. frontier labs are often separated by only a few months &mdash; and said the delay could be extended if safety progress does not satisfy him by January.</p>
-<p style="line-height:1.65;margin:0;">This is the first time a frontier lab has publicly traded schedule for safety at this scale, and it reframes the race: the question is no longer only who ships the next model first, but whether the industry accepts a norm that the most capable models get a cooling-off period before they are used to build their successors. Watch whether OpenAI or Google answers the 60-to-90-day proposal &mdash; silence would leave Anthropic slowing alone.</p>
-<p style="margin:12px 0 0;"><a href="https://www.macrumors.com/2026/11/30/anthropic-ai-development-delay/" style="color:#2563eb;">Source: MacRumors, &ldquo;Anthropic Delays Next Claude Model, Wants Rivals to Follow&rdquo; (Nov 30) &rarr;</a> &middot; <a href="https://darioamodei.com/post/we-must-pace-the-frontier-part-2" style="color:#2563eb;">Amodei&rsquo;s essay &rarr;</a></p>
-</section>
-
-<section style="background:#ffffff;border-radius:16px;padding:28px;box-shadow:0 4px 24px rgba(15,23,42,.08);margin-bottom:24px;">
-<p style="letter-spacing:.18em;text-transform:uppercase;font-size:12px;color:#64748b;font-weight:700;margin:0 0 10px;">02 &middot; Open Models &middot; GTC Washington</p>
-<h3 style="color:#0f172a;font-size:22px;line-height:1.25;margin:0 0 8px;">Nvidia unveils Nemotron 4, an open model family built for agents &mdash; Super first, at a claimed 5x token speed</h3>
-<p style="line-height:1.65;margin:0 0 8px;">At GTC Washington, Nvidia announced the Nemotron 4 family of open, frontier multimodal models built for long-running coding and knowledge-work agents, with Nemotron 4 Super debuting first in early 2027. Nvidia says Super generates tokens up to 5x faster with frontier accuracy for agentic tasks, including coding and enterprise knowledge work; the family will ship in three tiers &mdash; Ultra for advanced planning, Super for agents, Lightning for high-volume routine tasks. Arriving sooner is Nemotron 3.5 Decision, an 8-billion-parameter open, post-trainable decision model for fast routing and classification inside multi-agent workflows, due mid-December. The family was built with the Nemotron Coalition, including Mistral, Perplexity, Databricks and CrowdStrike, with new cybersecurity partners Reversing Labs and Veracode.</p>
-<p style="line-height:1.65;margin:0;">The same announcement carried the industry-specific open models: CodonFM 5B for digital biology through BioNeMo, Kumo models for tabular data used by DoorDash, Expedia Group and PayPal, GR00T 2 for robotics, and Alpamayo 2 Edge for autonomous mobility beyond passenger cars. Nvidia also introduced the Model Risk Bench, built with contributions from Microsoft, Hugging Face, MITRE, Cisco and Scale AI, to help enterprises assess model risk across cybersecurity, data protection, content, human-AI interaction and bias. The 5x speed and frontier-accuracy claims are Nvidia&rsquo;s own, ahead of any independent evaluation &mdash; but the strategic framing is the news: open models pitched as a U.S. technology-leadership asset, the first major model rollout since Huang&rsquo;s reinstatement as CEO.</p>
-<p style="margin:12px 0 0;"><a href="https://nvidianews.nvidia.com/news/nvidia-open-models-advance-frontier-for-enterprises-and-industries" style="color:#2563eb;">Source: Nvidia Newsroom, &ldquo;NVIDIA Open Models Advance Frontier for Enterprises and Industries&rdquo; (GTC Washington) &rarr;</a></p>
-</section>
-
-<section style="background:#ffffff;border-radius:16px;padding:28px;box-shadow:0 4px 24px rgba(15,23,42,.08);margin-bottom:24px;">
-<p style="letter-spacing:.18em;text-transform:uppercase;font-size:12px;color:#64748b;font-weight:700;margin:0 0 10px;">03 &middot; Agent Infrastructure &middot; GTC Washington</p>
-<h3 style="color:#0f172a;font-size:22px;line-height:1.25;margin:0 0 8px;">Nvidia&rsquo;s agent stack: Vera RTX PRO Server at a claimed 200x, OpenShell adopted by the big platforms</h3>
-<p style="line-height:1.65;margin:0 0 8px;">Nvidia&rsquo;s second GTC announcement targeted the plumbing agents run on. The new Vera RTX PRO Server is built to accelerate agents&rsquo; access to enterprise knowledge and the specialized tools they use, delivering up to 200x faster performance than x86 CPU-only servers for CUDA-X-accelerated applications, with systems from Cisco, Dell, HPE and Lenovo. Nvidia-verified agent skills that teach agents how to use CUDA-X libraries are claimed to lift task accuracy by 60%. And the OpenShell open secure runtime &mdash; Nvidia&rsquo;s framework for controlling what agents can access and do &mdash; has been adopted by Anthropic, Palantir, ServiceNow, IBM, Databricks, CrowdStrike, Perplexity, EY and Nous Research, among others. On the security side, cybersecurity leaders including CrowdStrike, Cisco, Cloudflare, Fortinet and Palo Alto Networks saw up to 20x faster performance for agent safety and security models on the Nvidia Groq 3 LPX platform.</p>
-<p style="line-height:1.65;margin:0;">The performance figures are Nvidia&rsquo;s, and the 200x compares against CPU-only servers, not against competing accelerated stacks &mdash; but the adoption list is the real signal: OpenShell is becoming the shared control layer for agents across competing platforms, which is exactly the governance story the rest of the day was telling.</p>
-<p style="margin:12px 0 0;"><a href="https://nvidianews.nvidia.com/news/nvidia-and-us-technology-leaders-make-agents-faster-and-safer" style="color:#2563eb;">Source: Nvidia Newsroom, &ldquo;NVIDIA and US Technology Leaders Make Agents Faster and Safer&rdquo; (GTC Washington) &rarr;</a></p>
-</section>
-
-<section style="background:#ffffff;border-radius:16px;padding:28px;box-shadow:0 4px 24px rgba(15,23,42,.08);margin-bottom:24px;">
-<p style="letter-spacing:.18em;text-transform:uppercase;font-size:12px;color:#64748b;font-weight:700;margin:0 0 10px;">04 &middot; Product Launch &middot; Productivity</p>
-<h3 style="color:#0f172a;font-size:22px;line-height:1.25;margin:0 0 8px;">Amazon launches Quick Docs, Sheets and Slides &mdash; AI-native office apps where agents edit alongside you</h3>
-<p style="line-height:1.65;margin:0 0 8px;">Amazon Web Services unveiled Quick Docs, Quick Sheets and Quick Slides on November 30 at re:Invent in Las Vegas, three AI-native office apps inside AWS Quick aimed directly at Microsoft 365 and Google Workspace. Unlike legacy suites with AI bolted on, the apps are built so humans and agents work in the same file simultaneously &mdash; connected agents keep projects updated and leave or respond to comments inside files, with live data connectivity. Quick Docs enters preview in December 2026, with Quick Sheets and Quick Slides following in January 2027; no general-availability dates have been announced. The apps are included in AWS Quick&rsquo;s existing pricing &mdash; Professional at $20 per user per month and Enterprise at $40 &mdash; with a flat $250 monthly infrastructure fee per account on top, per launch coverage.</p>
-<p style="line-height:1.65;margin:0;">This is Amazon&rsquo;s most direct challenge yet to the office incumbents, and the timing matters: it lands the same week Google moved to route all agent access to Workspace data through its own managed gateways. The office suite is becoming a contest over whose agents get to live inside the document &mdash; and nobody outside Amazon has used these apps yet, so the preview is the test.</p>
-<p style="margin:12px 0 0;"><a href="https://yourstory.com/ai-story/ai-native-office-apps-amazon-microsoft-google" style="color:#2563eb;">Source: YourStory, &ldquo;AI-native office apps: Amazon challenges Microsoft and Google&rdquo; (Nov 30) &rarr;</a></p>
-</section>
-
-<section style="background:#ffffff;border-radius:16px;padding:28px;box-shadow:0 4px 24px rgba(15,23,42,.08);margin-bottom:24px;">
-<p style="letter-spacing:.18em;text-transform:uppercase;font-size:12px;color:#64748b;font-weight:700;margin:0 0 10px;">05 &middot; Open Weights &middot; Research</p>
-<h3 style="color:#0f172a;font-size:22px;line-height:1.25;margin:0 0 8px;">Ai2&rsquo;s Olmicro: five fully open small models, with the whole training trail attached</h3>
-<p style="line-height:1.65;margin:0 0 8px;">The Allen Institute for AI released Olmicro, a family of five fully open base language models from 275 million to 2.7 billion parameters, built for researchers who want to study how language models learn on hardware they can afford. The release publishes the full training trail &mdash; 1,707 intermediate checkpoints, training data, code and evaluation results &mdash; alongside the weights under Apache 2.0. Olmicro 2.7B averages 56.5 on Ai2&rsquo;s OlmoBaseEval suite, essentially tied with SmolLM3 3B at 56.7, while training on 5.27 trillion tokens against SmolLM3&rsquo;s 11.2 trillion; on generative question answering it scores 68.6, ahead of SmolLM3 (67.8) and Qwen2.5 3B (64.5). At 65,536 tokens it needs an estimated 1.55 GiB of context memory, against 4.50 GiB for SmolLM3.</p>
-<p style="line-height:1.65;margin:0;">The post-training results are the eye-catcher: reinforcement learning alone, rewarding correct maths answers with no prior instruction tuning, at least doubled MATH-500 accuracy across all five sizes in 400 steps &mdash; the 2.7B model went from 37.4% to 77.3%, and its AIME 2026 pass@1 rose from 1.5% to 14.5%. After supervised fine-tuning on reasoning data, the 2.7B model reached 35% on AIME 2026, close to the larger Qwen3.5 4B at 38.9%. Olmicro is the first of four releases in Ai2&rsquo;s &ldquo;Beyond the Model&rdquo; week of fully open research releases.</p>
-<p style="margin:12px 0 0;"><a href="https://chainaiwire.com/ai2-olmicro-open-small-language-models/" style="color:#2563eb;">Source: Chain AI Wire, &ldquo;Ai2 releases Olmicro, five fully open small models&rdquo; (Dec 1) &rarr;</a></p>
-</section>
-
-<section style="background:#ffffff;border-radius:16px;padding:28px;box-shadow:0 4px 24px rgba(15,23,42,.08);margin-bottom:24px;">
-<p style="letter-spacing:.18em;text-transform:uppercase;font-size:12px;color:#64748b;font-weight:700;margin:0 0 10px;">06 &middot; Benchmarks &middot; Evals</p>
-<h3 style="color:#0f172a;font-size:22px;line-height:1.25;margin:0 0 8px;">Three new benchmarks, one verdict: frontier models still can&rsquo;t finish the hard part</h3>
-<p style="line-height:1.65;margin:0 0 8px;">MarrBench, a new arXiv benchmark, gave ten frontier multimodal models classic computer-vision tasks &mdash; detecting edges, grouping pixels, separating surfaces from illumination &mdash; with a twist: the image reaches only the model&rsquo;s vision encoder, and the result map must be drawn by a program the agent writes, re-executed without images. Gemini 4 Argon leads at 65.2 out of 100; Claude Opus 5.5 and GPT-6.1 Sol tie at 60.2. The headline finding is the gap: every model earned 14.0 to 36.4 points more on coarse recognition than on pixel-level delineation. Recognition remains substantially easier than precise pixel work.</p>
-<p style="line-height:1.65;margin:0 0 8px;">Top-MC, a management-consulting benchmark from Toptal AI&rsquo;s ExpertCrowd and HUD, tested nine frontier models on 100 tasks built by consultants from Bain, BCG, McKinsey and peers, emphasizing judgment under incomplete information. None scored above 58% overall; Claude Opus 5.5 led at 58.0%, followed by GPT-6 Astra at 53.5% and Claude Sonnet 5.5 at 50.3%, with Gemini 3.8 Flash lowest at 31.3%. And SemiAnalysis&rsquo;s legal benchmark found Gemini 4 Neon leading at 41.3% partial credit &mdash; but the pricing spread stole the show: OpenAI&rsquo;s GPT-6.2 Sol scored 36.2% at $0.75 per task, against Claude Fable 5.2 at 33.8% for $10.71 per task.</p>
-<p style="line-height:1.65;margin:0;">Taken together, the three benchmarks sketch the same shape: models recognize and analyze well, but precise execution, judgment under uncertainty, and cost-efficient professional work are still the frontier&rsquo;s weak spots &mdash; and the cost gap between frontier models on the same task is now a 14x spread.</p>
-<p style="margin:12px 0 0;"><a href="https://aiweekly.co/alerts/marrbench-gemini-4-argon-leads-at-652-on-classic-vision" style="color:#2563eb;">Source: AI Weekly, &ldquo;MarrBench: Gemini 4 Argon leads at 65.2&rdquo; (Dec 1) &rarr;</a> &middot; <a href="https://www.morningstar.com/news/pr-newswire/20261130sf05336/top-mc-benchmark-released-exposes-frontier-model-limitations-in-management-consulting" style="color:#2563eb;">Morningstar / PR Newswire, &ldquo;Top-MC Benchmark Released&rdquo; (Nov 30) &rarr;</a></p>
-</section>
-
-<section style="background:#ffffff;border-radius:16px;padding:28px;box-shadow:0 4px 24px rgba(15,23,42,.08);margin-bottom:24px;">
-<p style="letter-spacing:.18em;text-transform:uppercase;font-size:12px;color:#64748b;font-weight:700;margin:0 0 10px;">07 &middot; Research &middot; Cryptography</p>
-<h3 style="color:#0f172a;font-size:22px;line-height:1.25;margin:0 0 8px;">Anthropic&rsquo;s Claude finds a theoretical quantum attack on lattice cryptography &mdash; and says it&rsquo;s not a practical threat</h3>
-<p style="line-height:1.65;margin:0 0 8px;">Anthropic released four papers on November 30 reporting that an internal Claude research model found a theoretical quantum algorithm targeting the mathematical problems behind lattice-based cryptography &mdash; the ML-KEM and ML-DSA standards designed to protect information against future quantum attacks &mdash; alongside a machine-checkable formalization of the results. The company says its tests found the method cannot be extended into a practical threat to widely used security systems, and it shared drafts with outside cryptographers and the U.S. government before publication.</p>
-<p style="line-height:1.65;margin:0;">The result is a milestone for AI-assisted mathematics even with the caveat attached: a frontier model producing a novel theoretical result in a field as unforgiving as lattice cryptography, verified formally rather than asserted. The disclosure pattern matters too &mdash; advance notice to cryptographers and government before publishing is the responsible-release playbook applied to a finding that could, in a different form, have been a vulnerability disclosure.</p>
-<p style="margin:12px 0 0;"><a href="http://ai.info/news/anthropic-claude-lattice-cryptography-quantum-attack" style="color:#2563eb;">Source: AI.info, &ldquo;Anthropic&rsquo;s Claude finds theoretical quantum attack on lattice cryptography&rdquo; (Nov 30) &rarr;</a></p>
-</section>
-
-<section style="background:#ffffff;border-radius:16px;padding:28px;box-shadow:0 4px 24px rgba(15,23,42,.08);margin-bottom:24px;">
-<p style="letter-spacing:.18em;text-transform:uppercase;font-size:12px;color:#64748b;font-weight:700;margin:0 0 10px;">08 &middot; Tooling &middot; Developer Security</p>
-<h3 style="color:#0f172a;font-size:22px;line-height:1.25;margin:0 0 8px;">Claude Security scans come to GitHub pull requests &mdash; and can block the merge</h3>
-<p style="line-height:1.65;margin:0 0 8px;">Anthropic expanded its Claude Security plugin for Claude Code on November 30 to scan GitHub pull requests for vulnerabilities before they merge. Run as a GitHub Action, it reviews proposed code changes, posts findings with fixes developers can commit, and can block a merge when findings meet a configured severity threshold. The plugin is in beta; paid Claude users can run it in Claude Code, though the GitHub Actions job cannot use subscription sign-in.</p>
-<p style="line-height:1.65;margin:0;">Security review is moving from a scheduled audit into the pull-request flow itself &mdash; the same place tests already live. The open question is false-positive rate: a scanner that can block merges earns its keep only if developers trust its findings enough not to route around it.</p>
-<p style="margin:12px 0 0;"><a href="https://cybersecuritynews.com/claude-security-scans-to-github/" style="color:#2563eb;">Source: Cybersecurity News, &ldquo;Anthropic Brings Claude Security Scans to GitHub Pull Requests&rdquo; (Nov 30) &rarr;</a></p>
-</section>
-
-<p style="text-align:center;font-size:14px;line-height:1.6;color:#64748b;margin:24px 0 0;">Watch tomorrow: whether OpenAI or Google answers Amodei&rsquo;s 60-to-90-day pause proposal; Huang&rsquo;s closed-door House interview today, ahead of the Senate Banking hearing on December 3; first details from the Nemotron 4 Super rollout and the AWS Quick Docs preview.</p>
 
 <p style="text-align:center;font-style:italic;color:#64748b;margin:28px 0 0;">by Your Tech Sommelier</p>
 </div>
@@ -3115,7 +3106,7 @@
     }
 
     let currentIssue = '2026-12-07';
-    let currentAiIssue = '2026-12-06';
+    let currentAiIssue = '2026-12-07';
     let currentSection = 'hardware';
 
     function renderHardwareIssue(key) {
@@ -3176,12 +3167,12 @@
       const isWeeklyOct23 = key === 'weekly-2026-10-23';
       const isWeeklyOct16 = key === 'weekly-2026-10-16';
       const isWeeklyOct09 = key === 'weekly-2026-10-09';
+      const isDec07 = key === '2026-12-07';
       const isDec06 = key === '2026-12-06';
       const isDec05 = key === '2026-12-05';
       const isDec04 = key === '2026-12-04';
       const isDec03 = key === '2026-12-03';
       const isDec02 = key === '2026-12-02';
-      const isDec01 = key === '2026-12-01';
             $('#aiTrendWeeklyDec04').hidden = !isWeeklyDec04;
       $('#aiTrendWeeklyNov27').hidden = !isWeeklyNov27;
       $('#aiTrendWeeklyNov20').hidden = !isWeeklyNov20;
@@ -3192,13 +3183,16 @@
       $('#aiTrendWeeklyOct23').hidden = !isWeeklyOct23;
       $('#aiTrendWeeklyOct16').hidden = !isWeeklyOct16;
       $('#aiTrendWeeklyOct09').hidden = !isWeeklyOct09;
+      $('#aiTrendDailyDec07').hidden = !isDec07;
       $('#aiTrendDailyDec06').hidden = !isDec06;
       $('#aiTrendDailyDec05').hidden = !isDec05;
       $('#aiTrendDailyDec04').hidden = !isDec04;
       $('#aiTrendDailyDec03').hidden = !isDec03;
       $('#aiTrendDailyDec02').hidden = !isDec02;
-      $('#aiTrendDailyDec01').hidden = !isDec01;
-      if (isDec06) {
+      if (isDec07) {
+        $('#issueDate').textContent = 'Monday, December 7, 2026';
+        $('#storyCount').textContent = '7 stories';
+      } else if (isDec06) {
         $('#issueDate').textContent = 'Sunday, December 6, 2026';
         $('#storyCount').textContent = '8 stories';
       } else if (isDec05) {
@@ -3213,10 +3207,7 @@
       } else if (isDec02) {
         $('#issueDate').textContent = 'Wednesday, December 2, 2026';
         $('#storyCount').textContent = '8 stories';
-      } else if (isDec01) {
-        $('#issueDate').textContent = 'Tuesday, December 1, 2026';
-        $('#storyCount').textContent = '8 stories';
-            } else if (isWeeklyDec04) {
+      } else if (isWeeklyDec04) {
         $('#issueDate').textContent = 'Week of December 4, 2026';
         $('#storyCount').textContent = '10 stories';
       } else if (isWeeklyNov27) {
@@ -3279,12 +3270,12 @@
       $('#aiTrendWeeklyOct23').hidden = true;
       $('#aiTrendWeeklyOct16').hidden = true;
       $('#aiTrendWeeklyOct09').hidden = true;
+      $('#aiTrendDailyDec07').hidden = true;
       $('#aiTrendDailyDec06').hidden = true;
       $('#aiTrendDailyDec05').hidden = true;
       $('#aiTrendDailyDec04').hidden = true;
       $('#aiTrendDailyDec03').hidden = true;
       $('#aiTrendDailyDec02').hidden = true;
-      $('#aiTrendDailyDec01').hidden = true;
       $('#navHardware').hidden = !isHardware;
       $('#navLlm').hidden = !isLlm;
       if (isLlm) {
