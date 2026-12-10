@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
   <meta name="color-scheme" content="light dark" />
   <link rel="icon" href="data:," />
-  <title>AI Hardware Daily — December 9, 2026</title>
+  <title>AI Hardware Daily — December 10, 2026</title>
   <style>
     @import url('https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600;700&family=Source+Serif+4:opsz,wght@8..60,500;8..60,650;8..60,750&display=swap');
 
@@ -747,6 +747,12 @@
     }
 
 
+    /* December 10 AI Hardware daily edition (inline-styled; responsive overrides) */
+    @media (max-width: 640px) {
+      #hardwareDailyDec10 h1 { font-size: 28px !important; }
+      #hardwareDailyDec10 h2 { font-size: 21px !important; }
+    }
+
     /* December 9 AI Hardware daily edition (inline-styled; responsive overrides) */
     @media (max-width: 640px) {
       #hardwareDailyDec09 h1 { font-size: 28px !important; }
@@ -771,11 +777,6 @@
       #hardwareDailyDec05 h2 { font-size: 21px !important; }
     }
 
-    /* December 4 AI Hardware daily edition (inline-styled; responsive overrides) */
-    @media (max-width: 640px) {
-      #hardwareDailyDec04 h1 { font-size: 28px !important; }
-      #hardwareDailyDec04 h2 { font-size: 21px !important; }
-    }
 
 
 
@@ -792,8 +793,8 @@
     <div class="issue-bar" aria-label="Section and edition navigation">
       <div class="issue-meta">
         <span class="signal" id="signalName">AI Trends</span>
-        <span id="issueDate">Wednesday, December 9, 2026</span>
-        <span id="storyCount">7 stories</span>
+        <span id="issueDate">Thursday, December 10, 2026</span>
+        <span id="storyCount">6 stories</span>
       </div>
       <div class="section-switcher" role="group" aria-label="Choose a section">
         <button class="section-btn" type="button" data-section="hardware" aria-pressed="true">AI Hardware</button>
@@ -805,11 +806,11 @@
         <div class="edition-group">
           <span class="edition-label">Daily</span>
           <div class="archive-controls" role="group" aria-label="Choose a daily edition">
-            <button class="edition-btn" type="button" data-issue="2026-12-09" aria-pressed="true">Dec 9</button>
+            <button class="edition-btn" type="button" data-issue="2026-12-10" aria-pressed="true">Dec 10</button>
+            <button class="edition-btn" type="button" data-issue="2026-12-09" aria-pressed="false">Dec 9</button>
             <button class="edition-btn" type="button" data-issue="2026-12-07" aria-pressed="false">Dec 7</button>
             <button class="edition-btn" type="button" data-issue="2026-12-06" aria-pressed="false">Dec 6</button>
             <button class="edition-btn" type="button" data-issue="2026-12-05" aria-pressed="false">Dec 5</button>
-            <button class="edition-btn" type="button" data-issue="2026-12-04" aria-pressed="false">Dec 4</button>
             
           </div>
         </div>
@@ -850,7 +851,63 @@
       <p>All information in this blog comes from publicly available sources and has not been independently verified. Please check the linked original sources before relying on it.</p>
     </aside>
 
-<div id="hardwareDailyDec09" aria-live="polite" style="background:#f8fafc;font-family:Georgia,'Times New Roman',serif;color:#334155;">
+<div id="hardwareDailyDec10" aria-live="polite" style="background:#f8fafc;font-family:Georgia,'Times New Roman',serif;color:#334155;">
+<div style="max-width:760px;margin:0 auto;padding:32px 20px 48px;">
+<p style="font-family:Arial,Helvetica,sans-serif;font-size:12px;letter-spacing:3px;text-transform:uppercase;color:#64748b;margin:0 0 8px;">AI Hardware Daily &nbsp;·&nbsp; Thursday, December 10, 2026</p>
+<h1 style="font-size:40px;line-height:1.1;color:#0f172a;margin:0 0 16px;">Cooling is the new chip</h1>
+<p style="font-size:17px;line-height:1.6;margin:0 0 28px;"><strong style="color:#0f172a;">Why it matters:</strong> Wednesday's news was about the money and the metal around the chip, not the chip itself: Samsung paid a record $14.5 billion for data-center cooling, Broadcom's custom XPUs kept eating GPU share as it raised its AI outlook to $125 billion, and Micron's stock jumped 11% the day its buyback handcuffs came off. The counterweight was financing — neocloud Nscale paused its flagship Anthropic campus because it cannot yet fund it — while Nvidia finally filed its delayed 10-Q with the numbers intact and the controls broken. Today, Huang faces a classified House Intelligence hearing, moved from December 9.</p>
+<div style="background:#ffffff;border-radius:16px;padding:28px;box-shadow:0 2px 12px rgba(15,23,42,0.06);margin-bottom:24px;">
+<p style="font-family:Arial,Helvetica,sans-serif;font-size:12px;letter-spacing:2px;text-transform:uppercase;color:#b45309;margin:0 0 10px;">Cover story</p>
+<h2 style="font-size:28px;line-height:1.2;color:#0f172a;margin:0 0 12px;">Samsung pays $14.5 billion for Modexus, betting the AI bottleneck is cooling</h2>
+<p style="font-size:16px;line-height:1.65;margin:0 0 12px;">Samsung Electronics said on Wednesday, December 9, it will acquire U.S. cooling-systems maker Modexus Solutions — formerly Modine Manufacturing — for about $14.5 billion in cash, the largest acquisition in Samsung's history and the largest overseas deal ever by a South Korean company. Samsung will pay $267.35 per share, an 87% premium to Modexus's December 4 close, before reports of the talks emerged. Both boards have approved the deal, which is expected to close in mid-2027, subject to approval by holders of at least two-thirds of Modexus shares and regulators; Modexus would then operate as a wholly owned, standalone Samsung subsidiary, keeping its current management and its Racine, Wisconsin headquarters.</p>
+<p style="font-size:16px;line-height:1.65;margin:0 0 12px;">The logic is the heat problem. AI servers throw off so much heat that data centers now compete for cooling equipment the way they compete for chips: in May, an unnamed customer paid Modine $165 million upfront to lock in production through 2029, and McKinsey projects the global data-center cooling market will reach $40 billion to $45 billion by 2030. Modexus brings 29 manufacturing sites across 10 countries, more than 9,000 employees, and chillers — the core equipment that produces chilled water to remove heat — plus an established hyperscaler customer base. Samsung plans to combine it with FläktGroup, the German cooling equipment maker it acquired in 2025, to build a larger global data-center cooling operation.</p>
+<p style="font-size:16px;line-height:1.65;margin:0 0 12px;">The price drew skepticism: Reuters Breakingviews noted Samsung is paying roughly a 152% premium to Modexus's share price before deal reports broke a month ago, and called the financial returns underwhelming — though the deal consumes only about 7% of Samsung's near-$200 billion cash hoard. The bet is structural, not financial: the world's largest memory maker, whose HBM is effectively sold out for 2027, is buying its way into the physical layer of the AI build-out. When the memory supplier starts buying the air conditioning, the bottleneck has officially moved past the silicon.</p>
+<div style="margin:4px 0 16px;">
+<span style="display:inline-block;font-family:Arial,Helvetica,sans-serif;font-size:13px;font-weight:bold;color:#0f172a;background:#f1f5f9;border:1px solid #e2e8f0;border-radius:999px;padding:6px 12px;margin:0 6px 6px 0;">$14.5B &nbsp;·&nbsp; Samsung's largest acquisition ever</span>
+<span style="display:inline-block;font-family:Arial,Helvetica,sans-serif;font-size:13px;font-weight:bold;color:#0f172a;background:#f1f5f9;border:1px solid #e2e8f0;border-radius:999px;padding:6px 12px;margin:0 6px 6px 0;">$267.35/share &nbsp;·&nbsp; 87% premium to Dec 4 close</span>
+<span style="display:inline-block;font-family:Arial,Helvetica,sans-serif;font-size:13px;font-weight:bold;color:#0f172a;background:#f1f5f9;border:1px solid #e2e8f0;border-radius:999px;padding:6px 12px;margin:0 6px 6px 0;">29 factories &nbsp;·&nbsp; across 10 countries, 9,000+ employees</span>
+<span style="display:inline-block;font-family:Arial,Helvetica,sans-serif;font-size:13px;font-weight:bold;color:#0f172a;background:#f1f5f9;border:1px solid #e2e8f0;border-radius:999px;padding:6px 12px;margin:0 6px 6px 0;">Mid-2027 &nbsp;·&nbsp; expected close</span>
+</div>
+<p style="font-family:Arial,Helvetica,sans-serif;font-size:13px;margin:0;"><a href="https://www.wsj.com/business/deals/samsung-to-buy-modexus-solutions-9bd09d37" style="color:#2563eb;">Wall Street Journal, December 9, 2026</a> &nbsp;·&nbsp; <a href="https://www.trendforce.com/news/2026/12/09/news-samsung-to-buy-modexus-for-14-5b-in-record-deal-expanding-ai-cooling-footprint/" style="color:#2563eb;">TrendForce, December 9, 2026</a> &nbsp;·&nbsp; <a href="https://www.thestreet.com/investing/stocks/samsung-bets-14-5-billion-on-the-next-big-ai-opportunity" style="color:#2563eb;">TheStreet, December 9, 2026</a></p>
+</div>
+<div style="background:#ffffff;border-radius:16px;padding:28px;box-shadow:0 2px 12px rgba(15,23,42,0.06);margin-bottom:24px;">
+<p style="font-family:Arial,Helvetica,sans-serif;font-size:12px;letter-spacing:2px;text-transform:uppercase;color:#64748b;margin:0 0 10px;">02</p>
+<h2 style="font-size:24px;line-height:1.25;color:#0f172a;margin:0 0 12px;">Nvidia files its delayed 10-Q: the numbers hold, the controls don't</h2>
+<p style="font-size:16px;line-height:1.65;margin:0 0 12px;">Nvidia filed its delayed fiscal third-quarter 10-Q on Wednesday, December 9, accepted by the SEC at 4:41 p.m. ET — the last day of its five-day extension — ending its first late quarterly report since September 2006. The financials match the November 17 earnings release line for line and nothing was restated: revenue of $115.8 billion, up 103% year over year, data-center revenue of $107.6 billion, up 110%, and net income of $65.3 billion. But the filing formally states that disclosure controls were not effective as of October 25, 2026, citing four material weaknesses in internal controls, all rooted in senior executives failing to report personal relationships, and tells investors to stop relying on management's prior internal-control conclusions and PwC's attestation of them.</p>
+<p style="font-size:16px;line-height:1.65;margin:0 0 12px;">The filing's legal disclosures are the new information. It lists investigations by the SEC, the Justice Department, the Commerce Department, and multiple state authorities into matters tied to Megaspeed, export-control compliance, Huang's relationships, and the board's decisions — and calls fines over export controls "reasonably possible" and potentially material. At least eight shareholder suits have been filed since November 9. A companion 8-K filed two minutes earlier states Huang resigned November 11 "due to his violations of the Company's Code of Conduct and Conflict of Interest Policy" and forfeited unvested equity worth about $189 million; the same filing disclosed $15 million restricted-stock awards each to four executives — CFO Colette Kress, chief commercial officer Nicholas Parker, operations chief Debora Shoquist, and general counsel Tim Teter — effective December 8. Nvidia closed at $132.82 on December 9, up 2.28% on the day, and Huang is due before the House Intelligence Committee in a classified hearing today, December 10.</p>
+<p style="font-family:Arial,Helvetica,sans-serif;font-size:13px;margin:0;"><a href="https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/0001045810-26-000101-index.htm" style="color:#2563eb;">SEC EDGAR, filed December 9, 2026</a> &nbsp;·&nbsp; <a href="https://stocknewsroom.com/nvidia-10-q-filed-controls-not-effective-investigations/" style="color:#2563eb;">Stock Newsroom, December 9, 2026</a> &nbsp;·&nbsp; <a href="https://www.quantumrun.com/nvidia-files-delayed-10-q-warns-of-material-fines-and-gives-top-executives-15m-each/" style="color:#2563eb;">Quantumrun, December 10, 2026</a></p>
+</div>
+<div style="background:#ffffff;border-radius:16px;padding:28px;box-shadow:0 2px 12px rgba(15,23,42,0.06);margin-bottom:24px;">
+<p style="font-family:Arial,Helvetica,sans-serif;font-size:12px;letter-spacing:2px;text-transform:uppercase;color:#64748b;margin:0 0 10px;">03</p>
+<h2 style="font-size:24px;line-height:1.25;color:#0f172a;margin:0 0 12px;">Broadcom raises its AI outlook to $125 billion as custom XPUs take GPU share</h2>
+<p style="font-size:16px;line-height:1.65;margin:0 0 12px;">Broadcom reported fiscal fourth-quarter results after the close on Wednesday, December 9, and the custom-silicon story keeps accelerating: total revenue of $35.4 billion, up 97% year over year, with AI semiconductor revenue up 245% to $22.3 billion — about 63% of total revenue. Custom XPU revenue rose 270% and accounted for roughly 75% of AI revenue, about $16.7 billion. CEO Hock Tan said on the earnings call that XPUs are capturing share from merchant GPUs at five frontier AI model developers, and that demand for XPUs and AI networking continues to exceed the company's supply.</p>
+<p style="font-size:16px;line-height:1.65;margin:0 0 12px;">The guidance is the headline: Broadcom raised its fiscal 2027 AI revenue target to $125 billion, up from $115 billion, and forecast first-quarter AI semiconductor revenue of $26 billion, up 209% year over year, on total revenue of about $38.7 billion. The XPU ramp widens from one customer and one XPU in fiscal 2024 to four customers and four XPUs in high-volume production in fiscal 2027, with at least five next-generation XPUs for four customers planned in fiscal 2028 and roadmaps with all five U.S. frontier-model builders extending into 2029 and beyond. One caution in the print: gross margin guidance of about 71% for next quarter, below consensus, as the higher XPU mix and rising HBM content within XPUs weigh on margins — and management declined to repeat its earlier ~$230 billion fiscal 2028 AI figure. Shares rose 1.39% in the regular session and gained further after hours.</p>
+<p style="font-family:Arial,Helvetica,sans-serif;font-size:13px;margin:0;"><a href="https://www.tradingkey.com/news/transcripts/262343363-" style="color:#2563eb;">TradingKey earnings call transcript, December 9, 2026</a> &nbsp;·&nbsp; <a href="https://www.vlsi.kr/en/broadcom-call-ai-guidance-125b-7-facts-en/" style="color:#2563eb;">VLSI.kr, December 10, 2026</a> &nbsp;·&nbsp; <a href="https://www.tradingview.com/news/binance_news:092bb4e34094b:0-broadcom-ceo-hock-tan-says-xpus-are-taking-gpu-share-at-five-frontier-ai-firms/" style="color:#2563eb;">TradingView / Sina Finance, December 10, 2026</a></p>
+</div>
+<div style="background:#ffffff;border-radius:16px;padding:28px;box-shadow:0 2px 12px rgba(15,23,42,0.06);margin-bottom:24px;">
+<p style="font-family:Arial,Helvetica,sans-serif;font-size:12px;letter-spacing:2px;text-transform:uppercase;color:#64748b;margin:0 0 10px;">04</p>
+<h2 style="font-size:24px;line-height:1.25;color:#0f172a;margin:0 0 12px;">Nscale pauses its $45 billion Anthropic campus: the build-out hits a financing wall</h2>
+<p style="font-size:16px;line-height:1.65;margin:0 0 12px;">Nvidia-backed neocloud Nscale said on Wednesday, December 9, it is beginning a managed ramp-down of construction at its Monarch Compute Campus in Mason County, West Virginia — the flagship site behind up to $44.6 billion in compute contracts with Anthropic — because full financing for the project is not yet secured. "Current market conditions are causing it to take more time," the company said, adding that construction will "resume and accelerate" once financing closes, which it expects in the first quarter of 2027. The pause will proceed in stages rather than as an immediate sitewide stop, with critical crews staying on for safety and compliance; a holiday shutdown had already been planned for December 23 to January 3.</p>
+<p style="font-size:16px;line-height:1.65;margin:0 0 12px;">The stakes are concrete. Nscale needs at least $30 billion in debt and equity to finish the project, according to Bloomberg, and the Financial Times reports it has until February to secure the financing, with talks underway over a credit backstop from Nvidia that remain unfinalized. Anthropic signed four GPU services agreements worth up to about $44.6 billion in August, but only pays once computing power is delivered and accepted — and can cancel tranches without liability if Nscale misses delivery timelines. The same day, Nscale and Anyscale mutually ended their $1.65 billion acquisition deal in favor of a partnership, and Nscale has already delayed its planned U.S. listing, valued at about $35 billion, into 2027. No missed delivery deadlines or contract cancellations have been confirmed, and Anthropic's Claude services are unaffected — but the pause is the clearest sign yet that financing, not demand, is becoming the bottleneck for parts of the AI build-out.</p>
+<p style="font-family:Arial,Helvetica,sans-serif;font-size:13px;margin:0;"><a href="https://www.reuters.com/business/nscale-temporarily-pause-work-west-virginia-ai-campus-over-financing-delays-2026-12-10/" style="color:#2563eb;">Reuters, December 10, 2026</a> &nbsp;·&nbsp; <a href="https://www.morningstar.com/news/dow-jones/2026120910761/nscale-pauses-anthropic-data-center-project-amid-cash-crunch" style="color:#2563eb;">Morningstar / Dow Jones, December 9, 2026</a> &nbsp;·&nbsp; <a href="https://dealroom.co/news/180596-nscale-pauses-construction-of-its-45b-anthropic-data-centre-in-west-virg/" style="color:#2563eb;">Dealroom, December 10, 2026</a></p>
+</div>
+<div style="background:#ffffff;border-radius:16px;padding:28px;box-shadow:0 2px 12px rgba(15,23,42,0.06);margin-bottom:24px;">
+<p style="font-family:Arial,Helvetica,sans-serif;font-size:12px;letter-spacing:2px;text-transform:uppercase;color:#64748b;margin:0 0 10px;">05</p>
+<h2 style="font-size:24px;line-height:1.25;color:#0f172a;margin:0 0 12px;">Micron jumps 11% as the CHIPS Act buyback handcuffs come off</h2>
+<p style="font-size:16px;line-height:1.65;margin:0 0 12px;">Micron closed at $739.08 on Wednesday, December 9, up 11.11% — its largest single-day gain in recent memory — on the day a two-year CHIPS Act restriction on large share buybacks expired. Micron accepted $6.2 billion of CHIPS Act funding for its Idaho and New York plants in December 2024 and agreed to keep buybacks small for two years; that period ended December 9, freeing a board-approved repurchase authorization of more than $35 billion, expanded in October. CFO Mark Murphy had previewed the timing on the September earnings call, saying Micron would "begin a stronger capital return starting December 9."</p>
+<p style="font-size:16px;line-height:1.65;margin:0 0 12px;">The move added roughly $84 billion of market value in a single session — more than twice the entire $35.16 billion buyback budget — before Micron had announced a single purchase, and it came with no earnings report: the rally is a repricing of how believable, and how large, the cash return could be. The cash is real: Micron generated $62.3 billion of adjusted free cash flow in fiscal 2026, including $33.2 billion in the fourth quarter alone, and ended the year with $73.5 billion in cash and investments. HBM used in AI data centers is nearly sold out for the year, with prices expected higher than 2026 levels, and Micron reports fiscal first-quarter results on December 17. The authorization is not a commitment to spend, and some CHIPS Act conditions run through December 2029 — but the memory supercycle now has a shareholder-return engine attached to it.</p>
+<p style="font-family:Arial,Helvetica,sans-serif;font-size:13px;margin:0;"><a href="https://financefeeds.com/micron-mu-stock-739-thursday-after-11-percent-buyback-jump-bull-775-bear-665/" style="color:#2563eb;">FinanceFeeds, December 10, 2026</a> &nbsp;·&nbsp; <a href="https://stocksdownunder.com/micron-mu-stock-surge-35-billion-share-buyback/" style="color:#2563eb;">Stocks Down Under, December 10, 2026</a></p>
+</div>
+<div style="background:#ffffff;border-radius:16px;padding:28px;box-shadow:0 2px 12px rgba(15,23,42,0.06);margin-bottom:24px;">
+<p style="font-family:Arial,Helvetica,sans-serif;font-size:12px;letter-spacing:2px;text-transform:uppercase;color:#64748b;margin:0 0 10px;">06</p>
+<h2 style="font-size:24px;line-height:1.25;color:#0f172a;margin:0 0 12px;">Applied Digital prices $1.49 billion of notes to fund a Louisiana data center</h2>
+<p style="font-size:16px;line-height:1.65;margin:0 0 12px;">Applied Digital priced $1.49 billion of 8.500% senior secured notes due 2031 at 95.607% on Wednesday, December 9, to fund a 150 MW critical IT building at its Delta Forge 1 campus in Boyce, Louisiana. The deal is the other side of Nscale's coin: while one neocloud pauses for lack of financing, another is raising it — at a price that shows what the market now charges for AI infrastructure debt. Chip stocks rallied broadly on the day, with Nvidia up 2.28%, AMD up 4.51%, and Intel up 3.97%, as the sector rebounded on the 10-Q filing and Micron's buyback news.</p>
+<p style="font-family:Arial,Helvetica,sans-serif;font-size:13px;margin:0;"><a href="https://thegpu.ai/p/gpu-daily-2026-12-10" style="color:#2563eb;">The GPU Daily, December 10, 2026</a> &nbsp;·&nbsp; <a href="https://www.heygotrade.com/en/news/tsmc-tsm-stock-news-december-10-2026/" style="color:#2563eb;">HeyGoTrade, December 10, 2026</a></p>
+</div>
+<p style="font-family:Georgia,'Times New Roman',serif;font-style:italic;text-align:center;color:#64748b;font-size:15px;margin:32px 0 0;">by Your Tech Sommelier</p>
+</div>
+</div>
+<div id="hardwareDailyDec09" aria-live="polite" hidden style="background:#f8fafc;font-family:Georgia,'Times New Roman',serif;color:#334155;">
 <div style="max-width:760px;margin:0 auto;padding:32px 20px 48px;">
 <p style="font-family:Arial,Helvetica,sans-serif;font-size:12px;letter-spacing:3px;text-transform:uppercase;color:#64748b;margin:0 0 8px;">AI Hardware Daily &nbsp;·&nbsp; Wednesday, December 9, 2026</p>
 <h1 style="font-size:40px;line-height:1.1;color:#0f172a;margin:0 0 16px;">From hearings to handcuffs</h1>
@@ -1155,83 +1212,6 @@
 </div>
 </div>
 
-<div id="hardwareDailyDec04" aria-live="polite" hidden style="background:#f8fafc;font-family:Georgia,'Times New Roman',serif;color:#334155;">
-<div style="max-width:760px;margin:0 auto;padding:32px 20px 48px;">
-<p style="font-family:Arial,Helvetica,sans-serif;font-size:12px;letter-spacing:3px;text-transform:uppercase;color:#64748b;margin:0 0 8px;">AI Hardware Daily &nbsp;·&nbsp; Friday, December 4, 2026</p>
-<h1 style="font-size:40px;line-height:1.1;color:#0f172a;margin:0 0 16px;">The admission, under oath</h1>
-<p style="font-size:17px;line-height:1.6;margin:0 0 28px;"><strong style="color:#0f172a;">Why it matters:</strong> Thursday was the day the export-control story stopped being a preview and became a record: Jensen Huang admitted under oath that computers carrying Nvidia chips are being smuggled, the Senate ordered Nvidia to preserve records back to 2023, and the House Intelligence Committee wants him in a classified session on December 9. And the hardware keeps moving anyway: optical interconnects taped out on TSMC's photonics platform, Japan's 2nm AI chips slipped to 2028, and memory's boom minted a ¥2.2 trillion buyback.</p>
-
-<!-- HERO -->
-<div style="background:#ffffff;border-radius:16px;padding:28px;box-shadow:0 2px 12px rgba(15,23,42,0.06);margin-bottom:24px;">
-<p style="font-family:Arial,Helvetica,sans-serif;font-size:12px;letter-spacing:2px;text-transform:uppercase;color:#b45309;margin:0 0 10px;">Cover story</p>
-<h2 style="font-size:28px;line-height:1.2;color:#0f172a;margin:0 0 12px;">Huang admits under oath that Nvidia chips are being smuggled — and the Senate orders records preserved</h2>
-<p style="font-size:16px;line-height:1.65;margin:0 0 12px;">Nvidia CEO Jensen Huang testified for more than three hours before the Senate Banking Committee on Thursday, December 3, in the open session "Protecting America's AI Advantage: Oversight of U.S. Export Controls," and under oath conceded what Nvidia had previously denied: "Regretfully, I do believe that computers are being smuggled with our chips in it." He insisted Nvidia never knowingly diverted restricted chips and said he did not believe customer Megaspeed was diverting them, while acknowledging an extramarital relationship with Megaspeed executive Alice Huang and denying he shared sensitive information or knew of her suspected intelligence ties. He also said, "I should have been more careful," and that he had never received a defensive intelligence briefing warning him Nvidia's supply chain was targeted. Senators of both parties pressed him on the smuggling, on remote access to chips already installed abroad, and on his ties to the Trump administration; Sen. Elizabeth Warren accused him of having "repeatedly lied" — her allegation, which he denied.</p>
-<p style="font-size:16px;line-height:1.65;margin:0 0 12px;">The hearing ended with a formal escalation, not a conclusion. Committee chairman Sen. Tim Scott issued a records-preservation letter the same day directing Nvidia to preserve all documents, communications and data relating to Megaspeed, Supermicro, Jiangsu Lettall Electronic and related firms, its internal investigation announced November 8, and board minutes from October 15 onward — a hold running from January 1, 2023 to the present, with written confirmation due by December 10. The House Intelligence Committee has requested Huang appear at a classified closed hearing on December 9, and senators floated investigating Nvidia's board. The compliance measures from Huang's prepared statement stand as the company's answer so far: a new Chief Compliance Officer and VP of Global Intelligence, a board-level National Security and Export Control Oversight Committee, and Fleet Intelligence chip tracking. Nvidia shares fell as much as 3.7% intraday and closed at $150.57, down 0.76%, even as the Philadelphia Semiconductor Index rose 3.9%.</p>
-<div style="margin:4px 0 16px;">
-<span style="display:inline-block;font-family:Arial,Helvetica,sans-serif;font-size:13px;font-weight:bold;color:#0f172a;background:#f1f5f9;border:1px solid #e2e8f0;border-radius:999px;padding:6px 12px;margin:0 6px 6px 0;">Dec 10 &nbsp;·&nbsp; Nvidia must confirm records hold in writing</span>
-<span style="display:inline-block;font-family:Arial,Helvetica,sans-serif;font-size:13px;font-weight:bold;color:#0f172a;background:#f1f5f9;border:1px solid #e2e8f0;border-radius:999px;padding:6px 12px;margin:0 6px 6px 0;">Dec 9 &nbsp;·&nbsp; House Intelligence classified session requested</span>
-<span style="display:inline-block;font-family:Arial,Helvetica,sans-serif;font-size:13px;font-weight:bold;color:#0f172a;background:#f1f5f9;border:1px solid #e2e8f0;border-radius:999px;padding:6px 12px;margin:0 6px 6px 0;">$150.57 &nbsp;·&nbsp; Nvidia close Thu, down 0.76%</span>
-</div>
-<p style="font-family:Arial,Helvetica,sans-serif;font-size:13px;margin:0;"><a href="https://www.usatoday.com/story/news/politics/2026/12/03/jensen-huang-nvidia-senate-hearing-appearance-updates--live/93015935007/" style="color:#2563eb;">USA Today, December 3, 2026</a> &nbsp;·&nbsp; <a href="https://tsnmedia.org/huang-testimony/" style="color:#2563eb;">TSN, December 3, 2026 (records-preservation order)</a> &nbsp;·&nbsp; <a href="https://news.northeastern.edu/2026/12/03/nvidia-chip-smuggling-hearing/" style="color:#2563eb;">Northeastern, December 3, 2026</a></p>
-</div>
-
-<!-- 02 -->
-<div style="background:#ffffff;border-radius:16px;padding:28px;box-shadow:0 2px 12px rgba(15,23,42,0.06);margin-bottom:24px;">
-<p style="font-family:Arial,Helvetica,sans-serif;font-size:12px;letter-spacing:2px;text-transform:uppercase;color:#64748b;margin:0 0 10px;">02</p>
-<h2 style="font-size:24px;line-height:1.25;color:#0f172a;margin:0 0 12px;">Ayar Labs and MediaTek tape out optical engines on TSMC's COUPE platform</h2>
-<p style="font-size:16px;line-height:1.65;margin:0 0 12px;">Ayar Labs and MediaTek announced on December 2 that they have taped out a jointly developed portfolio of optical engines on TSMC's COUPE (Compact Universal Photonic Engine) platform, moving co-packaged optics a step closer to customer evaluations. The portfolio spans multiple generations of the Optical Compute Interconnect Multi-Source Agreement (OCI-MSA) specification — Gen1-aligned engines aimed at power and switch radix, Gen2-targeting engines for the next SerDes generation — plus variants running 200 Gbps per wavelength using PAM4 and CWDM, targeting IEEE P802.3dj Ethernet and future bidirectional architectures. All devices use COUPE's hybrid bonding of electronic and photonic integrated circuits, and cover both near-packaged optics and co-packaged optics integration for custom AI silicon.</p>
-<p style="font-size:16px;line-height:1.65;margin:0 0 12px;">Tape-out is a manufacturing milestone, not a product launch: no customer names, pricing, total bandwidth per engine, energy-per-bit figures or first-silicon schedule were disclosed. But the direction is the story — copper interconnects are the binding constraint on rack-scale AI, and this puts optical I/O for custom accelerators and switches onto a standard specification and a high-volume foundry platform. Ayar Labs' COUPE-based engine won TSMC's Demo of the Year award at the 2026 TSMC North America Technology Symposium.</p>
-<p style="font-family:Arial,Helvetica,sans-serif;font-size:13px;margin:0;"><a href="https://www.mediatek.com/press-room/ayar-labs-and-mediatek-collaborate-to-tape-out-portfolio-of-optical-engines-on-tsmcs-coupe-platform" style="color:#2563eb;">MediaTek, December 2, 2026</a> &nbsp;·&nbsp; <a href="https://www.eetasia.com/ayar-labs-mediatek-tape-out-optical-engines-on-tsmcs-coupe-platform/" style="color:#2563eb;">EE Times Asia, December 4, 2026</a></p>
-</div>
-
-<!-- 03 -->
-<div style="background:#ffffff;border-radius:16px;padding:28px;box-shadow:0 2px 12px rgba(15,23,42,0.06);margin-bottom:24px;">
-<p style="font-family:Arial,Helvetica,sans-serif;font-size:12px;letter-spacing:2px;text-transform:uppercase;color:#64748b;margin:0 0 10px;">03</p>
-<h2 style="font-size:24px;line-height:1.25;color:#0f172a;margin:0 0 12px;">Rapidus pushes its 2nm AI chips to fiscal 2028 — TSMC's lead widens</h2>
-<p style="font-size:16px;line-height:1.65;margin:0 0 12px;">Japan's state-backed foundry Rapidus will split its 2-nanometer rollout, delaying high-performance AI data-center chips to fiscal 2028 (April 2028–March 2029) or later, The Nikkei reported on December 3. Rapidus still aims to begin smaller-scale output of general-purpose 2nm chips for autos and robotics in the second half of fiscal 2027, but complex AI circuit designs, repeated customer spec requests and lagging memory-cell performance forced the split: the high-performance AI process design kit is delayed by roughly a year, pushing full-scale AI mass production out with it. Rapidus has not formally abandoned its headline date, telling The Nikkei it will "do everything in our power to begin mass production in the second half of fiscal 2027" — but that refers to small-volume general-purpose wafers, not AI accelerators.</p>
-<p style="font-size:16px;line-height:1.65;margin:0 0 12px;">The timing is awkward for Tokyo's checkbook: just two days earlier, on December 1, Japan's Ministry of Economy, Trade and Industry said it was considering a ¥550 billion government loan-guarantee cap for Rapidus, on top of ¥3 trillion in already-approved state support. TSMC, meanwhile, is in steady 2nm mass production and closed Wednesday at $370.61, down 2.04%, carrying a roughly $1.96 trillion market cap. For AI hardware, the takeaway is blunt: there is still exactly one foundry that can build leading-edge AI silicon at volume, and the challengers keep slipping.</p>
-<p style="font-family:Arial,Helvetica,sans-serif;font-size:13px;margin:0;"><a href="https://everymegawatt.com/rapidus-delays-2nm-ai-chip-mass-production-2028-tsmc" style="color:#2563eb;">EveryMegawatt, December 3, 2026 (summarizing The Nikkei, December 3)</a></p>
-</div>
-
-<!-- 04 -->
-<div style="background:#ffffff;border-radius:16px;padding:28px;box-shadow:0 2px 12px rgba(15,23,42,0.06);margin-bottom:24px;">
-<p style="font-family:Arial,Helvetica,sans-serif;font-size:12px;letter-spacing:2px;text-transform:uppercase;color:#64748b;margin:0 0 10px;">04</p>
-<h2 style="font-size:24px;line-height:1.25;color:#0f172a;margin:0 0 12px;">Kioxia approves a ¥2.2 trillion buyback and files confidentially for a U.S. listing</h2>
-<p style="font-size:16px;line-height:1.65;margin:0 0 12px;">Japanese memory chipmaker Kioxia Holdings announced on Friday, December 4, that its board approved a share buyback of up to ¥2.2 trillion (about $13.7 billion) — as many as 400 million shares, or 25% of shares outstanding — and confidentially submitted a draft Form F-1 registration statement to the U.S. Securities and Exchange Commission for an American depositary share listing, expected on the New York Stock Exchange. The buyback, funded by a ¥2.2 trillion dividend from subsidiary Kioxia Corporation, runs from December 21, 2026 to March 31, 2027 on the Tokyo Stock Exchange, and the company plans to use the repurchased treasury shares, in whole or in part, as the basis for the U.S. offering to limit dilution. Listing timing, size and price are undetermined.</p>
-<p style="font-size:16px;line-height:1.65;margin:0 0 12px;">The numbers behind the move are the memory boom in miniature: Kioxia's consolidated net profit for April–September of fiscal 2026 was about ¥2.2 trillion, a 37-fold surge from a year earlier, and its shares closed December 4 at ¥9,743, up 157.5% since the start of the year. NAND flash is riding the same AI-driven memory supercycle as DRAM and HBM — and Kioxia is converting it into capital returns and a U.S. listing while the cycle is hot.</p>
-<p style="font-family:Arial,Helvetica,sans-serif;font-size:13px;margin:0;"><a href="https://www.reuters.com/legal/transactional/kioxia-files-draft-registration-list-shares-us-2026-12-04/" style="color:#2563eb;">Reuters, December 4, 2026</a> &nbsp;·&nbsp; <a href="https://www.morningstar.com/news/dow-jones/202612041152/kioxia-confidentially-files-for-adr-listing-with-us-sec" style="color:#2563eb;">Morningstar, December 4, 2026</a></p>
-</div>
-
-<!-- 05 -->
-<div style="background:#ffffff;border-radius:16px;padding:28px;box-shadow:0 2px 12px rgba(15,23,42,0.06);margin-bottom:24px;">
-<p style="font-family:Arial,Helvetica,sans-serif;font-size:12px;letter-spacing:2px;text-transform:uppercase;color:#64748b;margin:0 0 10px;">05</p>
-<h2 style="font-size:24px;line-height:1.25;color:#0f172a;margin:0 0 12px;">AMD puts an NPU in mainstream desktops with seven new Ryzen 8000 chips</h2>
-<p style="font-size:16px;line-height:1.65;margin:0 0 12px;">AMD expanded its AM5 desktop lineup on December 1 with seven new Ryzen 8000 and Ryzen PRO 8000 processors, bringing a dedicated neural processing unit to socketed desktop chips. The flagship Ryzen 7 8695G pairs eight Zen 4 cores and 16 threads boosting to 5.0 GHz with Radeon 780M integrated graphics and a Ryzen AI NPU rated at up to 16 TOPS, in a 65 W envelope; the family spans 65 W G models and 35 W GE variants down to four cores, with PRO twins adding enterprise manageability. The NPU is meant to run local inference — background blur, transcription, small language models — on the chip itself rather than in the cloud.</p>
-<p style="font-size:16px;line-height:1.65;margin:0 0 12px;">Keep the expectations honest: these are late-2026 refreshes on the proven Zen 4 APU foundation, not new silicon — the 8695G closely follows the existing 8700G, with clocks 100 MHz lower — and 16 TOPS falls well short of Microsoft's 40+ TOPS threshold for Copilot+ PC certification. AMD has not announced pricing or general availability. The signal is distribution, not performance: dedicated AI silicon is now a standard line item even in budget desktop parts.</p>
-<p style="font-family:Arial,Helvetica,sans-serif;font-size:13px;margin:0;"><a href="https://hardwarebrief.com/article/amd-launches-ryzen-8000-series-with-ai-support-2ea9916e" style="color:#2563eb;">HardwareBrief, December 1, 2026</a> &nbsp;·&nbsp; <a href="https://chip-stocks.com/news/amd-adds-desktop-ai-chips-demanding-stock-valuation" style="color:#2563eb;">Chip-Stocks, December 2, 2026</a></p>
-</div>
-
-<!-- 06 -->
-<div style="background:#ffffff;border-radius:16px;padding:28px;box-shadow:0 2px 12px rgba(15,23,42,0.06);margin-bottom:24px;">
-<p style="font-family:Arial,Helvetica,sans-serif;font-size:12px;letter-spacing:2px;text-transform:uppercase;color:#64748b;margin:0 0 10px;">06</p>
-<h2 style="font-size:24px;line-height:1.25;color:#0f172a;margin:0 0 12px;">TeraWulf lines up about $5 billion in bonds for a 401 MW Anthropic campus</h2>
-<p style="font-size:16px;line-height:1.65;margin:0 0 12px;">TeraWulf plans to raise about $5 billion in high-yield bonds, expected to launch within days, alongside about $1 billion of its own equity, to build three data-center buildings for Anthropic in Hawesville, Kentucky, the Financial Times reported on December 3. The 401 MW campus sits on a former aluminium smelter site and is backed by a Google rent guarantee — the structure that lets a neocloud borrow at scale against a hyperscaler's credit. It is the latest in the debt-financed buildout feeding Anthropic's compute demand, and it follows the pattern of the quarter: data-center financing, not chip supply, is becoming the binding constraint on AI capacity.</p>
-<p style="font-size:16px;line-height:1.65;margin:0 0 12px;">The scale of the financing stack keeps growing with it: Nscale, another Anthropic data-center partner, is weighing a first-quarter 2027 IPO while needing at least $30 billion more in debt and equity to finish its own Anthropic site, Bloomberg reported December 3. The Federal Reserve has flagged roughly $3 trillion in off-balance-sheet AI infrastructure debt — the question the bond market is now pricing is whether the tenants' revenue can carry it.</p>
-<p style="font-family:Arial,Helvetica,sans-serif;font-size:13px;margin:0;"><a href="https://06.ai/wire/" style="color:#2563eb;">06.ai Wire, December 4, 2026 (reporting the Financial Times, December 3; Bloomberg on Nscale, December 3)</a></p>
-</div>
-
-<!-- 07 -->
-<div style="background:#ffffff;border-radius:16px;padding:28px;box-shadow:0 2px 12px rgba(15,23,42,0.06);margin-bottom:24px;">
-<p style="font-family:Arial,Helvetica,sans-serif;font-size:12px;letter-spacing:2px;text-transform:uppercase;color:#64748b;margin:0 0 10px;">07</p>
-<h2 style="font-size:24px;line-height:1.25;color:#0f172a;margin:0 0 12px;">Chip-equipment billings hit a record $48.84 billion — a third straight record quarter</h2>
-<p style="font-size:16px;line-height:1.65;margin:0 0 12px;">SEMI said on December 3 that global semiconductor equipment billings reached $48.84 billion in the third quarter of 2026, up 45% from a year earlier and 21% from the second quarter — a third consecutive record. China accounted for 61% of the quarter-on-quarter rise. The equipment cycle is the leading edge of the fab cycle: record tool orders today are the lithography, etch and deposition capacity that becomes leading-edge AI wafers in 2027 and 2028, and the concentration in China is the other side of the export-control story — Beijing is buying the tools to build its own supply chain while Washington tightens the chips.</p>
-<p style="font-size:16px;line-height:1.65;margin:0 0 12px;">The record lands the same week Rapidus slipped and TSMC's lead widened, which is the point: equipment spending is booming everywhere, but leading-edge AI capacity is still concentrated in a handful of fabs. Watch whether the billings translate into 2nm and HBM capacity where the AI buildout actually needs it, or into more trailing-edge and China-local capacity.</p>
-<p style="font-family:Arial,Helvetica,sans-serif;font-size:13px;margin:0;"><a href="https://06.ai/wire/" style="color:#2563eb;">06.ai Wire, December 4, 2026 (reporting SEMI, December 3)</a></p>
-</div>
-
-<p style="font-family:Georgia,'Times New Roman',serif;font-style:italic;text-align:center;color:#64748b;font-size:15px;margin:32px 0 0;">by Your Tech Sommelier</p>
-</div>
-</div>
 
 <article id="issue" aria-live="polite" hidden>
       <section class="hero" aria-labelledby="heroTitle">
@@ -2897,7 +2877,7 @@
       $('#hardwareDailyDec07').hidden = true;
       $('#hardwareDailyDec06').hidden = true;
       $('#hardwareDailyDec05').hidden = true;
-      $('#hardwareDailyDec04').hidden = true;
+      $('#hardwareDailyDec10').hidden = true;
       $('#issue').hidden = false;
       keepBlogTitle();
       $('#issueDate').textContent = item.date;
@@ -2948,18 +2928,18 @@
       window.scrollTo({ top: 0, behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth' });
     }
 
-    let currentIssue = '2026-12-09';
+    let currentIssue = '2026-12-10';
     let currentAiIssue = '2026-12-09';
     let currentSection = 'hardware';
 
     function renderHardwareIssue(key) {
       currentIssue = key;
       const hardwareIssues = {
+        '2026-12-10': { panel: '#hardwareDailyDec10', date: 'Thursday, December 10, 2026', stories: '6 stories', title: 'AI Hardware Daily — December 10, 2026' },
         '2026-12-09': { panel: '#hardwareDailyDec09', date: 'Wednesday, December 9, 2026', stories: '7 stories', title: 'AI Hardware Daily — December 9, 2026' },
         '2026-12-07': { panel: '#hardwareDailyDec07', date: 'Monday, December 7, 2026', stories: '7 stories', title: 'AI Hardware Daily — December 7, 2026' },
         '2026-12-06': { panel: '#hardwareDailyDec06', date: 'Sunday, December 6, 2026', stories: '6 stories', title: 'AI Hardware Daily — December 6, 2026' },
         '2026-12-05': { panel: '#hardwareDailyDec05', date: 'Saturday, December 5, 2026', stories: '7 stories', title: 'AI Hardware Daily — December 5, 2026' },
-        '2026-12-04': { panel: '#hardwareDailyDec04', date: 'Friday, December 4, 2026', stories: '7 stories', title: 'AI Hardware Daily — December 4, 2026' },
       };
       const selected = hardwareIssues[key];
       if (!selected) {
@@ -3095,7 +3075,7 @@
       $('#hardwareDailyDec07').hidden = true;
       $('#hardwareDailyDec06').hidden = true;
       $('#hardwareDailyDec05').hidden = true;
-      $('#hardwareDailyDec04').hidden = true;
+      $('#hardwareDailyDec10').hidden = true;
       $('#aiTrendWeeklyDec04').hidden = true;
       $('#aiTrendWeeklyNov27').hidden = true;
       $('#aiTrendWeeklyNov20').hidden = true;
@@ -3120,7 +3100,7 @@
       }
     }
 
-    renderHardwareIssue('2026-12-09');
+    renderHardwareIssue('2026-12-10');
   </script>
 </body>
 </html>
