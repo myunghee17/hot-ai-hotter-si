@@ -7,7 +7,7 @@
   <link rel="icon" href="data:," />
   <title>Beyond Scaling</title>
   <!-- Latest packaging edition: December 11, 2026 -->
-  <!-- Latest foundry edition: December 4, 2026 -->
+  <!-- Latest foundry edition: December 11, 2026 -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=Newsreader:opsz,wght@6..72,500;6..72,650;6..72,750&family=Public+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
@@ -1379,7 +1379,8 @@
   <section class="foundry-edition" id="foundry-panel" role="tabpanel" aria-labelledby="foundry-tab" hidden>
     <div class="foundry-inner">
       <div class="edition-switcher" aria-label="Foundry edition archive">
-        <button class="edition-choice" type="button" data-edition="foundry-2026-12-04" aria-pressed="true">Dec 4, 2026</button>
+        <button class="edition-choice" type="button" data-edition="foundry-2026-12-11" aria-pressed="true">Dec 11, 2026</button>
+        <button class="edition-choice" type="button" data-edition="foundry-2026-12-04" aria-pressed="false">Dec 4, 2026</button>
         <button class="edition-choice" type="button" data-edition="foundry-2026-11-27" aria-pressed="false">Nov 27, 2026</button>
         <button class="edition-choice" type="button" data-edition="foundry-2026-11-20" aria-pressed="false">Nov 20, 2026</button>
         <button class="edition-choice" type="button" data-edition="foundry-2026-11-13" aria-pressed="false">Nov 13, 2026</button>
@@ -1391,7 +1392,85 @@
       </div>
     </div>
 
-        <div class="edition-panel" id="foundry-2026-12-04">
+        <div class="edition-panel" id="foundry-2026-12-11">
+<section style="background:#f6f2e7;font-family:Georgia,'Times New Roman',serif;padding:36px 18px;color:#171a1c;">
+  <div style="max-width:740px;margin:0 auto;">
+    <p style="margin:0 0 8px;font-size:12px;letter-spacing:3px;text-transform:uppercase;color:#8a7a55;font-weight:700;font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif;">December 11, 2026 &middot; Weekly Edition</p>
+    <h1 style="margin:0 0 10px;font-size:42px;line-height:1.05;color:#171a1c;font-weight:800;">Foundry Technology Trends</h1>
+    <p style="margin:0 0 24px;font-size:16px;color:#55534a;font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif;font-style:italic;">Process nodes, yields, lithography, and the angstrom-era tooling race.</p>
+    <div style="border-top:3px double #e44d1b;border-bottom:3px double #e44d1b;padding:16px 4px;margin-bottom:26px;">
+      <p style="margin:0 0 6px;font-size:11px;letter-spacing:2.5px;text-transform:uppercase;color:#e44d1b;font-weight:700;font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif;">Why it matters</p>
+      <p style="margin:0;font-size:15.5px;line-height:1.65;color:#3a3833;font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif;">VLSI 2026 made the post-GAA contest legible: with all three leading foundries on nanosheets, differentiation has moved to how power reaches the transistor. TSMC jumps to direct backside contacts, Intel hybridizes PowerVia, and Samsung stays frontside &mdash; and the headline gains are not head-to-head, since each comes from a different test vehicle and baseline. Behind the half-nodes, CFET gate pitches tightened to 42&ndash;45 nm, High-NA stitching got electrical validation, and ruthenium airgaps cut interconnect capacitance. The challengers spent the week on enablement: Rapidus filled out its design ecosystem, and GlobalFoundries finalized federal backing for silicon photonics manufacturing.</p>
+    </div>
+    <article style="background:#fffdf7;border:1px solid #ddd3b8;border-top:5px solid #e44d1b;padding:0;margin-bottom:26px;box-shadow:0 3px 10px rgba(23,26,28,.08);">
+      <div style="padding:24px 26px 6px;">
+        <p style="margin:0 0 8px;font-size:11px;letter-spacing:2.5px;text-transform:uppercase;color:#e44d1b;font-weight:700;font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif;">01 &middot; Cover Story</p>
+        <h2 style="margin:0 0 14px;font-size:30px;line-height:1.15;font-weight:800;color:#171a1c;">Three Foundries, Three Ways to Feed a Transistor</h2>
+        <div style="display:flex;flex-wrap:wrap;gap:8px;margin-bottom:16px;font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif;">
+          <span style="background:#171a1c;color:#f6f2e7;border-radius:3px;padding:5px 12px;font-size:12px;font-weight:700;">A16: +8&ndash;10% freq (simulated)</span>
+          <span style="background:#e44d1b;color:#fff;border-radius:3px;padding:5px 12px;font-size:12px;font-weight:700;">18A-P: &gt;9% perf at iso-power (Intel claim)</span>
+          <span style="background:#f6f2e7;border:1px solid #ddd3b8;color:#171a1c;border-radius:3px;padding:5px 12px;font-size:12px;font-weight:700;">SF2P: 10&ndash;12% faster ring oscillators</span>
+          <span style="background:#f6f2e7;border:1px solid #ddd3b8;color:#171a1c;border-radius:3px;padding:5px 12px;font-size:12px;font-weight:700;">A16 volume: Q4 2026 (reported)</span>
+        </div>
+        <p style="margin:0 0 12px;font-size:15.5px;line-height:1.65;color:#3a3833;font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif;">At VLSI 2026, TSMC, Intel and Samsung each detailed a gate-all-around half-node &mdash; A16, 18A-P and SF2P &mdash; and split cleanly on power delivery. TSMC goes straight to direct backside contacts across logic and SRAM, Intel keeps indirect PowerVia and adds a selective backside source contact, and Samsung stays entirely frontside, leaning on channel, strain and interconnect optimization plus double-height Hyper Cells.</p>
+        <p style="margin:0 0 12px;font-size:15.5px;line-height:1.65;color:#3a3833;font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif;">The technical stakes are routing and IR drop, not transistor geometry: moving power off the frontside frees signal tracks and relaxes metal pitch, at the cost of wafer bonding, extreme thinning and thermal redesign. Read the gains with care &mdash; TSMC&rsquo;s are Arm sub-block simulations versus N2P, Intel&rsquo;s a routed Arm block versus 18A, Samsung&rsquo;s ring oscillators and an unchanged-design Vmin comparison versus SF2.</p>
+        <p style="margin:0 0 20px;font-size:13px;font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif;"><a href="https://newsletter.semianalysis.com/p/vlsi2026" style="color:#e44d1b;font-weight:700;text-decoration:none;">Source: SemiAnalysis, VLSI 2026 roundup (Dec 10) &rarr;</a></p>
+      </div>
+    </article>
+    <article style="border-top:1px solid #ddd3b8;padding:20px 4px;">
+      <p style="margin:0 0 6px;font-size:11px;letter-spacing:2.5px;text-transform:uppercase;color:#e44d1b;font-weight:700;font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif;">02 &middot; TSMC A16 Silicon</p>
+      <h3 style="margin:0 0 10px;font-size:22px;line-height:1.2;font-weight:800;color:#171a1c;">A16 Shows Its Work: 95% SRAM Yield and a Working 224G Receiver</h3>
+      <p style="margin:0 0 10px;font-size:15px;line-height:1.65;color:#3a3833;font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif;">TSMC&rsquo;s Super Power Rail bonds a carrier wafer, flips the stack and thins bulk silicon below 0.1 &micro;m, keeping a thin mesa for lateral heat spreading; backside contact resistance fell more than 70% through interface engineering and dopant activation, while transistor IV curves and all six Vt flavors match N2P for IP porting. A 256 Mb SRAM test chip averaged roughly 95% unrepaired yield, ran down to 0.4 V and passed 1,000-hour HTOL with 183 mV margin, with NMOS-only backside contacts in the bitcell giving a claimed 5&ndash;7% SRAM speed gain. Stacked backside MIM capacitors double to 1,010 nF/mm&sup2;, and a working 224G PAM-4 receiver showed 7% higher CTLE bandwidth &mdash; silicon Intel has not yet publicly shown on 18A.</p>
+      <p style="margin:0;font-size:13px;font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif;"><a href="https://chipdispatch.com/articles/8-10-frequency-gains-and-a-70-contact-resistance-cut-the-half-node-war-heats-up" style="color:#e44d1b;font-weight:700;text-decoration:none;">Source: Chip Dispatch (Dec 10) &rarr;</a></p>
+    </article>
+    <article style="border-top:1px solid #ddd3b8;padding:20px 4px;">
+      <p style="margin:0 0 6px;font-size:11px;letter-spacing:2.5px;text-transform:uppercase;color:#e44d1b;font-weight:700;font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif;">03 &middot; Intel 18A-P</p>
+      <h3 style="margin:0 0 10px;font-size:22px;line-height:1.2;font-weight:800;color:#171a1c;">PowerBoost: Intel Adds a Second Source Contact, Keeps 18A Compatibility</h3>
+      <p style="margin:0 0 10px;font-size:15px;line-height:1.65;color:#3a3833;font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif;">18A-P is in risk production with Nova Lake tiles as the lead product and remains design-compatible with 18A. Its W3P devices pair the widest ribbon with dual frontside-and-backside source contacts, splitting current two-up/two-down across the four stacked ribbons and cutting external resistance 20% on NMOS and 12% on PMOS at zero cell-area penalty. Intel claims over 9% higher performance at iso-power, up to 12% higher frequency at 0.65 V, or over 18% lower power at iso-performance versus 18A; full direct backside contact (PowerDirect) waits for 14A, and SRAM bitcells stay at 0.023/0.021 &micro;m&sup2; with PowerVia outside the array.</p>
+      <p style="margin:0;font-size:13px;font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif;"><a href="https://www.neoteo.com/en/vlsi-2026-chip-processes-three-power-paths-no-clear-winner" style="color:#e44d1b;font-weight:700;text-decoration:none;">Source: NeoTeo (Dec 10) &rarr;</a></p>
+    </article>
+    <article style="border-top:1px solid #ddd3b8;padding:20px 4px;">
+      <p style="margin:0 0 6px;font-size:11px;letter-spacing:2.5px;text-transform:uppercase;color:#e44d1b;font-weight:700;font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif;">04 &middot; Samsung SF2P</p>
+      <h3 style="margin:0 0 10px;font-size:22px;line-height:1.2;font-weight:800;color:#171a1c;">Samsung Bets on the Frontside: Strain, Hyper Cells and Process Control</h3>
+      <p style="margin:0 0 10px;font-size:15px;line-height:1.65;color:#3a3833;font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif;">SF2P skips backside power entirely &mdash; no carrier bonding, no sub-0.1 &micro;m thinning, no backside metal stack &mdash; and instead reports 10&ndash;12% faster ring oscillators at iso-leakage, 14% lower high-voltage Vmin versus SF2, about 10% more NMOS drive from reduced channel roughness and 15&ndash;20% more PMOS drive from stronger eSiGe strain. Double-height Hyper Cells fit wider nanosheets inside the dense xHD library. The quieter signal is control: SRAM Vt mismatch down 14% and intrinsic SRAM Vmin down 18%. Samsung&rsquo;s claimed 2.6&times; performance-per-watt over SF4 came without a stated methodology, so treat it as a vendor claim.</p>
+      <p style="margin:0;font-size:13px;font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif;"><a href="https://pulse.z-rex.net/article/vlsi-2026-tsmc-intel-samsung-backside-power" style="color:#e44d1b;font-weight:700;text-decoration:none;">Source: Pulse (Dec 10) &rarr;</a></p>
+    </article>
+    <article style="border-top:1px solid #ddd3b8;padding:20px 4px;">
+      <p style="margin:0 0 6px;font-size:11px;letter-spacing:2.5px;text-transform:uppercase;color:#e44d1b;font-weight:700;font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif;">05 &middot; Research Horizon</p>
+      <h3 style="margin:0 0 10px;font-size:22px;line-height:1.2;font-weight:800;color:#171a1c;">CFET Pitches Tighten, High-NA Stitching Validates, Ruthenium Goes Airgap</h3>
+      <p style="margin:0 0 10px;font-size:15px;line-height:1.65;color:#3a3833;font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif;">Intel scaled its CFET to a 45 nm gate pitch with a 2&times;2 ribbon stack, PMOS-over-NMOS on Si (110), and a working inverter; TSMC showed a sub-48 nm 2&times;2 CFET with three NMOS and three PMOS threshold voltages on one wafer via dipole patterning. Samsung&rsquo;s 3DSFET hit the tightest pitch yet, 42 nm with a 3&times;3 stack, but showed no inverter, SRAM or backside contact, and only 40% of common-contact structures were electrically functional &mdash; pitch without circuits. Elsewhere, imec electrically validated High-NA field stitching at 24 nm pitch, IBM collapsed a four-color low-NA SALELE module into a single High-NA pattern with a functional 101-stage inverter chain, and Intel&rsquo;s subtractive ruthenium with airgaps at &le;22 nm pitch cut line-to-line capacitance about 35%.</p>
+      <p style="margin:0;font-size:13px;font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif;"><a href="https://newsletter.semianalysis.com/p/vlsi2026" style="color:#e44d1b;font-weight:700;text-decoration:none;">Source: SemiAnalysis, VLSI 2026 roundup (Dec 10) &rarr;</a></p>
+    </article>
+    <article style="border-top:1px solid #ddd3b8;padding:20px 4px;">
+      <p style="margin:0 0 6px;font-size:11px;letter-spacing:2.5px;text-transform:uppercase;color:#e44d1b;font-weight:700;font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif;">06 &middot; imec CFET Integration</p>
+      <h3 style="margin:0 0 10px;font-size:22px;line-height:1.2;font-weight:800;color:#171a1c;">Reaching the Bottom Transistor: imec Cuts CFET Access Resistance 4.6&times;</h3>
+      <p style="margin:0 0 10px;font-size:15px;line-height:1.65;color:#3a3833;font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif;">The hardest CFET module is contacting the buried device. imec&rsquo;s revised backside-contact flow adds a frontside-formed dielectric isolation structure under the source/drain so the bottom SiGe:B epi is no longer seeded by the substrate: reported bottom-pFET drive current up 5&times;, access resistance down from 1,753 to 378 &Omega;&middot;&micro;m, and survival yield up from 45% to 85% versus the earlier flow. A companion &ldquo;dipole-middle&rdquo; gate stack &mdash; shifter deposited on thin HfO<sub>2</sub>, locked with a mild anneal, then capped &mdash; gave a consistent ~30 mV nFET Vt reduction without dipole-last thermal budget or dipole-first interlayer damage.</p>
+      <p style="margin:0;font-size:13px;font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif;"><a href="https://www.halbleiter.org/en/news/imec-cfet-backside-contact-dipole-middle/" style="color:#e44d1b;font-weight:700;text-decoration:none;">Source: Halbleiter.org &rarr;</a></p>
+    </article>
+    <article style="border-top:1px solid #ddd3b8;padding:20px 4px;">
+      <p style="margin:0 0 6px;font-size:11px;letter-spacing:2.5px;text-transform:uppercase;color:#e44d1b;font-weight:700;font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif;">07 &middot; Roadmap</p>
+      <h3 style="margin:0 0 10px;font-size:22px;line-height:1.2;font-weight:800;color:#171a1c;">imec Draws the Map to A2: Bonding Pitch Joins Lithography Pitch</h3>
+      <p style="margin:0 0 10px;font-size:15px;line-height:1.65;color:#3a3833;font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif;">In SEMICON Europa talks recapped Dec 9, imec laid out a logic roadmap from N2 (2026) through A14 (2028), A10 (2031), A7 (2033), A5 (2036) and A3 (2038) to A2 around 2041, with High-NA EUV taking over from A14, 0.75 NA &ldquo;hyper-NA&rdquo; around A3, CMOS 2.0 from about A10 and CFET from A5. GAA nanosheets remain the baseline for three to four more generations; beyond that, stacked transistors, split functional layers and 3D integration carry scaling, with 2D transition-metal sulfides as thin-channel candidates. The framing line: future roadmaps need two axes &mdash; lithography pitch and bonding pitch.</p>
+      <p style="margin:0;font-size:13px;font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif;"><a href="https://www.semiconductor-digest.com/imec-scaling-ai-will-take-more-than-bigger-data-centers/" style="color:#e44d1b;font-weight:700;text-decoration:none;">Source: Semiconductor Digest (Dec 9) &rarr;</a></p>
+    </article>
+    <article style="border-top:1px solid #ddd3b8;padding:20px 4px;">
+      <p style="margin:0 0 6px;font-size:11px;letter-spacing:2.5px;text-transform:uppercase;color:#e44d1b;font-weight:700;font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif;">08 &middot; Rapidus</p>
+      <h3 style="margin:0 0 10px;font-size:22px;line-height:1.2;font-weight:800;color:#171a1c;">Rapidus Completes the Enablement Stack: 37 CORE Partners, No Tape-Out Yet</h3>
+      <p style="margin:0 0 10px;font-size:15px;line-height:1.65;color:#3a3833;font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif;">On Dec 8 Rapidus expanded its CORE program from 17 design associates to 37 unique companies across five categories &mdash; design (19 slots), IP (13, including Arm, Cadence and Synopsys), EDA (4), cloud (2) and chiplet solutions (9) &mdash; 47 category slots in all. That fills every layer a customer needs before committing a 2nm design: silicon-proven IP, certified EDA flows, cloud infrastructure and chiplet packaging/test. What it does not disclose is equally clear: no customer, no tape-out, no PDK version. Enablement, not demand &mdash; the next milestones that matter are certified flows and a first named tape-out.</p>
+      <p style="margin:0;font-size:13px;font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif;"><a href="https://www.vlsi.kr/en/rapidus-core-37-ecosystem-en/" style="color:#e44d1b;font-weight:700;text-decoration:none;">Source: VLSI Korea (Dec 9) &rarr;</a></p>
+    </article>
+    <article style="border-top:1px solid #ddd3b8;border-bottom:1px solid #ddd3b8;padding:20px 4px;">
+      <p style="margin:0 0 6px;font-size:11px;letter-spacing:2.5px;text-transform:uppercase;color:#e44d1b;font-weight:700;font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif;">09 &middot; Silicon Photonics</p>
+      <h3 style="margin:0 0 10px;font-size:22px;line-height:1.2;font-weight:800;color:#171a1c;">GlobalFoundries Finalizes $300M Photonics R&amp;D Award</h3>
+      <p style="margin:0 0 10px;font-size:15px;line-height:1.65;color:#3a3833;font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif;">GlobalFoundries finalized a definitive agreement with the Commerce Department&rsquo;s CHIPS R&amp;D Office on Dec 9: up to $300 million over five years, milestone-based, to establish a U.S. Photonics Technology Center and advance silicon photonics wafer technology, novel optical materials and advanced packaging including 3D hybrid bonding for near- and co-packaged optics. Building on its SCALE platform, GF targets &mdash; its stated goal, not a demonstrated result &mdash; a 5&times; energy-efficiency increase over current-generation optical interconnect. It is the specialty-foundry counterpart to the logic story above: when copper runs out of reach, the fab roadmap bends toward light.</p>
+      <p style="margin:0;font-size:13px;font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif;"><a href="https://gf.com/news-and-events/news/globalfoundries-and-u-s-department-of-commerce-finalize-300-million-rd-award-to-advance-american-silicon-photonics-leadership/" style="color:#e44d1b;font-weight:700;text-decoration:none;">Source: GlobalFoundries (Dec 9) &rarr;</a></p>
+    </article>
+    <p style="margin:26px 0 0;text-align:center;font-style:italic;color:#8a7a55;font-size:14px;">by Your Tech Sommelier</p>
+  </div>
+</section>
+    </div>
+
+        <div class="edition-panel" id="foundry-2026-12-04" hidden>
 <section style="background:#f6f2e7;font-family:Georgia,'Times New Roman',serif;padding:36px 18px;color:#171a1c;">
   <div style="max-width:740px;margin:0 auto;">
     <p style="margin:0 0 8px;font-size:12px;letter-spacing:3px;text-transform:uppercase;color:#8a7a55;font-weight:700;font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif;">December 4, 2026 &middot; Weekly Edition</p>
