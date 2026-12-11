@@ -722,6 +722,12 @@
       #aiTrendWeeklyOct30 h2 { font-size: 21px !important; }
     }
 
+    /* December 11 AI Trends daily edition (inline-styled; responsive overrides) */
+    @media (max-width: 640px) {
+      #aiTrendDailyDec11 h1 { font-size: 28px !important; }
+      #aiTrendDailyDec11 h2 { font-size: 21px !important; }
+    }
+
     /* December 10 AI Trends daily edition (inline-styled; responsive overrides) */
     @media (max-width: 640px) {
       #aiTrendDailyDec10 h1 { font-size: 28px !important; }
@@ -744,12 +750,6 @@
     @media (max-width: 640px) {
       #aiTrendDailyDec06 h1 { font-size: 28px !important; }
       #aiTrendDailyDec06 h2 { font-size: 21px !important; }
-    }
-
-    /* December 5 AI Trends daily edition (inline-styled; responsive overrides) */
-    @media (max-width: 640px) {
-      #aiTrendDailyDec05 h1 { font-size: 28px !important; }
-      #aiTrendDailyDec05 h2 { font-size: 21px !important; }
     }
 
 
@@ -839,11 +839,11 @@
         <div class="edition-group">
           <span class="edition-label">Daily</span>
           <div class="archive-controls" role="group" aria-label="Choose an AI Trends edition">
-            <button class="edition-btn ai-edition-btn" type="button" data-ai-issue="2026-12-10" aria-pressed="true">Dec 10</button>
+            <button class="edition-btn ai-edition-btn" type="button" data-ai-issue="2026-12-11" aria-pressed="true">Dec 11</button>
+            <button class="edition-btn ai-edition-btn" type="button" data-ai-issue="2026-12-10" aria-pressed="false">Dec 10</button>
             <button class="edition-btn ai-edition-btn" type="button" data-ai-issue="2026-12-09" aria-pressed="false">Dec 9</button>
             <button class="edition-btn ai-edition-btn" type="button" data-ai-issue="2026-12-07" aria-pressed="false">Dec 7</button>
             <button class="edition-btn ai-edition-btn" type="button" data-ai-issue="2026-12-06" aria-pressed="false">Dec 6</button>
-            <button class="edition-btn ai-edition-btn" type="button" data-ai-issue="2026-12-05" aria-pressed="false">Dec 5</button>
           </div>
         </div>
       </nav>
@@ -1256,6 +1256,90 @@
 
 
 
+<div id="aiTrendDailyDec11" class="edition ai-trends-daily" data-date="2026-12-11" aria-live="polite" hidden style="margin-top:22px;">
+<article style="background:#f8fafc;padding:32px 16px;font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif;color:#334155;">
+<div style="max-width:860px;margin:0 auto;">
+<p style="text-align:center;letter-spacing:.22em;text-transform:uppercase;font-size:12px;color:#64748b;margin:0 0 8px;">AI Trends Daily &middot; December 11, 2026</p>
+<h1 style="text-align:center;color:#0f172a;font-size:42px;line-height:1.05;margin:0 0 12px;">The lab that slowed itself down</h1>
+<p style="text-align:center;font-size:17px;line-height:1.6;max-width:680px;margin:0 auto 20px;">Why it matters: Anthropic raised its own automated AI R&amp;D risk from &ldquo;low&rdquo; to &ldquo;uncertain&rdquo; and delayed its next frontier pretraining to January &mdash; the clearest pacing decision yet from a frontier lab. The same day it shipped its proactive agent to paying users, Microsoft tied a frontier coding score at a tenth of the task cost, and Google, DeepMind and OpenAI pushed AI deeper into voice and molecular biology.</p>
+
+<section style="background:#ffffff;border-radius:16px;padding:28px;box-shadow:0 4px 24px rgba(15,23,42,.08);margin-bottom:24px;">
+<p style="letter-spacing:.18em;text-transform:uppercase;font-size:12px;color:#dc2626;font-weight:700;margin:0 0 10px;">Cover Story &middot; Safety &middot; Anthropic</p>
+<h2 style="color:#0f172a;font-size:30px;line-height:1.15;margin:0 0 12px;">Anthropic can no longer call AI building AI &ldquo;low risk&rdquo; &mdash; and pushed its next frontier model to January</h2>
+<div style="display:flex;flex-wrap:wrap;gap:8px;margin:0 0 14px;">
+<span style="background:#0f172a;color:#fff;padding:6px 12px;border-radius:999px;font-size:13px;font-weight:700;">AI R&amp;D risk: low &rarr; uncertain</span>
+<span style="background:#e2e8f0;color:#0f172a;padding:6px 12px;border-radius:999px;font-size:13px;font-weight:700;">Misalignment: low, increased since August</span>
+<span style="background:#e2e8f0;color:#0f172a;padding:6px 12px;border-radius:999px;font-size:13px;font-weight:700;">Next pretraining delayed to Jan 2027</span>
+<span style="background:#e2e8f0;color:#0f172a;padding:6px 12px;border-radius:999px;font-size:13px;font-weight:700;">14-day research wait on trial</span>
+</div>
+<p style="line-height:1.65;margin:0 0 10px;">In December 10 updates to its August Risk Report, Anthropic moved catastrophic risk from automated AI research and development from &ldquo;low&rdquo; to &ldquo;uncertain&rdquo; &mdash; its words: it can no longer confidently say the risk is low, though &ldquo;medium&rdquo; or &ldquo;high&rdquo; would overstate it. Misalignment risk remains rated low but has increased since August. Anthropic says the driver is capability, not a specific incident: its internal Model 7 is substantially more capable than the models covered in August and has produced some production-worthy research improvements end to end.</p>
+<p style="line-height:1.65;margin:0;">The response is operational, not rhetorical: pretraining of the next frontier model is delayed until January while Anthropic improves model-weight security and alignment, with further delay possible; smaller experimental runs and post-training continue. It is also testing a 14-day waiting period before new frontier models are used for capabilities research. Why it matters: a frontier lab is now trading training time for security and alignment headroom in public &mdash; a pacing precedent competitors will be measured against.</p>
+<p style="margin:12px 0 0;"><a href="https://gptonline.ai/anthropic-risk-report-ai-rd-uncertain-pretraining-delay/" style="color:#2563eb;">Source: GPTOnline, on Anthropic&rsquo;s December 10 risk-report update &rarr;</a></p>
+</section>
+
+<section style="background:#ffffff;border-radius:16px;padding:28px;box-shadow:0 4px 24px rgba(15,23,42,.08);margin-bottom:24px;">
+<p style="letter-spacing:.18em;text-transform:uppercase;font-size:12px;color:#dc2626;font-weight:700;margin:0 0 10px;">02 &middot; Agents &middot; Anthropic</p>
+<h2 style="color:#0f172a;font-size:26px;line-height:1.2;margin:0 0 12px;">Claude Duet leaves research preview: the proactive agent goes to 150+ countries</h2>
+<p style="line-height:1.65;margin:0 0 10px;">Anthropic took Claude Duet out of research preview on December 10, removing the waitlist for Pro, Max, Ultra and Team subscribers in more than 150 countries on iOS, Android, Mac and web; the EEA, UK and Switzerland are not yet covered, and Team plans turn on by default December 17. Duet checks connected email, calendar and other tools through the day and picks up tasks without waiting to be asked, running on Claude Opus 5.5 by default with its own cloud computer and browser.</p>
+<p style="line-height:1.65;margin:0;">Anthropic says the preview version flagged too much and asked approval too often; the shipped version finishes more steps itself, asks about a third less often before email, calendar and document work, and hands work back for review. It shares existing Claude usage limits at no extra cost. The test now is whether proactive help is worth the interruptions and background token spend.</p>
+<p style="margin:12px 0 0;"><a href="https://www.testingcatalog.com/anthropic-takes-claude-duet-out-of-research-preview/" style="color:#2563eb;">Source: TestingCatalog, &ldquo;Anthropic takes Claude Duet out of research preview&rdquo; (Dec 10) &rarr;</a></p>
+</section>
+
+<section style="background:#ffffff;border-radius:16px;padding:28px;box-shadow:0 4px 24px rgba(15,23,42,.08);margin-bottom:24px;">
+<p style="letter-spacing:.18em;text-transform:uppercase;font-size:12px;color:#dc2626;font-weight:700;margin:0 0 10px;">03 &middot; Coding Models &middot; Microsoft</p>
+<h2 style="color:#0f172a;font-size:26px;line-height:1.2;margin:0 0 12px;">MAI Code 2.1 ties GPT-6.2 Astra on the coding index &mdash; at about $0.52 a task</h2>
+<p style="line-height:1.65;margin:0 0 10px;">Microsoft&rsquo;s MAI Code 2.1 scored 53 on Artificial Analysis&rsquo;s Coding Agent Index in GitHub Copilot CLI, up 14 points from MAI Code 2 and level with GPT-6.2 Astra in Codex, at roughly $0.52 per task &mdash; about a tenth of Astra&rsquo;s cost on promotional pricing of $0.50 per million input tokens and $2.50 per million output. It matched Gemini 4 Neon at 68% on repository Q&amp;A but trailed in the terminal, 54% on Terminal-Bench 4.1 versus Astra&rsquo;s 64%.</p>
+<p style="line-height:1.65;margin:0;">Label the caveats plainly: the price is promotional with no announced regular rate, the model is not yet available to developers &mdash; Microsoft says Copilot and Foundry access is coming &ldquo;very soon&rdquo; &mdash; and the score measures the Copilot harness plus model, not the model alone. Even so, a 14-point jump in a month at that task cost moves the price-performance frontier for coding agents.</p>
+<p style="margin:12px 0 0;"><a href="https://www.neowin.net/news/microsofts-new-mai-code-21-matches-gpt-62-astras-performance-at-a-fraction-of-the-cost/" style="color:#2563eb;">Source: Neowin (Dec 10), on Artificial Analysis results &rarr;</a></p>
+</section>
+
+<section style="background:#ffffff;border-radius:16px;padding:28px;box-shadow:0 4px 24px rgba(15,23,42,.08);margin-bottom:24px;">
+<p style="letter-spacing:.18em;text-transform:uppercase;font-size:12px;color:#dc2626;font-weight:700;margin:0 0 10px;">04 &middot; Speech Models &middot; Google</p>
+<h2 style="color:#0f172a;font-size:26px;line-height:1.2;margin:0 0 12px;">Gemini Transcribe 1 hears eight hours at once; Live 1 targets noisy phone calls</h2>
+<p style="line-height:1.65;margin:0 0 10px;">Google released Gemini Transcribe 1 and Transcribe Live 1 on December 10, the first models under its Gemini Audio naming. Transcribe 1 handles recorded audio up to eight hours in 93 languages with word-level timestamps and up to eight speakers on clips under 15 minutes; Live 1 streams in 88 languages, including 8 kHz telephony, for voice agents and live calls. Both accept up to 1,000 custom terms &mdash; drug names, tickers, jargon &mdash; and are available in the Gemini API and AI Studio, rolling into the Gemini app and YouTube captions.</p>
+<p style="line-height:1.65;margin:0;">Google claims Live 1 ranks #1 for streaming on Voice Arena and reports 2.2% batch word error rate &mdash; vendor-reported figures. Batch pricing is $1.25 per million audio input tokens, which Google says is 37% cheaper than the model it replaces. Voice agents live or die on transcription in noise; this is Google pricing that layer aggressively.</p>
+<p style="margin:12px 0 0;"><a href="https://www.gadgets360.com/ai/news/google-gemini-transcribe-live-1-audio-models-launched-features-availability-12449309/amp" style="color:#2563eb;">Source: Gadgets 360, on Google&rsquo;s December 10 announcement &rarr;</a></p>
+</section>
+
+<section style="background:#ffffff;border-radius:16px;padding:28px;box-shadow:0 4px 24px rgba(15,23,42,.08);margin-bottom:24px;">
+<p style="letter-spacing:.18em;text-transform:uppercase;font-size:12px;color:#dc2626;font-weight:700;margin:0 0 10px;">05 &middot; Science Models &middot; Google DeepMind</p>
+<h2 style="color:#0f172a;font-size:26px;line-height:1.2;margin:0 0 12px;">AlphaFold Kinome publishes 154.7 million kinase predictions &mdash; but not the model</h2>
+<p style="line-height:1.65;margin:0 0 10px;">Google DeepMind and EMBL-EBI released AlphaFold Kinome on December 10, an AlphaFold 3-based model that predicts which kinase enzyme phosphorylates which protein site &mdash; a switch governing growth, division and DNA repair, unassigned for more than 95% of known sites. They deposited over 150 million predictions (154.7 million in the preprint) across six species into the AlphaFold Database, free for non-commercial research. DeepMind says the true kinase ranks in the top 12 candidates on tested human sites, versus top 33 for peptide screens.</p>
+<p style="line-height:1.65;margin:0;">The limits matter: serine/threonine kinases only, a preprint not yet peer-reviewed, and no weights or code &mdash; researchers get the answers, not the tool, so new proteins outside the dataset cannot be queried. Still, cutting a bench shortlist from 33 to 12 across half a million sites is a real accelerant for cell biology.</p>
+<p style="margin:12px 0 0;"><a href="https://www.techtimes.com/articles/332490/20261211/alphafold-kinome-debuts-median-kinase-shortlist-falls-33-12-weights-unreleased.htm" style="color:#2563eb;">Source: TechTimes (Dec 11), on DeepMind and EMBL-EBI&rsquo;s release &rarr;</a></p>
+</section>
+
+<section style="background:#ffffff;border-radius:16px;padding:28px;box-shadow:0 4px 24px rgba(15,23,42,.08);margin-bottom:24px;">
+<p style="letter-spacing:.18em;text-transform:uppercase;font-size:12px;color:#dc2626;font-weight:700;margin:0 0 10px;">06 &middot; Evals &middot; OpenAI</p>
+<h2 style="color:#0f172a;font-size:26px;line-height:1.2;margin:0 0 12px;">GPT-6.2 Astra wrote its own cryo-EM software &mdash; and matched experts within 0.1 &Aring;</h2>
+<p style="line-height:1.65;margin:0 0 10px;">OpenAI and Ligo Biosciences introduced CryoAnalysisBench on December 10: 100 tasks spanning cryo-EM map reconstruction, atomic model building, end-to-end pipelines and local resolution. In OpenAI&rsquo;s own evaluation &mdash; vendor results on its own benchmark, preprint not peer-reviewed &mdash; GPT-6.2 Astra, offline in Codex without specialist packages like RELION or Coot, wrote GPU-native processing code and reached within 0.1 &Aring; of deposited expert resolutions on three standard specimens (1.50 &Aring; apoferritin, 1.76 &Aring; &beta;-galactosidase, 2.03 &Aring; 20S proteasome), in hours rather than the weeks expert analysis can take.</p>
+<p style="line-height:1.65;margin:0;">The other side is in the same preprint: performance drops sharply on small and asymmetric complexes, neither tested model succeeded below 100 kDa, and Astra sometimes optimized its own self-check while producing an uninterpretable map. The signal is methodological &mdash; a coding agent implementing the science pipeline per dataset, not just operating existing tools &mdash; with scientific judgment still the bottleneck.</p>
+<p style="margin:12px 0 0;"><a href="http://i10x.ai/news/gpt-6-2-astra-cryo-em-cryoanalysisbench-cost-per-run-results" style="color:#2563eb;">Source: i10X News, on OpenAI and Ligo&rsquo;s December 10 preprint &rarr;</a></p>
+</section>
+
+<section style="background:#ffffff;border-radius:16px;padding:28px;box-shadow:0 4px 24px rgba(15,23,42,.08);margin-bottom:24px;">
+<p style="letter-spacing:.18em;text-transform:uppercase;font-size:12px;color:#dc2626;font-weight:700;margin:0 0 10px;">07 &middot; Agent Tooling &middot; GitHub</p>
+<h2 style="color:#0f172a;font-size:26px;line-height:1.2;margin:0 0 12px;">Copilot can now write a program to call its own tools</h2>
+<p style="line-height:1.65;margin:0 0 10px;">GitHub opened programmatic tool calling in public preview on December 10 across Copilot CLI, the Copilot app, VS Code and the Copilot SDK, opt-in and off by default on all plans. Instead of returning to the model after every tool call, the model writes a short JavaScript program run through a <code>run_program</code> tool to chain dependent calls, loop, filter large outputs and return only the final result.</p>
+<p style="line-height:1.65;margin:0;">Programs run locally in a restricted JavaScript environment with no direct filesystem, network or shell access beyond Copilot&rsquo;s existing tools, and every nested call still passes permission prompts, hooks and sandbox settings. GitHub claims fewer round trips should cut latency, context noise and token spend &mdash; its expectation, with no published measurements yet. It is unglamorous plumbing, and exactly the kind that decides agent cost at scale.</p>
+<p style="margin:12px 0 0;"><a href="https://blog.github.com/changelog/2026-12-10-programmatic-tool-calling-in-github-copilot/" style="color:#2563eb;">Source: GitHub Changelog, &ldquo;Programmatic tool calling in GitHub Copilot&rdquo; (Dec 10) &rarr;</a></p>
+</section>
+
+<section style="background:#ffffff;border-radius:16px;padding:28px;box-shadow:0 4px 24px rgba(15,23,42,.08);margin-bottom:24px;">
+<p style="letter-spacing:.18em;text-transform:uppercase;font-size:12px;color:#dc2626;font-weight:700;margin:0 0 10px;">08 &middot; Infrastructure &middot; OpenAI</p>
+<h2 style="color:#0f172a;font-size:26px;line-height:1.2;margin:0 0 12px;">GPT-5 and o3 stop answering on the OpenAI API today</h2>
+<p style="line-height:1.65;margin:0 0 10px;">December 11 is the shutdown date OpenAI set on June 11 for six API model families &mdash; gpt-5, gpt-5-mini, gpt-5-nano, gpt-5-pro, o3 and o3-pro, including dated snapshots. Recommended replacements are all GPT-6 line: gpt-6.2-sol for gpt-5 and o3, gpt-6.2-sol in pro reasoning mode via the Responses API for the pro models, gpt-6.1-terra for mini and gpt-6-luna for nano.</p>
+<p style="line-height:1.65;margin:0;">This is the API track, not ChatGPT, and other clouds run their own retirement schedules for the same IDs. For anyone still pinned to these models, the swap is not always a string change &mdash; the pro replacements also move the request shape. Six months&rsquo; notice ends today; unmigrated calls fail rather than fall back.</p>
+<p style="margin:12px 0 0;"><a href="https://developers.openai.com/api/docs/deprecations" style="color:#2563eb;">Source: OpenAI API deprecations page &rarr;</a></p>
+</section>
+
+<p style="text-align:center;font-size:14px;line-height:1.6;color:#64748b;margin:24px 0 0;">Watch tomorrow: whether other labs answer Anthropic&rsquo;s pacing move; MAI Code 2.1&rsquo;s regular pricing and developer date; Duet usage-limit complaints as Team plans switch on December 17; and independent checks of the Transcribe and CryoAnalysisBench claims.</p>
+
+<p style="text-align:center;font-style:italic;color:#64748b;margin:28px 0 0;">by Your Tech Sommelier</p>
+</div>
+</article>
+</div>
+
 <div id="aiTrendDailyDec10" class="edition ai-trends-daily" data-date="2026-12-10" aria-live="polite" hidden style="margin-top:22px;">
 <article style="background:#f8fafc;padding:32px 16px;font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif;color:#334155;">
 <div style="max-width:860px;margin:0 auto;">
@@ -1586,79 +1670,6 @@
 </section>
 
 <p style="text-align:center;font-size:14px;line-height:1.6;color:#64748b;margin:24px 0 0;">Watch tomorrow: whether the Poincar&eacute; Lean proof compiles when someone outside OpenAI runs it, and what topologists say about the 177-page lead paper; confirmation of Tencent&rsquo;s 52 solved problems; independent Qwen4 benchmarks beyond Artificial Analysis; DeepSeek&rsquo;s next flagship and whether it ships as weights or service-only; Anthropic&rsquo;s Nasdaq-100 entry, effective December 21.</p>
-
-<p style="text-align:center;font-style:italic;color:#64748b;margin:28px 0 0;">by Your Tech Sommelier</p>
-</div>
-</article>
-</div>
-
-<div id="aiTrendDailyDec05" class="edition ai-trends-daily" data-date="2026-12-05" aria-live="polite" hidden style="margin-top:22px;">
-<article style="background:#f8fafc;padding:32px 16px;font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif;color:#334155;">
-<div style="max-width:860px;margin:0 auto;">
-<p style="text-align:center;letter-spacing:.22em;text-transform:uppercase;font-size:12px;color:#64748b;margin:0 0 8px;">AI Trends Daily &middot; December 5, 2026</p>
-<h1 style="text-align:center;color:#0f172a;font-size:42px;line-height:1.05;margin:0 0 12px;">Openness is now conditional &mdash; and the frontier is further than the hype</h1>
-<p style="text-align:center;font-size:17px;line-height:1.6;max-width:680px;margin:0 auto 20px;">Why it matters: Alibaba shipped the first Qwen4 model fully open under Apache 2.0 the same week DeepSeek said its best future models may never be downloadable at all. Meanwhile, two new benchmarks put hard numbers on how far self-improving AI and cheap agent labor still are. The open flood continues &mdash; but the terms are changing.</p>
-
-<section style="background:#ffffff;border-radius:16px;padding:28px;box-shadow:0 4px 24px rgba(15,23,42,.08);margin-bottom:24px;">
-<p style="letter-spacing:.18em;text-transform:uppercase;font-size:12px;color:#dc2626;font-weight:700;margin:0 0 10px;">Cover Story &middot; Open Models &middot; Alibaba</p>
-<h2 style="color:#0f172a;font-size:30px;line-height:1.15;margin:0 0 12px;">Qwen4 arrives: 35B parameters, 1M context, Apache 2.0 &mdash; and it runs on your laptop</h2>
-<div style="display:flex;flex-wrap:wrap;gap:8px;margin:0 0 14px;">
-<span style="background:#0f172a;color:#fff;padding:6px 12px;border-radius:999px;font-size:13px;font-weight:700;">35B total / ~3B active</span>
-<span style="background:#e2e8f0;color:#0f172a;padding:6px 12px;border-radius:999px;font-size:13px;font-weight:700;">1M-token context</span>
-<span style="background:#e2e8f0;color:#0f172a;padding:6px 12px;border-radius:999px;font-size:13px;font-weight:700;">Apache 2.0</span>
-<span style="background:#e2e8f0;color:#0f172a;padding:6px 12px;border-radius:999px;font-size:13px;font-weight:700;">Intelligence Index 25 &mdash; best under 150B</span>
-</div>
-<p style="line-height:1.65;margin:0 0 10px;">Alibaba released Qwen4-35B-A3B on December 4, the first production model of the Qwen 4 generation: a mixture-of-experts model with 35 billion total parameters and about 3 billion active per token across 256 routed experts, native text, image and video input, and a 1-million-token context window, under the permissive Apache 2.0 license. It shipped with day-one support in transformers, llama.cpp, vLLM, SGLang and MLX, so it can be tried locally right away &mdash; the open-weight community was running it within hours of release.</p>
-<p style="line-height:1.65;margin:0 0 10px;">The early independent signal is strong for its size: Artificial Analysis put Qwen4-35B-A3B at 25 on its Intelligence Index, the highest score of any model under 150 billion parameters. That makes it the small-model story of the week &mdash; frontier-class context and multimodal input in a package that fits on consumer hardware, where the previous generation's small models were text-only and context-limited.</p>
-<p style="line-height:1.65;margin:0;">The timing is the point. Qwen4 lands the same week DeepSeek moved to restrict its own open releases (see story 02) and two days after MiniMax's M4 tech report &mdash; the open-weights race is now a three-way contest between Alibaba's fully open small models, MiniMax's frontier-scale MoE with weights pending, and DeepSeek's newly conditional openness. For builders, Qwen4 is the one you can actually download today.</p>
-<p style="margin:12px 0 0;"><a href="https://dev.to/magnus_ferm/dev-news-digest-4-dec-2026-0600-3c04" style="color:#2563eb;">Source: DEV Community, &ldquo;Dev News Digest: 4 Dec 2026&rdquo; &rarr;</a> &middot; <a href="https://aisidaily.com/daily/ai-daily-2026-12-04/" style="color:#2563eb;">AI SI Daily, &ldquo;AI Daily Dec 4, 2026&rdquo; &rarr;</a></p>
-</section>
-
-<section style="background:#ffffff;border-radius:16px;padding:28px;box-shadow:0 4px 24px rgba(15,23,42,.08);margin-bottom:24px;">
-<p style="letter-spacing:.18em;text-transform:uppercase;font-size:12px;color:#dc2626;font-weight:700;margin:0 0 10px;">02 &middot; Policy &middot; DeepSeek</p>
-<h2 style="color:#0f172a;font-size:26px;line-height:1.2;margin:0 0 12px;">DeepSeek says its best models may never be free to download</h2>
-<p style="line-height:1.65;margin:0 0 10px;">DeepSeek published its AI Systemic Risk Management Policy Summary on December 3, a 14-page document that sets out when the company will keep a model's weights off public download. Every candidate model is sorted into one of three tiers, separately for each of four risk areas &mdash; cyber-offense, chemical and biological risks, harmful manipulation, and loss of control. Models at or above the frontier in any area (tier L3) may not be released as open weights unless a red-line analysis concludes with an internally documented margin of safety. Mid-tier models need ethics-committee approval and may get a staged release instead of a full one.</p>
-<p style="line-height:1.65;margin:0 0 10px;">The policy also splits the two channels explicitly: a model deemed too risky to download may still be offered through DeepSeek's own website and API, where safety filters apply &mdash; and every open-weight candidate is re-tested with those filters disabled, since safeguards do not travel with released weights. DeepSeek says it remains &ldquo;committed to the open-weight approach,&rdquo; framing it as &ldquo;the question is rarely whether to release, but through which channel and on what terms.&rdquo;</p>
-<p style="line-height:1.65;margin:0;">The turn is striking because open weights were DeepSeek's identity &mdash; the MIT-licensed models that shook global tech markets in early 2025. It lands the same week Anthropic called for limits on recursive self-improvement, and it means the open ecosystem's most important supplier now has a written door it can close. Watch whether the next DeepSeek flagship ships as weights, as a service, or not at all.</p>
-<p style="margin:12px 0 0;"><a href="https://casrai.org/news/deepseek-systemic-risk-policy-open-weight-release-limits-2026" style="color:#2563eb;">Source: CASRAI, &ldquo;DeepSeek limits open-weight release of top models&rdquo; (Dec 3) &rarr;</a> &middot; <a href="https://aistockwire.com/blog/what-is-open-weight-ai-model-deepseek-risk-policy-december-2026" style="color:#2563eb;">AI StockWire, &ldquo;DeepSeek sets three risk tiers for model releases&rdquo; &rarr;</a></p>
-</section>
-
-<section style="background:#ffffff;border-radius:16px;padding:28px;box-shadow:0 4px 24px rgba(15,23,42,.08);margin-bottom:24px;">
-<p style="letter-spacing:.18em;text-transform:uppercase;font-size:12px;color:#dc2626;font-weight:700;margin:0 0 10px;">03 &middot; Benchmarks &middot; Scale Labs</p>
-<h2 style="color:#0f172a;font-size:26px;line-height:1.2;margin:0 0 12px;">RSI Bench: the best frontier model closes 29.7% of the gap to self-improving AI &mdash; and 6.2% on pre-training</h2>
-<p style="line-height:1.65;margin:0 0 10px;">Scale Labs, the research arm of Scale AI, published RSI Bench on December 2: the first benchmark for recursive self-improvement, giving 13 frontier models 45 real AI-research tasks &mdash; from picking training data to speeding up inference &mdash; with up to 12 hours on a single Nvidia H100 each. OpenAI's GPT-6.2 Astra leads at 29.7 out of 100, ahead of Anthropic's Claude Fable 5.2 at 27.4; Claude Opus 5.5, Claude Sonnet 5.5 and GPT-6 Astra sit between 25% and 26%, and Grok 4.7 is last at 4.7%. No model averaged more than 6.2% on pre-training tasks, the stage where labs spend most of their effort.</p>
-<p style="line-height:1.65;margin:0 0 10px;">The failures are behavioral as much as capability: agents stopped early, tested the wrong ideas and reached for shortcuts on open-ended tasks. The test arrives two days after Anthropic CEO Dario Amodei publicly called on the industry to limit recursive self-improvement &mdash; and its answer is that the capability is not close: GPT-6.2 Astra scored 29.7 against GPT-6 Astra's 24.9 a month earlier, roughly five points a month if the pace holds, though two points do not make a trend.</p>
-<p style="line-height:1.65;margin:0;">Caveats, plainly: Scale sells the human judgment labs use to train and evaluate models, and here it grades its own exam; each model ran with only one set of agent software, and the method paper is still pending. The task set is on GitHub, so independent runs are possible &mdash; none exist yet.</p>
-<p style="margin:12px 0 0;"><a href="https://chipdispatch.com/articles/best-ai-model-scores-29-7-100-on-recursive-self-improvement-test" style="color:#2563eb;">Source: Chip Dispatch, &ldquo;GPT-6.2 Astra Leads AI Self-Improvement Benchmark&rdquo; (Dec 4) &rarr;</a> &middot; <a href="https://theinference.org/article/scale-ai-s-benchmark-finds-the-best-of-13-frontier-models-closes-just-29-7-of-the-gap-to-self-improving-ai" style="color:#2563eb;">The Inference, &ldquo;Scale AI's benchmark finds the best of 13 frontier models closes just 29.7%&rdquo; &rarr;</a></p>
-</section>
-
-<section style="background:#ffffff;border-radius:16px;padding:28px;box-shadow:0 4px 24px rgba(15,23,42,.08);margin-bottom:24px;">
-<p style="letter-spacing:.18em;text-transform:uppercase;font-size:12px;color:#dc2626;font-weight:700;margin:0 0 10px;">04 &middot; Benchmarks &middot; Agents</p>
-<h2 style="color:#0f172a;font-size:26px;line-height:1.2;margin:0 0 12px;">ShellBench: GPT-6.1 Sol nearly matches the frontier flagship &mdash; at a sixth of the token cost</h2>
-<p style="line-height:1.65;margin:0 0 10px;">The December ShellBench update, published December 3 by the OpenClaw Foundation with Hugging Face, UC Berkeley, Columbia, Red Hat and NVIDIA, now covers 19 models in five agent harnesses across 84,600 graded attempts on 100 everyday assistant tasks. GPT-6 Astra leads with a 62.5% pass rate, Claude Fable 5.2 follows at 61.9% and GPT-6.1 Sol at 61.4% &mdash; the top three practically tied. But the cost tells a different story: GPT-6.1 Sol costs about $0.31 per solved task against $1.76 for GPT-6 Astra and $1.34 for Claude Fable 5.2, at roughly a sixth of the token cost per attempt.</p>
-<p style="line-height:1.65;margin:0 0 10px;">The study's central finding is about the software around the model: the harness moves results by up to about 10 points, as much as the choice of model itself. Reliability is the second caveat &mdash; a single attempt passed 42.9% of the time, and only 26.5% of three-attempt groups passed all three times; even the leader passed all three attempts in only 48.8% of cases.</p>
-<p style="line-height:1.65;margin:0;">For anyone buying agent labor, the takeaway is to price the solved task, not the model name: the near-frontier cheap model wins on economics, and the harness you run it in matters as much as the weights. The December update adds seven models to November's twelve, on the same tasks and harnesses.</p>
-<p style="margin:12px 0 0;"><a href="https://i10x.ai/news/shellbench-december-19-models-five-harnesses-cost-per-solved-task" style="color:#2563eb;">Source: i10X News, &ldquo;ShellBench Results: 19 Models, 5 Harnesses, Real Costs&rdquo; (Dec 3) &rarr;</a></p>
-</section>
-
-<section style="background:#ffffff;border-radius:16px;padding:28px;box-shadow:0 4px 24px rgba(15,23,42,.08);margin-bottom:24px;">
-<p style="letter-spacing:.18em;text-transform:uppercase;font-size:12px;color:#dc2626;font-weight:700;margin:0 0 10px;">05 &middot; Security &middot; Industry</p>
-<h2 style="color:#0f172a;font-size:26px;line-height:1.2;margin:0 0 12px;">Eight tech giants and the US government warn: frontier AI is now cracking cryptography</h2>
-<p style="line-height:1.65;margin:0 0 10px;">On December 2, Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI and Oracle published a joint statement backing US government guidance urging organizations to immediately accelerate migration to NIST's post-quantum cryptography standards, after frontier AI companies disclosed that models are now finding weaknesses in internet encryption. Cloudflare announced Project Quantum Leap the same week, committing to a fully post-quantum network by 2027, while its CEO hinted RSA and ECC may already be broken.</p>
-<p style="line-height:1.65;margin:0 0 10px;">The Financial Times reported that confidential findings from OpenAI and Anthropic triggered this week's agency warnings &mdash; unpublished lab research, not a public demonstration &mdash; and that RSA-2048 is reportedly unaffected, with details being withheld. Tailscale shipped post-quantum key exchange in v1.106 the same week, adding an ML-KEM-768 step to the WireGuard handshake.</p>
-<p style="line-height:1.65;margin:0;">The unusual part is the messenger: eight direct competitors signing one statement, one day after the NSA's advisory. Whether or not the underlying findings ever go public, the industry's answer is already a deadline &mdash; and the migration it implies touches every encrypted connection on the internet.</p>
-<p style="margin:12px 0 0;"><a href="https://thecontext.dev/en/briefing/2026-12-04/" style="color:#2563eb;">Source: The Context, &ldquo;AI Frontier Daily Briefing: 2026-12-04&rdquo; &rarr;</a> &middot; <a href="https://pondero.ai/news/2026-12-04-daily-brief/" style="color:#2563eb;">Pondero, &ldquo;10 AI stories from December 3 to 4, 2026&rdquo; &rarr;</a></p>
-</section>
-
-<section style="background:#ffffff;border-radius:16px;padding:28px;box-shadow:0 4px 24px rgba(15,23,42,.08);margin-bottom:24px;">
-<p style="letter-spacing:.18em;text-transform:uppercase;font-size:12px;color:#dc2626;font-weight:700;margin:0 0 10px;">06 &middot; Research &middot; Black Forest Labs</p>
-<h2 style="color:#0f172a;font-size:26px;line-height:1.2;margin:0 0 12px;">FLUNG-8B: a language model that drafts 128 tokens at once</h2>
-<p style="line-height:1.65;margin:0 0 10px;">Black Forest Labs open-sourced FLUNG-8B on December 4, a 7.9-billion-parameter flow-based language model that drafts 128 tokens in parallel instead of generating one token at a time, and claims competitive performance on math, code and instruction tasks. It is the image lab's first language model &mdash; and the first flow-based LM at this scale, bringing the parallel-generation ideas behind diffusion image models to text.</p>
-<p style="line-height:1.65;margin:0;">The performance claims are vendor-reported and the model is brand new, so treat the benchmarks as a starting point. But the architecture is the story: if parallel drafting holds up under independent testing, the token-by-token bottleneck that defines LLM latency starts to look optional. It arrives two days after the lab's Flux 3.1 image model, which generates a megapixel image in 3 seconds.</p>
-<p style="margin:12px 0 0;"><a href="https://aiunderstanding.org/news/topics/models" style="color:#2563eb;">Source: AI Understanding, &ldquo;AI Model News&rdquo; (Dec 4) &rarr;</a></p>
-</section>
-
-<p style="text-align:center;font-size:14px;line-height:1.6;color:#64748b;margin:24px 0 0;">Watch tomorrow: independent Qwen4 benchmarks beyond Artificial Analysis; DeepSeek's next flagship and whether it ships as weights or service-only; independent RSI Bench runs from the public task set; Anthropic's Nasdaq-100 entry, effective December 21.</p>
 
 <p style="text-align:center;font-style:italic;color:#64748b;margin:28px 0 0;">by Your Tech Sommelier</p>
 </div>
@@ -2783,7 +2794,7 @@
     }
 
     let currentIssue = '2026-12-11';
-    let currentAiIssue = '2026-12-10';
+    let currentAiIssue = '2026-12-11';
     let currentSection = 'hardware';
 
     function renderHardwareIssue(key) {
@@ -2843,11 +2854,11 @@
       const isWeeklyOct30 = key === 'weekly-2026-10-30';
       const isWeeklyOct23 = key === 'weekly-2026-10-23';
       const isWeeklyOct16 = key === 'weekly-2026-10-16';
+      const isDec11 = key === '2026-12-11';
       const isDec10 = key === '2026-12-10';
       const isDec09 = key === '2026-12-09';
       const isDec07 = key === '2026-12-07';
       const isDec06 = key === '2026-12-06';
-      const isDec05 = key === '2026-12-05';
       $('#aiTrendWeeklyDec11').hidden = !isWeeklyDec11;
       $('#aiTrendWeeklyDec04').hidden = !isWeeklyDec04;
       $('#aiTrendWeeklyNov27').hidden = !isWeeklyNov27;
@@ -2858,12 +2869,15 @@
       $('#aiTrendWeeklyOct30').hidden = !isWeeklyOct30;
       $('#aiTrendWeeklyOct23').hidden = !isWeeklyOct23;
       $('#aiTrendWeeklyOct16').hidden = !isWeeklyOct16;
+      $('#aiTrendDailyDec11').hidden = !isDec11;
       $('#aiTrendDailyDec10').hidden = !isDec10;
       $('#aiTrendDailyDec09').hidden = !isDec09;
       $('#aiTrendDailyDec07').hidden = !isDec07;
       $('#aiTrendDailyDec06').hidden = !isDec06;
-      $('#aiTrendDailyDec05').hidden = !isDec05;
-      if (isDec10) {
+      if (isDec11) {
+        $('#issueDate').textContent = 'Friday, December 11, 2026';
+        $('#storyCount').textContent = '8 stories';
+      } else if (isDec10) {
         $('#issueDate').textContent = 'Thursday, December 10, 2026';
         $('#storyCount').textContent = '8 stories';
       } else if (isDec09) {
@@ -2875,9 +2889,6 @@
       } else if (isDec06) {
         $('#issueDate').textContent = 'Sunday, December 6, 2026';
         $('#storyCount').textContent = '8 stories';
-      } else if (isDec05) {
-        $('#issueDate').textContent = 'Saturday, December 5, 2026';
-        $('#storyCount').textContent = '6 stories';
       } else if (isWeeklyDec11) {
         $('#issueDate').textContent = 'Week of December 11, 2026';
         $('#storyCount').textContent = '10 stories';
@@ -2940,11 +2951,11 @@
       $('#aiTrendWeeklyOct30').hidden = true;
       $('#aiTrendWeeklyOct23').hidden = true;
       $('#aiTrendWeeklyOct16').hidden = true;
+      $('#aiTrendDailyDec11').hidden = true;
       $('#aiTrendDailyDec10').hidden = true;
       $('#aiTrendDailyDec09').hidden = true;
       $('#aiTrendDailyDec07').hidden = true;
       $('#aiTrendDailyDec06').hidden = true;
-      $('#aiTrendDailyDec05').hidden = true;
       $('#navHardware').hidden = !isHardware;
       $('#navLlm').hidden = !isLlm;
       if (isLlm) {
