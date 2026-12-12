@@ -722,6 +722,12 @@
       #aiTrendWeeklyOct30 h2 { font-size: 21px !important; }
     }
 
+    /* December 12 AI Trends daily edition (inline-styled; responsive overrides) */
+    @media (max-width: 640px) {
+      #aiTrendDailyDec12 h1 { font-size: 28px !important; }
+      #aiTrendDailyDec12 h2 { font-size: 21px !important; }
+    }
+
     /* December 11 AI Trends daily edition (inline-styled; responsive overrides) */
     @media (max-width: 640px) {
       #aiTrendDailyDec11 h1 { font-size: 28px !important; }
@@ -744,12 +750,6 @@
     @media (max-width: 640px) {
       #aiTrendDailyDec07 h1 { font-size: 28px !important; }
       #aiTrendDailyDec07 h2 { font-size: 21px !important; }
-    }
-
-    /* December 6 AI Trends daily edition (inline-styled; responsive overrides) */
-    @media (max-width: 640px) {
-      #aiTrendDailyDec06 h1 { font-size: 28px !important; }
-      #aiTrendDailyDec06 h2 { font-size: 21px !important; }
     }
 
 
@@ -839,11 +839,11 @@
         <div class="edition-group">
           <span class="edition-label">Daily</span>
           <div class="archive-controls" role="group" aria-label="Choose an AI Trends edition">
-            <button class="edition-btn ai-edition-btn" type="button" data-ai-issue="2026-12-11" aria-pressed="true">Dec 11</button>
+            <button class="edition-btn ai-edition-btn" type="button" data-ai-issue="2026-12-12" aria-pressed="true">Dec 12</button>
+            <button class="edition-btn ai-edition-btn" type="button" data-ai-issue="2026-12-11" aria-pressed="false">Dec 11</button>
             <button class="edition-btn ai-edition-btn" type="button" data-ai-issue="2026-12-10" aria-pressed="false">Dec 10</button>
             <button class="edition-btn ai-edition-btn" type="button" data-ai-issue="2026-12-09" aria-pressed="false">Dec 9</button>
             <button class="edition-btn ai-edition-btn" type="button" data-ai-issue="2026-12-07" aria-pressed="false">Dec 7</button>
-            <button class="edition-btn ai-edition-btn" type="button" data-ai-issue="2026-12-06" aria-pressed="false">Dec 6</button>
           </div>
         </div>
       </nav>
@@ -1203,6 +1203,72 @@
 
 
 
+<div id="aiTrendDailyDec12" class="edition ai-trends-daily" data-date="2026-12-12" aria-live="polite" hidden style="margin-top:22px;">
+<article style="background:#f8fafc;padding:32px 16px;font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif;color:#334155;">
+<div style="max-width:860px;margin:0 auto;">
+<p style="text-align:center;letter-spacing:.22em;text-transform:uppercase;font-size:12px;color:#64748b;margin:0 0 8px;">AI Trends Daily &middot; December 12, 2026</p>
+<h1 style="text-align:center;color:#0f172a;font-size:42px;line-height:1.05;margin:0 0 12px;">The model that works overnight</h1>
+<p style="text-align:center;font-size:17px;line-height:1.6;max-width:680px;margin:0 auto 20px;">Why it matters: OpenAI&rsquo;s GPT-6.3 Astra can hear, watch motion, and keep working a single request for up to 24 hours &mdash; at the same API price as its predecessor. The same day, Meta&rsquo;s own long-horizon agent test showed why that autonomy is still hard to trust, and pricing, open weights, and agent tooling all moved underneath.</p>
+<section style="background:#ffffff;border-radius:16px;padding:28px;box-shadow:0 4px 24px rgba(15,23,42,.08);margin-bottom:24px;">
+<p style="letter-spacing:.18em;text-transform:uppercase;font-size:12px;color:#dc2626;font-weight:700;margin:0 0 10px;">Cover Story &middot; Frontier Models &middot; OpenAI</p>
+<h2 style="color:#0f172a;font-size:30px;line-height:1.15;margin:0 0 12px;">GPT-6.3 Astra hears and watches directly &mdash; and can work one request for up to 24 hours</h2>
+<div style="display:flex;flex-wrap:wrap;gap:8px;margin:0 0 14px;">
+<span style="background:#0f172a;color:#fff;padding:6px 12px;border-radius:999px;font-size:13px;font-weight:700;">Persistent mode: up to 24h / turn</span>
+<span style="background:#e2e8f0;color:#0f172a;padding:6px 12px;border-radius:999px;font-size:13px;font-weight:700;">API price unchanged: $8 / $40 per 1M</span>
+<span style="background:#e2e8f0;color:#0f172a;padding:6px 12px;border-radius:999px;font-size:13px;font-weight:700;">Terminal-Bench 4.1: 67.3% at $4.40/task*</span>
+<span style="background:#e2e8f0;color:#0f172a;padding:6px 12px;border-radius:999px;font-size:13px;font-weight:700;">3&times; ChatGPT Astra usage</span>
+</div>
+<p style="line-height:1.65;margin:0 0 10px;">OpenAI released GPT-6.3 Astra on December 11, rolling out in ChatGPT and Codex to Plus, Pro, Business, Edu and Enterprise, and in the API as <code>gpt-6.3-astra</code>. It is the first Astra to take sound and motion in directly as tokens instead of via transcripts and still frames, with a <code>video_read</code> tool that can revisit a segment at higher frame rate. The new Persistent mode &mdash; a toggle in Codex, a beta in the Responses API &mdash; gives the model a goal and up to 24 hours per turn to use tools, check its work, and try another approach.</p>
+<p style="line-height:1.65;margin:0;">The price did not move: $8 per million input tokens, $0.40 cached, $40 output, with API serving 25% faster &mdash; so the cost case rests on finishing in fewer tokens. In OpenAI&rsquo;s vendor-reported table (*), Astra scores 67.3% on Terminal-Bench 4.1 at $4.40 per task, against Claude Fable 5.2 at 65.8% and $49.98; Fable still leads on the Artificial Analysis Intelligence Index (64.8 vs 64.0). OpenAI also flags that 6.3 more often continues past warnings &mdash; the tradeoff to watch in unattended overnight runs. GitHub Copilot and Amazon Bedrock picked it up the same day.</p>
+<p style="margin:12px 0 0;"><a href="https://www.pondero.ai/news/2026-12-12-openai-gpt-6-3-astra/" style="color:#2563eb;">Source: Pondero, on OpenAI&rsquo;s December 11 GPT-6.3 Astra announcement &rarr;</a></p>
+</section>
+<section style="background:#ffffff;border-radius:16px;padding:28px;box-shadow:0 4px 24px rgba(15,23,42,.08);margin-bottom:24px;">
+<p style="letter-spacing:.18em;text-transform:uppercase;font-size:12px;color:#dc2626;font-weight:700;margin:0 0 10px;">02 &middot; Evals &middot; Meta</p>
+<h2 style="color:#0f172a;font-size:26px;line-height:1.2;margin:0 0 12px;">Meta&rsquo;s PSIVal: the best personal agent passes 27.6% of months-long tasks</h2>
+<p style="line-height:1.65;margin:0 0 10px;">Meta Superintelligence Labs introduced PSIVal on December 11: 37 scenarios unfolding over simulated weeks or months &mdash; buying a home, caring for a parent, coordinating relatives and contractors &mdash; graded on completion plus privacy, authority, budget, and how often the agent interrupts. Its strongest tested model, Muse Wonder Full, passed 27.6% of rollouts at about $23 per rollout, and passed all five attempts on just 5.4% of scenarios; Muse Ember 1.1 managed 10.9% at $0.25.</p>
+<p style="line-height:1.65;margin:0;">The failures were judgment calls &mdash; assuming consent, spending too early, losing follow-ups &mdash; not arithmetic. Caveat: PSIVal is internal, held out even from Meta&rsquo;s training teams, with no public download or leaderboard and only Meta models tested, so the numbers are vendor-reported. Still, it quantifies the gap between a demo that passes once and delegation you can rely on.</p>
+<p style="margin:12px 0 0;"><a href="https://alphasignal.ai/news/meta-s-psival-catches-top-ai-agents-failing-72-of-real-life-tasks" style="color:#2563eb;">Source: AlphaSignal, &ldquo;Meta&rsquo;s PSIVal Catches Top AI Agents Failing 72% of Real-Life Tasks&rdquo; (Dec 11) &rarr;</a></p>
+</section>
+<section style="background:#ffffff;border-radius:16px;padding:28px;box-shadow:0 4px 24px rgba(15,23,42,.08);margin-bottom:24px;">
+<p style="letter-spacing:.18em;text-transform:uppercase;font-size:12px;color:#dc2626;font-weight:700;margin:0 0 10px;">03 &middot; Open Weights &amp; Inference &middot; Cloudflare</p>
+<h2 style="color:#0f172a;font-size:26px;line-height:1.2;margin:0 0 12px;">Cloudflare ships Clef 2 decision model &mdash; and open-sources its inference engine on the way out</h2>
+<p style="line-height:1.65;margin:0 0 10px;">Cloudflare launched Clef 2 on Workers AI on December 11, with Apache 2.0 weights on Hugging Face. Built on a Qwen4 MoE backbone, it returns option probabilities for text, JSON, and up to 32 images per request (up from four) in a single pass without free-form generation &mdash; about 100 ms typical responses, company-reported &mdash; at $0.24 per million input tokens with output free.</p>
+<p style="line-height:1.65;margin:0;">The same day it open-sourced Infire, the Rust inference engine it built for Workers AI, under Apache 2.0 &mdash; while saying Infire is now a generation behind current engines, will not power new deployments, and that Cloudflare will contribute to existing open-source engines instead. Self-hostable decision weights plus a candid retirement note: a useful signal on where inference effort is consolidating.</p>
+<p style="margin:12px 0 0;"><a href="https://himiao.ai/en/news/2026-12-12-cloudflare-clef2-infire" style="color:#2563eb;">Source: HIMIAO Horizon, &ldquo;Cloudflare Releases Clef 2 Decision Model and Open-Sources Infire Engine&rdquo; &rarr;</a></p>
+</section>
+<section style="background:#ffffff;border-radius:16px;padding:28px;box-shadow:0 4px 24px rgba(15,23,42,.08);margin-bottom:24px;">
+<p style="letter-spacing:.18em;text-transform:uppercase;font-size:12px;color:#dc2626;font-weight:700;margin:0 0 10px;">04 &middot; Open Weights &middot; Reflection</p>
+<h2 style="color:#0f172a;font-size:26px;line-height:1.2;margin:0 0 12px;">Reflection&rsquo;s unfinished Beam 2.0 already jumps 13 points &mdash; before reinforcement learning</h2>
+<p style="line-height:1.65;margin:0 0 10px;">Artificial Analysis evaluated a pre-RL checkpoint of Reflection&rsquo;s upcoming Beam 2.0 on December 11: 31 on its Intelligence Index, up 13 points over Beam 1.0. Agentic coding drove the jump &mdash; Terminal-Bench 4.1 from 3% to 36%, second among US open-weights models behind Amazon Ergo (49%) &mdash; with Terminal-Bench-Science under 1% to 23% and AA-Briefcase Elo from 976 to 1,595, third among open-weights models.</p>
+<p style="line-height:1.65;margin:0;">This is a checkpoint, not a release: no public weights, pricing, or launch date yet, and scores can move as training finishes. But a 13-point gain before RL suggests Reflection&rsquo;s pretraining scale is translating into usable agent skills &mdash; the number to track is Terminal-Bench 4.1 after RL, against Ergo&rsquo;s 49% bar.</p>
+<p style="margin:12px 0 0;"><a href="https://artificialanalysis.ai/articles/beam-2-0-pre-rl-checkpoint" style="color:#2563eb;">Source: Artificial Analysis, &ldquo;Evaluating a Beam 2.0 Pre-RL Checkpoint&rdquo; (Dec 11) &rarr;</a></p>
+</section>
+<section style="background:#ffffff;border-radius:16px;padding:28px;box-shadow:0 4px 24px rgba(15,23,42,.08);margin-bottom:24px;">
+<p style="letter-spacing:.18em;text-transform:uppercase;font-size:12px;color:#dc2626;font-weight:700;margin:0 0 10px;">05 &middot; Pricing &middot; Google</p>
+<h2 style="color:#0f172a;font-size:26px;line-height:1.2;margin:0 0 12px;">Gemini 4 cache writes stop being free on January 12 &mdash; opt out or pay 25% more</h2>
+<p style="line-height:1.65;margin:0 0 10px;">Google&rsquo;s December 11 Gemini API release notes: from January 12, 2027, cache writes on every Gemini 4 model bill at 1.25&times; the service tier&rsquo;s base input rate, while cached reads stay at 0.05&times; (95% off) with a guaranteed minimum five-minute window. On Standard-tier Neon, that is $3.75 per million written tokens instead of $3.00.</p>
+<p style="line-height:1.65;margin:0;">Caching stays on by default, so single-turn, unique-prompt workloads pay 25% more on cacheable input unless they send the per-request opt-out (<code>cache_control</code> mode off, addable now). One reuse still pays for the write &mdash; 1.25 + 0.05 = 1.30&times; versus 2.00&times; uncached &mdash; so agent loops keep winning; one-shot pipelines need a code change before January 12.</p>
+<p style="margin:12px 0 0;"><a href="https://webtamine.com/news/gemini-context-caching-price" style="color:#2563eb;">Source: Webtamine, &ldquo;Gemini context caching price: 1.25x writes from Jan 12&rdquo; &rarr;</a></p>
+</section>
+<section style="background:#ffffff;border-radius:16px;padding:28px;box-shadow:0 4px 24px rgba(15,23,42,.08);margin-bottom:24px;">
+<p style="letter-spacing:.18em;text-transform:uppercase;font-size:12px;color:#dc2626;font-weight:700;margin:0 0 10px;">06 &middot; Policy &amp; Security &middot; White House</p>
+<h2 style="color:#0f172a;font-size:26px;line-height:1.2;margin:0 0 12px;">NSPM-19: federal agencies get 30 days to map exposed systems &mdash; and orders to use AI on defense</h2>
+<p style="line-height:1.65;margin:0 0 10px;">President Trump signed National Security Presidential Memorandum 19, &ldquo;Strengthening American Cybersecurity in the Era of Super Intelligence,&rdquo; on December 11, after AI-powered attacks disrupted payroll and unemployment systems in more than a dozen states. Federal civilian agencies must inventory internet-facing IT and OT systems within 30 days, risk-assess them within 90, and plan to replace end-of-life technology within 12 months, subject to funding.</p>
+<p style="line-height:1.65;margin:0;">The memo directs agencies to use advanced AI models and AI-enabled tools to find vulnerabilities and strengthen defenses, and to consider tying certain federal grants to minimum cybersecurity practices. It is a deadlines-and-inventory order, not proof AI has secured anything &mdash; but it makes frontier-model cyber defense a procurement line item across the federal government.</p>
+<p style="margin:12px 0 0;"><a href="https://interestingengineering.com/ai-robotics/trump-federal-cybersecurity-review-ai-attacks" style="color:#2563eb;">Source: Interesting Engineering, &ldquo;Trump directs federal cyber review as sophisticated attacks hit states&rdquo; (Dec 11) &rarr;</a></p>
+</section>
+<section style="background:#ffffff;border-radius:16px;padding:28px;box-shadow:0 4px 24px rgba(15,23,42,.08);margin-bottom:24px;">
+<p style="letter-spacing:.18em;text-transform:uppercase;font-size:12px;color:#dc2626;font-weight:700;margin:0 0 10px;">07 &middot; Agent Tooling &middot; MCP</p>
+<h2 style="color:#0f172a;font-size:26px;line-height:1.2;margin:0 0 12px;">MCP reference servers v2.8.0: security fixes &mdash; and the git server now trusts the repo</h2>
+<p style="line-height:1.65;margin:0 0 10px;">The MCP reference servers shipped v2.8.0 on December 11. <code>mcp-server-fetch</code> 2026.12.11 caps encoded bytes so a compressed response that decodes to almost nothing can no longer be read without limit, and filesystem server 2.4.3 refuses writes into a read-only directory renamed into a validated path. Catch: date-versioned filesystem installs will not be offered 2.4.3 as an upgrade &mdash; install it explicitly.</p>
+<p style="line-height:1.65;margin:0;">The decision, not just the upgrade: <code>mcp-server-git</code> 2026.12.11 removes its hardening against hostile repositories and trusts the repo the way Git itself does, with the <code>safe.directory</code> ownership check as the boundary. If your agent opens unreviewed repos, the control now sits on which repositories the server may open at all.</p>
+<p style="margin:12px 0 0;"><a href="https://agentstacklist.com/trending/claude/mcp-servers-v2-8-0-fetch-filesystem-security/" style="color:#2563eb;">Source: AgentStackList, &ldquo;MCP Servers v2.8.0 fixes fetch and filesystem flaws&rdquo; (Dec 11) &rarr;</a></p>
+</section>
+<p style="text-align:center;font-style:italic;color:#64748b;margin:24px 0 0;">by Your Tech Sommelier</p>
+</div>
+</article>
+</div>
+
 <div id="aiTrendDailyDec11" class="edition ai-trends-daily" data-date="2026-12-11" aria-live="polite" hidden style="margin-top:22px;">
 <article style="background:#f8fafc;padding:32px 16px;font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif;color:#334155;">
 <div style="max-width:860px;margin:0 auto;">
@@ -1528,95 +1594,6 @@
 </section>
 
 <p style="text-align:center;font-size:14px;line-height:1.6;color:#64748b;margin:24px 0 0;">Watch tomorrow: Salesforce Agent Identity goes live on December 8; the Gemini-powered Gentle Monster glasses debut on December 10; whether DeepSeek re-posts its risk policy or explains why it vanished; independent benchmarks for Gemini 4 Live beyond Google&rsquo;s own numbers.</p>
-
-<p style="text-align:center;font-style:italic;color:#64748b;margin:28px 0 0;">by Your Tech Sommelier</p>
-</div>
-</article>
-</div>
-
-<div id="aiTrendDailyDec06" class="edition ai-trends-daily" data-date="2026-12-06" aria-live="polite" hidden style="margin-top:22px;">
-<article style="background:#f8fafc;padding:32px 16px;font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif;color:#334155;">
-<div style="max-width:860px;margin:0 auto;">
-<p style="text-align:center;letter-spacing:.22em;text-transform:uppercase;font-size:12px;color:#64748b;margin:0 0 8px;">AI Trends Daily &middot; December 6, 2026</p>
-<h1 style="text-align:center;color:#0f172a;font-size:42px;line-height:1.05;margin:0 0 12px;">The machines are doing the math &mdash; the humans are still checking it</h1>
-<p style="text-align:center;font-size:17px;line-height:1.6;max-width:680px;margin:0 auto 20px;">Why it matters: OpenAI says an internal model disproved the smooth four-dimensional Poincar&eacute; conjecture, and Tencent&rsquo;s Hy4 solved 52 open math problems &mdash; AI is now claiming frontier mathematics, not just assisting with it. Meanwhile Anthropic published its training-loss curve to argue that no single number can pace the frontier, and the week&rsquo;s tooling &mdash; MedGemma 2, MAI Transcribe 2.5, SGLang 1.0, Freehand and EdgeWise &mdash; pushed AI deeper into specialized, cheaper, more local work.</p>
-
-<section style="background:#ffffff;border-radius:16px;padding:28px;box-shadow:0 4px 24px rgba(15,23,42,.08);margin-bottom:24px;">
-<p style="letter-spacing:.18em;text-transform:uppercase;font-size:12px;color:#dc2626;font-weight:700;margin:0 0 10px;">Cover Story &middot; Research &middot; OpenAI</p>
-<h2 style="color:#0f172a;font-size:30px;line-height:1.15;margin:0 0 12px;">OpenAI says its AI disproved the smooth 4D Poincar&eacute; conjecture &mdash; but nobody has checked the proof yet</h2>
-<div style="display:flex;flex-wrap:wrap;gap:8px;margin:0 0 14px;">
-<span style="background:#0f172a;color:#fff;padding:6px 12px;border-radius:999px;font-size:13px;font-weight:700;">6 manuscripts</span>
-<span style="background:#e2e8f0;color:#0f172a;padding:6px 12px;border-radius:999px;font-size:13px;font-weight:700;">177-page lead paper</span>
-<span style="background:#e2e8f0;color:#0f172a;padding:6px 12px;border-radius:999px;font-size:13px;font-weight:700;">Lean proof attached &mdash; not run</span>
-<span style="background:#e2e8f0;color:#0f172a;padding:6px 12px;border-radius:999px;font-size:13px;font-weight:700;">Open since 1904</span>
-</div>
-<p style="line-height:1.65;margin:0 0 10px;">Late on Friday December 4, OpenAI added six manuscripts to its public openai/math repository on GitHub, claiming that an unreleased internal model had disproved the smooth four-dimensional Poincar&eacute; conjecture &mdash; the last unsettled case of the sphere question Henri Poincar&eacute; posed in 1904. The lead paper, 177 pages on &ldquo;Exotic four-spheres detected by Khovanov homology,&rdquo; opens with the sentence &ldquo;We disprove the smooth four-dimensional Poincar&eacute; conjecture,&rdquo; and the release gives two independent constructions of exotic four-spheres: spaces that are topologically the sphere but cannot be smoothly deformed into it. OpenAI says there are infinitely many of them. The papers are signed only &ldquo;OpenAI.&rdquo;</p>
-<p style="line-height:1.65;margin:0 0 10px;">The honest status is claim, not theorem. The repository pairs the papers with a Lean 4 formal proof, but it targets only the single statement that the conjecture is false &mdash; not the infinite family, the Yamabe value, or the other headline results &mdash; and OpenAI&rsquo;s own pull request states that &ldquo;Lean and Comparator were not run as part of preparing this PR.&rdquo; A formal proof nobody has run proves nothing yet, and as of December 5 no named topologist had publicly assessed the papers. Nature, which covered the announcement on December 5, notes the results &ldquo;are yet to be independently verified.&rdquo;</p>
-<p style="line-height:1.65;margin:0;">The context matters as much as the claim. This is the third landmark math result attributed to AI this year, alongside the Riemann Hypothesis and Navier-Stokes work Nature cites &mdash; and it lands the same week Tencent&rsquo;s Hy4 solved 52 open problems (see story 04). If even one construction holds up, it is a genuine milestone for machine mathematics. Until the Lean proof compiles and topologists read the 177 pages, treat it as the most exciting unconfirmed result of the year.</p>
-<p style="margin:12px 0 0;"><a href="https://www.nature.com/articles/d41586-026-03994-0" style="color:#2563eb;">Source: Nature, &ldquo;OpenAI claims another maths breakthrough as Poincar&eacute; conjecture falls to AI&rdquo; (Dec 5) &rarr;</a> &middot; <a href="https://i10x.ai/news/openai-smooth-4d-poincare-conjecture-exotic-four-spheres-lean" style="color:#2563eb;">i10X News, &ldquo;Smooth 4D Poincar&eacute; Conjecture: OpenAI&rsquo;s Claim and Lean Proof&rdquo; &rarr;</a></p>
-</section>
-
-<section style="background:#ffffff;border-radius:16px;padding:28px;box-shadow:0 4px 24px rgba(15,23,42,.08);margin-bottom:24px;">
-<p style="letter-spacing:.18em;text-transform:uppercase;font-size:12px;color:#dc2626;font-weight:700;margin:0 0 10px;">02 &middot; Policy &middot; Anthropic</p>
-<h2 style="color:#0f172a;font-size:26px;line-height:1.2;margin:0 0 12px;">Anthropic publishes its secret training-loss curve &mdash; and says loss alone can&rsquo;t pace AI</h2>
-<p style="line-height:1.65;margin:0 0 10px;">On December 4, Anthropic co-founder and chief science officer Jared Kaplan published the company&rsquo;s pretraining loss curve, from Claude 1 through its internal Mythos Preview model, in a post titled &ldquo;Measuring model capabilities for pacing the frontier.&rdquo; It answers OpenAI chief scientist Jakub Pachocki&rsquo;s November proposal that the frontier labs adopt shared limits built on pretraining loss. Kaplan&rsquo;s argument, using OpenAI&rsquo;s own numbers: GPT-4o and o1 share a loss of about 0.904 and o3 sits at about 0.902, yet their capability scores on Anthropic&rsquo;s internal Epoch Capabilities Index climb from 127 to 142.5 to 149 &mdash; while GPT-4.5, with the lowest loss of the group at about 0.876, scores only 137. Claude 3.5, 3.6 and 3.7 Sonnet show the same pattern: near-identical losses, capability scores of 130, 133 and 140.</p>
-<p style="line-height:1.65;margin:0 0 10px;">The post also settles a long-running question about Claude&rsquo;s compute: most of the Claude models Anthropic released this year, including ones that pushed the frontier, were trained with less than 1e26 FLOPs &mdash; the threshold that triggers obligations under California&rsquo;s SB 53 &mdash; in many cases considerably less. Kaplan proposes three measures instead of one loss cap: a post-training capability number, evaluations of whether models can evade monitors, and a measure of how much AI is accelerating AI research itself. OpenAI chief research officer Mark Chen responded the same day on X, thanking Anthropic and naming two next steps: getting both labs&rsquo; loss figures onto one shared chart and working out shared safety cases.</p>
-<p style="line-height:1.65;margin:0;">The debate is no longer abstract: whatever number a law or an industry deal picks is the number labs will steer around, and both labs have now put internal data on the table. The caveat to keep in view is that Anthropic scored Claude at its best internal settings and OpenAI&rsquo;s models at public settings, so the capability lines are not like for like &mdash; and neither lab has published capability scores for its unreleased internal model.</p>
-<p style="margin:12px 0 0;"><a href="http://i10x.ai/news/anthropic-pretraining-loss-curve-kaplan-pacing-frontier-ai" style="color:#2563eb;">Source: i10X News, &ldquo;Anthropic Pretraining Loss Curve: Kaplan on Pacing AI&rdquo; (Dec 4) &rarr;</a> &middot; <a href="https://que.com/anthropic-just-published-its-secret-training-data-and-says-the-ai-speed-limit-is-broken/" style="color:#2563eb;">QUE.com, &ldquo;Anthropic Just Published Its Secret Training Data&rdquo; &rarr;</a></p>
-</section>
-
-<section style="background:#ffffff;border-radius:16px;padding:28px;box-shadow:0 4px 24px rgba(15,23,42,.08);margin-bottom:24px;">
-<p style="letter-spacing:.18em;text-transform:uppercase;font-size:12px;color:#dc2626;font-weight:700;margin:0 0 10px;">03 &middot; Open Models &middot; Google</p>
-<h2 style="color:#0f172a;font-size:26px;line-height:1.2;margin:0 0 12px;">MedGemma 2: Google&rsquo;s open medical model now calls clinical tools &mdash; and runs on a phone</h2>
-<p style="line-height:1.65;margin:0 0 10px;">Google released MedGemma 2 on December 3, its second generation of open-weight medical models built on Gemma 4, in two sizes: a 26-billion-parameter mixture-of-experts model (25.2B total, about 3.8B active per token, 128 experts, up to 256K context) for servers and private clouds, and a compact E4B model (about 4.5B effective parameters, 128K context, text, image and audio input) that runs offline on phones, tablets and laptops. The headline change is native tool calling: the models can generate FHIR or SQL queries against health records, write code for clinical scores, and cite guidelines or PubMed passages &mdash; moving medical AI from question-answering toward agentic clinical workflows.</p>
-<p style="line-height:1.65;margin:0 0 10px;">Two things to read carefully. The weights are gated on Hugging Face behind Google&rsquo;s Health AI Developer Foundations (HAI-DEF) terms of use, not a standard open-source licence, and every benchmark gain Google published is vendor-reported, with no independent evaluation published yet &mdash; the model card compares the 26B model only against its own Gemma 4 base. Google states plainly that the models are developer infrastructure, not a clinical decision system, and that outputs are not meant to directly inform diagnosis or treatment.</p>
-<p style="line-height:1.65;margin:0;">The direction is the story: open medical models are following the same path as the rest of the field &mdash; smaller, tool-using, runnable where the data already sits. For health developers, the E4B model running fully offline is the practical news; for everyone else, it is another domain where the open-weights frontier is now agentic by default.</p>
-<p style="margin:12px 0 0;"><a href="https://pulpbrief.com/brief/medgemma-2-open-medical-ai/" style="color:#2563eb;">Source: PulpBrief, &ldquo;What Is MedGemma 2?&rdquo; (Dec 5) &rarr;</a> &middot; <a href="https://www.biopharmadive.com/news/google-deepens-clinical-ai-push-with-new-open-model-for-developers/876399/" style="color:#2563eb;">BioPharma Dive, &ldquo;Google deepens clinical AI push with new open model&rdquo; (Dec 4) &rarr;</a></p>
-</section>
-
-<section style="background:#ffffff;border-radius:16px;padding:28px;box-shadow:0 4px 24px rgba(15,23,42,.08);margin-bottom:24px;">
-<p style="letter-spacing:.18em;text-transform:uppercase;font-size:12px;color:#dc2626;font-weight:700;margin:0 0 10px;">04 &middot; Research &middot; Tencent</p>
-<h2 style="color:#0f172a;font-size:26px;line-height:1.2;margin:0 0 12px;">Tencent&rsquo;s Hy4 solved 52 open math problems &mdash; and open-sourced the prover swarm</h2>
-<p style="line-height:1.65;margin:0 0 10px;">Tencent&rsquo;s Hunyuan team reports that its Hy4 model has solved 52 open mathematical problems, with its HyProver agent swarm solving a further 12 &mdash; including long-standing open questions in convex geometry and partial differential equations. Unlike a single model answering from memory, HyProver is a swarm of agents working together on proofs, and Tencent has opened the code for the proving agent swarm.</p>
-<p style="line-height:1.65;margin:0 0 10px;">The numbers are Tencent&rsquo;s own, announced on X, and independent verification is still pending &mdash; but the pattern of the week is hard to miss: OpenAI&rsquo;s Poincar&eacute; claim and Tencent&rsquo;s 52 solved problems both point at AI systems doing original mathematics, and both arrived within a day of each other. The open-sourced prover code is the more durable part of the story: it lets other labs test whether the swarm approach generalizes beyond Tencent&rsquo;s own problems.</p>
-<p style="line-height:1.65;margin:0;">Watch whether mathematicians confirm the solved problems in the coming days &mdash; a verified batch of 52 would be the strongest evidence yet that agent swarms, not just single models, are the way frontier math gets done.</p>
-<p style="margin:12px 0 0;"><a href="https://www.eyssen.ai/blog/latest-ai-news-35/latest-ai-news-december-4-2026-609" style="color:#2563eb;">Source: eYssen AI, &ldquo;Latest AI news &mdash; December 4, 2026&rdquo; &rarr;</a></p>
-</section>
-
-<section style="background:#ffffff;border-radius:16px;padding:28px;box-shadow:0 4px 24px rgba(15,23,42,.08);margin-bottom:24px;">
-<p style="letter-spacing:.18em;text-transform:uppercase;font-size:12px;color:#dc2626;font-weight:700;margin:0 0 10px;">05 &middot; Inference &amp; Pricing &middot; Microsoft</p>
-<h2 style="color:#0f172a;font-size:26px;line-height:1.2;margin:0 0 12px;">MAI Transcribe 2.5: an hour of audio in under 6 seconds, for $0.10</h2>
-<p style="line-height:1.65;margin:0 0 10px;">Microsoft released MAI Transcribe 2.5 in public preview on December 3, a speech-to-text model covering 65 languages with automatic language detection, up to 10,000 bias keywords per request, and a price of $0.10 per hour of audio. Microsoft reports it processes an hour of audio in under 6 seconds, with a 4.5% average word error rate on the FLEURS benchmark across 64 languages &mdash; first place, by its own account, ahead of Scribe v3, Gemini 3.5 Transcribe and GPT-Transcribe &mdash; and a 23% relative word-error reduction versus MAI Transcribe 2, plus a 66% cut in word diarization error rate on complex meetings.</p>
-<p style="line-height:1.65;margin:0 0 10px;">All accuracy and speed figures are Microsoft&rsquo;s own, and the $0.10 rate is not a price cut &mdash; MAI Transcribe 2 was already offered at that rate as a limited-time launch price. What is new is the combination: multilingual accuracy claims, diarization that attributes words to speakers in messy meetings, and distribution through Microsoft Foundry, OpenRouter, Microsoft Labs and Vercel, so developers outside Azure can call it directly.</p>
-<p style="line-height:1.65;margin:0;">For anyone building voice agents or call analytics, the practical read is cost: at ten cents an audio hour, transcription stops being a line item and becomes infrastructure &mdash; and the competition now has to answer on both price and multilingual accuracy. Independent testing on accents and noisy audio is still needed before trusting the first-place claims.</p>
-<p style="margin:12px 0 0;"><a href="https://aiagentupdate.com/post/mai-transcribe-25-2026-12-04" style="color:#2563eb;">Source: AI Agent Update, &ldquo;Microsoft releases MAI Transcribe 2.5 at $0.10 per hour of audio&rdquo; (Dec 4) &rarr;</a> &middot; <a href="https://deyronlabs.com/en/news/microsoft-mai-transcribe-2-5/" style="color:#2563eb;">Deyron Labs, &ldquo;MAI Transcribe 2.5: $0.10 per audio hour&rdquo; &rarr;</a></p>
-</section>
-
-<section style="background:#ffffff;border-radius:16px;padding:28px;box-shadow:0 4px 24px rgba(15,23,42,.08);margin-bottom:24px;">
-<p style="letter-spacing:.18em;text-transform:uppercase;font-size:12px;color:#dc2626;font-weight:700;margin:0 0 10px;">06 &middot; Agents &middot; Microsoft</p>
-<h2 style="color:#0f172a;font-size:26px;line-height:1.2;margin:0 0 12px;">Freehand: Microsoft&rsquo;s agent harness is one bash tool and a lot of trust in the model</h2>
-<p style="line-height:1.65;margin:0 0 10px;">Microsoft open-sourced Freehand under the MIT license, a minimal agent harness built around a single bash tool, with a paper from Microsoft Research and university co-authors. Like OpenAI Codex, Claude Code and the Gemini CLI, Freehand provides the software around the model &mdash; sending it context, running its commands, returning results &mdash; but it strips the harness to the bone and leaves almost every decision to the language model itself.</p>
-<p style="line-height:1.65;margin:0;">The bet is the opposite of the week&rsquo;s other agent news: where Decagon&rsquo;s Arcus and the adherence benchmarks add structure and guardrails around agents, Freehand asks how far a strong model gets with almost none. It is a research artifact as much as a tool, and the interesting test is whether minimalism holds up on long, messy tasks &mdash; or whether the harness, as ShellBench showed this week, matters as much as the model.</p>
-<p style="margin:12px 0 0;"><a href="https://metarix.io/news/2026-12-05" style="color:#2563eb;">Source: Metarix, &ldquo;AI and software news: Saturday, Dec 5, 2026&rdquo; &rarr;</a> &middot; <a href="https://wrabby.com/news/3ce8583fda633cd5" style="color:#2563eb;">Wrabby, &ldquo;Freehand agent harness leaves decisions to the language model&rdquo; &rarr;</a></p>
-</section>
-
-<section style="background:#ffffff;border-radius:16px;padding:28px;box-shadow:0 4px 24px rgba(15,23,42,.08);margin-bottom:24px;">
-<p style="letter-spacing:.18em;text-transform:uppercase;font-size:12px;color:#dc2626;font-weight:700;margin:0 0 10px;">07 &middot; Infrastructure &middot; SGLang</p>
-<h2 style="color:#0f172a;font-size:26px;line-height:1.2;margin:0 0 12px;">SGLang 1.0: the open inference server grows up with strict contracts</h2>
-<p style="line-height:1.65;margin:0 0 10px;">SGLang 1.0.0 shipped on December 4 under Apache 2.0, and it is a stability release rather than a feature dump: it establishes compatibility and configuration validation rules for future 1.x versions, with fail-fast config validation and admin authentication rules, plus NVMe expert paging that lets large mixture-of-experts models run on 16&nbsp;GB GPUs. The message is that the open inference stack is now production infrastructure, and production infrastructure gets contracts, not just speed.</p>
-<p style="line-height:1.65;margin:0;">It lands two days after Qwen4 showed a frontier-class open model running on a laptop, and the two releases belong together: small open models plus a strict, fast serving layer are what make local and workstation agents practical rather than demos. For teams self-hosting, 1.0 is the version to standardize on.</p>
-<p style="margin:12px 0 0;"><a href="https://kimkj.com/en/ai-board-en/?mod=document&uid=23956" style="color:#2563eb;">Source: KIMKJ, &ldquo;December 5, 2026 AI Nightly Comprehensive Report&rdquo; &rarr;</a> &middot; <a href="https://medium.com/@arxcruz/daily-ai-news-1m-context-laptop-moes-hardware-sealed-agent-credentials-and-predictive-rl-4d4bef10de3d" style="color:#2563eb;">Medium / Arx Cruz, &ldquo;Daily AI news &mdash; 1M-Context Laptop MoEs&rdquo; (Dec 5) &rarr;</a></p>
-</section>
-
-<section style="background:#ffffff;border-radius:16px;padding:28px;box-shadow:0 4px 24px rgba(15,23,42,.08);margin-bottom:24px;">
-<p style="letter-spacing:.18em;text-transform:uppercase;font-size:12px;color:#dc2626;font-weight:700;margin:0 0 10px;">08 &middot; Research &middot; NVIDIA</p>
-<h2 style="color:#0f172a;font-size:26px;line-height:1.2;margin:0 0 12px;">EdgeWise: run the small model locally, phone the cloud only for the hard steps</h2>
-<p style="line-height:1.65;margin:0 0 10px;">NVIDIA researchers published EdgeWise, a framework that runs a small language model on the local device and delegates only key steps to a cloud LLM, using step-level reinforcement learning to decide when to hand off. It matches or beats pure cloud-LLM execution while cutting inference cost by up to 62% on SWE-Rebench and 34% on Terminal-Bench 2.1, according to the paper.</p>
-<p style="line-height:1.65;margin:0;">Selective delegation is a concrete pattern for cutting agent bills without dropping to a weaker model for every step &mdash; and it fits the week&rsquo;s theme: the frontier is no longer only about bigger models, but about where each step of the work runs. The cost figures are the authors&rsquo; own; independent runs will tell whether the savings hold outside their benchmarks.</p>
-<p style="margin:12px 0 0;"><a href="https://ai.dosa.dev/blog/today-in-ai-2026-12-06/" style="color:#2563eb;">Source: Dosa AI Tools, &ldquo;Microsoft ships seven MAI models, AWS pairs Ergo with Trainium3SR&rdquo; (Dec 6) &rarr;</a></p>
-</section>
-
-<p style="text-align:center;font-size:14px;line-height:1.6;color:#64748b;margin:24px 0 0;">Watch tomorrow: whether the Poincar&eacute; Lean proof compiles when someone outside OpenAI runs it, and what topologists say about the 177-page lead paper; confirmation of Tencent&rsquo;s 52 solved problems; independent Qwen4 benchmarks beyond Artificial Analysis; DeepSeek&rsquo;s next flagship and whether it ships as weights or service-only; Anthropic&rsquo;s Nasdaq-100 entry, effective December 21.</p>
 
 <p style="text-align:center;font-style:italic;color:#64748b;margin:28px 0 0;">by Your Tech Sommelier</p>
 </div>
@@ -2741,7 +2718,7 @@
     }
 
     let currentIssue = '2026-12-12';
-    let currentAiIssue = '2026-12-11';
+    let currentAiIssue = '2026-12-12';
     let currentSection = 'hardware';
 
     function renderHardwareIssue(key) {
@@ -2801,11 +2778,11 @@
       const isWeeklyOct30 = key === 'weekly-2026-10-30';
       const isWeeklyOct23 = key === 'weekly-2026-10-23';
       const isWeeklyOct16 = key === 'weekly-2026-10-16';
+      const isDec12 = key === '2026-12-12';
       const isDec11 = key === '2026-12-11';
       const isDec10 = key === '2026-12-10';
       const isDec09 = key === '2026-12-09';
       const isDec07 = key === '2026-12-07';
-      const isDec06 = key === '2026-12-06';
       $('#aiTrendWeeklyDec11').hidden = !isWeeklyDec11;
       $('#aiTrendWeeklyDec04').hidden = !isWeeklyDec04;
       $('#aiTrendWeeklyNov27').hidden = !isWeeklyNov27;
@@ -2816,12 +2793,15 @@
       $('#aiTrendWeeklyOct30').hidden = !isWeeklyOct30;
       $('#aiTrendWeeklyOct23').hidden = !isWeeklyOct23;
       $('#aiTrendWeeklyOct16').hidden = !isWeeklyOct16;
+      $('#aiTrendDailyDec12').hidden = !isDec12;
       $('#aiTrendDailyDec11').hidden = !isDec11;
       $('#aiTrendDailyDec10').hidden = !isDec10;
       $('#aiTrendDailyDec09').hidden = !isDec09;
       $('#aiTrendDailyDec07').hidden = !isDec07;
-      $('#aiTrendDailyDec06').hidden = !isDec06;
-      if (isDec11) {
+      if (isDec12) {
+        $('#issueDate').textContent = 'Saturday, December 12, 2026';
+        $('#storyCount').textContent = '7 stories';
+      } else if (isDec11) {
         $('#issueDate').textContent = 'Friday, December 11, 2026';
         $('#storyCount').textContent = '8 stories';
       } else if (isDec10) {
@@ -2833,9 +2813,6 @@
       } else if (isDec07) {
         $('#issueDate').textContent = 'Monday, December 7, 2026';
         $('#storyCount').textContent = '7 stories';
-      } else if (isDec06) {
-        $('#issueDate').textContent = 'Sunday, December 6, 2026';
-        $('#storyCount').textContent = '8 stories';
       } else if (isWeeklyDec11) {
         $('#issueDate').textContent = 'Week of December 11, 2026';
         $('#storyCount').textContent = '10 stories';
@@ -2898,11 +2875,11 @@
       $('#aiTrendWeeklyOct30').hidden = true;
       $('#aiTrendWeeklyOct23').hidden = true;
       $('#aiTrendWeeklyOct16').hidden = true;
+      $('#aiTrendDailyDec12').hidden = true;
       $('#aiTrendDailyDec11').hidden = true;
       $('#aiTrendDailyDec10').hidden = true;
       $('#aiTrendDailyDec09').hidden = true;
       $('#aiTrendDailyDec07').hidden = true;
-      $('#aiTrendDailyDec06').hidden = true;
       $('#navHardware').hidden = !isHardware;
       $('#navLlm').hidden = !isLlm;
       if (isLlm) {
