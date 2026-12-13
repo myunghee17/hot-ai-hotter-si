@@ -722,6 +722,12 @@
       #aiTrendWeeklyOct30 h2 { font-size: 21px !important; }
     }
 
+    /* December 13 AI Trends daily edition (inline-styled; responsive overrides) */
+    @media (max-width: 640px) {
+      #aiTrendDailyDec13 h1 { font-size: 28px !important; }
+      #aiTrendDailyDec13 h2 { font-size: 21px !important; }
+    }
+
     /* December 12 AI Trends daily edition (inline-styled; responsive overrides) */
     @media (max-width: 640px) {
       #aiTrendDailyDec12 h1 { font-size: 28px !important; }
@@ -744,12 +750,6 @@
     @media (max-width: 640px) {
       #aiTrendDailyDec09 h1 { font-size: 28px !important; }
       #aiTrendDailyDec09 h2 { font-size: 21px !important; }
-    }
-
-    /* December 7 AI Trends daily edition (inline-styled; responsive overrides) */
-    @media (max-width: 640px) {
-      #aiTrendDailyDec07 h1 { font-size: 28px !important; }
-      #aiTrendDailyDec07 h2 { font-size: 21px !important; }
     }
 
 
@@ -839,11 +839,11 @@
         <div class="edition-group">
           <span class="edition-label">Daily</span>
           <div class="archive-controls" role="group" aria-label="Choose an AI Trends edition">
-            <button class="edition-btn ai-edition-btn" type="button" data-ai-issue="2026-12-12" aria-pressed="true">Dec 12</button>
+            <button class="edition-btn ai-edition-btn" type="button" data-ai-issue="2026-12-13" aria-pressed="true">Dec 13</button>
+            <button class="edition-btn ai-edition-btn" type="button" data-ai-issue="2026-12-12" aria-pressed="false">Dec 12</button>
             <button class="edition-btn ai-edition-btn" type="button" data-ai-issue="2026-12-11" aria-pressed="false">Dec 11</button>
             <button class="edition-btn ai-edition-btn" type="button" data-ai-issue="2026-12-10" aria-pressed="false">Dec 10</button>
             <button class="edition-btn ai-edition-btn" type="button" data-ai-issue="2026-12-09" aria-pressed="false">Dec 9</button>
-            <button class="edition-btn ai-edition-btn" type="button" data-ai-issue="2026-12-07" aria-pressed="false">Dec 7</button>
           </div>
         </div>
       </nav>
@@ -1137,6 +1137,72 @@
     </article>
 
 
+
+<div id="aiTrendDailyDec13" class="edition ai-trends-daily" data-date="2026-12-13" aria-live="polite" hidden style="margin-top:22px;">
+<article style="background:#f8fafc;padding:32px 16px;font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif;color:#334155;">
+<div style="max-width:860px;margin:0 auto;">
+<p style="text-align:center;letter-spacing:.22em;text-transform:uppercase;font-size:12px;color:#64748b;margin:0 0 8px;">AI Trends Daily &middot; December 13, 2026</p>
+<h1 style="text-align:center;color:#0f172a;font-size:42px;line-height:1.05;margin:0 0 12px;">A claimed proof, checked by machine</h1>
+<p style="text-align:center;font-size:17px;line-height:1.6;max-width:680px;margin:0 auto 20px;">Why it matters: OpenAI says an unreleased model proved the extended Riemann hypothesis, abc, and Schanuel&rsquo;s conjecture &mdash; and independent Lean checks pass, though whether the formal statements match the conjectures is still the open question. Underneath, Astra debuted second on real agent work at a third of the leader&rsquo;s task cost, and open weights got smaller, more spatial, and easier to serve.</p>
+<section style="background:#ffffff;border-radius:16px;padding:28px;box-shadow:0 4px 24px rgba(15,23,42,.08);margin-bottom:24px;">
+<p style="letter-spacing:.18em;text-transform:uppercase;font-size:12px;color:#dc2626;font-weight:700;margin:0 0 10px;">Cover Story &middot; Research &middot; OpenAI</p>
+<h2 style="color:#0f172a;font-size:30px;line-height:1.15;margin:0 0 12px;">OpenAI claims proofs of Riemann, abc, and Schanuel &mdash; Lean checks pass, meaning still to confirm</h2>
+<div style="display:flex;flex-wrap:wrap;gap:8px;margin:0 0 14px;">
+<span style="background:#0f172a;color:#fff;padding:6px 12px;border-radius:999px;font-size:13px;font-weight:700;">12 manuscripts, Dec 12</span>
+<span style="background:#e2e8f0;color:#0f172a;padding:6px 12px;border-radius:999px;font-size:13px;font-weight:700;">Riemann Lean: 199,784 lines, all checks pass*</span>
+<span style="background:#e2e8f0;color:#0f172a;padding:6px 12px;border-radius:999px;font-size:13px;font-weight:700;">Unnamed internal model, ~3h compute/result*</span>
+<span style="background:#e2e8f0;color:#0f172a;padding:6px 12px;border-radius:999px;font-size:13px;font-weight:700;">Not peer reviewed</span>
+</div>
+<p style="line-height:1.65;margin:0 0 10px;">On December 12 OpenAI added twelve manuscripts to its public openai/math repository, claiming proofs of the extended Riemann hypothesis (for every number field, including the classical case), an explicit bound for the abc conjecture, and Schanuel&rsquo;s conjecture. OpenAI says an unnamed, unreleased internal model produced them &mdash; not stated to be GPT-6.3 Astra &mdash; at about three hours of ChatGPT Pro thinking compute per result (*vendor-reported), after its existing math evals saturated.</p>
+<p style="line-height:1.65;margin:0;">What is verified so far is the code, not yet the claim. Andrew Sutherland (MIT) and Michael Rubinstein (Waterloo) independently ran the Riemann Lean proof &mdash; 1,081 modules, 199,784 lines &mdash; and every check passed on Lean&rsquo;s three standard axioms; three of four abc challenges pass, the fourth failing a comparison tool on a proof-term mismatch. Both stress the caveat: whether the formal statements say what the papers claim is a separate question. OpenAI itself calls the manuscripts raw research data, with only about 42% of repository results formalized. If statement fidelity holds, this is historic; until mathematicians confirm it, treat it as a claimed proof with unusually strong machine checking.</p>
+<p style="margin:12px 0 0;"><a href="https://themodelatlas.com/blog/openai-riemann-hypothesis-abc-proofs-explained/" style="color:#2563eb;">Source: The Model Atlas, &ldquo;OpenAI&rsquo;s Riemann hypothesis and abc proofs explained&rdquo; &rarr;</a></p>
+</section>
+<section style="background:#ffffff;border-radius:16px;padding:28px;box-shadow:0 4px 24px rgba(15,23,42,.08);margin-bottom:24px;">
+<p style="letter-spacing:.18em;text-transform:uppercase;font-size:12px;color:#dc2626;font-weight:700;margin:0 0 10px;">02 &middot; Evals &middot; Arena</p>
+<h2 style="color:#0f172a;font-size:26px;line-height:1.2;margin:0 0 12px;">Astra debuts second on real agent work &mdash; at $4.00 a task vs Fable&rsquo;s $10.99</h2>
+<p style="line-height:1.65;margin:0 0 10px;">Arena&rsquo;s Agent Arena Index, updated December 12, puts GPT-6.3 Astra (Max) second of 76 models at 1,385 points, 46 behind Claude Fable 5.2 (1,431) and ahead of Claude Opus 5.5 (1,361) and Gemini 4 Neon (1,318). That is +154 points and eleven places over GPT-6.2 Astra. Scores come from real routed sessions with tools &mdash; completion, steerability, bash reliability &mdash; not side-by-side votes; on completion alone Astra ranks fourth.</p>
+<p style="line-height:1.65;margin:0;">The buyer&rsquo;s number is cost: $4.00 median per task against Fable&rsquo;s $10.99, placing Astra on Arena&rsquo;s cost-performance Pareto frontier (Neon is cheaper still at $2.56, scoring lower). Arena warns the board is living and relative, so early margins can move. Two methods now agree on the shape: Anthropic ahead, OpenAI close and much cheaper.</p>
+<p style="margin:12px 0 0;"><a href="https://geroundtable.com/gpt-6-3-astra-agent-arena-second/" style="color:#2563eb;">Source: GEroundtable, &ldquo;Astra Debuts Second in Real Agent Work, Far Cheaper&rdquo; &rarr;</a></p>
+</section>
+<section style="background:#ffffff;border-radius:16px;padding:28px;box-shadow:0 4px 24px rgba(15,23,42,.08);margin-bottom:24px;">
+<p style="letter-spacing:.18em;text-transform:uppercase;font-size:12px;color:#dc2626;font-weight:700;margin:0 0 10px;">03 &middot; Open Weights &middot; Ai2</p>
+<h2 style="color:#0f172a;font-size:26px;line-height:1.2;margin:0 0 12px;">Molmo 3: a small open vision model that estimates distance in meters</h2>
+<p style="line-height:1.65;margin:0 0 10px;">The Allen Institute for AI released Molmo 3 on December 12 in 4B and 8B versions, with weights, code, and training data public. It estimates distances in meters, tells which way surfaces face, matches points across camera views (including when a point is hidden), and marks points, outlines, or 3D bounding boxes without a separate segmentation model like SAM. Its DoPoints feature overlays step-by-step device-operation instructions on a photo.</p>
+<p style="line-height:1.65;margin:0;">In Ai2&rsquo;s technical report (vendor-reported), single-point distance estimates land close to truth 83% of the time vs 62% for Gemini 4 Argon, and even the 4B beats Qwen3.8-27B on spatial-relation questions &mdash; though commercial models still lead there and specialized models lead on NYUv2. For robotics and AR, a fully open spatial backbone at this size is the practical win.</p>
+<p style="margin:12px 0 0;"><a href="https://the-decoder.com/molmo-3-brings-open-source-3d-spatial-understanding-to-compact-vision-models/" style="color:#2563eb;">Source: THE DECODER, &ldquo;Molmo 3 brings open-source 3D spatial understanding to compact vision models&rdquo; (Dec 12) &rarr;</a></p>
+</section>
+<section style="background:#ffffff;border-radius:16px;padding:28px;box-shadow:0 4px 24px rgba(15,23,42,.08);margin-bottom:24px;">
+<p style="letter-spacing:.18em;text-transform:uppercase;font-size:12px;color:#dc2626;font-weight:700;margin:0 0 10px;">04 &middot; Open Weights &middot; Aleph Alpha</p>
+<h2 style="color:#0f172a;font-size:26px;line-height:1.2;margin:0 0 12px;">Bienenelfe-Mini: 0.65B active parameters, every training checkpoint released</h2>
+<p style="line-height:1.65;margin:0 0 10px;">Aleph Alpha released Bienenelfe-Mini on December 12: an English-German reasoning MoE with 11.9B total and just 0.65B active parameters (384 experts, 6 active), 256K trained context extrapolating to 1M, under Apache 2.0. It runs on a single GPU (about 12GB in FP8) and trains with RL on a single node. Unusually, checkpoints for every stage are published &mdash; base, SFT, RL with and without distillation, plus intermediates.</p>
+<p style="line-height:1.65;margin:0;">Company benchmarks put its Overall score highest among the open models compared (Qwen3.5, Gemma 4, Granite 4.0), keeping a median 89% of Bienenelfe 1.0&rsquo;s scores at about a fifth of the active parameters. Aleph Alpha is explicit: research use, not production. As a probe-able model factory in miniature, it is built for studying training itself.</p>
+<p style="margin:12px 0 0;"><a href="https://aleph-alpha.com/en/blog/bienenelfe-mini" style="color:#2563eb;">Source: Aleph Alpha, &ldquo;Bienenelfe-Mini: A Capable MoE for Research&rdquo; (Dec 12) &rarr;</a></p>
+</section>
+<section style="background:#ffffff;border-radius:16px;padding:28px;box-shadow:0 4px 24px rgba(15,23,42,.08);margin-bottom:24px;">
+<p style="letter-spacing:.18em;text-transform:uppercase;font-size:12px;color:#dc2626;font-weight:700;margin:0 0 10px;">05 &middot; Agent Tooling &middot; GitHub</p>
+<h2 style="color:#0f172a;font-size:26px;line-height:1.2;margin:0 0 12px;">Copilot decision models: 32 structured answers in one pass, no chat turn</h2>
+<p style="line-height:1.65;margin:0 0 10px;">GitHub put decision models into public preview across all Copilot plans on December 12, for programmatic and headless use only. Via the SDK&rsquo;s <code>decisions.ask</code>, one request carries up to 32 yes/no, multiple-choice, or scoring questions over shared context and returns a probability per answer; headless CLI use goes through <code>copilot -p --decision</code>. Named models: <code>gpt-6-luna-decisions</code> and <code>microsoft-decision-1-1</code>, discovered via <code>models.list</code>.</p>
+<p style="line-height:1.65;margin:0;">This is routing plumbing &mdash; triage, escalation, tool choice &mdash; without spending a chat turn or parsing prose. GitHub has published no pricing, latency, or rate limits yet, and probabilities are estimates, not calibrated confidence. Pilot it on one routing step and log outcomes before trusting thresholds.</p>
+<p style="margin:12px 0 0;"><a href="https://dev.to/paullovelace/github-copilot-decision-models-32-structured-answers-in-one-pass-no-chat-turn-46fb" style="color:#2563eb;">Source: DEV Community, &ldquo;GitHub Copilot Decision Models: 32 Structured Answers in One Pass&rdquo; &rarr;</a></p>
+</section>
+<section style="background:#ffffff;border-radius:16px;padding:28px;box-shadow:0 4px 24px rgba(15,23,42,.08);margin-bottom:24px;">
+<p style="letter-spacing:.18em;text-transform:uppercase;font-size:12px;color:#dc2626;font-weight:700;margin:0 0 10px;">06 &middot; Agent Tooling &middot; DeepSeek</p>
+<h2 style="color:#0f172a;font-size:26px;line-height:1.2;margin:0 0 12px;">DeepSeek Harness 0.3.0-rc.1 adds code review and an MCP connector marketplace</h2>
+<p style="line-height:1.65;margin:0 0 10px;">DeepSeek released Harness v0.3.0-rc.1 on December 12, the first release candidate of its 0.3.0 open coding-agent line. It adds an in-page code-review workspace for pull requests with agent collaboration, an MCP/CLI connector marketplace (official connectors for Linear, Notion, Tencent Docs, Feishu, WeCom, Tencent Meeting, DingTalk), and direct import of MCP servers from Codex or Claude Code configurations.</p>
+<p style="line-height:1.65;margin:0;">Experimental IM plugins for QQ, Telegram, Feishu, and Lark, voice input, remote device pairing, and a session-state panel push Harness from terminal tool toward team agent console. It is still a pre-release with breaking changes &mdash; the direction, not stability, is the signal.</p>
+<p style="margin:12px 0 0;"><a href="https://vibecoding.inc/articles/deepseek-harness-v0-3-0-rc-1-code-review-mcp-marketplace" style="color:#2563eb;">Source: VibeCoding, &ldquo;DeepSeek Harness reaches v0.3.0-rc.1 with a code-review page and MCP marketplace&rdquo; (Dec 12) &rarr;</a></p>
+</section>
+<section style="background:#ffffff;border-radius:16px;padding:28px;box-shadow:0 4px 24px rgba(15,23,42,.08);margin-bottom:24px;">
+<p style="letter-spacing:.18em;text-transform:uppercase;font-size:12px;color:#dc2626;font-weight:700;margin:0 0 10px;">07 &middot; Inference &middot; NVIDIA</p>
+<h2 style="color:#0f172a;font-size:26px;line-height:1.2;margin:0 0 12px;">SoloSpec: Nemotron drafts several tokens, then verifies them itself</h2>
+<p style="line-height:1.65;margin:0 0 10px;">NVIDIA released the SoloSpec adapter for Nemotron 3.5 Lightning 30B-A3B on December 12 (OpenMDW 1.1). A 292.7M-parameter LoRA switches on for the draft pass so masked positions propose tokens in parallel; a 4.5M LiteTree scorer ranks candidates; then the frozen target verifies with LoRA disabled and corrects the first rejected token &mdash; preserving the target&rsquo;s sampling distribution by construction.</p>
+<p style="line-height:1.65;margin:0;">No separate draft model to serve, and it works on a Mamba-2/MoE hybrid where attention-only speculation tricks do not transfer cleanly. Caveat on the card itself: paper benchmarks used a different checkpoint than the downloadable adapter, so measure throughput on your own serving stack before counting the speedup.</p>
+<p style="margin:12px 0 0;"><a href="https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Lightning-30B-A3B-SoloSpec" style="color:#2563eb;">Source: NVIDIA model card, &ldquo;NVIDIA Nemotron 3.5 Lightning 30B-A3B SoloSpec&rdquo; (Dec 12) &rarr;</a></p>
+</section>
+<p style="text-align:center;font-style:italic;color:#64748b;margin:24px 0 0;">by Your Tech Sommelier</p>
+</div>
+</article>
+</div>
 
 <div id="aiTrendDailyDec12" class="edition ai-trends-daily" data-date="2026-12-12" aria-live="polite" hidden style="margin-top:22px;">
 <article style="background:#f8fafc;padding:32px 16px;font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif;color:#334155;">
@@ -1452,83 +1518,6 @@
 </section>
 
 <p style="text-align:center;font-size:14px;line-height:1.6;color:#64748b;margin:24px 0 0;">Watch tomorrow: the House Intelligence Committee&rsquo;s classified hearing for Huang (Dec 10); whether more labs join the Interoperable Context working group; independent reproductions of RSI-Exam&rsquo;s private tasks; and the first public numbers for Cohere Transcribe 2 beyond Cohere&rsquo;s own word error rate.</p>
-
-<p style="text-align:center;font-style:italic;color:#64748b;margin:28px 0 0;">by Your Tech Sommelier</p>
-</div>
-</article>
-</div>
-
-<div id="aiTrendDailyDec07" class="edition ai-trends-daily" data-date="2026-12-07" aria-live="polite" hidden style="margin-top:22px;">
-<article style="background:#f8fafc;padding:32px 16px;font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif;color:#334155;">
-<div style="max-width:860px;margin:0 auto;">
-<p style="text-align:center;letter-spacing:.22em;text-transform:uppercase;font-size:12px;color:#64748b;margin:0 0 8px;">AI Trends Daily &middot; December 7, 2026</p>
-<h1 style="text-align:center;color:#0f172a;font-size:42px;line-height:1.05;margin:0 0 12px;">Agents get a voice, an ID card, and a home on your phone</h1>
-<p style="text-align:center;font-size:17px;line-height:1.6;max-width:680px;margin:0 auto 20px;">Why it matters: the agent stack is getting its infrastructure this week &mdash; a voice fast enough to hold a conversation, an identity system for agents doing enterprise work, open hands that browse by sight, and models small enough to live on a phone. The counterweight is DeepSeek, whose open-weights policy vanished from its website within a day of publication &mdash; a reminder that the open side of this stack is still conditional.</p>
-
-<section style="background:#ffffff;border-radius:16px;padding:28px;box-shadow:0 4px 24px rgba(15,23,42,.08);margin-bottom:24px;">
-<p style="letter-spacing:.18em;text-transform:uppercase;font-size:12px;color:#dc2626;font-weight:700;margin:0 0 10px;">Cover Story &middot; Voice &middot; Google</p>
-<h2 style="color:#0f172a;font-size:30px;line-height:1.15;margin:0 0 12px;">Gemini 4 Live answers in 0.39 seconds &mdash; fast enough to talk to</h2>
-<div style="display:flex;flex-wrap:wrap;gap:8px;margin:0 0 14px;">
-<span style="background:#0f172a;color:#fff;padding:6px 12px;border-radius:999px;font-size:13px;font-weight:700;">0.39s to first audio</span>
-<span style="background:#e2e8f0;color:#0f172a;padding:6px 12px;border-radius:999px;font-size:13px;font-weight:700;">79.6% Tau Voice v2 (vendor-reported)</span>
-<span style="background:#e2e8f0;color:#0f172a;padding:6px 12px;border-radius:999px;font-size:13px;font-weight:700;">70+ languages live-translated</span>
-<span style="background:#e2e8f0;color:#0f172a;padding:6px 12px;border-radius:999px;font-size:13px;font-weight:700;">2,000+ voices</span>
-</div>
-<p style="line-height:1.65;margin:0 0 10px;">On December 2, Google released Gemini 4 Live and Gemini 4 Live Translate, two native speech-to-speech models that cut the gap between you finishing a sentence and the model starting to answer to 0.39 seconds &mdash; more than three times faster than Gemini 3.8 Live, which took over a second. That number matters because it crosses the threshold of ordinary conversation: a voice agent that answers in under half a second stops feeling like a phone tree. The companion translation model starts speaking in under two seconds across more than 70 languages, down from over three, and both models ship with more than 2,000 production-ready voices, including local accents for the US, UK, India, Indonesia, South Korea and Brazil.</p>
-<p style="line-height:1.65;margin:0 0 10px;">The interesting engineering choice is adjustable thinking: at high thinking, Google reports 79.6% on the Tau Voice v2 spoken-agent benchmark, up from 65.1% for its predecessor, so the model can spend more time on hard tasks without slowing down easy ones. Gemini 4 Live also adds proactive video &mdash; it watches a live camera or screen feed and speaks up unprompted when the scene changes, which Google says is one of the hardest problems in live AI. The models are already in the Gemini app, Search Live, Google AI Studio and the Live API, and Gemini 4 Live will power Android XR audio glasses launching next week. Pricing is unchanged from 3.8 Live, at $3 per million audio input tokens and $12 per million output tokens.</p>
-<p style="line-height:1.65;margin:0;">Read the benchmark with the usual caution: the 79.6% is Google&rsquo;s own, and Artificial Analysis places it fourth among voice agents, behind Phonic 1.1 at 87.1%, LingX-Live-1 at 80.7% and GPT-Live-1 Astra at 80.4%. Speed is the real story here, not the leaderboard &mdash; and speed is what turns voice from a demo into the default interface for agents.</p>
-<p style="margin:12px 0 0;"><a href="https://9to5google.com/2026/12/02/gemini-4-live/" style="color:#2563eb;">Source: 9to5Google, &ldquo;Google announces Gemini 4 Live&rdquo; (Dec 2) &rarr;</a> &middot; <a href="https://www.techrepublic.com/article/news-google-gemini-4-live-live-translate/" style="color:#2563eb;">TechRepublic, &ldquo;Gemini 4 Live and Live Translate: Speed, Pricing, and Rollout&rdquo; &rarr;</a></p>
-</section>
-
-<section style="background:#ffffff;border-radius:16px;padding:28px;box-shadow:0 4px 24px rgba(15,23,42,.08);margin-bottom:24px;">
-<p style="letter-spacing:.18em;text-transform:uppercase;font-size:12px;color:#dc2626;font-weight:700;margin:0 0 10px;">02 &middot; Open Weights &middot; DeepSeek</p>
-<h2 style="color:#0f172a;font-size:26px;line-height:1.2;margin:0 0 12px;">DeepSeek&rsquo;s open-weight policy vanishes from its website &mdash; a day after it appeared</h2>
-<p style="line-height:1.65;margin:0 0 10px;">DeepSeek published a systemic risk management policy summary on December 3, a three-tier framework saying frontier-level models may not get open weights without a documented margin of safety across four risk areas &mdash; cyberattacks, chemical and biological threats, harmful manipulation, and loss of control. Within about 26 hours it was gone: the Wayback Machine shows the banner on DeepSeek&rsquo;s Transparency Center at 12:30 UTC on December 3 and absent by 14:36 UTC on December 4, and checks on December 6 found the policy PDF returning an HTTP 403 AccessDenied error while the V4 and V3.2 model-card PDFs on the same host still loaded normally. DeepSeek has said nothing about why it was removed, whether a revised version will follow, or whether the framework still applies internally.</p>
-<p style="line-height:1.65;margin:0;">This is the follow-up to Friday&rsquo;s story, when Bloomberg and the Wall Street Journal reported the policy could keep DeepSeek&rsquo;s strongest future models closed. A missing public page is not the same as a retracted policy &mdash; no model has been withheld under it, and the framework may yet be re-posted &mdash; but until DeepSeek explains, treat the policy as unconfirmed rather than in force. For anyone procuring open-weight models, the practical move is the one the trackers are already making: keep December 3 archives, screenshots and press copies, because the official discovery path is broken.</p>
-<p style="margin:12px 0 0;"><a href="https://fourweekmba.com/ai-deepseek-pulls-its-new-ai-risk-policy-from-its-website/" style="color:#2563eb;">Source: FourWeekMBA, &ldquo;DeepSeek Pulls Its New AI Risk Policy From Its Website&rdquo; (Dec 6) &rarr;</a> &middot; <a href="http://i10x.ai/news/deepseek-open-weights-risk-policy-withhold-models-three-tiers" style="color:#2563eb;">i10X News, &ldquo;DeepSeek Open Weights Policy: When Models Stay Closed&rdquo; &rarr;</a></p>
-</section>
-
-<section style="background:#ffffff;border-radius:16px;padding:28px;box-shadow:0 4px 24px rgba(15,23,42,.08);margin-bottom:24px;">
-<p style="letter-spacing:.18em;text-transform:uppercase;font-size:12px;color:#dc2626;font-weight:700;margin:0 0 10px;">03 &middot; Agents &middot; Salesforce</p>
-<h2 style="color:#0f172a;font-size:26px;line-height:1.2;margin:0 0 12px;">Salesforce gives every agent an ID card &mdash; general availability tomorrow</h2>
-<p style="line-height:1.65;margin:0 0 10px;">Agent Identity and Scoped Access, along with the Headless Toolkit for third-party agents, reach general availability on Tuesday, December 8, across all Salesforce editions at no additional cost. The idea is simple and overdue: today most agents act with the same login as the employee they work for, so their actions are indistinguishable from human ones in the audit trail. From tomorrow, each agent gets its own distinct identity, capped at the permissions of the employee it serves, and admins define exactly what each agent may see and do through Scoped Access. Existing personal agents must be registered by March 8, 2027.</p>
-<p style="line-height:1.65;margin:0;">Two scope notes. The December 8 release covers agents acting on behalf of a named individual employee; agents acting for the organization as a whole, and the Headless Toolkit for them, follow in early 2027. And the identity is also the meter: Salesforce will use the registered identity to count &mdash; and bill &mdash; the work each agent does. Agent Memory, Intelligent Context, Salesforce Catalog and Context Assembly, announced alongside, are already generally available. The pattern to watch is convergence: AWS shipped IAM for agents at re:Invent the same week, so every major platform now issues agent IDs, and the open question is who governs them across platforms.</p>
-<p style="margin:12px 0 0;"><a href="https://www.salesforce.com/uk/news/stories/aiforce-ecosystem-announcement/?bc=OTH" style="color:#2563eb;">Source: Salesforce, &ldquo;Salesforce Expands AIforce&rdquo; (Dec 3) &rarr;</a> &middot; <a href="https://www.cio.com/article/4256107/salesforce-releases-new-ai-agent-infrastructure-capabilities.html" style="color:#2563eb;">CIO, &ldquo;Salesforce releases new AI agent infrastructure capabilities&rdquo; &rarr;</a></p>
-</section>
-
-<section style="background:#ffffff;border-radius:16px;padding:28px;box-shadow:0 4px 24px rgba(15,23,42,.08);margin-bottom:24px;">
-<p style="letter-spacing:.18em;text-transform:uppercase;font-size:12px;color:#dc2626;font-weight:700;margin:0 0 10px;">04 &middot; Open Agents &middot; Ai2</p>
-<h2 style="color:#0f172a;font-size:26px;line-height:1.2;margin:0 0 12px;">MolmoWeb 2: open web agents that browse by sight &mdash; weights, data and code included</h2>
-<p style="line-height:1.65;margin:0 0 10px;">The Allen Institute for AI released MolmoWeb 2 on December 2, a family of open visual web agents in 4B, 9B and 27B sizes that browse live sites by reading screenshots &mdash; clicks, typing and scrolling, no DOM or accessibility tree needed &mdash; and shipped the whole recipe: weights, the ~34,000-trajectory MolmoWebMix 2 dataset, training code, data-generation pipeline and evaluation harness, under Apache 2.0. The 27B model, fine-tuned from Qwen3.5 with reinforcement learning on live websites, is Ai2&rsquo;s strongest reported result: 94.2% on WebVoyager, 75.3% task success on Online-Mind2Web, and 46.0% perfect completion on the long-horizon Odysseys benchmark, up from 37.8% after supervised fine-tuning alone. The 4B model fits in 16&ndash;24&nbsp;GB of GPU memory, putting a real browsing agent on a single consumer card.</p>
-<p style="line-height:1.65;margin:0;">One caveat travels with the headline: the benchmark judge was OpenAI&rsquo;s closed GPT-6 Luna model, which also supplied the reward signal during reinforcement learning &mdash; when the model grading the test also trained the student, the scores deserve a sceptical eye, even with the methodology published openly. Even so, this is the most complete open agent release of the month, and the second from Ai2 in two days after the DR Tulu 2 research agent. Browser agents are becoming something you can inspect, retrain and self-host, not just rent.</p>
-<p style="margin:12px 0 0;"><a href="https://explainx.ai/blog/allen-ai-molmoweb-2-open-visual-web-agents-december-2026" style="color:#2563eb;">Source: ExplainX, &ldquo;MolmoWeb 2: Ai2 Open Web Agent Models&rdquo; (Dec 2) &rarr;</a> &middot; <a href="https://www.marktechpost.com/2026/12/02/ai2-molmoweb-2-open-visual-web-agent/?amp=1" style="color:#2563eb;">MarkTechPost, &ldquo;Ai2 Releases MolmoWeb 2&rdquo; (Dec 3) &rarr;</a></p>
-</section>
-
-<section style="background:#ffffff;border-radius:16px;padding:28px;box-shadow:0 4px 24px rgba(15,23,42,.08);margin-bottom:24px;">
-<p style="letter-spacing:.18em;text-transform:uppercase;font-size:12px;color:#dc2626;font-weight:700;margin:0 0 10px;">05 &middot; Enterprise Agents &middot; UiPath</p>
-<h2 style="color:#0f172a;font-size:26px;line-height:1.2;margin:0 0 12px;">UiPath takes agentic AI to every self-hosted deployment</h2>
-<p style="line-height:1.65;margin:0 0 10px;">UiPath announced Automation Suite 2.2610 today, its 2026 long-term-support release, bringing the platform&rsquo;s agentic capabilities to every self-hosted deployment option. Google Kubernetes Engine, Rancher and Automation Suite on Linux (RKE2) are now generally available with this support, reaching feature parity with Azure Kubernetes Service and Amazon Elastic Kubernetes Service, and the release extends to AKS, EKS and Red Hat OpenShift as well. The agentic stack &mdash; Maestro orchestration, Agent Builder, context grounding and GenAI Activities &mdash; now runs on customer-managed infrastructure regardless of jurisdiction, so organizations keep process logic, agent configuration, grounded knowledge and audit trails inside their own walls.</p>
-<p style="line-height:1.65;margin:0;">Two new products ship with it: Conversational Agents, which let business users talk to agents grounded in internal documents indexed on customer infrastructure, and Delegate, a governed desktop agent that completes manual tasks across applications under the platform&rsquo;s unified identity and audit controls. The message is the enterprise mirror of Salesforce&rsquo;s: agents are moving into regulated environments, and the vendors winning there are the ones that let the agent live where the data already is.</p>
-<p style="margin:12px 0 0;"><a href="https://markets.financialcontent.com/smdailypress/article/bizwire-2026-12-7-uipath-brings-enterprise-agentic-ai-across-all-self-hosted-deployment-options-with-automation-suite-22610" style="color:#2563eb;">Source: Business Wire, &ldquo;UiPath Brings Enterprise Agentic AI Across All Self-Hosted Deployment Options&rdquo; (Dec 7) &rarr;</a></p>
-</section>
-
-<section style="background:#ffffff;border-radius:16px;padding:28px;box-shadow:0 4px 24px rgba(15,23,42,.08);margin-bottom:24px;">
-<p style="letter-spacing:.18em;text-transform:uppercase;font-size:12px;color:#dc2626;font-weight:700;margin:0 0 10px;">06 &middot; On-Device &middot; OpenBMB</p>
-<h2 style="color:#0f172a;font-size:26px;line-height:1.2;margin:0 0 12px;">MiniCPM5: a 15B agent model that runs on your phone</h2>
-<p style="line-height:1.65;margin:0 0 10px;">OpenBMB released MiniCPM5-15B-A2.5B on December 3, a sparse mixture-of-experts model built for on-device agents: 15 billion parameters stored, only about 2.5 billion active per token, a 524,288-token context window, and an Apache 2.0 licence. OpenBMB reports it decodes at 52 tokens per second on an iPhone 18 Pro Max with no memory constraint, and 30 tokens per second at about 3&nbsp;GB of memory &mdash; vendor figures, not independently reproduced, but the shape is what matters: memory follows the stored count and compute follows the active count, which is why a phone can run it at all. It ships in BF16, GGUF, GPTQ, MLX and LiteRT formats, loads in vLLM, SGLang, llama.cpp, Ollama and LM Studio, and is checked for compatibility with the Codex, Claude Code, DeepSeek Harness and WorkBuddy agent harnesses.</p>
-<p style="line-height:1.65;margin:0;">The pitch is an agent loop with the data never leaving the device: general work, coding, tool calling and reasoning under tight memory budgets, without an API call. Artificial Analysis gives it an Intelligence Index of 11 &mdash; a reminder that a 2.5B-active model is not competing with the frontier, and is not trying to. The week&rsquo;s other on-device signal points the same way: the firm&rsquo;s iPhone 18 Pro on-device tests put median inference about 50% faster than the previous generation. The agent future is not only bigger models in data centers; it is also small ones in pockets.</p>
-<p style="margin:12px 0 0;"><a href="https://gpujournal.ai/story/minicpm5-15b-a2-5b-dec-3" style="color:#2563eb;">Source: GPUJournal, &ldquo;OpenBMB opens MiniCPM5-15B-A2.5B&rdquo; (Dec 3) &rarr;</a> &middot; <a href="https://alphasignal.ai/news/openbmb-s-minicpm5-tops-all-open-models-running-under-4b-active-parameters" style="color:#2563eb;">AlphaSignal, &ldquo;OpenBMB&rsquo;s MiniCPM5 Tops All Open Models Running Under 4B Active Parameters&rdquo; &rarr;</a></p>
-</section>
-
-<section style="background:#ffffff;border-radius:16px;padding:28px;box-shadow:0 4px 24px rgba(15,23,42,.08);margin-bottom:24px;">
-<p style="letter-spacing:.18em;text-transform:uppercase;font-size:12px;color:#dc2626;font-weight:700;margin:0 0 10px;">07 &middot; Benchmarks &middot; TensorFeed / BenchLeader</p>
-<h2 style="color:#0f172a;font-size:26px;line-height:1.2;margin:0 0 12px;">December&rsquo;s scoreboard: Claude Opus 5.5 still leads, Gemini 4 Neon rules agents</h2>
-<p style="line-height:1.65;margin:0 0 10px;">The December leaderboards, updated today, show a stable top of the field with a shifting middle. On the TensorFeed Intelligence Index for December 2026, Claude Opus 5.5 leads at 94.7, ahead of Claude Sonnet 5.5 at 91.4 and Claude Fable 5.1 at 87.8, with Moonshot&rsquo;s Kimi K3.1 Pro fourth at 86.7. On BenchLeader&rsquo;s agent benchmarks, Google&rsquo;s Gemini 4 Neon leads with an agents score of 87.6, ahead of Claude Sonnet 5.5 at 85.8 and Gemini 4 Argon at 81.1 &mdash; and on the most-weighted live agent board, &tau;&#179;-Banking, Qwen3.8 Max leads at 51.3%.</p>
-<p style="line-height:1.65;margin:0;">Two cautions before citing any of it. BenchLeader itself warns that harness effects are large &mdash; the same model can move 10&ndash;20 percentage points with a different scaffold, prompt or tool set &mdash; and the December ShellBench update showed the same thing from the other side: the top three models were practically tied on pass rate, and the harness moved results by up to about 10 points. The scoreboard is a snapshot of a moving field, not a verdict.</p>
-<p style="margin:12px 0 0;"><a href="https://tensorfeed.ai/intelligence/2026-12" style="color:#2563eb;">Source: TensorFeed Intelligence Index, December 2026 &rarr;</a> &middot; <a href="https://www.benchleader.com/benchmarks/agents" style="color:#2563eb;">BenchLeader, &ldquo;AI agent benchmark leaderboard (December 2026)&rdquo; &rarr;</a></p>
-</section>
-
-<p style="text-align:center;font-size:14px;line-height:1.6;color:#64748b;margin:24px 0 0;">Watch tomorrow: Salesforce Agent Identity goes live on December 8; the Gemini-powered Gentle Monster glasses debut on December 10; whether DeepSeek re-posts its risk policy or explains why it vanished; independent benchmarks for Gemini 4 Live beyond Google&rsquo;s own numbers.</p>
 
 <p style="text-align:center;font-style:italic;color:#64748b;margin:28px 0 0;">by Your Tech Sommelier</p>
 </div>
@@ -2653,7 +2642,7 @@
     }
 
     let currentIssue = '2026-12-13';
-    let currentAiIssue = '2026-12-12';
+    let currentAiIssue = '2026-12-13';
     let currentSection = 'hardware';
 
     function renderHardwareIssue(key) {
@@ -2713,11 +2702,11 @@
       const isWeeklyOct30 = key === 'weekly-2026-10-30';
       const isWeeklyOct23 = key === 'weekly-2026-10-23';
       const isWeeklyOct16 = key === 'weekly-2026-10-16';
+      const isDec13 = key === '2026-12-13';
       const isDec12 = key === '2026-12-12';
       const isDec11 = key === '2026-12-11';
       const isDec10 = key === '2026-12-10';
       const isDec09 = key === '2026-12-09';
-      const isDec07 = key === '2026-12-07';
       $('#aiTrendWeeklyDec11').hidden = !isWeeklyDec11;
       $('#aiTrendWeeklyDec04').hidden = !isWeeklyDec04;
       $('#aiTrendWeeklyNov27').hidden = !isWeeklyNov27;
@@ -2728,12 +2717,15 @@
       $('#aiTrendWeeklyOct30').hidden = !isWeeklyOct30;
       $('#aiTrendWeeklyOct23').hidden = !isWeeklyOct23;
       $('#aiTrendWeeklyOct16').hidden = !isWeeklyOct16;
+      $('#aiTrendDailyDec13').hidden = !isDec13;
       $('#aiTrendDailyDec12').hidden = !isDec12;
       $('#aiTrendDailyDec11').hidden = !isDec11;
       $('#aiTrendDailyDec10').hidden = !isDec10;
       $('#aiTrendDailyDec09').hidden = !isDec09;
-      $('#aiTrendDailyDec07').hidden = !isDec07;
-      if (isDec12) {
+      if (isDec13) {
+        $('#issueDate').textContent = 'Sunday, December 13, 2026';
+        $('#storyCount').textContent = '7 stories';
+      } else if (isDec12) {
         $('#issueDate').textContent = 'Saturday, December 12, 2026';
         $('#storyCount').textContent = '7 stories';
       } else if (isDec11) {
@@ -2745,9 +2737,6 @@
       } else if (isDec09) {
         $('#issueDate').textContent = 'Wednesday, December 9, 2026';
         $('#storyCount').textContent = '8 stories';
-      } else if (isDec07) {
-        $('#issueDate').textContent = 'Monday, December 7, 2026';
-        $('#storyCount').textContent = '7 stories';
       } else if (isWeeklyDec11) {
         $('#issueDate').textContent = 'Week of December 11, 2026';
         $('#storyCount').textContent = '10 stories';
@@ -2810,11 +2799,11 @@
       $('#aiTrendWeeklyOct30').hidden = true;
       $('#aiTrendWeeklyOct23').hidden = true;
       $('#aiTrendWeeklyOct16').hidden = true;
+      $('#aiTrendDailyDec13').hidden = true;
       $('#aiTrendDailyDec12').hidden = true;
       $('#aiTrendDailyDec11').hidden = true;
       $('#aiTrendDailyDec10').hidden = true;
       $('#aiTrendDailyDec09').hidden = true;
-      $('#aiTrendDailyDec07').hidden = true;
       $('#navHardware').hidden = !isHardware;
       $('#navLlm').hidden = !isLlm;
       if (isLlm) {
