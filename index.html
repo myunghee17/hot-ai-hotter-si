@@ -746,10 +746,10 @@
       #aiTrendDailyDec10 h2 { font-size: 21px !important; }
     }
 
-    /* December 9 AI Trends daily edition (inline-styled; responsive overrides) */
+    /* December 14 AI Trends daily edition (inline-styled; responsive overrides) */
     @media (max-width: 640px) {
-      #aiTrendDailyDec09 h1 { font-size: 28px !important; }
-      #aiTrendDailyDec09 h2 { font-size: 21px !important; }
+      #aiTrendDailyDec14 h1 { font-size: 28px !important; }
+      #aiTrendDailyDec14 h2 { font-size: 21px !important; }
     }
 
 
@@ -839,11 +839,11 @@
         <div class="edition-group">
           <span class="edition-label">Daily</span>
           <div class="archive-controls" role="group" aria-label="Choose an AI Trends edition">
-            <button class="edition-btn ai-edition-btn" type="button" data-ai-issue="2026-12-13" aria-pressed="true">Dec 13</button>
+            <button class="edition-btn ai-edition-btn" type="button" data-ai-issue="2026-12-14" aria-pressed="true">Dec 14</button>
+            <button class="edition-btn ai-edition-btn" type="button" data-ai-issue="2026-12-13" aria-pressed="false">Dec 13</button>
             <button class="edition-btn ai-edition-btn" type="button" data-ai-issue="2026-12-12" aria-pressed="false">Dec 12</button>
             <button class="edition-btn ai-edition-btn" type="button" data-ai-issue="2026-12-11" aria-pressed="false">Dec 11</button>
             <button class="edition-btn ai-edition-btn" type="button" data-ai-issue="2026-12-10" aria-pressed="false">Dec 10</button>
-            <button class="edition-btn ai-edition-btn" type="button" data-ai-issue="2026-12-09" aria-pressed="false">Dec 9</button>
           </div>
         </div>
       </nav>
@@ -1119,6 +1119,67 @@
     </article>
 
 
+
+<div id="aiTrendDailyDec14" class="edition ai-trends-daily" data-date="2026-12-14" aria-live="polite" hidden style="margin-top:22px;">
+<article style="background:#f8fafc;padding:32px 16px;font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif;color:#334155;">
+<div style="max-width:860px;margin:0 auto;">
+<p style="text-align:center;letter-spacing:.22em;text-transform:uppercase;font-size:12px;color:#64748b;margin:0 0 8px;">AI Trends Daily &middot; December 14, 2026</p>
+<h1 style="text-align:center;color:#0f172a;font-size:42px;line-height:1.05;margin:0 0 12px;">Same price, new agent brain</h1>
+<p style="text-align:center;font-size:17px;line-height:1.6;max-width:680px;margin:0 auto 20px;">Why it matters: DeepSeek swapped a much stronger agent checkpoint in behind the same API name and price, open weights included &mdash; so production behavior changed overnight whether teams opted in or not. Around it, agent orchestration went open-source, Kimi host prices fell again, and an open speech model arrived for Darija.</p>
+<section style="background:#ffffff;border-radius:16px;padding:28px;box-shadow:0 4px 24px rgba(15,23,42,.08);margin-bottom:24px;">
+<p style="letter-spacing:.18em;text-transform:uppercase;font-size:12px;color:#dc2626;font-weight:700;margin:0 0 10px;">Cover Story &middot; Model Release &middot; DeepSeek</p>
+<h2 style="color:#0f172a;font-size:30px;line-height:1.15;margin:0 0 12px;">DeepSeek V4.1-Flash-1214: computer use and parallel tools, same ID, same price</h2>
+<div style="display:flex;flex-wrap:wrap;gap:8px;margin:0 0 14px;"><span style="background:#0f172a;color:#fff;padding:6px 12px;border-radius:999px;font-size:13px;font-weight:700;">Dec 14 &middot; MIT weights</span><span style="background:#e2e8f0;color:#0f172a;padding:6px 12px;border-radius:999px;font-size:13px;font-weight:700;">1M context</span><span style="background:#e2e8f0;color:#0f172a;padding:6px 12px;border-radius:999px;font-size:13px;font-weight:700;">Terminal-Bench 4.1: 39.2 &rarr; 61.1*</span><span style="background:#e2e8f0;color:#0f172a;padding:6px 12px;border-radius:999px;font-size:13px;font-weight:700;">$0.15/$0.60 per 1M off-peak</span></div>
+<p style="line-height:1.65;margin:0 0 10px;">On December 14 DeepSeek released V4.1-Flash-1214 across web, app, API, and Hugging Face under the MIT license, jointly trained on NVIDIA and Huawei Ascend 950DT GPUs. It keeps the <code>deepseek-flash</code> model ID and existing pricing &mdash; peak $0.30 input / $1.20 output per million tokens, half that off-peak &mdash; while adding parallel tool calling and its first dedicated long-horizon Computer Use training for desktop automation on macOS 14+ and Windows 11.</p>
+<p style="line-height:1.65;margin:0;">DeepSeek&rsquo;s own scores (*vendor-reported, coding tests run in the Claude Code harness) jump sharply over the October checkpoint: Terminal-Bench 4.1 from 39.2 to 61.1, OSWorld V2.1 from 74.9 to 83.3, Terminal-Bench Science from 11.3 to 46.5. The operational point matters as much as the scores: if you call <code>deepseek-flash</code> in production, you changed models today &mdash; rerun tool-use evals, since parallel calls can change timing and side effects.</p>
+<p style="margin:12px 0 0;"><a href="https://aicoder.com/news/news-20261214-deepseek-v4-1-flash-1214-open-weights-computer-use-parallel-tools" style="color:#2563eb;">Source: AICoder, &ldquo;DeepSeek Releases and Open-Sources DeepSeek-V4.1-Flash-1214&rdquo; (Dec 14) &rarr;</a></p>
+</section>
+<section style="background:#ffffff;border-radius:16px;padding:28px;box-shadow:0 4px 24px rgba(15,23,42,.08);margin-bottom:24px;">
+<p style="letter-spacing:.18em;text-transform:uppercase;font-size:12px;color:#dc2626;font-weight:700;margin:0 0 10px;">02 &middot; Agent Tooling &middot; Browser Use</p>
+<h2 style="color:#0f172a;font-size:26px;line-height:1.2;margin:0 0 12px;">Open Factory: the 30-agent software factory, now MIT-licensed</h2>
+<p style="line-height:1.65;margin:0 0 10px;">Browser Use open-sourced Open Factory on December 14 (08:48 UTC) under MIT: a single Front desk thread dispatches Claude Code and Codex agents onto isolated cloud VMs to build, independently review, and open pull requests. High-risk steps &mdash; money, security, deletion, one-way production changes &mdash; sit behind human approval cards signed with Google Sign-In and a passkey.</p>
+<p style="line-height:1.65;margin:0;">The bundle is a Go orchestrator with six plugins (alerts, agent messaging, VM inventory, GitHub, Slack, usage), a Gate auth service, a React UI, and 38 agent skills. Browser Use says its internal version shipped 1,014 of 1,250 merged changes in 30 days (*vendor-reported, November). The governance pattern &mdash; isolation plus signed approval &mdash; is the part worth copying even if you never run the stack.</p>
+<p style="margin:12px 0 0;"><a href="https://aicoder.com/news/news-20261214-browser-use-open-factory-coding-agent-orchestrator" style="color:#2563eb;">Source: AICoder, &ldquo;Browser Use Open-Sources Open Factory&rdquo; (Dec 14) &rarr;</a></p>
+</section>
+<section style="background:#ffffff;border-radius:16px;padding:28px;box-shadow:0 4px 24px rgba(15,23,42,.08);margin-bottom:24px;">
+<p style="letter-spacing:.18em;text-transform:uppercase;font-size:12px;color:#dc2626;font-weight:700;margin:0 0 10px;">03 &middot; Open Weights &middot; Mistral</p>
+<h2 style="color:#0f172a;font-size:26px;line-height:1.2;margin:0 0 12px;">Voxtral Mini 4B Realtime Arabic transcribes Darija live, Apache 2.0</h2>
+<p style="line-height:1.65;margin:0 0 10px;">Mistral and Morocco&rsquo;s AI ministry released Voxtral Mini 4B Realtime Arabic on December 13: a ~4.4B streaming speech-to-text model for Moroccan Darija, other Arabic dialects, and Modern Standard Arabic, trained for mid-sentence code-switching between Darija, French, and other languages. Weights are on Hugging Face under Apache 2.0; it runs on vLLM or Transformers 5.2.0+, with a WebGPU browser preview that keeps audio on-device.</p>
+<p style="line-height:1.65;margin:0;">Mistral reports (*vendor-reported) 8.82% average character error rate across seven Arabic benchmarks at a 480&nbsp;ms delay, within 0.91 points of its larger offline model. A companion dialect classifier, LIDstral Arabic, scores 88.67% on Darija. Sovereign, open, and aimed at a language mainstream ASR underserves &mdash; that combination is the story.</p>
+<p style="margin:12px 0 0;"><a href="https://ailerondaily.com/mistral-ai-and-morocco-release-voxtral-mini-4b-realtime-arabic-an-open-model-that-transcribes-darija-as-people-speak-with-an-8-82-error-rate/" style="color:#2563eb;">Source: Aileron Daily, &ldquo;Mistral Voxtral Mini 4B Realtime Arabic Transcribes Darija&rdquo; (Dec 13) &rarr;</a></p>
+</section>
+<section style="background:#ffffff;border-radius:16px;padding:28px;box-shadow:0 4px 24px rgba(15,23,42,.08);margin-bottom:24px;">
+<p style="letter-spacing:.18em;text-transform:uppercase;font-size:12px;color:#dc2626;font-weight:700;margin:0 0 10px;">04 &middot; Inference &amp; Pricing &middot; Kimi</p>
+<h2 style="color:#0f172a;font-size:26px;line-height:1.2;margin:0 0 12px;">Same Kimi K3.1 Pro, 66% cheaper &mdash; if you pick the right host</h2>
+<p style="line-height:1.65;margin:0 0 10px;">Five OpenRouter hosts cut Kimi K3.1 Pro prices overnight into December 14, led by KT slashing input 83% to $0.30 per million tokens. An input-heavy agent job (10M input + 1M output) now costs $10.20 at the cheapest reliable host versus $30.00 at Moonshot&rsquo;s $2.00/$10.00 list &mdash; a 66% gap for the same open-weight model, per i10X&rsquo;s analysis of OpenRouter&rsquo;s public endpoint data.</p>
+<p style="line-height:1.65;margin:0;">Caveats travel with the discount: cheap endpoints mostly run 4-bit weights, one caps context at 770K instead of ~1M, and with 80% prompt-cache hits the saving shrinks to 37.5%. Still, host selection is now a first-order cost lever for agent workloads, ahead of model selection.</p>
+<p style="margin:12px 0 0;"><a href="https://i10x.ai/news/kimi-k3-1-pro-pricing-openrouter-cheapest-host-agent-jobs" style="color:#2563eb;">Source: i10X News, &ldquo;Kimi K3.1 Pro Pricing: OpenRouter Hosts 66% Below Moonshot&rdquo; (Dec 14) &rarr;</a></p>
+</section>
+<section style="background:#ffffff;border-radius:16px;padding:28px;box-shadow:0 4px 24px rgba(15,23,42,.08);margin-bottom:24px;">
+<p style="letter-spacing:.18em;text-transform:uppercase;font-size:12px;color:#dc2626;font-weight:700;margin:0 0 10px;">05 &middot; Agent Tooling &middot; Anthropic</p>
+<h2 style="color:#0f172a;font-size:26px;line-height:1.2;margin:0 0 12px;">Claude Code in VS Code can now read your terminal and open tabs</h2>
+<p style="line-height:1.65;margin:0 0 10px;">Anthropic&rsquo;s December 13 changelog adds terminal and editor awareness to the Claude Code VS Code extension (v2.1.339+): ask &ldquo;why did my build fail?&rdquo; and Claude looks up recent integrated-terminal commands with exit codes and output tails, plus open-tab paths, visible lines, and unsaved changes &mdash; no copy-paste.</p>
+<p style="line-height:1.65;margin:0;">Permission mode decides whether it asks first: Manual and Accept edits prompt; Auto, Plan, and Bypass may not. Anthropic warns terminal output can contain secrets that masking may miss, and <code>ask</code>/<code>deny</code> rules on the two new tools can force approval or switch access off. Small feature, real friction removed &mdash; with a config check worth doing.</p>
+<p style="margin:12px 0 0;"><a href="https://ilearnt.app/en/blog/claude-code-vscode-extension" style="color:#2563eb;">Source: iLearnt, &ldquo;Claude Code VS Code extension: install and ask your terminal&rdquo; (Dec 13 changelog) &rarr;</a></p>
+</section>
+<section style="background:#ffffff;border-radius:16px;padding:28px;box-shadow:0 4px 24px rgba(15,23,42,.08);margin-bottom:24px;">
+<p style="letter-spacing:.18em;text-transform:uppercase;font-size:12px;color:#dc2626;font-weight:700;margin:0 0 10px;">06 &middot; Product &middot; OpenAI</p>
+<h2 style="color:#0f172a;font-size:26px;line-height:1.2;margin:0 0 12px;">Astra makes video by writing a C++ animation engine</h2>
+<p style="line-height:1.65;margin:0 0 10px;">Simon Willison&rsquo;s December 13 account of GPT-6.3 Astra&rsquo;s first ~48 hours: asked for a deliberately absurd 30-second video, Astra generated six triptych images, then wrote a custom animation engine &mdash; 1,635 lines of C++, 660 of Python, 158 of JavaScript &mdash; with a fluid simulation for tears, code-drawn coins, and Flite/FluidSynth audio. OpenAI retired Sora earlier this year, so media output here is code generation plus an image tool.</p>
+<p style="line-height:1.65;margin:0;">One user, Ultra mode, $200/month plan &mdash; an anecdote, not a benchmark, and his Blender kakapo&rsquo;s face detached in playback. But the pattern is real: frontier models increasingly treat animation, games, and 3D scenes as build artifacts, and the code is the deliverable you can inspect.</p>
+<p style="margin:12px 0 0;"><a href="http://news.lavx.hu/article/gpt-6-3-astra-builds-a-30-second-animated-video-by-writing-1-635-lines-of-c" style="color:#2563eb;">Source: LavX News on Simon Willison, &ldquo;GPT-6.3 Astra builds a 30-second animated video by writing 1,635 lines of C++&rdquo; (Dec 13) &rarr;</a></p>
+</section>
+<section style="background:#ffffff;border-radius:16px;padding:28px;box-shadow:0 4px 24px rgba(15,23,42,.08);margin-bottom:24px;">
+<p style="letter-spacing:.18em;text-transform:uppercase;font-size:12px;color:#dc2626;font-weight:700;margin:0 0 10px;">07 &middot; Agent Tooling &middot; ByteDance</p>
+<h2 style="color:#0f172a;font-size:26px;line-height:1.2;margin:0 0 12px;">TRAE Agent Team: role-based coding agents under one Super Agent</h2>
+<p style="line-height:1.65;margin:0 0 10px;">ByteDance&rsquo;s TRAE launched Agent Team on December 14: configurable specialist agents for product, design, engineering, testing, and operations, coordinated by a single Super Agent that returns card-based summaries you approve or redirect, instead of parallel chat sessions. A demo assembled a five-agent team from a repo and requirements and pushed the finished code to GitHub; parallel work runs inside one session.</p>
+<p style="line-height:1.65;margin:0;">Agent Flow adds whiteboard-style SOPs for recurring multi-step work, a Feishu connector lets the Super Agent join team groups, and human mentors can set standards for individual agents. Members get a one-week free trial. Another data point that coding tools are becoming orchestration platforms, not chat boxes.</p>
+<p style="margin:12px 0 0;"><a href="https://www.tesignal.com/article/2153/" style="color:#2563eb;">Source: SignalScope, &ldquo;ByteDance&rsquo;s TRAE Launches &lsquo;Agent Team&rsquo;&rdquo; (Dec 14) &rarr;</a></p>
+</section>
+<p style="text-align:center;font-style:italic;color:#64748b;margin:24px 0 0;">by Your Tech Sommelier</p>
+</div>
+</article>
+</div>
 
 <div id="aiTrendDailyDec13" class="edition ai-trends-daily" data-date="2026-12-13" aria-live="polite" hidden style="margin-top:22px;">
 <article style="background:#f8fafc;padding:32px 16px;font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif;color:#334155;">
@@ -1415,91 +1476,6 @@
 </section>
 
 <p style="text-align:center;font-size:14px;line-height:1.6;color:#64748b;margin:24px 0 0;">Watch tomorrow: whether OpenAI&rsquo;s per-query numbers push Google and Microsoft to publish their own; independent quality checks on Midjourney V9 and FLUX 3.1 Video beyond the vendors&rsquo; leaderboards; results for Copilot Fusion&rsquo;s Standard and High tiers, the ones most users actually run; and whether more labs publish their pretraining filters after Anthropic&rsquo;s post.</p>
-
-<p style="text-align:center;font-style:italic;color:#64748b;margin:28px 0 0;">by Your Tech Sommelier</p>
-</div>
-</article>
-</div>
-
-<div id="aiTrendDailyDec09" class="edition ai-trends-daily" data-date="2026-12-09" aria-live="polite" hidden style="margin-top:22px;">
-<article style="background:#f8fafc;padding:32px 16px;font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif;color:#334155;">
-<div style="max-width:860px;margin:0 auto;">
-<p style="text-align:center;letter-spacing:.22em;text-transform:uppercase;font-size:12px;color:#64748b;margin:0 0 8px;">AI Trends Daily &middot; December 9, 2026</p>
-<h1 style="text-align:center;color:#0f172a;font-size:42px;line-height:1.05;margin:0 0 12px;">The machines run the infrastructure now &mdash; the humans are writing the rules</h1>
-<p style="text-align:center;font-size:17px;line-height:1.6;max-width:680px;margin:0 auto 20px;">Why it matters: AI spent the day running the infrastructure &mdash; agents found 266 vulnerabilities inside the Windows build pipeline, token traffic on the open-weight router grew 25&times;, and four giants agreed your agent&rsquo;s context should travel with you. The counterweight came from Microsoft itself: &ldquo;AI is slipping beyond our control,&rdquo; said president Brad Smith, asking Congress for a safety law &mdash; while the newest benchmark showed the best research agent still scores under 50 on work it hasn&rsquo;t seen before. The machines are doing the work; the guardrails are still being negotiated.</p>
-
-<section style="background:#ffffff;border-radius:16px;padding:28px;box-shadow:0 4px 24px rgba(15,23,42,.08);margin-bottom:24px;">
-<p style="letter-spacing:.18em;text-transform:uppercase;font-size:12px;color:#dc2626;font-weight:700;margin:0 0 10px;">Cover Story &middot; Inference &amp; Pricing &middot; OpenRouter</p>
-<h2 style="color:#0f172a;font-size:30px;line-height:1.15;margin:0 0 12px;">Open-weight AI is now a 3-quadrillion-token economy &mdash; and the same model costs 17&times; more depending on who serves it</h2>
-<div style="display:flex;flex-wrap:wrap;gap:8px;margin:0 0 14px;">
-<span style="background:#0f172a;color:#fff;padding:6px 12px;border-radius:999px;font-size:13px;font-weight:700;">25&times; token growth in a year</span>
-<span style="background:#e2e8f0;color:#0f172a;padding:6px 12px;border-radius:999px;font-size:13px;font-weight:700;">3.13 quadrillion tokens routed</span>
-<span style="background:#e2e8f0;color:#0f172a;padding:6px 12px;border-radius:999px;font-size:13px;font-weight:700;">9 &rarr; 38 providers per open model</span>
-<span style="background:#e2e8f0;color:#0f172a;padding:6px 12px;border-radius:999px;font-size:13px;font-weight:700;">$0.0064&ndash;$0.107 per million tokens</span>
-</div>
-<p style="line-height:1.65;margin:0 0 10px;">OpenRouter published its &ldquo;State of AI 2026&rdquo; report on December 8, built on a year of its own routing data: 3.13 quadrillion tokens and 209 billion requests processed from December 2025 through November 2026. Token volume rose 25 times over the year, and spend rose 9 times; in the week of November 9 alone, OpenRouter processed 182 trillion tokens, about 39 times the same week a year earlier. On average, about 1.8 new models went live on the platform per day in 2026.</p>
-<p style="line-height:1.65;margin:0 0 10px;">The headline finding is concentration. The number of inference providers serving traffic grew from 65 in December 2025 to 108 in November 2026, but they are swarming a handful of blockbusters rather than the long tail: weighted by tokens processed, the average open-weight model is now served by 38 providers, up from 9 a year ago, while the simple average rose only from 3.3 to 4.4. Inference clouds follow the same power law as developers &mdash; the volume lives where the agents live.</p>
-<p style="line-height:1.65;margin:0;">The second finding is that prices for identical weights do not converge. Fifty providers served DeepSeek&rsquo;s models, and between October 31 and November 30 effective prices for the same weights ranged from $0.0064 to $0.107 per million tokens &mdash; a spread of nearly 17 times, with a token-weighted average of $0.019. OpenRouter says its rebuilt router, which prices on realized effective cost including cache hits, explains why the gap persists. The open-weight market is no longer a question of whether the models are good enough; it is a market in the ordinary sense, with winners, price dispersion and a routing layer deciding who gets the traffic.</p>
-<p style="margin:12px 0 0;"><a href="https://ai-oriens.com/en/news/openrouter-state-of-ai-2026/" style="color:#2563eb;">Source: AI Oriens, &ldquo;OpenRouter publishes its State of AI 2026 report&rdquo; (Dec 8) &rarr;</a></p>
-</section>
-
-<section style="background:#ffffff;border-radius:16px;padding:28px;box-shadow:0 4px 24px rgba(15,23,42,.08);margin-bottom:24px;">
-<p style="letter-spacing:.18em;text-transform:uppercase;font-size:12px;color:#dc2626;font-weight:700;margin:0 0 10px;">02 &middot; Agents &amp; Security &middot; Microsoft</p>
-<h2 style="color:#0f172a;font-size:26px;line-height:1.2;margin:0 0 12px;">Microsoft&rsquo;s agent team found 266 vulnerabilities &mdash; inside the Windows build pipeline</h2>
-<p style="line-height:1.65;margin:0 0 10px;">Microsoft researchers wired a team of AI agents, called Hyenas, into the pipeline that builds and tests Windows, and the agents found 225 previously unknown Windows vulnerabilities that now carry CVE numbers. Across Windows, the Linux kernel and a handful of open-source projects, the system has produced 266 CVEs in total, with 196 &mdash; 73.7% &mdash; rated critical or high. One of them, CVE-2026-33827, is a use-after-free in tcpip.sys, in the kernel&rsquo;s handling of IPv4 source routes, that could allow unauthenticated remote code execution. All 266 have been patched; machines that haven&rsquo;t installed the fixes remain exposed.</p>
-<p style="line-height:1.65;margin:0;">Hyenas splits the work across agents: one set maps the code and writes a threat model, general and variant-hunting auditors scan each function, up to five specialists drawn from a library of 151 bug classes join in, a validator drops unreachable candidates, and a prover agent writes proof-of-concept code and reruns it on a fresh machine. The agents run on commercial GPT-5.4 and Claude 4.6 models, and the system scored 91% on CyberGym, a benchmark for reproducing known vulnerabilities. The honest limits travel with the headline: on 294 vulnerabilities disclosed after the models&rsquo; training cutoff, Hyenas&rsquo; recall was 60.7% and its precision only 22.9%, and runs averaged $4,718 in model costs. The paper is a preprint, not peer-reviewed. Even so, this is agents doing production security work at the scale of an operating system, not a demo.</p>
-<p style="margin:12px 0 0;"><a href="https://www.helpnetsecurity.com/2026/12/08/microsoft-ai-finds-windows-vulnerabilities/" style="color:#2563eb;">Source: Help Net Security, &ldquo;AI vulnerability discovery runs inside the Windows build pipeline&rdquo; (Dec 8) &rarr;</a> &middot; <a href="https://securitypointbreak.com/2026/12/04/microsoft-hyenas-ai-agents-266-cves-windows-linux/" style="color:#2563eb;">SecurityPointBreak, &ldquo;Microsoft&rsquo;s Hyenas AI Finds 266 CVEs in Windows, Linux&rdquo; (Dec 4) &rarr;</a></p>
-</section>
-
-<section style="background:#ffffff;border-radius:16px;padding:28px;box-shadow:0 4px 24px rgba(15,23,42,.08);margin-bottom:24px;">
-<p style="letter-spacing:.18em;text-transform:uppercase;font-size:12px;color:#dc2626;font-weight:700;margin:0 0 10px;">03 &middot; Policy &middot; Microsoft</p>
-<h2 style="color:#0f172a;font-size:26px;line-height:1.2;margin:0 0 12px;">Microsoft asks Congress for an AI safety law: &ldquo;AI is slipping beyond our control&rdquo;</h2>
-<p style="line-height:1.65;margin:0 0 10px;">On December 8, Microsoft president and vice chair Brad Smith published a post titled &ldquo;AI safety can&rsquo;t wait,&rdquo; with a white paper, asking Congress to pass comprehensive bipartisan AI safety legislation in the first half of 2027. The five steps: legal limits on the most dangerous capabilities &mdash; including AI designed to break encryption and fully autonomous recursive self-improvement with unlimited compute &mdash; mandatory government evaluations of true frontier models before release, with explicit legal authority to halt or delay a model deemed too dangerous; risk-based know-your-customer checks for cloud access to frontier-scale compute; mandatory reporting of critical AI incidents; and international cooperation modelled on the 1944 Chicago Convention on civil aviation.</p>
-<p style="line-height:1.65;margin:0;">The scope line is the strategy: the testing requirement would cover only the true frontier, not smaller developers or open-weight models below that level, and Smith credits the administration&rsquo;s informal delays of frontier releases earlier this year while arguing ad hoc pressure won&rsquo;t scale. CEO Satya Nadella amplified the call the same day. This is a big tech company asking to be regulated &mdash; and, pointedly, asking for rules that would fall hardest on its frontier rivals rather than on its own cloud and Copilot business. It is a proposal, not a law, and the White House has so far preferred informal pressure to binding pre-release licensing.</p>
-<p style="margin:12px 0 0;"><a href="https://decrypt.co/384839/microsoft-wants-governments-legal-limits-ai-development" style="color:#2563eb;">Source: Decrypt, &ldquo;Microsoft Wants Governments to Put Legal Limits on AI Development&rdquo; (Dec 8) &rarr;</a> &middot; <a href="https://www.ainvest.com/news/microsoft-is-asking-for-ai-rules-it-can-afford-2612/" style="color:#2563eb;">AInvest, &ldquo;Microsoft Is Asking for AI Rules It Can Afford&rdquo; (Dec 8) &rarr;</a></p>
-</section>
-
-<section style="background:#ffffff;border-radius:16px;padding:28px;box-shadow:0 4px 24px rgba(15,23,42,.08);margin-bottom:24px;">
-<p style="letter-spacing:.18em;text-transform:uppercase;font-size:12px;color:#dc2626;font-weight:700;margin:0 0 10px;">04 &middot; Benchmarks &middot; RSI-Exam</p>
-<h2 style="color:#0f172a;font-size:26px;line-height:1.2;margin:0 0 12px;">RSI-Exam 1.0: the best research agent scores 48.7 out of 100 &mdash; on data it never saw</h2>
-<p style="line-height:1.65;margin:0 0 10px;">A new benchmark released December 8 asks a narrow, useful question: when an AI agent improves a method that already works, does the improvement hold up on data the agent never saw? RSI-Exam 1.0 spans 80 tasks across six research domains, written by more than 130 domain experts from 50 institutions, with 35 public tasks and 45 private ones. Of 19 model-and-harness systems evaluated, GPT-6.2 Astra running in Codex scored highest, with a mean of 48.7 out of 100 &mdash; below the measured reference solution&rsquo;s 60, on a scale where 100 is the justified ceiling.</p>
-<p style="line-height:1.65;margin:0;">The finding that matters is the gap, not the leaderboard: every system scored lower on hidden inputs than on the inputs it could see, with Claude models showing the smallest drop, according to the authors. Scores are the authors&rsquo; own, and the 45 private tasks can&rsquo;t be checked by others &mdash; treat the ranking as a signal, not a verdict. Read with last week&rsquo;s Meta benchmark, Mini-Frontier-Lab, where the best agent cleared the expert bar on just 3.4% of real lab tasks, the picture is consistent: agents can now do genuine research work, and they still fail most of it when the test data is hidden.</p>
-<p style="margin:12px 0 0;"><a href="https://explainx.ai/blog/rsi-exam-1-0-recursive-self-improvement-benchmark-gpt-6-2-astra-codex-48-7-december-2026" style="color:#2563eb;">Source: ExplainX, &ldquo;RSI-Exam 1.0: Best Agent Scores 48.7 of 100 on Hidden Data&rdquo; (Dec 8) &rarr;</a></p>
-</section>
-
-<section style="background:#ffffff;border-radius:16px;padding:28px;box-shadow:0 4px 24px rgba(15,23,42,.08);margin-bottom:24px;">
-<p style="letter-spacing:.18em;text-transform:uppercase;font-size:12px;color:#dc2626;font-weight:700;margin:0 0 10px;">05 &middot; Agent Standards &middot; OpenAI / Microsoft / Nvidia / Notion</p>
-<h2 style="color:#0f172a;font-size:26px;line-height:1.2;margin:0 0 12px;">Four giants pledge your agent&rsquo;s context should travel with you &mdash; but not your memories</h2>
-<p style="line-height:1.65;margin:0 0 10px;">On Monday, December 7, OpenAI, Microsoft, Nvidia and Notion published a joint letter launching the Interoperable Context working group, committing to standards that let different AI agents use the same knowledge bases, skills, plugins, instructions and documents &mdash; so customers can switch agents without rebuilding that context from scratch. The group builds on four existing standards: MCP, AGENTS.md, Agent Skills and Agent Plugins, and invites other companies to join by email. Notion founder Ivan Zhao framed it as ownership: &ldquo;Customers&rsquo; context belongs to customers, and it should work across every model and every agent.&rdquo;</p>
-<p style="line-height:1.65;margin:0;">Read the fine print before the promise. The letter names no new specification, no timeline and no governing body, and it explicitly carves out conversation histories, memories, personalization and other internal states &mdash; platforms may reasonably expect those to stay private within a single agent. The line runs between work context, which becomes portable, and personal context, which stays locked in &mdash; which is also, conveniently, the part that keeps users attached to their first agent. Anthropic, which created MCP, and Google were not among the signatories. A directional pledge, not a shipping feature.</p>
-<p style="margin:12px 0 0;"><a href="https://www.pymnts.com/news/artificial-intelligence/2026/tech-giants-team-up-to-make-ai-data-portable/" style="color:#2563eb;">Source: PYMNTS, &ldquo;Tech Giants Team Up to Make AI Data Portable&rdquo; (Dec 7) &rarr;</a> &middot; <a href="https://i10x.ai/news/interoperable-context-openai-microsoft-nvidia-notion-agent-memories" style="color:#2563eb;">i10X News, &ldquo;Interoperable Context: What Moves Between AI Agents&rdquo; (Dec 7) &rarr;</a></p>
-</section>
-
-<section style="background:#ffffff;border-radius:16px;padding:28px;box-shadow:0 4px 24px rgba(15,23,42,.08);margin-bottom:24px;">
-<p style="letter-spacing:.18em;text-transform:uppercase;font-size:12px;color:#dc2626;font-weight:700;margin:0 0 10px;">06 &middot; Enterprise Infrastructure &middot; Equinix</p>
-<h2 style="color:#0f172a;font-size:26px;line-height:1.2;margin:0 0 12px;">87% of enterprises expect AI to force a network rethink within three years</h2>
-<p style="line-height:1.65;margin:0 0 10px;">Equinix&rsquo;s State of Multicloud AI 2027 study, released December 8 and based on an August 2026 survey of 805 enterprise technology leaders, finds AI has moved from pilot to production &mdash; and the infrastructure hasn&rsquo;t kept up. Only 17% of respondents say their infrastructure fully supports their AI plans, while 87% expect AI to drive changes to network architecture within the next three years. The share running AI primarily in hybrid environments is expected to triple, from 14% today to 42% within 12 months, and enterprises now use an average of 3.7 cloud providers and 4.4 AI model providers.</p>
-<p style="line-height:1.65;margin:0;">The friction is visible in the numbers: 76% report having paused, delayed, descoped or cancelled an AI initiative, most often over security, control or sovereignty concerns, and 78% lack detailed visibility into AI spending by model or workload. Managing multicloud complexity already consumes roughly 14% of cloud budgets. This is a vendor survey &mdash; Equinix sells the interconnection it recommends &mdash; but the direction matches the week&rsquo;s other signals: AI&rsquo;s bottleneck is no longer the model, it&rsquo;s where the model runs and who can see what it costs.</p>
-<p style="margin:12px 0 0;"><a href="https://www.prnewswire.com/news-releases/87-of-enterprises-surveyed-expect-ai-to-change-network-architectures-within-three-years-302960039.html" style="color:#2563eb;">Source: PR Newswire, &ldquo;87% of Enterprises Surveyed Expect AI to Change Network Architectures Within Three Years&rdquo; (Dec 8) &rarr;</a></p>
-</section>
-
-<section style="background:#ffffff;border-radius:16px;padding:28px;box-shadow:0 4px 24px rgba(15,23,42,.08);margin-bottom:24px;">
-<p style="letter-spacing:.18em;text-transform:uppercase;font-size:12px;color:#dc2626;font-weight:700;margin:0 0 10px;">07 &middot; AI &amp; Law &middot; NYT v. SpaceXSI</p>
-<h2 style="color:#0f172a;font-size:26px;line-height:1.2;margin:0 0 12px;">The New York Times sues SpaceXSI: Grok &ldquo;recites Times content verbatim&rdquo;</h2>
-<p style="line-height:1.65;margin:0 0 10px;">The New York Times sued SpaceX Super Intelligence &mdash; the SpaceX unit behind Grok, formerly xAI &mdash; in federal court in San Francisco on December 7, alleging the company used millions of its copyrighted articles without permission to train Grok. The 41-page complaint (No. 5:26-cv-15533, N.D. Cal.) says Grok &ldquo;recites Times content verbatim, closely summarizes it, and mimics its expressive style,&rdquo; diverting readers and web traffic from the newspaper, and seeks billions of dollars in damages, a permanent injunction, and a court order requiring the destruction of AI models and training datasets incorporating its work.</p>
-<p style="line-height:1.65;margin:0;">SpaceXSI had not responded publicly at the time of reporting, no judge had been assigned, and no emergency order was sought &mdash; this is the first step of a case likely to run for years. It is also the company&rsquo;s third copyright front in five weeks, and the Times&rsquo; latest front in a campaign that already includes suits against OpenAI, Microsoft and Perplexity. The training-data question keeps returning to court because no legislature has answered it, and each new suit widens the set of defendants a future fair-use ruling would cover.</p>
-<p style="margin:12px 0 0;"><a href="https://www.thewrap.com/industry-news/public-policy-legal/new-york-times-elon-musk-spacex-grok-copyright-lawsuit/" style="color:#2563eb;">Source: TheWrap, &ldquo;New York Times Sues Elon Musk&rsquo;s Grok AI Company for Copyright Infringement&rdquo; (Dec 8) &rarr;</a> &middot; <a href="https://techcrunch.com/2026/12/08/the-new-york-times-sues-spacexai-for-allegedly-training-grok-on-its-copyrighted-work/" style="color:#2563eb;">TechCrunch, &ldquo;The New York Times sues SpaceXAI for allegedly training Grok on its copyrighted work&rdquo; (Dec 8) &rarr;</a></p>
-</section>
-
-<section style="background:#ffffff;border-radius:16px;padding:28px;box-shadow:0 4px 24px rgba(15,23,42,.08);margin-bottom:24px;">
-<p style="letter-spacing:.18em;text-transform:uppercase;font-size:12px;color:#dc2626;font-weight:700;margin:0 0 10px;">08 &middot; Open Weights &middot; Cohere</p>
-<h2 style="color:#0f172a;font-size:26px;line-height:1.2;margin:0 0 12px;">Cohere Transcribe 2: open-weight speech recognition in 14 languages, from a 450M model</h2>
-<p style="line-height:1.65;margin:0 0 10px;">Cohere released Transcribe 2 and Transcribe 2 Nano on December 7, open-weight speech recognition models of about 2 billion and 450 million parameters, under the Apache 2.0 license, with a technical report dated the same day. Transcribe 2 covers 14 languages, and Cohere reports a 4.39% word error rate across seven English test sets &mdash; vendor-reported, not independently reproduced. Nano, at roughly 450M parameters, is small enough to run on a laptop, aimed at edge and high-volume transcription.</p>
-<p style="line-height:1.65;margin:0;">The release lands in a crowded week for open speech &mdash; Microsoft&rsquo;s MAI-Transcribe-2.5 entered public preview on December 3 and Fish Audio shipped two transcription APIs on December 2 &mdash; and it extends the December pattern: open weights are now arriving for every modality, from vision and video to biology and speech, while the frontier labs argue about whether the biggest models should stay closed at all.</p>
-<p style="margin:12px 0 0;"><a href="https://www.nocode.mba/ai-release-tracker/2026/12" style="color:#2563eb;">Source: No Code MBA, &ldquo;AI Models Released in December 2026&rdquo; (updated Dec 8) &rarr;</a> &middot; <a href="https://brandwagonco.com/2026/12/08/ai-this-week-what-b2b-leaders-need-to-know-december-8-2026/" style="color:#2563eb;">BrandWagon, &ldquo;AI This Week: What B2B Leaders Need to Know &mdash; December 8, 2026&rdquo; &rarr;</a></p>
-</section>
-
-<p style="text-align:center;font-size:14px;line-height:1.6;color:#64748b;margin:24px 0 0;">Watch tomorrow: the House Intelligence Committee&rsquo;s classified hearing for Huang (Dec 10); whether more labs join the Interoperable Context working group; independent reproductions of RSI-Exam&rsquo;s private tasks; and the first public numbers for Cohere Transcribe 2 beyond Cohere&rsquo;s own word error rate.</p>
 
 <p style="text-align:center;font-style:italic;color:#64748b;margin:28px 0 0;">by Your Tech Sommelier</p>
 </div>
@@ -2624,7 +2600,7 @@
     }
 
     let currentIssue = '2026-12-14';
-    let currentAiIssue = '2026-12-13';
+    let currentAiIssue = '2026-12-14';
     let currentSection = 'hardware';
 
     function renderHardwareIssue(key) {
@@ -2684,11 +2660,11 @@
       const isWeeklyOct30 = key === 'weekly-2026-10-30';
       const isWeeklyOct23 = key === 'weekly-2026-10-23';
       const isWeeklyOct16 = key === 'weekly-2026-10-16';
+      const isDec14 = key === '2026-12-14';
       const isDec13 = key === '2026-12-13';
       const isDec12 = key === '2026-12-12';
       const isDec11 = key === '2026-12-11';
       const isDec10 = key === '2026-12-10';
-      const isDec09 = key === '2026-12-09';
       $('#aiTrendWeeklyDec11').hidden = !isWeeklyDec11;
       $('#aiTrendWeeklyDec04').hidden = !isWeeklyDec04;
       $('#aiTrendWeeklyNov27').hidden = !isWeeklyNov27;
@@ -2699,12 +2675,15 @@
       $('#aiTrendWeeklyOct30').hidden = !isWeeklyOct30;
       $('#aiTrendWeeklyOct23').hidden = !isWeeklyOct23;
       $('#aiTrendWeeklyOct16').hidden = !isWeeklyOct16;
+      $('#aiTrendDailyDec14').hidden = !isDec14;
       $('#aiTrendDailyDec13').hidden = !isDec13;
       $('#aiTrendDailyDec12').hidden = !isDec12;
       $('#aiTrendDailyDec11').hidden = !isDec11;
       $('#aiTrendDailyDec10').hidden = !isDec10;
-      $('#aiTrendDailyDec09').hidden = !isDec09;
-      if (isDec13) {
+      if (isDec14) {
+        $('#issueDate').textContent = 'Monday, December 14, 2026';
+        $('#storyCount').textContent = '7 stories';
+      } else if (isDec13) {
         $('#issueDate').textContent = 'Sunday, December 13, 2026';
         $('#storyCount').textContent = '7 stories';
       } else if (isDec12) {
@@ -2715,9 +2694,6 @@
         $('#storyCount').textContent = '8 stories';
       } else if (isDec10) {
         $('#issueDate').textContent = 'Thursday, December 10, 2026';
-        $('#storyCount').textContent = '8 stories';
-      } else if (isDec09) {
-        $('#issueDate').textContent = 'Wednesday, December 9, 2026';
         $('#storyCount').textContent = '8 stories';
       } else if (isWeeklyDec11) {
         $('#issueDate').textContent = 'Week of December 11, 2026';
@@ -2781,11 +2757,11 @@
       $('#aiTrendWeeklyOct30').hidden = true;
       $('#aiTrendWeeklyOct23').hidden = true;
       $('#aiTrendWeeklyOct16').hidden = true;
+      $('#aiTrendDailyDec14').hidden = true;
       $('#aiTrendDailyDec13').hidden = true;
       $('#aiTrendDailyDec12').hidden = true;
       $('#aiTrendDailyDec11').hidden = true;
       $('#aiTrendDailyDec10').hidden = true;
-      $('#aiTrendDailyDec09').hidden = true;
       $('#navHardware').hidden = !isHardware;
       $('#navLlm').hidden = !isLlm;
       if (isLlm) {
