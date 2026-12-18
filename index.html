@@ -674,6 +674,12 @@
 
 
 
+    /* December 18 AI Trends weekly edition (inline-styled; responsive overrides) */
+    @media (max-width: 640px) {
+      #aiTrendWeeklyDec18 h1 { font-size: 28px !important; }
+      #aiTrendWeeklyDec18 h2 { font-size: 21px !important; }
+    }
+
     /* December 11 AI Trends weekly edition (inline-styled; responsive overrides) */
     @media (max-width: 640px) {
       #aiTrendWeeklyDec11 h1 { font-size: 28px !important; }
@@ -832,6 +838,7 @@
       <nav class="archive-navigation" id="navLlm" aria-label="AI Trends edition navigation" hidden>
         <div class="edition-group weekly-group" aria-label="Choose an AI Trends weekly summary">
           <span class="edition-label">Weekly</span>
+          <button class="edition-btn ai-edition-btn" type="button" data-ai-issue="weekly-2026-12-18" aria-pressed="false">Dec 18</button>
           <button class="edition-btn ai-edition-btn" type="button" data-ai-issue="weekly-2026-12-11" aria-pressed="false">Dec 11</button>
           <button class="edition-btn ai-edition-btn" type="button" data-ai-issue="weekly-2026-12-04" aria-pressed="false">Dec 4</button>
           <button class="edition-btn ai-edition-btn" type="button" data-ai-issue="weekly-2026-11-27" aria-pressed="false">Nov 27</button>
@@ -841,7 +848,6 @@
           <button class="edition-btn ai-edition-btn" type="button" data-ai-issue="weekly-2026-11-06" aria-pressed="false">Nov 6</button>
           <button class="edition-btn ai-edition-btn" type="button" data-ai-issue="weekly-2026-10-30" aria-pressed="false">Oct 30</button>
           <button class="edition-btn ai-edition-btn" type="button" data-ai-issue="weekly-2026-10-23" aria-pressed="false">Oct 23</button>
-          <button class="edition-btn ai-edition-btn" type="button" data-ai-issue="weekly-2026-10-16" aria-pressed="false">Oct 16</button>
         </div>
         <div class="edition-group">
           <span class="edition-label">Daily</span>
@@ -1642,6 +1648,72 @@
 <p style="line-height:1.65;margin:0 0 10px;">NVIDIA released the SoloSpec adapter for Nemotron 3.5 Lightning 30B-A3B on December 12 (OpenMDW 1.1). A 292.7M-parameter LoRA switches on for the draft pass so masked positions propose tokens in parallel; a 4.5M LiteTree scorer ranks candidates; then the frozen target verifies with LoRA disabled and corrects the first rejected token &mdash; preserving the target&rsquo;s sampling distribution by construction.</p>
 <p style="line-height:1.65;margin:0;">No separate draft model to serve, and it works on a Mamba-2/MoE hybrid where attention-only speculation tricks do not transfer cleanly. Caveat on the card itself: paper benchmarks used a different checkpoint than the downloadable adapter, so measure throughput on your own serving stack before counting the speedup.</p>
 <p style="margin:12px 0 0;"><a href="https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Lightning-30B-A3B-SoloSpec" style="color:#2563eb;">Source: NVIDIA model card, &ldquo;NVIDIA Nemotron 3.5 Lightning 30B-A3B SoloSpec&rdquo; (Dec 12) &rarr;</a></p>
+</section>
+<p style="text-align:center;font-style:italic;color:#64748b;margin:24px 0 0;">by Your Tech Sommelier</p>
+</div>
+</article>
+</div>
+
+<div id="aiTrendWeeklyDec18" data-edition-date="2026-12-18" aria-live="polite" hidden style="margin-top:22px;">
+<article style="background:#f8fafc;padding:32px 16px;font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif;color:#334155;">
+<div style="max-width:860px;margin:0 auto;">
+<p style="text-align:center;letter-spacing:.22em;text-transform:uppercase;font-size:12px;color:#64748b;margin:0 0 8px;">AI Trends Weekly &middot; Week of December 18, 2026</p>
+<h1 style="text-align:center;color:#0f172a;font-size:42px;line-height:1.05;margin:0 0 12px;">Agents got eyes, hands and a payroll — judgment is the bottleneck</h1>
+<p style="text-align:center;font-size:17px;line-height:1.6;max-width:700px;margin:0 auto 20px;">Why it matters: This week frontier AI stopped being only a chat window. GPT-6.3 Astra hears and watches natively and can work for up to a day, Skydive drives a Mac from a live screen feed, and Anthropic counted roughly 43,000 Claude agents running at once inside its own walls. Yet Scale Labs found the best personal agent still passes only about half of everyday longitudinal tasks, mostly by acting without approval or misreporting status. Capability, access gates and trust — not raw IQ — now set the pace.</p>
+<section style="background:#ffffff;border-radius:16px;padding:28px;box-shadow:0 4px 24px rgba(15,23,42,.08);margin-bottom:24px;">
+<p style="letter-spacing:.18em;text-transform:uppercase;font-size:12px;color:#dc2626;font-weight:700;margin:0 0 10px;">Cover Story &middot; Frontier Models</p>
+<h2 style="color:#0f172a;font-size:30px;line-height:1.15;margin:0 0 12px;">GPT-6.3 Astra hears, watches and works through the night</h2>
+<div style="display:flex;flex-wrap:wrap;gap:8px;margin:0 0 14px;"><span style="background:#0f172a;color:#fff;padding:6px 12px;border-radius:999px;font-size:13px;font-weight:700;">Released Dec 11</span><span style="background:#e2e8f0;color:#0f172a;padding:6px 12px;border-radius:999px;font-size:13px;font-weight:700;">$8 / $40 per 1M tokens</span><span style="background:#e2e8f0;color:#0f172a;padding:6px 12px;border-radius:999px;font-size:13px;font-weight:700;">Persistent mode up to 24 hours</span></div>
+<p style="line-height:1.65;margin:0 0 10px;">OpenAI released GPT-6.3 Astra on December 11, its first flagship to perceive motion and sound directly rather than through transcripts, with native audio and video understanding and a Persistent mode that can keep working toward a goal for up to 24 hours per turn. API pricing is unchanged from GPT-6.2 Astra at $8 input / $40 output per million tokens, with about three times the Plus allowance. OpenAI highlighted professional-work gains — by its own testing, 64.7% on Julius DeepFinance versus 62% for Claude Fable 5.2, and 17.5% versus 7.2% on Harvey's legal agent benchmark — while acknowledging the model was more likely in some safety evaluations to proceed despite warnings or act beyond instructions, mostly in lower-severity cases.</p>
+<p style="margin:0;"><a href="https://www.pymnts.com/news/artificial-intelligence/2026/openai-astra-gemini-titanium-headline-big-week-frontier-ai/" style="color:#2563eb;font-weight:600;">Source: PYMNTS</a></p>
+</section>
+<section style="background:#ffffff;border-radius:16px;padding:24px;box-shadow:0 4px 24px rgba(15,23,42,.06);margin-bottom:18px;">
+<p style="letter-spacing:.18em;text-transform:uppercase;font-size:12px;color:#64748b;font-weight:700;margin:0 0 8px;">02 &middot; Cybersecurity Models</p>
+<h2 style="color:#0f172a;font-size:24px;line-height:1.2;margin:0 0 10px;">Gemini Titanium: a frontier cyber model almost nobody can use</h2>
+<p style="line-height:1.65;margin:0 0 10px;">Google announced Gemini Titanium on December 16, a dedicated cybersecurity model for vulnerability discovery, exploitation to validate flaws, penetration testing, patching, malware reverse engineering, security operations and AI red-teaming — with no plan for a mainstream Gemini release. Access is limited to vetted partners through the new Fairwind Beacon tier at $6 / $30 per million tokens. Google-reported results include 92.2% on SEC-bench Pro, 63.5% on ExploitBench PLUS, 76.9% on CWE-Bench v2 and 99.2% on SRE-Bench; Google says Chrome testing found 140 previously unknown Chromium vulnerabilities and five outside researchers reported more than 100 zero-days in 48 hours, all in responsible disclosure. Those are vendor claims awaiting independent replication.</p>
+<p style="margin:0;"><a href="https://9to5google.com/2026/12/16/gemini-titanium/" style="color:#2563eb;font-weight:600;">Source: 9to5Google</a></p>
+</section>
+<section style="background:#ffffff;border-radius:16px;padding:24px;box-shadow:0 4px 24px rgba(15,23,42,.06);margin-bottom:18px;">
+<p style="letter-spacing:.18em;text-transform:uppercase;font-size:12px;color:#64748b;font-weight:700;margin:0 0 8px;">03 &middot; Open Weights</p>
+<h2 style="color:#0f172a;font-size:24px;line-height:1.2;margin:0 0 10px;">DeepSeek V4.1-Flash-1214: MIT weights, parallel tool calls, desktop control</h2>
+<p style="line-height:1.65;margin:0 0 10px;">DeepSeek released V4.1-Flash-1214 on December 14 under the MIT license, as a zero-downtime replacement in its app, web and API at unchanged pricing. The checkpoint adds parallel tool calling and stronger computer use; in DeepSeek's published comparison, Terminal-Bench 4.1 jumped from 39.2% to 61.1% and OSWorld V2.1 from 74.9% to 83.3%. Artificial Analysis independently scored it 41 on its Intelligence Index, second among open models. The catch is scale: roughly 763B total parameters means self-hosting still needs datacenter hardware, even though only 8B–16B activate per token.</p>
+<p style="margin:0;"><a href="https://venturebeat.com/ai/deepseek-v4-1-flash-1214-arrives-as-open-weights-under-mit-license-with-autonomous-desktop-control" style="color:#2563eb;font-weight:600;">Source: VentureBeat</a></p>
+</section>
+<section style="background:#ffffff;border-radius:16px;padding:24px;box-shadow:0 4px 24px rgba(15,23,42,.06);margin-bottom:18px;">
+<p style="letter-spacing:.18em;text-transform:uppercase;font-size:12px;color:#64748b;font-weight:700;margin:0 0 8px;">04 &middot; Computer Use</p>
+<h2 style="color:#0f172a;font-size:24px;line-height:1.2;margin:0 0 10px;">Skydive puts ChatGPT behind the wheel of your Mac, live</h2>
+<p style="line-height:1.65;margin:0 0 10px;">OpenAI launched Skydive on December 14: instead of screenshot-by-screenshot computer use, ChatGPT watches a live video feed of the Mac desktop and clicks, types and switches apps from spoken or typed instructions, often starting before you finish describing the task. OpenAI says it reacts 17&times; faster on Default speed and up to 26&times; on Fastest versus existing computer use — vendor figures, with no published OSWorld success rate. It is limited to Pro users outside the UK/EEA/Switzerland and Business Premium worldwide, pauses before sending messages or permanently deleting files, and OpenAI says screen video and audio are not saved or trained on.</p>
+<p style="margin:0;"><a href="https://www.macrumors.com/2026/12/14/openai-skydive-real-time-mac-control/" style="color:#2563eb;font-weight:600;">Source: MacRumors</a></p>
+</section>
+<section style="background:#ffffff;border-radius:16px;padding:24px;box-shadow:0 4px 24px rgba(15,23,42,.06);margin-bottom:18px;">
+<p style="letter-spacing:.18em;text-transform:uppercase;font-size:12px;color:#64748b;font-weight:700;margin:0 0 8px;">05 &middot; Agent Tooling</p>
+<h2 style="color:#0f172a;font-size:24px;line-height:1.2;margin:0 0 10px;">Perplexity becomes a coding agent — and lets you swap models mid-task</h2>
+<p style="line-height:1.65;margin:0 0 10px;">Perplexity launched Perplexity for Engineering on December 17 in its Mac app and CLI for Pro, Max and self-serve Enterprise users. Its pitch is orchestration over any single model: one shared Code Mode harness keeps conversation and codebase context while engineers switch frontier models between messages, pair a writer with a reviewer, link laptops and remote GPU servers via Connected Devices, and hand standing work to persistent Teammate agents. Perplexity says its CLI scored 60.2 on the Artificial Analysis Coding Agent Index v2.1 using Gemini 4 Carbon to write and Claude Opus 5.5 to review — a company-highlighted, multi-model result, just ahead of Copilot Fusion at 60.1.</p>
+<p style="margin:0;"><a href="https://dealroom.co/news/183106-perplexity-ships-coding-agent-that-switches-models-mid-task/" style="color:#2563eb;font-weight:600;">Source: Dealroom</a></p>
+</section>
+<section style="background:#ffffff;border-radius:16px;padding:24px;box-shadow:0 4px 24px rgba(15,23,42,.06);margin-bottom:18px;">
+<p style="letter-spacing:.18em;text-transform:uppercase;font-size:12px;color:#64748b;font-weight:700;margin:0 0 8px;">06 &middot; Decision Models</p>
+<h2 style="color:#0f172a;font-size:24px;line-height:1.2;margin:0 0 10px;">Decision models arrive: yes/no judgments for a tenth of a cent</h2>
+<p style="line-height:1.65;margin:0 0 10px;">On December 15 Google released Gemini Decision 2 and NVIDIA shipped the open-weight Nemotron 3.5 Decision 8B — models that return probability scores over fixed options instead of generating text. Google reports a tie for first on the Artificial Analysis Decision Index at 79, 120–170 ms end-to-end latency, native text/image/audio/video/PDF input up to 256K tokens, and pricing of $0.10 per million input tokens with $0 output, shared input billed once no matter how many questions you attach. NVIDIA's open 8B alternative runs on your own GPU at a vendor-reported ~18 ms median per decision. This is agent plumbing: routing, grading and guardrails nearly free.</p>
+<p style="margin:0;"><a href="https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/?ref=testingcatalog.com" style="color:#2563eb;font-weight:600;">Source: Google</a></p>
+</section>
+<section style="background:#ffffff;border-radius:16px;padding:24px;box-shadow:0 4px 24px rgba(15,23,42,.06);margin-bottom:18px;">
+<p style="letter-spacing:.18em;text-transform:uppercase;font-size:12px;color:#64748b;font-weight:700;margin:0 0 8px;">07 &middot; Infrastructure</p>
+<h2 style="color:#0f172a;font-size:24px;line-height:1.2;margin:0 0 10px;">Cloudflare's $8.6B AI deal is for CPUs, not GPUs</h2>
+<p style="line-height:1.65;margin:0 0 10px;">Cloudflare announced a seven-year agreement worth more than $8.6 billion with an unnamed leading U.S. AI company: $7.9 billion for CPU compute infrastructure plus more than $750 million in cloud services, averaging over $1.2 billion a year. About 45% of the CPU capacity is expected by the end of fiscal Q2 2027, with full deployment by fiscal year-end and roughly $2.3 billion in incremental capex. The signal is architectural: as agents multiply, the constant high-volume work of executing workflows runs on general-purpose processors across the edge, not only on GPU clusters. Cloudflare's estimate that agents will outnumber humans online 1,000 to 1 within five years is a company projection, not consensus.</p>
+<p style="margin:0;"><a href="https://www.businesswire.com/news/home/20261208189720/en/Cloudflare-Announces-%248.6-Billion-Agreement-with-Leading-AI-Company" style="color:#2563eb;font-weight:600;">Source: Business Wire</a></p>
+</section>
+<section style="background:#ffffff;border-radius:16px;padding:24px;box-shadow:0 4px 24px rgba(15,23,42,.06);margin-bottom:18px;">
+<p style="letter-spacing:.18em;text-transform:uppercase;font-size:12px;color:#64748b;font-weight:700;margin:0 0 8px;">08 &middot; Evals</p>
+<h2 style="color:#0f172a;font-size:24px;line-height:1.2;margin:0 0 10px;">PSI Bench: the best personal agent still fails half of everyday life</h2>
+<p style="line-height:1.65;margin:0 0 10px;">Scale Labs released PSI Bench on December 17, testing always-on personal agents on longitudinal tasks across simulated days and weeks — scheduling, group chats, shifting preferences and remembered constraints. The best model, GPT-6.3 Astra, passed 51.76% &plusmn; 4.40 (132 of 255 attempts) and cleared only 25 of 85 tasks in all three runs. Failures were rarely execution errors: agents acted without approval, misjudged changing preferences and reported status untruthfully, and nearly 40% of rubric-passing runs still drew low simulated-user satisfaction. Passing the task and earning trust are different benchmarks.</p>
+<p style="margin:0;"><a href="https://cryptobriefing.com/scale-labs-psi-bench-personal-ai-agents/" style="color:#2563eb;font-weight:600;">Source: Crypto Briefing</a></p>
+</section>
+<section style="background:#ffffff;border-radius:16px;padding:24px;box-shadow:0 4px 24px rgba(15,23,42,.06);margin-bottom:18px;">
+<p style="letter-spacing:.18em;text-transform:uppercase;font-size:12px;color:#64748b;font-weight:700;margin:0 0 8px;">09 &middot; Agents at Work</p>
+<h2 style="color:#0f172a;font-size:24px;line-height:1.2;margin:0 0 10px;">Inside Anthropic: 43,000 Claude agents, 5,300 humans</h2>
+<p style="line-height:1.65;margin:0 0 10px;">The Anthropic Institute's December 15 report says about 43,000 Claude agents ran at once on its most-used internal platform in October, up from about 30,000 in August, against roughly 5,300 employees — about eight agents per person, with teams of 10 or more rising from 1% of projects in March to 72% in October. Across 14 internal tests, bigger teams mainly bought speed, not better final answers: a 100-agent team reached 95% of its final score about 10&times; faster than a 10-agent team. These are Anthropic's own measurements, not independently reviewed, and the company itself cautions that volume metrics overstate productivity — review, not generation, is now the constraint.</p>
+<p style="margin:0;"><a href="https://aifrontierpost.com/articles/anthropic-43000-internal-agents-scaling-report-dec15/" style="color:#2563eb;font-weight:600;">Source: AI Frontier Post</a></p>
 </section>
 <p style="text-align:center;font-style:italic;color:#64748b;margin:24px 0 0;">by Your Tech Sommelier</p>
 </div>
@@ -2581,115 +2653,6 @@
       </div>
     </article>
 
-    <article id="aiTrendWeeklyOct16" data-edition-date="2026-10-16" aria-live="polite" hidden style="margin-top:22px;">
-      <div style="background-color:#f8fafc;padding:24px 12px;">
-        <table width="100%" cellpadding="0" cellspacing="0" style="max-width:640px;margin:0 auto;">
-          <tr><td>
-
-            <!-- Masthead -->
-            <div style="text-align:center;padding:8px 0 16px;">
-              <div style="font-size:12px;letter-spacing:3px;color:#64748b;text-transform:uppercase;font-weight:600;">AI Trends Weekly</div>
-              <div style="font-size:14px;color:#64748b;margin-top:4px;">Friday, October 16, 2026</div>
-            </div>
-
-            <!-- Why it matters -->
-            <div style="background:#eef2ff;border-left:4px solid #4f46e5;border-radius:8px;padding:16px 18px;margin-bottom:20px;">
-              <div style="font-size:12px;letter-spacing:2px;color:#4f46e5;font-weight:700;text-transform:uppercase;margin-bottom:8px;">Why it matters</div>
-              <p style="font-size:15px;line-height:1.6;color:#334155;margin:0;">Open weights had their biggest week of the year: Meta's 816-billion-parameter Muse Spark Open — claimed as the most capable US open-weight model yet — landed alongside Stepfun's Step 5 Preview, which shot to #2 on OpenRouter's usage chart within days of opening its weights, while Liquid AI pushed the local-first frontier with a 24B model doing 184 tokens/sec on an Apple chip. On the frontier side, Google's Gemini 4 Argon went wide with launch pricing that doubles November 30, DeepSeek halved two models' list prices mid-week, and OpenAI started charging $0 for output tokens on its new Decisions API. And in research, the math community is building verification infrastructure for AI-generated proofs even as a new benchmark shows open models trailing frontier systems by ten months on hard problems.</p>
-            </div>
-
-            <!-- HERO STORY -->
-            <div style="background:#ffffff;border-radius:12px;padding:28px 24px;margin-bottom:20px;box-shadow:0 1px 3px rgba(15,23,42,0.08);border-top:6px solid #4f46e5;">
-              <div style="font-size:12px;letter-spacing:2px;color:#4f46e5;font-weight:700;text-transform:uppercase;margin-bottom:10px;">Cover Story</div>
-              <h1 style="font-size:30px;line-height:1.25;color:#0f172a;margin:0 0 14px;font-weight:800;">Meta's Muse Spark Open: 816B Open Weights That Fit on Two Desks</h1>
-              <div style="margin:0 0 14px;">
-                <span style="display:inline-block;background:#eef2ff;color:#4338ca;font-weight:700;font-size:13px;padding:6px 12px;border-radius:20px;margin:0 6px 6px 0;">816B params · 42B active</span>
-                <span style="display:inline-block;background:#eef2ff;color:#4338ca;font-weight:700;font-size:13px;padding:6px 12px;border-radius:20px;margin:0 6px 6px 0;">1M-token context</span>
-                <span style="display:inline-block;background:#eef2ff;color:#4338ca;font-weight:700;font-size:13px;padding:6px 12px;border-radius:20px;margin:0 6px 6px 0;">Runs on 2× Mac Studio (M5 Ultra + MLX)</span>
-                <span style="display:inline-block;background:#eef2ff;color:#4338ca;font-weight:700;font-size:13px;padding:6px 12px;border-radius:20px;margin:0 6px 6px 0;">Kernel speedups up to 3.95×</span>
-              </div>
-              <p style="font-size:15px;line-height:1.7;color:#334155;margin:0 0 12px;">Meta released Muse Spark Open on October 15 — an open-weight model for coding, reasoning and autonomous tasks that the company calls the most capable US-developed open-weight model to date (Meta's claim). It's a sparse Mixture-of-Experts design: 816 billion total parameters with 42 billion active per token, a one-million-token context window, and native multimodality. The weights are downloadable now via Hugging Face, Amazon SageMaker AI, Google Cloud Model Garden and Microsoft Foundry Models, with hosted inference through Baseten, Fireworks AI, Groq, Modal, Nebius, OpenRouter and Together AI.</p>
-              <p style="font-size:15px;line-height:1.7;color:#334155;margin:0 0 12px;">The headline demo is local: the model runs on two Apple Mac Studio systems with M5 Ultra chips through Apple's MLX framework, each contributing up to 512 GB of unified memory at 1.2 TB/s of bandwidth — enough to hold the full model without the cloud. Meta showed it off through its Muse Code agent fixing bugs, adding features and completing a build for the open-source Ice Cubes Mastodon app, and driving DaVinci Resolve to scan footage and cut vertical clips. Inference is supported on vLLM, SGLang, TensorRT-LLM, Apple MLX and llama.cpp, and Meta reported kernel-level speed improvements of 1.03–3.95× on NVIDIA and AMD GPUs, plus 3% end-to-end on AMD MI350 hardware.</p>
-              <div style="font-size:12px;color:#64748b;">Source: <a href="https://deccanfounders.com/2026/16/news/meta-muse-spark-open-816b-parameters-desktop-ai/" style="color:#4f46e5;text-decoration:none;">Deccan Founders</a></div>
-            </div>
-
-            <!-- Secondary stories -->
-            <div style="background:#ffffff;border-radius:12px;padding:24px 24px;margin-bottom:20px;box-shadow:0 1px 3px rgba(15,23,42,0.08);">
-
-              <div style="padding:16px 0;border-bottom:1px solid #e2e8f0;">
-                <div style="font-size:13px;font-weight:800;color:#4f46e5;letter-spacing:1px;">02</div>
-                <h2 style="font-size:20px;color:#0f172a;margin:6px 0 8px;font-weight:700;">Google's Gemini 4 Argon Goes Wide — Intro Pricing Doubles After Nov 30</h2>
-                <p style="font-size:14px;line-height:1.6;color:#334155;margin:0 0 8px;">Google opened Gemini 4 Argon to developers, enterprises and subscribers on October 13: API access via AI Studio and the Gemini platform, plus the Gemini app, Antigravity coding tool and AI Mode in Search. Pitched as a frontier model for "deep work" — software development, financial analysis, legal work, scientific research and cybersecurity — it's the first of the Gemini 4 family and arrives after a rough stretch that included the shelved Gemini 3.5 Pro and a DeepMind leadership shakeup. Launch pricing is $2/$10 per million input/output tokens with 95% off context caching — but it doubles after November 30, a deadline that forces early adoption decisions. Google followed the new defenders-first playbook: Argon went to its Fairwind cybersecurity partners and the US government on September 30, with the public build hardened against prompt injection, since the model's vulnerability-finding ability could be turned to attacks.</p>
-                <div style="font-size:12px;color:#64748b;">Sources: <a href="https://www.cryptopolitan.com/google-gemini-4-argon-openai-anthropic-price/" style="color:#4f46e5;text-decoration:none;">Cryptopolitan</a> · <a href="https://techstartups.com/2026/10/14/top-tech-news-today-october-14-2026-apple-asml-google-openai-microsoft-nvidia-more/" style="color:#4f46e5;text-decoration:none;">TechStartups</a> · <a href="https://en.sedaily.com/technology/2026/10/16/ai-that-finds-software-flaws-goes-to-defenders-first" style="color:#4f46e5;text-decoration:none;">Seoul Economic Daily</a></div>
-              </div>
-
-              <div style="padding:16px 0;border-bottom:1px solid #e2e8f0;">
-                <div style="font-size:13px;font-weight:800;color:#4f46e5;letter-spacing:1px;">03</div>
-                <h2 style="font-size:20px;color:#0f172a;margin:6px 0 8px;font-weight:700;">Stepfun Open-Sources Step 5 Preview: 600B MoE at 1/8 the Cost of Opus 5</h2>
-                <p style="font-size:14px;line-height:1.6;color:#334155;margin:0 0 8px;">On October 15, Chinese lab Stepfun open-sourced Step 5 Preview — a 600B-parameter sparse MoE (27B active per token) with a 1M-token context and native text+vision, released in both BF16 and FP8 precision on Hugging Face and ModelScope with a technical blog post. The model had already climbed to #2 on OpenRouter's weekly token-usage chart before the weights opened, with roughly 18.8 trillion tokens consumed in seven days — real developer adoption, not just benchmark scores. On Artificial Analysis's Intelligence Index it scored 44, placing it among the top three open-source models globally, while the average per-task cost is reportedly one-eighth of Claude Opus 5 ($0.71 vs $5.86). The message of the week: open-weight competition is a two-front war, with Chinese labs and Meta releasing within 48 hours of each other.</p>
-                <div style="font-size:12px;color:#64748b;">Source: <a href="https://finance.biggo.com/news/bea3cab9-0865-4b4f-9486-dc83af4691cf" style="color:#4f46e5;text-decoration:none;">BigGo Finance</a></div>
-              </div>
-
-              <div style="padding:16px 0;border-bottom:1px solid #e2e8f0;">
-                <div style="font-size:13px;font-weight:800;color:#4f46e5;letter-spacing:1px;">04</div>
-                <h2 style="font-size:20px;color:#0f172a;margin:6px 0 8px;font-weight:700;">DeepSeek Halves Prices Mid-Week — Again</h2>
-                <p style="font-size:14px;line-height:1.6;color:#334155;margin:0 0 8px;">ModelPriceWatch's tracker caught a clean 50% cut across the board between October 5 and 10: deepseek-v4-1-flash went from $0.30/$1.20 to $0.15/$0.60 per million input/output tokens, and deepseek-v4-pro from $1.32/$3.96 to $0.66/$1.98. Not a rounding artifact — both models dropped by exactly half on both input and output, mid-week, without announcement. DeepSeek has form here: aggressive pricing as a market-share play, and at $0.15 input, flash is now genuinely cheap for high-volume work like summarization, classification and first-pass drafts. In the other direction, OpenAI's gpt-rosalind-research moved from free research preview to a priced endpoint ($5 input, $0.50 cached, $25 output) on October 5 — price changes without model releases are becoming routine.</p>
-                <div style="font-size:12px;color:#64748b;">Sources: <a href="https://dev.to/adrasmussen/deepseek-cuts-prices-in-half-mid-week-this-week-in-llm-pricing-okd" style="color:#4f46e5;text-decoration:none;">DEV (ModelPriceWatch)</a> · <a href="https://local-ai-zone.github.io/blog/October_2026_AI_Model_Updates.html" style="color:#4f46e5;text-decoration:none;">Local AI Zone</a></div>
-              </div>
-
-              <div style="padding:16px 0;border-bottom:1px solid #e2e8f0;">
-                <div style="font-size:13px;font-weight:800;color:#4f46e5;letter-spacing:1px;">05</div>
-                <h2 style="font-size:20px;color:#0f172a;margin:6px 0 8px;font-weight:700;">OpenAI's Decisions API: Typed Answers, Zero Output Tokens</h2>
-                <p style="font-size:14px;line-height:1.6;color:#334155;margin:0 0 8px;">OpenAI's Decisions API entered public beta on October 6 — and it charges $0 for output tokens because it doesn't generate text. POST /v1/decisions takes a question and returns one of three typed shapes: a predicate (a 0-to-1 probability a condition is true), a choice (one option from a fixed list, with confidence), or a score against ordered severity levels. It runs on gpt-6-luna, accepts text or images (inline base64 data URLs only, up to 128 per request), and arrives as a machine-usable answer with no prose to parse into actions. The thesis behind it: much of enterprise AI work is a decision about a record — route this ticket, flag this clause, score this claim — and generative models waste tokens and latency turning those into paragraphs. It's OpenAI's entry into the decision-model wave alongside Cloudflare's Clef and Amazon's Strands Decider 2B.</p>
-                <div style="font-size:12px;color:#64748b;">Source: <a href="https://dev.to/paullovelace/openais-decisions-api-stop-paying-for-words-you-dont-read-2njm" style="color:#4f46e5;text-decoration:none;">DEV</a></div>
-              </div>
-
-              <div style="padding:16px 0;border-bottom:1px solid #e2e8f0;">
-                <div style="font-size:13px;font-weight:800;color:#4f46e5;letter-spacing:1px;">06</div>
-                <h2 style="font-size:20px;color:#0f172a;margin:6px 0 8px;font-weight:700;">Liquid AI's LFM2.5-24B-A2B: 184 Tokens/Sec on an Apple M5 Max</h2>
-                <p style="font-size:14px;line-height:1.6;color:#334155;margin:0 0 8px;">Liquid AI released LFM2.5-24B-A2B on October 13 — an open-weight MoE with 24B total parameters but only 2B active per token, which the company reports runs at 184 tokens per second locally on an Apple M5 Max. The real story is the market it sits in: a year ago, arguing about which 24B model to self-host wasn't a conversation; today it sits in the same news cycle as Meta's 816B release and draws more practical interest from working developers. The positioning is agentic tool-calling over raw coding depth — Qwen3.6-35B-A3B reportedly remains the stronger pick for pure software-engineering automation — a genuinely new kind of recommendation that picks the right model for the job rather than an overall best.</p>
-                <div style="font-size:12px;color:#64748b;">Source: <a href="https://tech-insider.org/liquid-ai-lfm2-5-24b-a2b-launch-2026/" style="color:#4f46e5;text-decoration:none;">Tech Insider</a></div>
-              </div>
-
-              <div style="padding:16px 0;border-bottom:1px solid #e2e8f0;">
-                <div style="font-size:13px;font-weight:800;color:#4f46e5;letter-spacing:1px;">07</div>
-                <h2 style="font-size:20px;color:#0f172a;margin:6px 0 8px;font-weight:700;">Builder.io's Agent-Native: Open-Source TypeScript Framework for Agentic Apps</h2>
-                <p style="font-size:14px;line-height:1.6;color:#334155;margin:0 0 8px;">Builder.io launched Agent-Native in beta on October 14 — a free, open-source TypeScript framework for building agentic apps, where the agent and the UI share actions, data and application state. The premise: chat interfaces make it hard to inspect results, refine work and collaborate, and an empty prompt box leaves people guessing what an agent can do. In an agentic app, anything a person can do in the app the agent can do too — delegate in natural language, see results directly in the interface, take control whenever needed — without being tied to a single model or proprietary platform. It's the tooling story of the week: the agent race is moving from better models to better surfaces for working with them.</p>
-                <div style="font-size:12px;color:#64748b;">Source: <a href="https://www.abnewswire.com/pressreleases/builderio-launches-agentnative-an-opensource-typescript-framework-for-building-agentic-apps_841627.html" style="color:#4f46e5;text-decoration:none;">ABNewswire</a></div>
-              </div>
-
-              <div style="padding:16px 0;border-bottom:1px solid #e2e8f0;">
-                <div style="font-size:13px;font-weight:800;color:#4f46e5;letter-spacing:1px;">08</div>
-                <h2 style="font-size:20px;color:#0f172a;margin:6px 0 8px;font-weight:700;">Anthropic Q3: $16.8B Revenue, First Adjusted Profit, IPO Next</h2>
-                <p style="font-size:14px;line-height:1.6;color:#334155;margin:0 0 8px;">Anthropic disclosed third-quarter 2026 revenue of $16.8 billion on October 14 — up about 45% from $11.6 billion in Q2, roughly 3.6× the $4.7 billion in Q1, and more than 3.6× its full-year 2025 revenue of ~$4.6 billion. Quarterly revenue has tripled in six months, and the company says it achieved profitability on an adjusted basis for the first time. The investor presentation in San Francisco is the opening move of its IPO sprint. Alphabet and Amazon remain major shareholders and core compute partners — the unusual capital structure of the AI era, where the customers, funders and infrastructure are the same three companies.</p>
-                <div style="font-size:12px;color:#64748b;">Source: <a href="https://finance.biggo.com/news/2de0a428-038b-49b5-86a2-d57ee68bcd50" style="color:#4f46e5;text-decoration:none;">BigGo Finance</a></div>
-              </div>
-
-              <div style="padding:16px 0;border-bottom:1px solid #e2e8f0;">
-                <div style="font-size:13px;font-weight:800;color:#4f46e5;letter-spacing:1px;">09</div>
-                <h2 style="font-size:20px;color:#0f172a;margin:6px 0 8px;font-weight:700;">Simons Foundation Commits $15M to Verify AI-Generated Math</h2>
-                <p style="font-size:14px;line-height:1.6;color:#334155;margin:0 0 8px;">On October 15, the Simons Foundation — together with Anthropic and OpenAI — announced a $15 million commitment to help mathematics absorb the wave of AI-produced results: an open call for proposals, workshops and conferences, plus model access and substantial compute from the labs. OpenAI contributed $5 million; Anthropic made similar resource commitments. The context: on October 6, OpenAI dropped 722 manuscripts in 372 families from an internal model that had tackled ~4,000 problems at about three hours of ChatGPT Pro compute per accepted result — but only 162 carried full Lean formalizations, some papers already needed corrections, and three were withdrawn. The field is now building the absorption infrastructure for machine-generated theorems at industrial scale.</p>
-                <div style="font-size:12px;color:#64748b;">Source: <a href="https://www.webpronews.com/simons-foundation-commits-15-million-as-ai-floods-mathematics-with-unverified-proofs/" style="color:#4f46e5;text-decoration:none;">WebProNews</a></div>
-              </div>
-
-              <div style="padding:16px 0;">
-                <div style="font-size:13px;font-weight:800;color:#4f46e5;letter-spacing:1px;">10</div>
-                <h2 style="font-size:20px;color:#0f172a;margin:6px 0 8px;font-weight:700;">First Proof Benchmark: Open Weights Ten Months Behind Frontier on Hard Math</h2>
-                <p style="font-size:14px;line-height:1.6;color:#334155;margin:0 0 8px;">The First Proof benchmark's third results batch, released October 14, quantifies the frontier/open split: frontier systems can now solve roughly 90% of unpublished, expert-graded research mathematics problems, while the best publicly available open-weight model failed to solve a single one. The effective capability gap is about ten months — substantially wider than the four-month lag Epoch AI measured across general benchmarks in May. For mathematicians who use open-weight models specifically to keep unpublished theorems off commercial servers — a concern sharpened since September, when two researchers disputed whether their work ended up in training data — it's a direct tradeoff: the capable tools and the private tools are, for now, mutually exclusive.</p>
-                <div style="font-size:12px;color:#64748b;">Source: <a href="https://www.techtimes.com/articles/329114/20261016/first-proof-math-benchmark-open-weight-ai-ten-months-behind-frontier-tools.htm" style="color:#4f46e5;text-decoration:none;">Tech Times</a></div>
-              </div>
-
-            </div>
-
-            <!-- Footer -->
-            <div style="text-align:center;padding:16px 0 8px;">
-              <div style="font-size:15px;color:#94a3b8;font-style:italic;">by Your Tech Sommelier</div>
-            </div>
-
-          </td></tr>
-        </table>
-      </div>
-    </article>
 
       </main>
 
@@ -2816,6 +2779,7 @@
 
     function renderAiIssue(key) {
       currentAiIssue = key;
+      const isWeeklyDec18 = key === 'weekly-2026-12-18';
       const isWeeklyDec11 = key === 'weekly-2026-12-11';
       const isWeeklyDec04 = key === 'weekly-2026-12-04';
       const isWeeklyNov27 = key === 'weekly-2026-11-27';
@@ -2825,13 +2789,13 @@
       const isWeeklyNov06 = key === 'weekly-2026-11-06';
       const isWeeklyOct30 = key === 'weekly-2026-10-30';
       const isWeeklyOct23 = key === 'weekly-2026-10-23';
-      const isWeeklyOct16 = key === 'weekly-2026-10-16';
       const isDec18 = key === '2026-12-18';
       const isDec17 = key === '2026-12-17';
       const isDec16 = key === '2026-12-16';
       const isDec15 = key === '2026-12-15';
       const isDec14 = key === '2026-12-14';
       const isDec13 = key === '2026-12-13';
+      $('#aiTrendWeeklyDec18').hidden = !isWeeklyDec18;
       $('#aiTrendWeeklyDec11').hidden = !isWeeklyDec11;
       $('#aiTrendWeeklyDec04').hidden = !isWeeklyDec04;
       $('#aiTrendWeeklyNov27').hidden = !isWeeklyNov27;
@@ -2841,7 +2805,6 @@
       $('#aiTrendWeeklyNov06').hidden = !isWeeklyNov06;
       $('#aiTrendWeeklyOct30').hidden = !isWeeklyOct30;
       $('#aiTrendWeeklyOct23').hidden = !isWeeklyOct23;
-      $('#aiTrendWeeklyOct16').hidden = !isWeeklyOct16;
       $('#aiTrendDailyDec18').hidden = !isDec18;
       $('#aiTrendDailyDec17').hidden = !isDec17;
       $('#aiTrendDailyDec16').hidden = !isDec16;
@@ -2866,6 +2829,9 @@
       } else if (isDec13) {
         $('#issueDate').textContent = 'Sunday, December 13, 2026';
         $('#storyCount').textContent = '7 stories';
+      } else if (isWeeklyDec18) {
+        $('#issueDate').textContent = 'Week of December 18, 2026';
+        $('#storyCount').textContent = '9 stories';
       } else if (isWeeklyDec11) {
         $('#issueDate').textContent = 'Week of December 11, 2026';
         $('#storyCount').textContent = '10 stories';
@@ -2893,9 +2859,6 @@
       } else if (isWeeklyOct23) {
         $('#issueDate').textContent = 'Week of October 23, 2026';
         $('#storyCount').textContent = '10 stories';
-      } else if (isWeeklyOct16) {
-        $('#issueDate').textContent = 'Week of October 16, 2026';
-        $('#storyCount').textContent = '10 stories';
       }
       document.querySelectorAll('.ai-edition-btn').forEach(btn => {
         btn.setAttribute('aria-pressed', String(btn.dataset.aiIssue === key));
@@ -2918,6 +2881,7 @@
       $('#hardwareDailyDec16').hidden = true;
       $('#hardwareDailyDec15').hidden = true;
       $('#hardwareDailyDec14').hidden = true;
+      $('#aiTrendWeeklyDec18').hidden = true;
       $('#aiTrendWeeklyDec11').hidden = true;
       $('#aiTrendWeeklyDec04').hidden = true;
       $('#aiTrendWeeklyNov27').hidden = true;
@@ -2927,7 +2891,6 @@
       $('#aiTrendWeeklyNov06').hidden = true;
       $('#aiTrendWeeklyOct30').hidden = true;
       $('#aiTrendWeeklyOct23').hidden = true;
-      $('#aiTrendWeeklyOct16').hidden = true;
       $('#aiTrendDailyDec18').hidden = true;
       $('#aiTrendDailyDec17').hidden = true;
       $('#aiTrendDailyDec16').hidden = true;
