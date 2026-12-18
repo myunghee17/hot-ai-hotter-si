@@ -728,10 +728,10 @@
       #aiTrendDailyDec13 h2 { font-size: 21px !important; }
     }
 
-    /* December 12 AI Trends daily edition (inline-styled; responsive overrides) */
+    /* December 18 AI Trends daily edition (inline-styled; responsive overrides) */
     @media (max-width: 640px) {
-      #aiTrendDailyDec12 h1 { font-size: 28px !important; }
-      #aiTrendDailyDec12 h2 { font-size: 21px !important; }
+      #aiTrendDailyDec18 h1 { font-size: 28px !important; }
+      #aiTrendDailyDec18 h2 { font-size: 21px !important; }
     }
 
     /* December 17 AI Trends daily edition (inline-styled; responsive overrides) */
@@ -846,12 +846,12 @@
         <div class="edition-group">
           <span class="edition-label">Daily</span>
           <div class="archive-controls" role="group" aria-label="Choose an AI Trends edition">
-            <button class="edition-btn ai-edition-btn" type="button" data-ai-issue="2026-12-17" aria-pressed="true">Dec 17</button>
+            <button class="edition-btn ai-edition-btn" type="button" data-ai-issue="2026-12-18" aria-pressed="true">Dec 18</button>
+            <button class="edition-btn ai-edition-btn" type="button" data-ai-issue="2026-12-17" aria-pressed="false">Dec 17</button>
             <button class="edition-btn ai-edition-btn" type="button" data-ai-issue="2026-12-16" aria-pressed="false">Dec 16</button>
             <button class="edition-btn ai-edition-btn" type="button" data-ai-issue="2026-12-15" aria-pressed="false">Dec 15</button>
             <button class="edition-btn ai-edition-btn" type="button" data-ai-issue="2026-12-14" aria-pressed="false">Dec 14</button>
             <button class="edition-btn ai-edition-btn" type="button" data-ai-issue="2026-12-13" aria-pressed="false">Dec 13</button>
-            <button class="edition-btn ai-edition-btn" type="button" data-ai-issue="2026-12-12" aria-pressed="false">Dec 12</button>
           </div>
         </div>
       </nav>
@@ -1189,6 +1189,89 @@
     </article>
 
 
+
+<div id="aiTrendDailyDec18" class="edition ai-trends-daily" data-date="2026-12-18" aria-live="polite" hidden style="margin-top:22px;">
+<article style="background:#f8fafc;padding:32px 16px;font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif;color:#334155;">
+<div style="max-width:860px;margin:0 auto;">
+<p style="text-align:center;letter-spacing:.22em;text-transform:uppercase;font-size:12px;color:#64748b;margin:0 0 8px;">AI Trends Daily &middot; December 18, 2026</p>
+<h1 style="text-align:center;color:#0f172a;font-size:42px;line-height:1.05;margin:0 0 12px;">Open weights, live voices, paid-for proof</h1>
+<p style="text-align:center;font-size:17px;line-height:1.6;max-width:680px;margin:0 auto 20px;">Why it matters: December 17 was a distribution day. Mistral put two Nvidia-built open-weight models on Hugging Face at dime-a-million prices, Meta and Thinking Machines raced to own real-time voice, and Perplexity became a coding agent that swaps frontier models mid-task. The counterweight came from Anthropic, which published hundreds of unproven biology conjectures and offered up to $100 million for outside labs to test them &mdash; capability is getting cheaper and more conversational, and verification is becoming the expensive part.</p>
+
+<section style="background:#ffffff;border-radius:16px;padding:28px;box-shadow:0 4px 24px rgba(15,23,42,.08);margin-bottom:24px;">
+<p style="letter-spacing:.18em;text-transform:uppercase;font-size:12px;color:#dc2626;font-weight:700;margin:0 0 10px;">Cover Story &middot; Open Weights &middot; Mistral AI</p>
+<h2 style="color:#0f172a;font-size:30px;line-height:1.15;margin:0 0 12px;">Mistral 5 Nano and Flash: Nvidia-built open weights at $0.105 a million</h2>
+<div style="display:flex;flex-wrap:wrap;gap:8px;margin:0 0 14px;">
+<span style="background:#0f172a;color:#fff;padding:6px 12px;border-radius:999px;font-size:13px;font-weight:700;">Dec 17 preview</span>
+<span style="background:#e2e8f0;color:#0f172a;padding:6px 12px;border-radius:999px;font-size:13px;font-weight:700;">Nano 95B / 7B active</span>
+<span style="background:#e2e8f0;color:#0f172a;padding:6px 12px;border-radius:999px;font-size:13px;font-weight:700;">Flash 422B / 24B active</span>
+<span style="background:#e2e8f0;color:#0f172a;padding:6px 12px;border-radius:999px;font-size:13px;font-weight:700;">Flash 40.4 AA Index*</span>
+<span style="background:#e2e8f0;color:#0f172a;padding:6px 12px;border-radius:999px;font-size:13px;font-weight:700;">Nano $0.105 / $0.30 per 1M</span>
+</div>
+<p style="line-height:1.65;margin:0 0 10px;">Mistral previewed the Mistral 5 family on December 17, co-pretrained with NVIDIA and the Nemotron Coalition on Nvidia's DSX AI Factory platform and post-trained by Mistral. Nano (95B total, 7B active) is sized to run on a single Nvidia Hopper GPU; Flash (422B, 24B active) needs a multi-GPU server. Both are open-weight downloads on Hugging Face, live on the Mistral API and OpenRouter, and available to paid Mistral Vibe users &mdash; explicitly labeled previews, with more improvement promised.</p>
+<p style="line-height:1.65;margin:0;">Preview pricing is aggressive: Nano at $0.105 input / $0.30 output per million tokens, Flash at exactly double ($0.21 / $0.60), under the Mistral Ecosystem Open-Weight 5 license, a modified MIT that restricts model hosters and large companies. Mistral reports (*vendor-reported) Flash at 40.4 on the Artificial Analysis Intelligence Index, with the pair holding two of the top five open-weight spots, and 77% on its internal 200-pull-request coding test versus 60% for Mistral Large 4. Europe's open-weight flagship now trains on Nvidia's factory &mdash; and prices like a commodity.</p>
+<p style="margin:12px 0 0;"><a href="https://www.fonearena.com/blog/498997/mistral-5-nano-flash.html" style="color:#2563eb;">Source: FoneArena, &ldquo;Mistral 5 Nano and Flash open-weight AI models unveiled&rdquo; &rarr;</a></p>
+</section>
+
+<section style="background:#ffffff;border-radius:16px;padding:28px;box-shadow:0 4px 24px rgba(15,23,42,.08);margin-bottom:24px;">
+<p style="letter-spacing:.18em;text-transform:uppercase;font-size:12px;color:#dc2626;font-weight:700;margin:0 0 10px;">02 &middot; AI for Science &middot; Anthropic</p>
+<h2 style="color:#0f172a;font-size:26px;line-height:1.2;margin:0 0 12px;">Claude Conjectures: hundreds of biology hypotheses, $100M to test them</h2>
+<p style="line-height:1.65;margin:0 0 10px;">Anthropic launched Claude Conjectures on December 17, an open catalog of several hundred AI-identified biological research candidates mined by thousands of Claude agents from public genomics data over two months, narrowed from tens of thousands of leads. Entries span microbes to animals &mdash; unconventional genetic codes, natural gene editors, an overlooked human brain gene, possible shark smell receptors &mdash; and none is yet confirmed by experiment.</p>
+<p style="line-height:1.65;margin:0;">To close that gap, Anthropic is offering up to $100 million in grants: accepted academic or nonprofit projects get $120,000 in cash plus $100,000 in Claude credits, with reviews starting in January. A companion paper reports preliminary lab evidence for four conjectures, including FRIDGE, a new family of RNA-guided DNA-cutting enzymes, while Anthropic cautions some conjectures &ldquo;will undoubtedly prove false.&rdquo; Generating hypotheses is now cheap; the grant program prices the proof.</p>
+<p style="margin:12px 0 0;"><a href="https://www.reuters.com/science/anthropic-offers-scientists-up-100-million-grants-test-biology-conjectures-2026-12-17/" style="color:#2563eb;">Source: Reuters, &ldquo;Anthropic offers scientists up to $100 million in grants to test biology 'conjectures'&rdquo; (Dec 17) &rarr;</a></p>
+</section>
+
+<section style="background:#ffffff;border-radius:16px;padding:28px;box-shadow:0 4px 24px rgba(15,23,42,.08);margin-bottom:24px;">
+<p style="letter-spacing:.18em;text-transform:uppercase;font-size:12px;color:#dc2626;font-weight:700;margin:0 0 10px;">03 &middot; Real-Time Models &middot; Thinking Machines</p>
+<h2 style="color:#0f172a;font-size:26px;line-height:1.2;margin:0 0 12px;">Inkling Interaction talks while it forks off the work</h2>
+<p style="line-height:1.65;margin:0 0 10px;">Thinking Machines Lab opened a limited preview of Inkling Interaction on December 17, a roughly 410B-parameter model (11.6B active) that handles voice, video, and screen sharing continuously and decides moment by moment whether to interject or stay quiet. Its fork-based parallel decoding lets the main stream keep listening and speaking while short-lived branches call tools or start longer backend sessions, merging results back when they land.</p>
+<p style="line-height:1.65;margin:0;">The lab reports (*vendor-reported) 86.9 on the Artificial Analysis Speech to Speech Index standalone and 87.4 with an Inkling 2 backend, against 86.6 for Gemini 4 Live &mdash; with slower time-to-speak, about 0.55s versus 0.41s. Access is narrow: a free US-only playground for adults, capped at 15 six-minute sessions a day, and a waitlisted developer API with no public pricing. Interactivity inside the model, rather than scaffolding around it, is the bet.</p>
+<p style="margin:12px 0 0;"><a href="https://thequietlistenernews.com/news/thinking-machines-inkling-interaction-limited-preview-december-17-2026" style="color:#2563eb;">Source: The Quiet Listener News, &ldquo;Thinking Machines opens Inkling Interaction preview&rdquo; &rarr;</a></p>
+</section>
+
+<section style="background:#ffffff;border-radius:16px;padding:28px;box-shadow:0 4px 24px rgba(15,23,42,.08);margin-bottom:24px;">
+<p style="letter-spacing:.18em;text-transform:uppercase;font-size:12px;color:#dc2626;font-weight:700;margin:0 0 10px;">04 &middot; Voice API &middot; Meta</p>
+<h2 style="color:#0f172a;font-size:26px;line-height:1.2;margin:0 0 12px;">Muse Realtime Voice opens to developers at $1.41 an hour</h2>
+<p style="line-height:1.65;margin:0 0 10px;">Meta made Muse Realtime Voice &mdash; the speech-to-speech model that already powers voice in Muse &mdash; available to outside developers on December 17 through the Meta Model API, LiveKit, and Pipecat, with more than 200 preset voices. When a request needs real reasoning or tools, the voice model delegates to a text backend in the background and keeps talking, folding the answer into the next turn.</p>
+<p style="line-height:1.65;margin:0;">Meta reports (*vendor-reported, from a private Artificial Analysis evaluation) a score of 87 on the Speech-to-Speech Index at $1.41 per hour of input audio &mdash; $1.20 for voice plus $0.21 of Muse Ember 1.0 tokens. Four models score higher, each at least two and a half times the price. Voice agents are becoming a priced API surface, and Meta is undercutting on cost per conversation.</p>
+<p style="margin:12px 0 0;"><a href="https://allaboutmuse.com/news/muse-realtime-voice-api/" style="color:#2563eb;">Source: All About Muse, &ldquo;Muse Realtime Voice API: Price, Benchmarks, Languages and Features&rdquo; (Dec 17) &rarr;</a></p>
+</section>
+
+<section style="background:#ffffff;border-radius:16px;padding:28px;box-shadow:0 4px 24px rgba(15,23,42,.08);margin-bottom:24px;">
+<p style="letter-spacing:.18em;text-transform:uppercase;font-size:12px;color:#dc2626;font-weight:700;margin:0 0 10px;">05 &middot; Coding Agents &middot; Perplexity</p>
+<h2 style="color:#0f172a;font-size:26px;line-height:1.2;margin:0 0 12px;">Perplexity for Engineering: switch frontier models mid-task</h2>
+<p style="line-height:1.65;margin:0 0 10px;">Perplexity launched Perplexity for Engineering on December 17, a coding agent in its Mac app and a new CLI for macOS and Linux, available to Pro, Max, and Enterprise subscribers. Connected Devices links laptops, workstations, and remote Linux or GPU servers; developers can switch frontier models mid-session or pair one model writing code with another reviewing it, while persistent Teammates agents keep working after the laptop closes.</p>
+<p style="line-height:1.65;margin:0;">Perplexity reports (*vendor-reported) its CLI ranks first on the Artificial Analysis Coding Agent Index v2.1 at 60.2 &mdash; achieved with a two-model setup, Gemini 4 Carbon writing and Claude Opus 5.5 reviewing, so the score evidences orchestration rather than any single model. CEO Aravind Srinivas said 80% of Perplexity's own pull requests ran through the tool by early December. The harness, again, is the product.</p>
+<p style="margin:12px 0 0;"><a href="https://siliconangle.com/2026/12/17/perplexity-moves-into-vibe-coding-with-its-rival-to-claude-code-and-cursor/" style="color:#2563eb;">Source: SiliconANGLE, &ldquo;Perplexity moves into vibe coding with its rival to Claude Code and Cursor&rdquo; (Dec 17) &rarr;</a></p>
+</section>
+
+<section style="background:#ffffff;border-radius:16px;padding:28px;box-shadow:0 4px 24px rgba(15,23,42,.08);margin-bottom:24px;">
+<p style="letter-spacing:.18em;text-transform:uppercase;font-size:12px;color:#dc2626;font-weight:700;margin:0 0 10px;">06 &middot; Health AI &middot; Google DeepMind</p>
+<h2 style="color:#0f172a;font-size:26px;line-height:1.2;margin:0 0 12px;">EmbeddingGemma for Biomedicine: medical search that stays in the building</h2>
+<p style="line-height:1.65;margin:0 0 10px;">Google DeepMind released EmbeddingGemma for Biomedicine on December 17, an open multimodal embedding model that maps medical images, clinical text, and single-cell gene expression profiles into one shared 768-dimensional space for private, offline search, classification, and retrieval. It is modular &mdash; 270M parameters for text only (about 550 MB), 440M for text and images (about 880 MB), with compressed on-device versions starting under 200 MB.</p>
+<p style="line-height:1.65;margin:0;">Google reports (*vendor-reported) it outperforms baselines on 32 of 33 primary biomedical benchmarks in its model card, including 26 of 27 imaging and clinical-text tasks against the nearly twice-as-large MedSigLIP. Weights are on Hugging Face, the Gemini platform, and Kaggle under HAI-DEF terms. The pitch is privacy by architecture: patient data never has to leave the hospital network.</p>
+<p style="margin:12px 0 0;"><a href="https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/" style="color:#2563eb;">Source: Google DeepMind, &ldquo;Introducing EmbeddingGemma for Biomedicine&rdquo; (Dec 17) &rarr;</a></p>
+</section>
+
+<section style="background:#ffffff;border-radius:16px;padding:28px;box-shadow:0 4px 24px rgba(15,23,42,.08);margin-bottom:24px;">
+<p style="letter-spacing:.18em;text-transform:uppercase;font-size:12px;color:#dc2626;font-weight:700;margin:0 0 10px;">07 &middot; Image Models &middot; Tencent</p>
+<h2 style="color:#0f172a;font-size:26px;line-height:1.2;margin:0 0 12px;">Hy Image 3.5 ships transparent cutouts at 0.20 yuan a 2K image</h2>
+<p style="line-height:1.65;margin:0 0 10px;">Tencent released the official version of Hy Image 3.5 on December 17, moving its Hunyuan image model out of September preview. It accepts up to five reference images, outputs up to 2K, and adds three production features: transparent generation with alpha-channel assets and separated layers, matched image sets with a unified style and subject, and visual references that let users mark the area to edit with a box, brush stroke, or arrow.</p>
+<p style="line-height:1.65;margin:0;">On the Tencent Cloud API, a 2K image costs 0.20 yuan (about $0.03), charged only for output images. Tencent reports (*vendor-reported) more than 30% overall improvement over the preview in internal blind testing with hundreds of designers. The contest is shifting from one impressive picture to finishing design work &mdash; clean edges, consistent sets, circled edits &mdash; at commodity prices.</p>
+<p style="margin:12px 0 0;"><a href="https://testedintelligence.com/tencent-hy-image-3-5/" style="color:#2563eb;">Source: Tested Intelligence, &ldquo;Tencent Hy Image 3.5 Is Live&rdquo; (Dec 17) &rarr;</a></p>
+</section>
+
+<section style="background:#ffffff;border-radius:16px;padding:28px;box-shadow:0 4px 24px rgba(15,23,42,.08);margin-bottom:24px;">
+<p style="letter-spacing:.18em;text-transform:uppercase;font-size:12px;color:#dc2626;font-weight:700;margin:0 0 10px;">08 &middot; Media Models &middot; ElevenLabs</p>
+<h2 style="color:#0f172a;font-size:26px;line-height:1.2;margin:0 0 12px;">Eleven Lipsync makes dubbed video move its mouth</h2>
+<p style="line-height:1.65;margin:0 0 10px;">ElevenLabs released Eleven Lipsync on December 17, its first lip-sync model: supply a source video and a new audio track, and each active speaker's mouth matches the new words while listeners and reaction shots keep their original expressions. It is available in ElevenAPI, ElevenCreative, and the ElevenLabs hosted MCP server, pairing with Eleven Dubbing v2.5 for a single-API localization stack.</p>
+<p style="line-height:1.65;margin:0;">The disclosed limit is timing: the model changes the mouth, not the length of the video, so translated scripts still need timing discipline, and ElevenLabs published no pricing or benchmarks at launch. Removing the most visible tell of AI dubbing &mdash; mismatched mouths &mdash; without a reshoot is the prize; the missing numbers are the caveat.</p>
+<p style="margin:12px 0 0;"><a href="https://testedintelligence.com/elevenlabs-eleven-lipsync/" style="color:#2563eb;">Source: Tested Intelligence, &ldquo;ElevenLabs Launches Eleven Lipsync&rdquo; (Dec 17) &rarr;</a></p>
+</section>
+
+<p style="text-align:center;font-style:italic;color:#64748b;margin:24px 0 0;">by Your Tech Sommelier</p>
+</div>
+</article>
+</div>
 
 <div id="aiTrendDailyDec17" class="edition ai-trends-daily" data-date="2026-12-17" aria-live="polite" hidden style="margin-top:22px;">
 <article style="background:#f8fafc;padding:32px 16px;font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif;color:#334155;">
@@ -1559,72 +1642,6 @@
 <p style="line-height:1.65;margin:0 0 10px;">NVIDIA released the SoloSpec adapter for Nemotron 3.5 Lightning 30B-A3B on December 12 (OpenMDW 1.1). A 292.7M-parameter LoRA switches on for the draft pass so masked positions propose tokens in parallel; a 4.5M LiteTree scorer ranks candidates; then the frozen target verifies with LoRA disabled and corrects the first rejected token &mdash; preserving the target&rsquo;s sampling distribution by construction.</p>
 <p style="line-height:1.65;margin:0;">No separate draft model to serve, and it works on a Mamba-2/MoE hybrid where attention-only speculation tricks do not transfer cleanly. Caveat on the card itself: paper benchmarks used a different checkpoint than the downloadable adapter, so measure throughput on your own serving stack before counting the speedup.</p>
 <p style="margin:12px 0 0;"><a href="https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Lightning-30B-A3B-SoloSpec" style="color:#2563eb;">Source: NVIDIA model card, &ldquo;NVIDIA Nemotron 3.5 Lightning 30B-A3B SoloSpec&rdquo; (Dec 12) &rarr;</a></p>
-</section>
-<p style="text-align:center;font-style:italic;color:#64748b;margin:24px 0 0;">by Your Tech Sommelier</p>
-</div>
-</article>
-</div>
-
-<div id="aiTrendDailyDec12" class="edition ai-trends-daily" data-date="2026-12-12" aria-live="polite" hidden style="margin-top:22px;">
-<article style="background:#f8fafc;padding:32px 16px;font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif;color:#334155;">
-<div style="max-width:860px;margin:0 auto;">
-<p style="text-align:center;letter-spacing:.22em;text-transform:uppercase;font-size:12px;color:#64748b;margin:0 0 8px;">AI Trends Daily &middot; December 12, 2026</p>
-<h1 style="text-align:center;color:#0f172a;font-size:42px;line-height:1.05;margin:0 0 12px;">The model that works overnight</h1>
-<p style="text-align:center;font-size:17px;line-height:1.6;max-width:680px;margin:0 auto 20px;">Why it matters: OpenAI&rsquo;s GPT-6.3 Astra can hear, watch motion, and keep working a single request for up to 24 hours &mdash; at the same API price as its predecessor. The same day, Meta&rsquo;s own long-horizon agent test showed why that autonomy is still hard to trust, and pricing, open weights, and agent tooling all moved underneath.</p>
-<section style="background:#ffffff;border-radius:16px;padding:28px;box-shadow:0 4px 24px rgba(15,23,42,.08);margin-bottom:24px;">
-<p style="letter-spacing:.18em;text-transform:uppercase;font-size:12px;color:#dc2626;font-weight:700;margin:0 0 10px;">Cover Story &middot; Frontier Models &middot; OpenAI</p>
-<h2 style="color:#0f172a;font-size:30px;line-height:1.15;margin:0 0 12px;">GPT-6.3 Astra hears and watches directly &mdash; and can work one request for up to 24 hours</h2>
-<div style="display:flex;flex-wrap:wrap;gap:8px;margin:0 0 14px;">
-<span style="background:#0f172a;color:#fff;padding:6px 12px;border-radius:999px;font-size:13px;font-weight:700;">Persistent mode: up to 24h / turn</span>
-<span style="background:#e2e8f0;color:#0f172a;padding:6px 12px;border-radius:999px;font-size:13px;font-weight:700;">API price unchanged: $8 / $40 per 1M</span>
-<span style="background:#e2e8f0;color:#0f172a;padding:6px 12px;border-radius:999px;font-size:13px;font-weight:700;">Terminal-Bench 4.1: 67.3% at $4.40/task*</span>
-<span style="background:#e2e8f0;color:#0f172a;padding:6px 12px;border-radius:999px;font-size:13px;font-weight:700;">3&times; ChatGPT Astra usage</span>
-</div>
-<p style="line-height:1.65;margin:0 0 10px;">OpenAI released GPT-6.3 Astra on December 11, rolling out in ChatGPT and Codex to Plus, Pro, Business, Edu and Enterprise, and in the API as <code>gpt-6.3-astra</code>. It is the first Astra to take sound and motion in directly as tokens instead of via transcripts and still frames, with a <code>video_read</code> tool that can revisit a segment at higher frame rate. The new Persistent mode &mdash; a toggle in Codex, a beta in the Responses API &mdash; gives the model a goal and up to 24 hours per turn to use tools, check its work, and try another approach.</p>
-<p style="line-height:1.65;margin:0;">The price did not move: $8 per million input tokens, $0.40 cached, $40 output, with API serving 25% faster &mdash; so the cost case rests on finishing in fewer tokens. In OpenAI&rsquo;s vendor-reported table (*), Astra scores 67.3% on Terminal-Bench 4.1 at $4.40 per task, against Claude Fable 5.2 at 65.8% and $49.98; Fable still leads on the Artificial Analysis Intelligence Index (64.8 vs 64.0). OpenAI also flags that 6.3 more often continues past warnings &mdash; the tradeoff to watch in unattended overnight runs. GitHub Copilot and Amazon Bedrock picked it up the same day.</p>
-<p style="margin:12px 0 0;"><a href="https://www.pondero.ai/news/2026-12-12-openai-gpt-6-3-astra/" style="color:#2563eb;">Source: Pondero, on OpenAI&rsquo;s December 11 GPT-6.3 Astra announcement &rarr;</a></p>
-</section>
-<section style="background:#ffffff;border-radius:16px;padding:28px;box-shadow:0 4px 24px rgba(15,23,42,.08);margin-bottom:24px;">
-<p style="letter-spacing:.18em;text-transform:uppercase;font-size:12px;color:#dc2626;font-weight:700;margin:0 0 10px;">02 &middot; Evals &middot; Meta</p>
-<h2 style="color:#0f172a;font-size:26px;line-height:1.2;margin:0 0 12px;">Meta&rsquo;s PSIVal: the best personal agent passes 27.6% of months-long tasks</h2>
-<p style="line-height:1.65;margin:0 0 10px;">Meta Superintelligence Labs introduced PSIVal on December 11: 37 scenarios unfolding over simulated weeks or months &mdash; buying a home, caring for a parent, coordinating relatives and contractors &mdash; graded on completion plus privacy, authority, budget, and how often the agent interrupts. Its strongest tested model, Muse Wonder Full, passed 27.6% of rollouts at about $23 per rollout, and passed all five attempts on just 5.4% of scenarios; Muse Ember 1.1 managed 10.9% at $0.25.</p>
-<p style="line-height:1.65;margin:0;">The failures were judgment calls &mdash; assuming consent, spending too early, losing follow-ups &mdash; not arithmetic. Caveat: PSIVal is internal, held out even from Meta&rsquo;s training teams, with no public download or leaderboard and only Meta models tested, so the numbers are vendor-reported. Still, it quantifies the gap between a demo that passes once and delegation you can rely on.</p>
-<p style="margin:12px 0 0;"><a href="https://alphasignal.ai/news/meta-s-psival-catches-top-ai-agents-failing-72-of-real-life-tasks" style="color:#2563eb;">Source: AlphaSignal, &ldquo;Meta&rsquo;s PSIVal Catches Top AI Agents Failing 72% of Real-Life Tasks&rdquo; (Dec 11) &rarr;</a></p>
-</section>
-<section style="background:#ffffff;border-radius:16px;padding:28px;box-shadow:0 4px 24px rgba(15,23,42,.08);margin-bottom:24px;">
-<p style="letter-spacing:.18em;text-transform:uppercase;font-size:12px;color:#dc2626;font-weight:700;margin:0 0 10px;">03 &middot; Open Weights &amp; Inference &middot; Cloudflare</p>
-<h2 style="color:#0f172a;font-size:26px;line-height:1.2;margin:0 0 12px;">Cloudflare ships Clef 2 decision model &mdash; and open-sources its inference engine on the way out</h2>
-<p style="line-height:1.65;margin:0 0 10px;">Cloudflare launched Clef 2 on Workers AI on December 11, with Apache 2.0 weights on Hugging Face. Built on a Qwen4 MoE backbone, it returns option probabilities for text, JSON, and up to 32 images per request (up from four) in a single pass without free-form generation &mdash; about 100 ms typical responses, company-reported &mdash; at $0.24 per million input tokens with output free.</p>
-<p style="line-height:1.65;margin:0;">The same day it open-sourced Infire, the Rust inference engine it built for Workers AI, under Apache 2.0 &mdash; while saying Infire is now a generation behind current engines, will not power new deployments, and that Cloudflare will contribute to existing open-source engines instead. Self-hostable decision weights plus a candid retirement note: a useful signal on where inference effort is consolidating.</p>
-<p style="margin:12px 0 0;"><a href="https://himiao.ai/en/news/2026-12-12-cloudflare-clef2-infire" style="color:#2563eb;">Source: HIMIAO Horizon, &ldquo;Cloudflare Releases Clef 2 Decision Model and Open-Sources Infire Engine&rdquo; &rarr;</a></p>
-</section>
-<section style="background:#ffffff;border-radius:16px;padding:28px;box-shadow:0 4px 24px rgba(15,23,42,.08);margin-bottom:24px;">
-<p style="letter-spacing:.18em;text-transform:uppercase;font-size:12px;color:#dc2626;font-weight:700;margin:0 0 10px;">04 &middot; Open Weights &middot; Reflection</p>
-<h2 style="color:#0f172a;font-size:26px;line-height:1.2;margin:0 0 12px;">Reflection&rsquo;s unfinished Beam 2.0 already jumps 13 points &mdash; before reinforcement learning</h2>
-<p style="line-height:1.65;margin:0 0 10px;">Artificial Analysis evaluated a pre-RL checkpoint of Reflection&rsquo;s upcoming Beam 2.0 on December 11: 31 on its Intelligence Index, up 13 points over Beam 1.0. Agentic coding drove the jump &mdash; Terminal-Bench 4.1 from 3% to 36%, second among US open-weights models behind Amazon Ergo (49%) &mdash; with Terminal-Bench-Science under 1% to 23% and AA-Briefcase Elo from 976 to 1,595, third among open-weights models.</p>
-<p style="line-height:1.65;margin:0;">This is a checkpoint, not a release: no public weights, pricing, or launch date yet, and scores can move as training finishes. But a 13-point gain before RL suggests Reflection&rsquo;s pretraining scale is translating into usable agent skills &mdash; the number to track is Terminal-Bench 4.1 after RL, against Ergo&rsquo;s 49% bar.</p>
-<p style="margin:12px 0 0;"><a href="https://artificialanalysis.ai/articles/beam-2-0-pre-rl-checkpoint" style="color:#2563eb;">Source: Artificial Analysis, &ldquo;Evaluating a Beam 2.0 Pre-RL Checkpoint&rdquo; (Dec 11) &rarr;</a></p>
-</section>
-<section style="background:#ffffff;border-radius:16px;padding:28px;box-shadow:0 4px 24px rgba(15,23,42,.08);margin-bottom:24px;">
-<p style="letter-spacing:.18em;text-transform:uppercase;font-size:12px;color:#dc2626;font-weight:700;margin:0 0 10px;">05 &middot; Pricing &middot; Google</p>
-<h2 style="color:#0f172a;font-size:26px;line-height:1.2;margin:0 0 12px;">Gemini 4 cache writes stop being free on January 12 &mdash; opt out or pay 25% more</h2>
-<p style="line-height:1.65;margin:0 0 10px;">Google&rsquo;s December 11 Gemini API release notes: from January 12, 2027, cache writes on every Gemini 4 model bill at 1.25&times; the service tier&rsquo;s base input rate, while cached reads stay at 0.05&times; (95% off) with a guaranteed minimum five-minute window. On Standard-tier Neon, that is $3.75 per million written tokens instead of $3.00.</p>
-<p style="line-height:1.65;margin:0;">Caching stays on by default, so single-turn, unique-prompt workloads pay 25% more on cacheable input unless they send the per-request opt-out (<code>cache_control</code> mode off, addable now). One reuse still pays for the write &mdash; 1.25 + 0.05 = 1.30&times; versus 2.00&times; uncached &mdash; so agent loops keep winning; one-shot pipelines need a code change before January 12.</p>
-<p style="margin:12px 0 0;"><a href="https://webtamine.com/news/gemini-context-caching-price" style="color:#2563eb;">Source: Webtamine, &ldquo;Gemini context caching price: 1.25x writes from Jan 12&rdquo; &rarr;</a></p>
-</section>
-<section style="background:#ffffff;border-radius:16px;padding:28px;box-shadow:0 4px 24px rgba(15,23,42,.08);margin-bottom:24px;">
-<p style="letter-spacing:.18em;text-transform:uppercase;font-size:12px;color:#dc2626;font-weight:700;margin:0 0 10px;">06 &middot; Policy &amp; Security &middot; White House</p>
-<h2 style="color:#0f172a;font-size:26px;line-height:1.2;margin:0 0 12px;">NSPM-19: federal agencies get 30 days to map exposed systems &mdash; and orders to use AI on defense</h2>
-<p style="line-height:1.65;margin:0 0 10px;">President Trump signed National Security Presidential Memorandum 19, &ldquo;Strengthening American Cybersecurity in the Era of Super Intelligence,&rdquo; on December 11, after AI-powered attacks disrupted payroll and unemployment systems in more than a dozen states. Federal civilian agencies must inventory internet-facing IT and OT systems within 30 days, risk-assess them within 90, and plan to replace end-of-life technology within 12 months, subject to funding.</p>
-<p style="line-height:1.65;margin:0;">The memo directs agencies to use advanced AI models and AI-enabled tools to find vulnerabilities and strengthen defenses, and to consider tying certain federal grants to minimum cybersecurity practices. It is a deadlines-and-inventory order, not proof AI has secured anything &mdash; but it makes frontier-model cyber defense a procurement line item across the federal government.</p>
-<p style="margin:12px 0 0;"><a href="https://interestingengineering.com/ai-robotics/trump-federal-cybersecurity-review-ai-attacks" style="color:#2563eb;">Source: Interesting Engineering, &ldquo;Trump directs federal cyber review as sophisticated attacks hit states&rdquo; (Dec 11) &rarr;</a></p>
-</section>
-<section style="background:#ffffff;border-radius:16px;padding:28px;box-shadow:0 4px 24px rgba(15,23,42,.08);margin-bottom:24px;">
-<p style="letter-spacing:.18em;text-transform:uppercase;font-size:12px;color:#dc2626;font-weight:700;margin:0 0 10px;">07 &middot; Agent Tooling &middot; MCP</p>
-<h2 style="color:#0f172a;font-size:26px;line-height:1.2;margin:0 0 12px;">MCP reference servers v2.8.0: security fixes &mdash; and the git server now trusts the repo</h2>
-<p style="line-height:1.65;margin:0 0 10px;">The MCP reference servers shipped v2.8.0 on December 11. <code>mcp-server-fetch</code> 2026.12.11 caps encoded bytes so a compressed response that decodes to almost nothing can no longer be read without limit, and filesystem server 2.4.3 refuses writes into a read-only directory renamed into a validated path. Catch: date-versioned filesystem installs will not be offered 2.4.3 as an upgrade &mdash; install it explicitly.</p>
-<p style="line-height:1.65;margin:0;">The decision, not just the upgrade: <code>mcp-server-git</code> 2026.12.11 removes its hardening against hostile repositories and trusts the repo the way Git itself does, with the <code>safe.directory</code> ownership check as the boundary. If your agent opens unreviewed repos, the control now sits on which repositories the server may open at all.</p>
-<p style="margin:12px 0 0;"><a href="https://agentstacklist.com/trending/claude/mcp-servers-v2-8-0-fetch-filesystem-security/" style="color:#2563eb;">Source: AgentStackList, &ldquo;MCP Servers v2.8.0 fixes fetch and filesystem flaws&rdquo; (Dec 11) &rarr;</a></p>
 </section>
 <p style="text-align:center;font-style:italic;color:#64748b;margin:24px 0 0;">by Your Tech Sommelier</p>
 </div>
@@ -2749,7 +2766,7 @@
     }
 
     let currentIssue = '2026-12-18';
-    let currentAiIssue = '2026-12-17';
+    let currentAiIssue = '2026-12-18';
     let currentSection = 'hardware';
 
     function renderHardwareIssue(key) {
@@ -2809,12 +2826,12 @@
       const isWeeklyOct30 = key === 'weekly-2026-10-30';
       const isWeeklyOct23 = key === 'weekly-2026-10-23';
       const isWeeklyOct16 = key === 'weekly-2026-10-16';
+      const isDec18 = key === '2026-12-18';
       const isDec17 = key === '2026-12-17';
       const isDec16 = key === '2026-12-16';
       const isDec15 = key === '2026-12-15';
       const isDec14 = key === '2026-12-14';
       const isDec13 = key === '2026-12-13';
-      const isDec12 = key === '2026-12-12';
       $('#aiTrendWeeklyDec11').hidden = !isWeeklyDec11;
       $('#aiTrendWeeklyDec04').hidden = !isWeeklyDec04;
       $('#aiTrendWeeklyNov27').hidden = !isWeeklyNov27;
@@ -2825,13 +2842,16 @@
       $('#aiTrendWeeklyOct30').hidden = !isWeeklyOct30;
       $('#aiTrendWeeklyOct23').hidden = !isWeeklyOct23;
       $('#aiTrendWeeklyOct16').hidden = !isWeeklyOct16;
+      $('#aiTrendDailyDec18').hidden = !isDec18;
       $('#aiTrendDailyDec17').hidden = !isDec17;
       $('#aiTrendDailyDec16').hidden = !isDec16;
       $('#aiTrendDailyDec15').hidden = !isDec15;
       $('#aiTrendDailyDec14').hidden = !isDec14;
       $('#aiTrendDailyDec13').hidden = !isDec13;
-      $('#aiTrendDailyDec12').hidden = !isDec12;
-      if (isDec17) {
+      if (isDec18) {
+        $('#issueDate').textContent = 'Friday, December 18, 2026';
+        $('#storyCount').textContent = '8 stories';
+      } else if (isDec17) {
         $('#issueDate').textContent = 'Thursday, December 17, 2026';
         $('#storyCount').textContent = '8 stories';
       } else if (isDec16) {
@@ -2846,10 +2866,6 @@
       } else if (isDec13) {
         $('#issueDate').textContent = 'Sunday, December 13, 2026';
         $('#storyCount').textContent = '7 stories';
-      } else if (isDec12) {
-        $('#issueDate').textContent = 'Saturday, December 12, 2026';
-        $('#storyCount').textContent = '7 stories';
-
       } else if (isWeeklyDec11) {
         $('#issueDate').textContent = 'Week of December 11, 2026';
         $('#storyCount').textContent = '10 stories';
@@ -2912,12 +2928,12 @@
       $('#aiTrendWeeklyOct30').hidden = true;
       $('#aiTrendWeeklyOct23').hidden = true;
       $('#aiTrendWeeklyOct16').hidden = true;
+      $('#aiTrendDailyDec18').hidden = true;
       $('#aiTrendDailyDec17').hidden = true;
       $('#aiTrendDailyDec16').hidden = true;
       $('#aiTrendDailyDec15').hidden = true;
       $('#aiTrendDailyDec14').hidden = true;
       $('#aiTrendDailyDec13').hidden = true;
-      $('#aiTrendDailyDec12').hidden = true;
       $('#navHardware').hidden = !isHardware;
       $('#navLlm').hidden = !isLlm;
       if (isLlm) {
