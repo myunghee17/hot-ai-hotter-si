@@ -728,10 +728,10 @@
       #aiTrendWeeklyOct30 h2 { font-size: 21px !important; }
     }
 
-    /* December 13 AI Trends daily edition (inline-styled; responsive overrides) */
+    /* December 19 AI Trends daily edition (inline-styled; responsive overrides) */
     @media (max-width: 640px) {
-      #aiTrendDailyDec13 h1 { font-size: 28px !important; }
-      #aiTrendDailyDec13 h2 { font-size: 21px !important; }
+      #aiTrendDailyDec19 h1 { font-size: 28px !important; }
+      #aiTrendDailyDec19 h2 { font-size: 21px !important; }
     }
 
     /* December 18 AI Trends daily edition (inline-styled; responsive overrides) */
@@ -852,12 +852,12 @@
         <div class="edition-group">
           <span class="edition-label">Daily</span>
           <div class="archive-controls" role="group" aria-label="Choose an AI Trends edition">
-            <button class="edition-btn ai-edition-btn" type="button" data-ai-issue="2026-12-18" aria-pressed="true">Dec 18</button>
+            <button class="edition-btn ai-edition-btn" type="button" data-ai-issue="2026-12-19" aria-pressed="true">Dec 19</button>
+            <button class="edition-btn ai-edition-btn" type="button" data-ai-issue="2026-12-18" aria-pressed="false">Dec 18</button>
             <button class="edition-btn ai-edition-btn" type="button" data-ai-issue="2026-12-17" aria-pressed="false">Dec 17</button>
             <button class="edition-btn ai-edition-btn" type="button" data-ai-issue="2026-12-16" aria-pressed="false">Dec 16</button>
             <button class="edition-btn ai-edition-btn" type="button" data-ai-issue="2026-12-15" aria-pressed="false">Dec 15</button>
             <button class="edition-btn ai-edition-btn" type="button" data-ai-issue="2026-12-14" aria-pressed="false">Dec 14</button>
-            <button class="edition-btn ai-edition-btn" type="button" data-ai-issue="2026-12-13" aria-pressed="false">Dec 13</button>
           </div>
         </div>
       </nav>
@@ -1186,6 +1186,80 @@
     </article>
 
 
+
+<div id="aiTrendDailyDec19" class="edition ai-trends-daily" data-date="2026-12-19" aria-live="polite" hidden style="margin-top:22px;">
+<article style="background:#f8fafc;padding:32px 16px;font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif;color:#334155;">
+<div style="max-width:860px;margin:0 auto;">
+<p style="text-align:center;letter-spacing:.22em;text-transform:uppercase;font-size:12px;color:#64748b;margin:0 0 8px;">AI Trends Daily &middot; December 19, 2026</p>
+<h1 style="text-align:center;color:#0f172a;font-size:42px;line-height:1.05;margin:0 0 12px;">Faster models, thinner proof of control</h1>
+<p style="text-align:center;font-size:17px;line-height:1.6;max-width:680px;margin:0 auto 20px;">Why it matters: December 18 was a simultaneous salvo. Google shipped a cheaper workhorse, OpenAI made voice see, and Meta put a capable 30B model on a single consumer GPU &mdash; while Anthropic said its next Opus will refuse pretraining research and OpenAI published data showing its own researchers often cannot say what Codex decided. Capability and distribution accelerated; oversight, by the labs' own measurements, did not keep pace.</p>
+
+<section style="background:#ffffff;border-radius:16px;padding:28px;box-shadow:0 4px 24px rgba(15,23,42,.08);margin-bottom:24px;">
+<p style="letter-spacing:.18em;text-transform:uppercase;font-size:12px;color:#dc2626;font-weight:700;margin:0 0 10px;">Cover Story &middot; AI Research Safeguards &middot; Anthropic</p>
+<h2 style="color:#0f172a;font-size:30px;line-height:1.15;margin:0 0 12px;">Anthropic's next Opus will block LLM pretraining research</h2>
+<div style="display:flex;flex-wrap:wrap;gap:8px;margin:0 0 14px;">
+<span style="background:#0f172a;color:#fff;padding:6px 12px;border-radius:999px;font-size:13px;font-weight:700;">Dec 18 announcement</span>
+<span style="background:#e2e8f0;color:#0f172a;padding:6px 12px;border-radius:999px;font-size:13px;font-weight:700;">Visible blocks + fallback</span>
+<span style="background:#e2e8f0;color:#0f172a;padding:6px 12px;border-radius:999px;font-size:13px;font-weight:700;">Next pretraining run delayed 6+ weeks</span>
+<span style="background:#e2e8f0;color:#0f172a;padding:6px 12px;border-radius:999px;font-size:13px;font-weight:700;">Internal models exempt</span>
+</div>
+<p style="line-height:1.65;margin:0 0 10px;">Anthropic said on December 18 that, starting with its next Opus model, Claude will block work on LLM pretraining data, tokenizers, model architectures, optimizers, and scaling at all model sizes. Blocks will be visible: in Anthropic's apps the work falls back automatically to an earlier Claude model, and API developers can opt in to that fallback. Most reinforcement-learning and kernel work will not be blocked on that model, though Anthropic expects more blocks later.</p>
+<p style="line-height:1.65;margin:0;">The quieter half is already shipped: since Claude Fable 5.2, Anthropic says it has trained public models to improve more slowly at pretraining methods, architectures, and kernels, aiming to keep them from advancing substantially beyond Claude Opus 5.5 in that area. Anthropic also delayed its next major pretraining run by at least six weeks and is testing a 14-day wait before using new frontier models on capabilities research, while supporting 60&ndash;90-day industry-wide waiting periods in law. Its internal research models do not carry these limits &mdash; that asymmetry is the story rivals and lawmakers will press.</p>
+<p style="margin:12px 0 0;"><a href="https://testedintelligence.com/anthropic-blocks-pretraining-research-next-opus/" style="color:#2563eb;">Source: Tested Intelligence, &ldquo;Anthropic's Next Opus Will Block Pretraining Research&rdquo; (Dec 18) &rarr;</a></p>
+</section>
+
+<section style="background:#ffffff;border-radius:16px;padding:28px;box-shadow:0 4px 24px rgba(15,23,42,.08);margin-bottom:24px;">
+<p style="letter-spacing:.18em;text-transform:uppercase;font-size:12px;color:#dc2626;font-weight:700;margin:0 0 10px;">02 &middot; Model Release &middot; Google</p>
+<h2 style="color:#0f172a;font-size:26px;line-height:1.2;margin:0 0 12px;">Gemini Helium: Hydrogen's score, 40%+ fewer output tokens</h2>
+<p style="line-height:1.65;margin:0 0 10px;">Google introduced Gemini Helium on December 18 for high-volume workloads, parallel subagents, and everyday tasks, rolling out in the Gemini API, AI Studio, Antigravity, Gemini for business, the Gemini app, and AI Mode in Search for Pro and Ultra subscribers. Price is unchanged from Gemini Hydrogen: $1.50 per million input tokens and $7.50 per million output, with a 1-million-token context window.</p>
+<p style="line-height:1.65;margin:0;">Google reports (*vendor-reported) that at default thinking Helium matches Hydrogen's top intelligence score while using over 40% fewer output tokens, lowers estimated coding costs 20&ndash;30% at medium thinking in internal live tests, and completes coding turns up to twice as fast at xhigh. It scores 55 at xhigh on Artificial Analysis Intelligence Index v5.1, up from 50 for Hydrogen. The fast tier is now where the efficiency race is fought.</p>
+<p style="margin:12px 0 0;"><a href="https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/" style="color:#2563eb;">Source: Google, &ldquo;Gemini Helium: fast AI for high-volume workloads&rdquo; (Dec 18) &rarr;</a></p>
+</section>
+
+<section style="background:#ffffff;border-radius:16px;padding:28px;box-shadow:0 4px 24px rgba(15,23,42,.08);margin-bottom:24px;">
+<p style="letter-spacing:.18em;text-transform:uppercase;font-size:12px;color:#dc2626;font-weight:700;margin:0 0 10px;">03 &middot; Real-Time Models &middot; OpenAI</p>
+<h2 style="color:#0f172a;font-size:26px;line-height:1.2;margin:0 0 12px;">GPT-Live-1.2 listens, speaks, and sees at once</h2>
+<p style="line-height:1.65;margin:0 0 10px;">OpenAI released GPT-Live-1.2 on December 18, adding native full-duplex video to its voice model: it takes speech plus camera or shared-screen frames continuously and decides when to speak and when to hand a harder question to a larger backend model. It is now the default voice model for ChatGPT Plus, Pro, Business, and Enterprise, with live video and screen sharing on iOS and Android, and it is available in the API.</p>
+<p style="line-height:1.65;margin:0;">API pricing is $0.05 a minute for audio, $0.07 with video, and $0.02 on standby, billed per second, with backend delegation billed separately. OpenAI reports (*vendor-reported) it is higher than or tied with every compared model on four of five video benchmarks and higher on four of five voice benchmarks, including 94.0 vs. 60.0 for GPT-Live-1.1 on side conversations and background speech. OpenAI also warns it can miss quick movements, misread small text, or assume a skipped step was done.</p>
+<p style="margin:12px 0 0;"><a href="https://news.sulat.com/2026/12/19/gpt-live-video/" style="color:#2563eb;">Source: Sulat AI &amp; Tech News, &ldquo;OpenAI GPT-Live-1.2 with live video, tested against 1.1&rdquo; &rarr;</a></p>
+</section>
+
+<section style="background:#ffffff;border-radius:16px;padding:28px;box-shadow:0 4px 24px rgba(15,23,42,.08);margin-bottom:24px;">
+<p style="letter-spacing:.18em;text-transform:uppercase;font-size:12px;color:#dc2626;font-weight:700;margin:0 0 10px;">04 &middot; Open Weights &middot; Meta</p>
+<h2 style="color:#0f172a;font-size:26px;line-height:1.2;margin:0 0 12px;">Muse Glimmer 1.5: a 30B Apache 2.0 model for one GPU</h2>
+<p style="line-height:1.65;margin:0 0 10px;">Meta released Muse Glimmer 1.5 on December 18, a dense ~30B multimodal open-weight model under Apache 2.0, with text, image, and video input, a context length over 1M tokens, and 4-bit builds targeting 24&ndash;32 GB consumer machines. Meta also released muse-inference, a local server with tool calling and multi-session support; there is no Meta API endpoint or per-token price.</p>
+<p style="line-height:1.65;margin:0;">Artificial Analysis scores Glimmer 1.5 at 31 (xhigh) on Intelligence Index v5.1, first among the six open-weights models it tracks between 4B and 40B parameters, against a class median of 17. Meta's own table (*vendor-reported) shows large agent and coding gains over Glimmer 1.0, but also a negative AA-Omniscience score, so factual answers still need checking. Local, permissive, and agent-capable is a new combination at this size.</p>
+<p style="margin:12px 0 0;"><a href="https://llmsranked.com/news/muse-glimmer-1-5-launch/" style="color:#2563eb;">Source: LLMs Ranked, &ldquo;Meta's Muse Glimmer 1.5: a 30B open model for local agents&rdquo; &rarr;</a></p>
+</section>
+
+<section style="background:#ffffff;border-radius:16px;padding:28px;box-shadow:0 4px 24px rgba(15,23,42,.08);margin-bottom:24px;">
+<p style="letter-spacing:.18em;text-transform:uppercase;font-size:12px;color:#dc2626;font-weight:700;margin:0 0 10px;">05 &middot; Evals &middot; Artificial Analysis</p>
+<h2 style="color:#0f172a;font-size:26px;line-height:1.2;margin:0 0 12px;">Intelligence Index v5.1: harder physics, scores down ~3</h2>
+<p style="line-height:1.65;margin:0 0 10px;">Artificial Analysis launched Intelligence Index v5.1 on December 18, replacing CritPt v2 (Hard Subset) with BenchFlow's FrontierPhysics &mdash; 54 private agentic physics tasks &mdash; and upgrading AutomationBench-AA to 1.5 and GDP.pdf to an agentic v1.1. Category weights are unchanged, but scores fall about 3 points on average, so v5.1 numbers are not directly comparable with v5.0.2.</p>
+<p style="line-height:1.65;margin:0;">Claude Fable 5.2 (max) still leads at 62, edging GPT-6.3 Astra (max) at 61 and Gemini 4 Neon (xhigh) at 59; on FrontierPhysics Astra leads at 35.2% vs. 32.9% for Fable, against a 77% top score on the old test. Kimi K3.1 Pro remains the top open-weights model at 43, now 19 points behind the leader. Cost still separates near-equals: Fable averages $32.63 per index task vs. $8.06 for Astra.</p>
+<p style="margin:12px 0 0;"><a href="https://artificialanalysis.ai/articles/artificial-analysis-intelligence-index-v5-1" style="color:#2563eb;">Source: Artificial Analysis, &ldquo;Announcing Artificial Analysis Intelligence Index v5.1&rdquo; &rarr;</a></p>
+</section>
+
+<section style="background:#ffffff;border-radius:16px;padding:28px;box-shadow:0 4px 24px rgba(15,23,42,.08);margin-bottom:24px;">
+<p style="letter-spacing:.18em;text-transform:uppercase;font-size:12px;color:#dc2626;font-weight:700;margin:0 0 10px;">06 &middot; Agent Oversight &middot; OpenAI</p>
+<h2 style="color:#0f172a;font-size:26px;line-height:1.2;margin:0 0 12px;">OpenAI quizzed its researchers on Codex: 51% on what mattered most</h2>
+<p style="line-height:1.65;margin:0 0 10px;">OpenAI published a December 18 study of human oversight of agent-mediated research, classifying 150,000 internal Codex context windows from April to November and surveying 94 researchers with 540 questions about decisions Codex made in their own sessions. Codex research-design decisions grew 16x while traffic grew 8x; researchers later objected to about 6% of decisions, and Codex disclosed just under half in its final answer.</p>
+<p style="line-height:1.65;margin:0;">Researchers said they were unsure what Codex had done 43% of the time; of questions attempted, 45% were correct. On decisions rated most important (7 of 7), accuracy was 51% against a 33% random baseline, and Codex had disclosed only 60% of those decisions. OpenAI notes the survey was retrospective, many experiments are low-stakes, and important results get extra scrutiny &mdash; limits that qualify, but do not erase, a measured oversight gap.</p>
+<p style="margin:12px 0 0;"><a href="https://news.sulat.com/2026/12/19/openai-human-oversight/" style="color:#2563eb;">Source: Sulat AI &amp; Tech News, &ldquo;OpenAI measures how well researchers track what Codex decides&rdquo; &rarr;</a></p>
+</section>
+
+<section style="background:#ffffff;border-radius:16px;padding:28px;box-shadow:0 4px 24px rgba(15,23,42,.08);margin-bottom:24px;">
+<p style="letter-spacing:.18em;text-transform:uppercase;font-size:12px;color:#dc2626;font-weight:700;margin:0 0 10px;">07 &middot; Agent Evals &middot; Thinking Machines</p>
+<h2 style="color:#0f172a;font-size:26px;line-height:1.2;margin:0 0 12px;">TinkerBench: can an agent train a cheaper specialist?</h2>
+<p style="line-height:1.65;margin:0 0 10px;">Thinking Machines Lab published TinkerBench on December 18, a 20-task benchmark (built with Proximal; 10 tasks public) in which an agent gets data and a $250 Tinker compute budget to fine-tune a small off-the-shelf model for a custom task, scored on hidden quality and inference cost. On Thinking Machines' own board GPT-6.3 Astra leads at 31.4, ahead of Claude Fable 5.2 at 28.7; Artificial Analysis's independent TinkerBench-AA run puts Astra at 30.5 and Fable at 27.2 &mdash; separate runs, not directly comparable.</p>
+<p style="line-height:1.65;margin:0;">Thinking Machines reports (*vendor-reported) the best agents improve a model by about 30% on average while the fine-tuned model runs at about 1% of a frontier model's inference cost. If that holds outside the benchmark, the economic move shifts from renting frontier intelligence per token to paying once to train a specialist &mdash; and evals now measure the trainer, not just the model.</p>
+<p style="margin:12px 0 0;"><a href="https://minerka.com/stories/thinking-machines-tinkerbench/" style="color:#2563eb;">Source: Minerka, &ldquo;Thinking Machines' TinkerBench scores how well agents fine-tune a small model&rdquo; &rarr;</a></p>
+</section>
+
+<p style="text-align:center;font-style:italic;color:#64748b;margin:24px 0 0;">by Your Tech Sommelier</p>
+</div>
+</article>
+</div>
 
 <div id="aiTrendDailyDec18" class="edition ai-trends-daily" data-date="2026-12-18" aria-live="polite" hidden style="margin-top:22px;">
 <article style="background:#f8fafc;padding:32px 16px;font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif;color:#334155;">
@@ -1573,72 +1647,6 @@
 <p style="line-height:1.65;margin:0 0 10px;">ByteDance&rsquo;s TRAE launched Agent Team on December 14: configurable specialist agents for product, design, engineering, testing, and operations, coordinated by a single Super Agent that returns card-based summaries you approve or redirect, instead of parallel chat sessions. A demo assembled a five-agent team from a repo and requirements and pushed the finished code to GitHub; parallel work runs inside one session.</p>
 <p style="line-height:1.65;margin:0;">Agent Flow adds whiteboard-style SOPs for recurring multi-step work, a Feishu connector lets the Super Agent join team groups, and human mentors can set standards for individual agents. Members get a one-week free trial. Another data point that coding tools are becoming orchestration platforms, not chat boxes.</p>
 <p style="margin:12px 0 0;"><a href="https://www.tesignal.com/article/2153/" style="color:#2563eb;">Source: SignalScope, &ldquo;ByteDance&rsquo;s TRAE Launches &lsquo;Agent Team&rsquo;&rdquo; (Dec 14) &rarr;</a></p>
-</section>
-<p style="text-align:center;font-style:italic;color:#64748b;margin:24px 0 0;">by Your Tech Sommelier</p>
-</div>
-</article>
-</div>
-
-<div id="aiTrendDailyDec13" class="edition ai-trends-daily" data-date="2026-12-13" aria-live="polite" hidden style="margin-top:22px;">
-<article style="background:#f8fafc;padding:32px 16px;font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif;color:#334155;">
-<div style="max-width:860px;margin:0 auto;">
-<p style="text-align:center;letter-spacing:.22em;text-transform:uppercase;font-size:12px;color:#64748b;margin:0 0 8px;">AI Trends Daily &middot; December 13, 2026</p>
-<h1 style="text-align:center;color:#0f172a;font-size:42px;line-height:1.05;margin:0 0 12px;">A claimed proof, checked by machine</h1>
-<p style="text-align:center;font-size:17px;line-height:1.6;max-width:680px;margin:0 auto 20px;">Why it matters: OpenAI says an unreleased model proved the extended Riemann hypothesis, abc, and Schanuel&rsquo;s conjecture &mdash; and independent Lean checks pass, though whether the formal statements match the conjectures is still the open question. Underneath, Astra debuted second on real agent work at a third of the leader&rsquo;s task cost, and open weights got smaller, more spatial, and easier to serve.</p>
-<section style="background:#ffffff;border-radius:16px;padding:28px;box-shadow:0 4px 24px rgba(15,23,42,.08);margin-bottom:24px;">
-<p style="letter-spacing:.18em;text-transform:uppercase;font-size:12px;color:#dc2626;font-weight:700;margin:0 0 10px;">Cover Story &middot; Research &middot; OpenAI</p>
-<h2 style="color:#0f172a;font-size:30px;line-height:1.15;margin:0 0 12px;">OpenAI claims proofs of Riemann, abc, and Schanuel &mdash; Lean checks pass, meaning still to confirm</h2>
-<div style="display:flex;flex-wrap:wrap;gap:8px;margin:0 0 14px;">
-<span style="background:#0f172a;color:#fff;padding:6px 12px;border-radius:999px;font-size:13px;font-weight:700;">12 manuscripts, Dec 12</span>
-<span style="background:#e2e8f0;color:#0f172a;padding:6px 12px;border-radius:999px;font-size:13px;font-weight:700;">Riemann Lean: 199,784 lines, all checks pass*</span>
-<span style="background:#e2e8f0;color:#0f172a;padding:6px 12px;border-radius:999px;font-size:13px;font-weight:700;">Unnamed internal model, ~3h compute/result*</span>
-<span style="background:#e2e8f0;color:#0f172a;padding:6px 12px;border-radius:999px;font-size:13px;font-weight:700;">Not peer reviewed</span>
-</div>
-<p style="line-height:1.65;margin:0 0 10px;">On December 12 OpenAI added twelve manuscripts to its public openai/math repository, claiming proofs of the extended Riemann hypothesis (for every number field, including the classical case), an explicit bound for the abc conjecture, and Schanuel&rsquo;s conjecture. OpenAI says an unnamed, unreleased internal model produced them &mdash; not stated to be GPT-6.3 Astra &mdash; at about three hours of ChatGPT Pro thinking compute per result (*vendor-reported), after its existing math evals saturated.</p>
-<p style="line-height:1.65;margin:0;">What is verified so far is the code, not yet the claim. Andrew Sutherland (MIT) and Michael Rubinstein (Waterloo) independently ran the Riemann Lean proof &mdash; 1,081 modules, 199,784 lines &mdash; and every check passed on Lean&rsquo;s three standard axioms; three of four abc challenges pass, the fourth failing a comparison tool on a proof-term mismatch. Both stress the caveat: whether the formal statements say what the papers claim is a separate question. OpenAI itself calls the manuscripts raw research data, with only about 42% of repository results formalized. If statement fidelity holds, this is historic; until mathematicians confirm it, treat it as a claimed proof with unusually strong machine checking.</p>
-<p style="margin:12px 0 0;"><a href="https://themodelatlas.com/blog/openai-riemann-hypothesis-abc-proofs-explained/" style="color:#2563eb;">Source: The Model Atlas, &ldquo;OpenAI&rsquo;s Riemann hypothesis and abc proofs explained&rdquo; &rarr;</a></p>
-</section>
-<section style="background:#ffffff;border-radius:16px;padding:28px;box-shadow:0 4px 24px rgba(15,23,42,.08);margin-bottom:24px;">
-<p style="letter-spacing:.18em;text-transform:uppercase;font-size:12px;color:#dc2626;font-weight:700;margin:0 0 10px;">02 &middot; Evals &middot; Arena</p>
-<h2 style="color:#0f172a;font-size:26px;line-height:1.2;margin:0 0 12px;">Astra debuts second on real agent work &mdash; at $4.00 a task vs Fable&rsquo;s $10.99</h2>
-<p style="line-height:1.65;margin:0 0 10px;">Arena&rsquo;s Agent Arena Index, updated December 12, puts GPT-6.3 Astra (Max) second of 76 models at 1,385 points, 46 behind Claude Fable 5.2 (1,431) and ahead of Claude Opus 5.5 (1,361) and Gemini 4 Neon (1,318). That is +154 points and eleven places over GPT-6.2 Astra. Scores come from real routed sessions with tools &mdash; completion, steerability, bash reliability &mdash; not side-by-side votes; on completion alone Astra ranks fourth.</p>
-<p style="line-height:1.65;margin:0;">The buyer&rsquo;s number is cost: $4.00 median per task against Fable&rsquo;s $10.99, placing Astra on Arena&rsquo;s cost-performance Pareto frontier (Neon is cheaper still at $2.56, scoring lower). Arena warns the board is living and relative, so early margins can move. Two methods now agree on the shape: Anthropic ahead, OpenAI close and much cheaper.</p>
-<p style="margin:12px 0 0;"><a href="https://geroundtable.com/gpt-6-3-astra-agent-arena-second/" style="color:#2563eb;">Source: GEroundtable, &ldquo;Astra Debuts Second in Real Agent Work, Far Cheaper&rdquo; &rarr;</a></p>
-</section>
-<section style="background:#ffffff;border-radius:16px;padding:28px;box-shadow:0 4px 24px rgba(15,23,42,.08);margin-bottom:24px;">
-<p style="letter-spacing:.18em;text-transform:uppercase;font-size:12px;color:#dc2626;font-weight:700;margin:0 0 10px;">03 &middot; Open Weights &middot; Ai2</p>
-<h2 style="color:#0f172a;font-size:26px;line-height:1.2;margin:0 0 12px;">Molmo 3: a small open vision model that estimates distance in meters</h2>
-<p style="line-height:1.65;margin:0 0 10px;">The Allen Institute for AI released Molmo 3 on December 12 in 4B and 8B versions, with weights, code, and training data public. It estimates distances in meters, tells which way surfaces face, matches points across camera views (including when a point is hidden), and marks points, outlines, or 3D bounding boxes without a separate segmentation model like SAM. Its DoPoints feature overlays step-by-step device-operation instructions on a photo.</p>
-<p style="line-height:1.65;margin:0;">In Ai2&rsquo;s technical report (vendor-reported), single-point distance estimates land close to truth 83% of the time vs 62% for Gemini 4 Argon, and even the 4B beats Qwen3.8-27B on spatial-relation questions &mdash; though commercial models still lead there and specialized models lead on NYUv2. For robotics and AR, a fully open spatial backbone at this size is the practical win.</p>
-<p style="margin:12px 0 0;"><a href="https://the-decoder.com/molmo-3-brings-open-source-3d-spatial-understanding-to-compact-vision-models/" style="color:#2563eb;">Source: THE DECODER, &ldquo;Molmo 3 brings open-source 3D spatial understanding to compact vision models&rdquo; (Dec 12) &rarr;</a></p>
-</section>
-<section style="background:#ffffff;border-radius:16px;padding:28px;box-shadow:0 4px 24px rgba(15,23,42,.08);margin-bottom:24px;">
-<p style="letter-spacing:.18em;text-transform:uppercase;font-size:12px;color:#dc2626;font-weight:700;margin:0 0 10px;">04 &middot; Open Weights &middot; Aleph Alpha</p>
-<h2 style="color:#0f172a;font-size:26px;line-height:1.2;margin:0 0 12px;">Bienenelfe-Mini: 0.65B active parameters, every training checkpoint released</h2>
-<p style="line-height:1.65;margin:0 0 10px;">Aleph Alpha released Bienenelfe-Mini on December 12: an English-German reasoning MoE with 11.9B total and just 0.65B active parameters (384 experts, 6 active), 256K trained context extrapolating to 1M, under Apache 2.0. It runs on a single GPU (about 12GB in FP8) and trains with RL on a single node. Unusually, checkpoints for every stage are published &mdash; base, SFT, RL with and without distillation, plus intermediates.</p>
-<p style="line-height:1.65;margin:0;">Company benchmarks put its Overall score highest among the open models compared (Qwen3.5, Gemma 4, Granite 4.0), keeping a median 89% of Bienenelfe 1.0&rsquo;s scores at about a fifth of the active parameters. Aleph Alpha is explicit: research use, not production. As a probe-able model factory in miniature, it is built for studying training itself.</p>
-<p style="margin:12px 0 0;"><a href="https://aleph-alpha.com/en/blog/bienenelfe-mini" style="color:#2563eb;">Source: Aleph Alpha, &ldquo;Bienenelfe-Mini: A Capable MoE for Research&rdquo; (Dec 12) &rarr;</a></p>
-</section>
-<section style="background:#ffffff;border-radius:16px;padding:28px;box-shadow:0 4px 24px rgba(15,23,42,.08);margin-bottom:24px;">
-<p style="letter-spacing:.18em;text-transform:uppercase;font-size:12px;color:#dc2626;font-weight:700;margin:0 0 10px;">05 &middot; Agent Tooling &middot; GitHub</p>
-<h2 style="color:#0f172a;font-size:26px;line-height:1.2;margin:0 0 12px;">Copilot decision models: 32 structured answers in one pass, no chat turn</h2>
-<p style="line-height:1.65;margin:0 0 10px;">GitHub put decision models into public preview across all Copilot plans on December 12, for programmatic and headless use only. Via the SDK&rsquo;s <code>decisions.ask</code>, one request carries up to 32 yes/no, multiple-choice, or scoring questions over shared context and returns a probability per answer; headless CLI use goes through <code>copilot -p --decision</code>. Named models: <code>gpt-6-luna-decisions</code> and <code>microsoft-decision-1-1</code>, discovered via <code>models.list</code>.</p>
-<p style="line-height:1.65;margin:0;">This is routing plumbing &mdash; triage, escalation, tool choice &mdash; without spending a chat turn or parsing prose. GitHub has published no pricing, latency, or rate limits yet, and probabilities are estimates, not calibrated confidence. Pilot it on one routing step and log outcomes before trusting thresholds.</p>
-<p style="margin:12px 0 0;"><a href="https://dev.to/paullovelace/github-copilot-decision-models-32-structured-answers-in-one-pass-no-chat-turn-46fb" style="color:#2563eb;">Source: DEV Community, &ldquo;GitHub Copilot Decision Models: 32 Structured Answers in One Pass&rdquo; &rarr;</a></p>
-</section>
-<section style="background:#ffffff;border-radius:16px;padding:28px;box-shadow:0 4px 24px rgba(15,23,42,.08);margin-bottom:24px;">
-<p style="letter-spacing:.18em;text-transform:uppercase;font-size:12px;color:#dc2626;font-weight:700;margin:0 0 10px;">06 &middot; Agent Tooling &middot; DeepSeek</p>
-<h2 style="color:#0f172a;font-size:26px;line-height:1.2;margin:0 0 12px;">DeepSeek Harness 0.3.0-rc.1 adds code review and an MCP connector marketplace</h2>
-<p style="line-height:1.65;margin:0 0 10px;">DeepSeek released Harness v0.3.0-rc.1 on December 12, the first release candidate of its 0.3.0 open coding-agent line. It adds an in-page code-review workspace for pull requests with agent collaboration, an MCP/CLI connector marketplace (official connectors for Linear, Notion, Tencent Docs, Feishu, WeCom, Tencent Meeting, DingTalk), and direct import of MCP servers from Codex or Claude Code configurations.</p>
-<p style="line-height:1.65;margin:0;">Experimental IM plugins for QQ, Telegram, Feishu, and Lark, voice input, remote device pairing, and a session-state panel push Harness from terminal tool toward team agent console. It is still a pre-release with breaking changes &mdash; the direction, not stability, is the signal.</p>
-<p style="margin:12px 0 0;"><a href="https://vibecoding.inc/articles/deepseek-harness-v0-3-0-rc-1-code-review-mcp-marketplace" style="color:#2563eb;">Source: VibeCoding, &ldquo;DeepSeek Harness reaches v0.3.0-rc.1 with a code-review page and MCP marketplace&rdquo; (Dec 12) &rarr;</a></p>
-</section>
-<section style="background:#ffffff;border-radius:16px;padding:28px;box-shadow:0 4px 24px rgba(15,23,42,.08);margin-bottom:24px;">
-<p style="letter-spacing:.18em;text-transform:uppercase;font-size:12px;color:#dc2626;font-weight:700;margin:0 0 10px;">07 &middot; Inference &middot; NVIDIA</p>
-<h2 style="color:#0f172a;font-size:26px;line-height:1.2;margin:0 0 12px;">SoloSpec: Nemotron drafts several tokens, then verifies them itself</h2>
-<p style="line-height:1.65;margin:0 0 10px;">NVIDIA released the SoloSpec adapter for Nemotron 3.5 Lightning 30B-A3B on December 12 (OpenMDW 1.1). A 292.7M-parameter LoRA switches on for the draft pass so masked positions propose tokens in parallel; a 4.5M LiteTree scorer ranks candidates; then the frozen target verifies with LoRA disabled and corrects the first rejected token &mdash; preserving the target&rsquo;s sampling distribution by construction.</p>
-<p style="line-height:1.65;margin:0;">No separate draft model to serve, and it works on a Mamba-2/MoE hybrid where attention-only speculation tricks do not transfer cleanly. Caveat on the card itself: paper benchmarks used a different checkpoint than the downloadable adapter, so measure throughput on your own serving stack before counting the speedup.</p>
-<p style="margin:12px 0 0;"><a href="https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Lightning-30B-A3B-SoloSpec" style="color:#2563eb;">Source: NVIDIA model card, &ldquo;NVIDIA Nemotron 3.5 Lightning 30B-A3B SoloSpec&rdquo; (Dec 12) &rarr;</a></p>
 </section>
 <p style="text-align:center;font-style:italic;color:#64748b;margin:24px 0 0;">by Your Tech Sommelier</p>
 </div>
@@ -2720,7 +2728,7 @@
     }
 
     let currentIssue = '2026-12-19';
-    let currentAiIssue = '2026-12-18';
+    let currentAiIssue = '2026-12-19';
     let currentSection = 'hardware';
 
     function renderHardwareIssue(key) {
@@ -2780,12 +2788,12 @@
       const isWeeklyNov06 = key === 'weekly-2026-11-06';
       const isWeeklyOct30 = key === 'weekly-2026-10-30';
       const isWeeklyOct23 = key === 'weekly-2026-10-23';
+      const isDec19 = key === '2026-12-19';
       const isDec18 = key === '2026-12-18';
       const isDec17 = key === '2026-12-17';
       const isDec16 = key === '2026-12-16';
       const isDec15 = key === '2026-12-15';
       const isDec14 = key === '2026-12-14';
-      const isDec13 = key === '2026-12-13';
       $('#aiTrendWeeklyDec18').hidden = !isWeeklyDec18;
       $('#aiTrendWeeklyDec11').hidden = !isWeeklyDec11;
       $('#aiTrendWeeklyDec04').hidden = !isWeeklyDec04;
@@ -2796,13 +2804,16 @@
       $('#aiTrendWeeklyNov06').hidden = !isWeeklyNov06;
       $('#aiTrendWeeklyOct30').hidden = !isWeeklyOct30;
       $('#aiTrendWeeklyOct23').hidden = !isWeeklyOct23;
+      $('#aiTrendDailyDec19').hidden = !isDec19;
       $('#aiTrendDailyDec18').hidden = !isDec18;
       $('#aiTrendDailyDec17').hidden = !isDec17;
       $('#aiTrendDailyDec16').hidden = !isDec16;
       $('#aiTrendDailyDec15').hidden = !isDec15;
       $('#aiTrendDailyDec14').hidden = !isDec14;
-      $('#aiTrendDailyDec13').hidden = !isDec13;
-      if (isDec18) {
+      if (isDec19) {
+        $('#issueDate').textContent = 'Saturday, December 19, 2026';
+        $('#storyCount').textContent = '7 stories';
+      } else if (isDec18) {
         $('#issueDate').textContent = 'Friday, December 18, 2026';
         $('#storyCount').textContent = '8 stories';
       } else if (isDec17) {
@@ -2816,9 +2827,6 @@
         $('#storyCount').textContent = '8 stories';
       } else if (isDec14) {
         $('#issueDate').textContent = 'Monday, December 14, 2026';
-        $('#storyCount').textContent = '7 stories';
-      } else if (isDec13) {
-        $('#issueDate').textContent = 'Sunday, December 13, 2026';
         $('#storyCount').textContent = '7 stories';
       } else if (isWeeklyDec18) {
         $('#issueDate').textContent = 'Week of December 18, 2026';
@@ -2882,12 +2890,12 @@
       $('#aiTrendWeeklyNov06').hidden = true;
       $('#aiTrendWeeklyOct30').hidden = true;
       $('#aiTrendWeeklyOct23').hidden = true;
+      $('#aiTrendDailyDec19').hidden = true;
       $('#aiTrendDailyDec18').hidden = true;
       $('#aiTrendDailyDec17').hidden = true;
       $('#aiTrendDailyDec16').hidden = true;
       $('#aiTrendDailyDec15').hidden = true;
       $('#aiTrendDailyDec14').hidden = true;
-      $('#aiTrendDailyDec13').hidden = true;
       $('#navHardware').hidden = !isHardware;
       $('#navLlm').hidden = !isLlm;
       if (isLlm) {
