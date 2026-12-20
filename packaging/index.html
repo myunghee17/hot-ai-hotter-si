@@ -99,6 +99,97 @@
       font-style: italic;
       line-height: 1.1;
     }
+    /* Subscribe box — preserve across edition updates */
+    .subscribe-box {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+      gap: 18px 36px;
+      align-items: center;
+      margin: 18px 0;
+      padding: 22px 24px;
+      border: 1px solid var(--line);
+      border-top: 4px solid var(--orange);
+      background: var(--paper-2);
+      box-shadow: var(--shadow);
+      text-align: left;
+    }
+    .subscribe-box h2 {
+      margin: 0 0 6px;
+      color: var(--ink);
+      font-family: "Newsreader", Georgia, serif;
+      font-size: clamp(24px, 3vw, 32px);
+      font-weight: 750;
+      line-height: 1.05;
+      letter-spacing: -.02em;
+    }
+    .subscribe-box p {
+      margin: 0;
+      color: var(--muted);
+      font-size: 15px;
+      line-height: 1.55;
+    }
+    .subscribe-box .embeddable-buttondown-form {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      align-items: stretch;
+    }
+    .subscribe-box .embeddable-buttondown-form label {
+      flex: 1 1 100%;
+      color: var(--orange-ink);
+      font-family: "IBM Plex Mono", monospace;
+      font-size: 11px;
+      font-weight: 600;
+      letter-spacing: .1em;
+      text-transform: uppercase;
+    }
+    .subscribe-box .embeddable-buttondown-form input[type="email"] {
+      flex: 1 1 220px;
+      min-width: 0;
+      padding: 11px 13px;
+      border: 1px solid var(--line);
+      border-radius: 0;
+      background: var(--paper);
+      color: var(--ink);
+      font: inherit;
+      font-size: 15px;
+    }
+    .subscribe-box .embeddable-buttondown-form input[type="email"]::placeholder { color: var(--muted); }
+    .subscribe-box .embeddable-buttondown-form input[type="email"]:focus-visible {
+      outline: 2px solid var(--cyan);
+      outline-offset: 2px;
+    }
+    .subscribe-box .embeddable-buttondown-form button[type="submit"] {
+      flex: 0 0 auto;
+      padding: 11px 20px;
+      border: 1px solid var(--orange);
+      border-radius: 0;
+      background: var(--orange);
+      color: #fffaf0;
+      cursor: pointer;
+      font-family: "IBM Plex Mono", monospace;
+      font-size: 12px;
+      font-weight: 600;
+      letter-spacing: .08em;
+      text-transform: uppercase;
+    }
+    .subscribe-box .embeddable-buttondown-form button[type="submit"]:hover { background: var(--orange-ink); border-color: var(--orange-ink); }
+    .subscribe-box .embeddable-buttondown-form button[type="submit"]:focus-visible {
+      outline: 2px solid var(--cyan);
+      outline-offset: 3px;
+    }
+    .subscribe-small-print {
+      margin-top: 10px !important;
+      font-size: 12px !important;
+    }
+    @media (max-width: 850px) {
+      .subscribe-box { grid-template-columns: 1fr; gap: 14px; }
+    }
+    @media (max-width: 520px) {
+      .subscribe-box { padding: 18px 16px; }
+      .subscribe-box .embeddable-buttondown-form input[type="email"] { flex-basis: 100%; }
+      .subscribe-box .embeddable-buttondown-form button[type="submit"] { flex: 1 1 100%; }
+    }
     .publication-tabs {
       display: flex;
       gap: 0;
@@ -667,6 +758,18 @@
     <header class="masthead">
       <div class="masthead-name">Beyond Scaling</div>
     </header>
+    <!-- SUBSCRIBE BOX START — preserve across edition updates -->
+    <section class="subscribe-box" aria-label="Email subscription">
+      <div>
+        <h2>Get the next edition by email</h2>
+        <p>Advanced packaging, 3DIC and foundry technology, weekly — every story linked to its source, rumors removed.</p>
+      </div>
+      <div>
+        <form action="https://buttondown.com/api/emails/embed-subscribe/techsommelier" method="post" class="embeddable-buttondown-form"><label for="bd-email">Email address</label><input id="bd-email" type="email" name="email" placeholder="you@example.com" required><input type="hidden" name="embed" value="1"><button type="submit">Subscribe</button></form>
+        <p class="subscribe-small-print">Double opt-in via Buttondown. Unsubscribe anytime. by Your Tech Sommelier</p>
+      </div>
+    </section>
+    <!-- SUBSCRIBE BOX END -->
     <nav class="publication-tabs" aria-label="Publication sections">
       <button class="publication-tab" id="packaging-tab" type="button" data-publication-tab="packaging-panel" aria-controls="packaging-panel" aria-pressed="true">Packaging</button>
       <button class="publication-tab" id="foundry-tab" type="button" data-publication-tab="foundry-panel" aria-controls="foundry-panel" aria-pressed="false">Foundry</button>
