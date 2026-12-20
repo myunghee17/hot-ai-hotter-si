@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
   <meta name="color-scheme" content="light dark" />
   <link rel="icon" href="data:," />
-  <title>AI Hardware Daily — December 19, 2026</title>
+  <title>AI Hardware Daily — December 20, 2026</title>
   <meta property="og:type" content="website" />
   <meta property="og:title" content="AI Trends" />
   <meta property="og:description" content="Hot AI, hotter Si? AI hardware and AI trends, daily." />
@@ -776,6 +776,12 @@
     }
 
 
+    /* December 20 AI Hardware daily edition (inline-styled; responsive overrides) */
+    @media (max-width: 640px) {
+      #hardwareDailyDec20 h1 { font-size: 28px !important; }
+      #hardwareDailyDec20 h2 { font-size: 21px !important; }
+    }
+
     /* December 19 AI Hardware daily edition (inline-styled; responsive overrides) */
     @media (max-width: 640px) {
       #hardwareDailyDec19 h1 { font-size: 28px !important; }
@@ -800,12 +806,6 @@
       #hardwareDailyDec16 h2 { font-size: 21px !important; }
     }
 
-    /* December 15 AI Hardware daily edition (inline-styled; responsive overrides) */
-    @media (max-width: 640px) {
-      #hardwareDailyDec15 h1 { font-size: 28px !important; }
-      #hardwareDailyDec15 h2 { font-size: 21px !important; }
-    }
-
 
 
 
@@ -824,7 +824,7 @@
     <div class="issue-bar" aria-label="Section and edition navigation">
       <div class="issue-meta">
         <span class="signal" id="signalName">AI Hardware</span>
-        <span id="issueDate">Saturday, December 19, 2026</span>
+        <span id="issueDate">Sunday, December 20, 2026</span>
         <span id="storyCount">7 stories</span>
       </div>
       <div class="section-switcher" role="group" aria-label="Choose a section">
@@ -838,11 +838,11 @@
         <div class="edition-group">
           <span class="edition-label">Daily</span>
           <div class="archive-controls" role="group" aria-label="Choose a daily edition">
-            <button class="edition-btn" type="button" data-issue="2026-12-19" aria-pressed="true">Dec 19</button>
+            <button class="edition-btn" type="button" data-issue="2026-12-20" aria-pressed="true">Dec 20</button>
+            <button class="edition-btn" type="button" data-issue="2026-12-19" aria-pressed="false">Dec 19</button>
             <button class="edition-btn" type="button" data-issue="2026-12-18" aria-pressed="false">Dec 18</button>
             <button class="edition-btn" type="button" data-issue="2026-12-17" aria-pressed="false">Dec 17</button>
             <button class="edition-btn" type="button" data-issue="2026-12-16" aria-pressed="false">Dec 16</button>
-            <button class="edition-btn" type="button" data-issue="2026-12-15" aria-pressed="false">Dec 15</button>
             
           </div>
         </div>
@@ -880,7 +880,29 @@
       <p>All information in this blog comes from publicly available sources and has not been independently verified. Please check the linked original sources before relying on it.</p>
     </aside>
 
-<div id="hardwareDailyDec19" aria-live="polite" style="background:#f8fafc;font-family:Georgia,'Times New Roman',serif;color:#334155;">
+<div id="hardwareDailyDec20" aria-live="polite" style="background:#f8fafc;font-family:Georgia,'Times New Roman',serif;color:#334155;">
+<div style="max-width:760px;margin:0 auto;padding:32px 20px 48px;">
+<p style="font-family:Arial,Helvetica,sans-serif;font-size:12px;letter-spacing:3px;text-transform:uppercase;color:#64748b;margin:0 0 8px;">AI Hardware Daily &nbsp;·&nbsp; Sunday, December 20, 2026</p>
+<h1 style="font-size:40px;line-height:1.1;color:#0f172a;margin:0 0 16px;">Inference gets a buyer, power gets the veto</h1>
+<p style="font-size:17px;line-height:1.6;margin:0 0 28px;"><strong style="color:#0f172a;">Why it matters:</strong> Intel says one customer has committed nearly $2.2 billion to its LPDDR5X-based Crescent Island inference GPU — a bet that memory capacity per watt, not HBM, wins some agentic workloads. The rest of the day is constraints: a delayed gas pipeline for Oracle/OpenAI, a reported Amazon nuclear plan that is not yet signed, and a chip-tracking rule still being drafted.</p>
+<div style="background:#ffffff;border-radius:16px;padding:28px;box-shadow:0 2px 12px rgba(15,23,42,0.06);margin-bottom:24px;">
+<p style="font-family:Arial,Helvetica,sans-serif;font-size:12px;letter-spacing:2px;text-transform:uppercase;color:#b45309;margin:0 0 10px;">Cover story</p>
+<h2 style="font-size:28px;line-height:1.2;color:#0f172a;margin:0 0 12px;">Intel CEO: one customer committed nearly $2.2B to Crescent Island</h2>
+<p style="font-size:16px;line-height:1.65;margin:0 0 12px;">Intel CEO Lip-Bu Tan said a single, unnamed customer has committed almost $2.2 billion in orders for Crescent Island, its upcoming inference GPU, with a second hyperscale customer expected to follow; he did not say whether the commitment is binding, how many GPUs it covers, or when they deliver, and Intel is already assessing whether it can meet 2027 demand. The design trades HBM for LPDDR5X: Intel says up to 480 GB, 1.5 TB/s and 1.3 PFLOPS FP8 within 350 W — capacity and performance per watt aimed at agentic inference, not frontier training. First tape-out has passed, per Tan; planned availability is 2027.</p>
+<div style="margin:4px 0 16px;"><span style="display:inline-block;font-family:Arial,Helvetica,sans-serif;font-size:13px;font-weight:bold;color:#0f172a;background:#f1f5f9;border:1px solid #e2e8f0;border-radius:999px;padding:6px 12px;margin:0 6px 6px 0;">~$2.2B · one customer (Intel claim)</span><span style="display:inline-block;font-family:Arial,Helvetica,sans-serif;font-size:13px;font-weight:bold;color:#0f172a;background:#f1f5f9;border:1px solid #e2e8f0;border-radius:999px;padding:6px 12px;margin:0 6px 6px 0;">480 GB LPDDR5X · 1.5 TB/s</span><span style="display:inline-block;font-family:Arial,Helvetica,sans-serif;font-size:13px;font-weight:bold;color:#0f172a;background:#f1f5f9;border:1px solid #e2e8f0;border-radius:999px;padding:6px 12px;margin:0 6px 6px 0;">1.3 PFLOPS FP8 · 350 W</span></div>
+<p style="font-family:Arial,Helvetica,sans-serif;font-size:13px;margin:0;"><a href="https://www.calcalistech.com/ctechnews/article/5ktcs698b" style="color:#2563eb;">Source: CTech, Dec. 20, 2026</a></p>
+</div>
+<div style="background:#ffffff;border-radius:16px;padding:24px;box-shadow:0 2px 12px rgba(15,23,42,0.06);margin-bottom:16px;"><p style="font-family:Arial,Helvetica,sans-serif;font-size:12px;letter-spacing:2px;color:#64748b;margin:0 0 8px;">02</p><h2 style="font-size:24px;line-height:1.2;color:#0f172a;margin:0 0 12px;">Reported plan: Amazon eyes 12 SMRs plus a 20-year PPA at Beaver Valley</h2><p style="font-size:15px;line-height:1.65;margin:0 0 12px;">Documents filed with state regulators, reported Dec. 19, describe Amazon investing in up to a dozen X-Energy Xe-100 small modular reactors — up to 960 MW — at Vistra's Beaver Valley plant in Pennsylvania, and seeking a 20-year power purchase agreement from the existing ~1,800 MW station. All three companies declined to comment as of Dec. 19; no signed contract, investment size or construction timeline was disclosed, so this is a documented proposal, not a deal.</p><p style="font-family:Arial,Helvetica,sans-serif;font-size:13px;margin:0;"><a href="https://www.powermag.com/x-energy-smrs-touted-for-amazon-vistra-nuclear-project-in-pennsylvania/" style="color:#2563eb;">Source: POWER, Dec. 19, 2026</a></p></div>
+<div style="background:#ffffff;border-radius:16px;padding:24px;box-shadow:0 2px 12px rgba(15,23,42,0.06);margin-bottom:16px;"><p style="font-family:Arial,Helvetica,sans-serif;font-size:12px;letter-spacing:2px;color:#64748b;margin:0 0 8px;">03</p><h2 style="font-size:24px;line-height:1.2;color:#0f172a;margin:0 0 12px;">Oracle/OpenAI Project Jupiter gas pipeline slips another three months</h2><p style="font-size:15px;line-height:1.65;margin:0 0 12px;">Energy Transfer's Green Chile pipeline, meant to power Oracle's New Mexico data centre for OpenAI, now targets May 17, 2027 in service — delayed from Feb. 1, and from the original Aug. 15, 2026 — in a Friday filing reported Dec. 19, a day after federal approval. Construction is now expected Jan. 28–May 10, 2027. Both Energy Transfer and Oracle have warned pipeline delays threaten the data centre's own operations.</p><p style="font-family:Arial,Helvetica,sans-serif;font-size:13px;margin:0;"><a href="https://www.thehindubusinessline.com/info-tech/oracle-openai-data-centre-gas-pipeline-delayed-for-three-months/article71834146.ece" style="color:#2563eb;">Source: The Hindu BusinessLine (Bloomberg), Dec. 19, 2026</a></p></div>
+<div style="background:#ffffff;border-radius:16px;padding:24px;box-shadow:0 2px 12px rgba(15,23,42,0.06);margin-bottom:16px;"><p style="font-family:Arial,Helvetica,sans-serif;font-size:12px;letter-spacing:2px;color:#64748b;margin:0 0 8px;">04</p><h2 style="font-size:24px;line-height:1.2;color:#0f172a;margin:0 0 12px;">Commerce drafting chip location-verification rule, Lutnick said Dec. 17</h2><p style="font-size:15px;line-height:1.65;margin:0 0 12px;">Commerce Secretary Howard Lutnick told a Senate hearing on Dec. 17, reported Dec. 19, that a rule is being drafted requiring chipmakers including Nvidia, Intel and AMD to embed location-verification software in export-restricted chips so they disable if they reach China. The rule has not been published; reported timing ranges from a couple of weeks to within a month, and neither the shutdown mechanism nor the covered chips were described.</p><p style="font-family:Arial,Helvetica,sans-serif;font-size:13px;margin:0;"><a href="https://mlarr.eu/en/morning-tech-update-2026-12-20-en/" style="color:#2563eb;">Source: Morning tech update, Dec. 20, 2026, citing Dec. 19 reporting</a></p></div>
+<div style="background:#ffffff;border-radius:16px;padding:24px;box-shadow:0 2px 12px rgba(15,23,42,0.06);margin-bottom:16px;"><p style="font-family:Arial,Helvetica,sans-serif;font-size:12px;letter-spacing:2px;color:#64748b;margin:0 0 8px;">05</p><h2 style="font-size:24px;line-height:1.2;color:#0f172a;margin:0 0 12px;">Analyst: server CPU market now seen near $220B by 2030</h2><p style="font-size:15px;line-height:1.65;margin:0 0 12px;">IO Fund's Beth Kindig argues estimates for the server CPU market have risen from about $60 billion to roughly $220 billion by 2030 in eight months, as Nvidia (standalone Vera CPUs), AMD and Arm each point to a $200 billion-plus opportunity — vendor and analyst forecasts, not orders. Arm's cited figure: CPU cores per gigawatt of AI capacity could quadruple from 30 million to 120 million as workloads shift toward agents.</p><p style="font-family:Arial,Helvetica,sans-serif;font-size:13px;margin:0;"><a href="https://www.tradingview.com/news/stocktwits:e626a9002094b:0-nvidia-amd-arm-are-betting-big-on-this-200-billion-ai-chip-opportunity-says-beth-kindig-wall-street-is-panicking/" style="color:#2563eb;">Source: TradingView / Stocktwits, Dec. 20, 2026</a></p></div>
+<div style="background:#ffffff;border-radius:16px;padding:24px;box-shadow:0 2px 12px rgba(15,23,42,0.06);margin-bottom:16px;"><p style="font-family:Arial,Helvetica,sans-serif;font-size:12px;letter-spacing:2px;color:#64748b;margin:0 0 8px;">06</p><h2 style="font-size:24px;line-height:1.2;color:#0f172a;margin:0 0 12px;">Texas: large loads pay for at least 85% of reserved grid capacity for 15 years</h2><p style="font-size:15px;line-height:1.65;margin:0 0 12px;">The Public Utility Commission of Texas voted 5-0 on Dec. 17 — reported Dec. 19 — to make data centres and other loads of 75 MW or more pay transmission charges on at least 85% of contracted peak demand for 15 years (180 monthly payments), effective Jan. 6, 2027, and to move ERCOT from four summer peaks to 12 monthly peaks. Reserving gigawatts you never use now carries a 15-year bill.</p><p style="font-family:Arial,Helvetica,sans-serif;font-size:13px;margin:0;"><a href="https://dfwdailybrief.com/puct-adopts-data-center-grid-billing-rules-12cp-dfw/" style="color:#2563eb;">Source: DFW Daily Brief, Dec. 19, 2026</a></p></div>
+<div style="background:#ffffff;border-radius:16px;padding:24px;box-shadow:0 2px 12px rgba(15,23,42,0.06);margin-bottom:24px;"><p style="font-family:Arial,Helvetica,sans-serif;font-size:12px;letter-spacing:2px;color:#64748b;margin:0 0 8px;">07</p><h2 style="font-size:24px;line-height:1.2;color:#0f172a;margin:0 0 12px;">Linux 7.5 adds ECC error reporting for Zen 6 client models</h2><p style="font-size:15px;line-height:1.65;margin:0 0 12px;">The EDAC pull for Linux 7.5, reported Dec. 19, adds AMD64 driver support for Family 1Ah models 0x88–0x8f — associated with Zen 6 client processors — reusing the v2 register layout and two memory channels. It lets the kernel log ECC errors on those parts; whether motherboard vendors officially support ECC on Zen 6 client systems remains open.</p><p style="font-family:Arial,Helvetica,sans-serif;font-size:13px;margin:0;"><a href="https://www.phoronix.com/news/Linux-7.5-EDAC" style="color:#2563eb;">Source: Phoronix, Dec. 19, 2026</a></p></div>
+<p style="text-align:center;font-style:italic;color:#64748b;font-size:15px;margin:32px 0 0;">by Your Tech Sommelier</p>
+</div>
+</div>
+
+<div id="hardwareDailyDec19" aria-live="polite" hidden style="background:#f8fafc;font-family:Georgia,'Times New Roman',serif;color:#334155;">
 <div style="max-width:760px;margin:0 auto;padding:32px 20px 48px;">
 <p style="font-family:Arial,Helvetica,sans-serif;font-size:12px;letter-spacing:3px;text-transform:uppercase;color:#64748b;margin:0 0 8px;">AI Hardware Daily &nbsp;·&nbsp; Saturday, December 19, 2026</p>
 <h1 style="font-size:40px;line-height:1.1;color:#0f172a;margin:0 0 16px;">Control moves from the chip to the customer</h1>
@@ -1098,65 +1120,6 @@
 <p style="font-family:Arial,Helvetica,sans-serif;font-size:13px;margin:0;"><a href="https://www.thesaasnews.com/news/neuralwatt-raises-7m-seed/" style="color:#b45309;">Source: The SaaS News, December 15–16, 2026</a></p>
 </div>
 <p style="text-align:center;font-style:italic;color:#64748b;margin:32px 0 0;">by Your Tech Sommelier</p>
-</div>
-</div>
-
-<div id="hardwareDailyDec15" aria-live="polite" hidden style="background:#f8fafc;font-family:Georgia,'Times New Roman',serif;color:#334155;">
-<div style="max-width:760px;margin:0 auto;padding:32px 20px 48px;">
-<p style="font-family:Arial,Helvetica,sans-serif;font-size:12px;letter-spacing:3px;text-transform:uppercase;color:#64748b;margin:0 0 8px;">AI Hardware Daily &nbsp;·&nbsp; Tuesday, December 15, 2026</p>
-<h1 style="font-size:40px;line-height:1.1;color:#0f172a;margin:0 0 16px;">Permission is the bottleneck</h1>
-<p style="font-size:17px;line-height:1.6;margin:0 0 28px;"><strong style="color:#0f172a;">Why it matters:</strong> Nvidia has reportedly stopped shipping even the AI chips it was allowed to sell to China, senators want its remaining licenses revoked, and backside-power design controls take effect today — access, not supply, is now the binding constraint. Against that, the buildout keeps widening: an $8.6 billion CPU deal for agents, a Vera Rubin campus planned in Oman, and TSMC mapping memory bandwidth to 830x by 2029.</p>
-<div style="background:#ffffff;border-radius:16px;padding:28px;box-shadow:0 2px 12px rgba(15,23,42,0.06);margin-bottom:24px;">
-<p style="font-family:Arial,Helvetica,sans-serif;font-size:12px;letter-spacing:2px;text-transform:uppercase;color:#b45309;margin:0 0 10px;">Cover story</p>
-<h2 style="font-size:28px;line-height:1.2;color:#0f172a;margin:0 0 12px;">Nvidia halts China shipments of the AI chips it could still legally sell, Reuters reports</h2>
-<p style="font-size:16px;line-height:1.65;margin:0 0 12px;">Reuters reported December 15, citing two people familiar with the matter, that Nvidia told Chinese customers it is suspending shipments of four export-compliant products, including the L20, RTX Pro 5000 and RTX Pro 6000D, and cancelled planned small December shipments of the new RTX Pro 5500. The sources did not say why or how long the halt will last, and Nvidia did not immediately respond to Reuters — so the reason and duration remain unconfirmed.</p>
-<p style="font-size:16px;line-height:1.65;margin:0 0 12px;">This reverses Nvidia's post-2022 China strategy of selling lower-performance parts that met U.S. rules. China and Hong Kong-headquartered customer revenue was $11.05 billion in the quarter ended October 25, 2026, up from $2.97 billion a year earlier, and ByteDance, Alibaba and Tencent had ordered more than 3 million RTX Pro 5500 cards at a collective sticker price above $35 billion for deliveries expected to begin in Q1 2027, Reuters previously reported.</p>
-<div style="margin:4px 0 16px;"><span style="display:inline-block;font-family:Arial,Helvetica,sans-serif;font-size:13px;font-weight:bold;color:#0f172a;background:#f1f5f9;border:1px solid #e2e8f0;border-radius:999px;padding:6px 12px;margin:0 6px 6px 0;">4 products suspended</span><span style="display:inline-block;font-family:Arial,Helvetica,sans-serif;font-size:13px;font-weight:bold;color:#0f172a;background:#f1f5f9;border:1px solid #e2e8f0;border-radius:999px;padding:6px 12px;margin:0 6px 6px 0;">China/HK revenue $11.05B in quarter</span><span style="display:inline-block;font-family:Arial,Helvetica,sans-serif;font-size:13px;font-weight:bold;color:#0f172a;background:#f1f5f9;border:1px solid #e2e8f0;border-radius:999px;padding:6px 12px;margin:0 6px 6px 0;">3M+ RTX Pro 5500 ordered</span></div>
-<p style="font-family:Arial,Helvetica,sans-serif;font-size:13px;margin:0;"><a href="https://www.reuters.com/world/china/nvidia-halts-china-shipments-ai-chips-that-comply-with-us-export-rules-sources-2026-12-15/" style="color:#b45309;">Source: Reuters, December 15, 2026</a></p>
-</div>
-<div style="background:#ffffff;border-radius:16px;padding:24px 28px;box-shadow:0 2px 12px rgba(15,23,42,0.06);margin-bottom:16px;">
-<p style="font-family:Arial,Helvetica,sans-serif;font-size:12px;letter-spacing:2px;text-transform:uppercase;color:#64748b;margin:0 0 8px;">02 · Data center hardware</p>
-<h2 style="font-size:24px;line-height:1.2;color:#0f172a;margin:0 0 12px;">Cloudflare signs $8.6B deal — mostly for CPUs, not GPUs</h2>
-<p style="font-size:16px;line-height:1.65;margin:0 0 12px;">Cloudflare announced December 14 a seven-year agreement worth more than $8.6 billion with an unnamed leading U.S. AI company: $7.9 billion for CPU compute infrastructure plus more than $750 million in cloud services. Cloudflare expects about $2.3 billion in incremental capex, roughly half in Q4 fiscal 2026, with about 45% of CPU capacity delivered by end-Q2 fiscal 2027 and full deployment by year-end fiscal 2027. The signal is architectural: agentic workflows need vast general-purpose CPU capacity around the accelerators, not GPUs alone.</p>
-<p style="font-family:Arial,Helvetica,sans-serif;font-size:13px;margin:0;"><a href="https://www.businesswire.com/news/home/20261208189720/en/Cloudflare-Announces-$8.6-Billion-Agreement-with-Leading-AI-Company" style="color:#b45309;">Source: Cloudflare via Business Wire, December 14, 2026</a></p>
-</div>
-<div style="background:#ffffff;border-radius:16px;padding:24px 28px;box-shadow:0 2px 12px rgba(15,23,42,0.06);margin-bottom:16px;">
-<p style="font-family:Arial,Helvetica,sans-serif;font-size:12px;letter-spacing:2px;text-transform:uppercase;color:#64748b;margin:0 0 8px;">03 · Export controls</p>
-<h2 style="font-size:24px;line-height:1.2;color:#0f172a;margin:0 0 12px;">Four senators ask Lutnick to revoke Nvidia's China and Southeast Asia licenses</h2>
-<p style="font-size:16px;line-height:1.65;margin:0 0 12px;">Senators Elizabeth Warren, Andy Kim, Jim Banks and John Kennedy wrote December 14 asking Commerce Secretary Howard Lutnick to immediately revoke or suspend all active export licenses for Nvidia AI chips and server systems destined for China and intermediaries in Malaysia, Thailand, Vietnam and Singapore, plus nine other steps. A letter does not change any license — that decision is Commerce's. Lutnick testifies before Senate Banking at 9 a.m. ET Thursday, December 17; Nvidia closed down 3.1% Monday at its lowest since May 2025.</p>
-<p style="font-family:Arial,Helvetica,sans-serif;font-size:13px;margin:0;"><a href="https://www.marketwatch.com/story/senators-push-for-an-immediate-halt-of-nvidia-ai-chip-sales-to-china-and-southeast-asia-66c2ec36" style="color:#b45309;">Source: MarketWatch, December 14, 2026</a></p>
-</div>
-<div style="background:#ffffff;border-radius:16px;padding:24px 28px;box-shadow:0 2px 12px rgba(15,23,42,0.06);margin-bottom:16px;">
-<p style="font-family:Arial,Helvetica,sans-serif;font-size:12px;letter-spacing:2px;text-transform:uppercase;color:#64748b;margin:0 0 8px;">04 · Process technology</p>
-<h2 style="font-size:24px;line-height:1.2;color:#0f172a;margin:0 0 12px;">Backside-power controls take effect today; Taiwan gets no STA exception</h2>
-<p style="font-size:16px;line-height:1.65;margin:0 0 12px;">The BIS interim final rule filed December 11 (FR Doc. 2026-25447) is effective December 15, imposing worldwide licensing for backside power delivery design software (ECCN 3D007) and development/production technology including process recipes (3E005). License Exception STA covers only Country Group A:5 destinations; Taiwan, in A:6, gets no STA exception, so covered exports there will generally need individual licenses — directly relevant to TSMC A16 Super Power Rail and BSPD EDA tools. Finished BSPD chips' controls are unchanged and tool qualification/maintenance technology is excluded; comments are due February 16, 2027.</p>
-<p style="font-family:Arial,Helvetica,sans-serif;font-size:13px;margin:0;"><a href="https://www.govinfo.gov/content/pkg/FR-2026-12-15/html/2026-25447.htm" style="color:#b45309;">Source: Federal Register, December 15, 2026</a></p>
-</div>
-<div style="background:#ffffff;border-radius:16px;padding:24px 28px;box-shadow:0 2px 12px rgba(15,23,42,0.06);margin-bottom:16px;">
-<p style="font-family:Arial,Helvetica,sans-serif;font-size:12px;letter-spacing:2px;text-transform:uppercase;color:#64748b;margin:0 0 8px;">05 · Memory / interconnect</p>
-<h2 style="font-size:24px;line-height:1.2;color:#0f172a;margin:0 0 12px;">TSMC roadmap: 34x HBM, 115x 3D DRAM, 830x 3D SRAM bandwidth by 2029</h2>
-<p style="font-size:16px;line-height:1.65;margin:0 0 12px;">A TSMC European OIP workshop roadmap reported December 14 targets package memory bandwidth gains versus 2024 of 34x for conventional HBM, 115x for 3D-stacked DRAM and 830x for 3D-stacked SRAM by 2029 — roadmap targets, not measured system speedups. CoWoS interposers grow past 14 reticles (over 12,000 mm²) with 24 HBM5E stacks and 24 compute units; HBM interfaces widen to 2,048 I/O from HBM4, and energy targets are 2.5 pJ/bit for HBM5E versus 0.32 pJ/bit for 3D SRAM.</p>
-<p style="font-family:Arial,Helvetica,sans-serif;font-size:13px;margin:0;"><a href="https://chipdispatch.com/articles/tsmc-plots-830x-sram-bandwidth-jump-on-stacked-memory-plan" style="color:#b45309;">Source: Chip Dispatch, December 14, 2026</a></p>
-</div>
-<div style="background:#ffffff;border-radius:16px;padding:24px 28px;box-shadow:0 2px 12px rgba(15,23,42,0.06);margin-bottom:16px;">
-<p style="font-family:Arial,Helvetica,sans-serif;font-size:12px;letter-spacing:2px;text-transform:uppercase;color:#64748b;margin:0 0 8px;">06 · Data center hardware</p>
-<h2 style="font-size:24px;line-height:1.2;color:#0f172a;margin:0 0 12px;">Oman plans $1.5B+, 150 MW Vera Rubin campus in Salalah</h2>
-<p style="font-size:16px;line-height:1.65;margin:0 0 12px;">Omantel announced December 14 a consortium with OQ Alternative Energy, an unnamed Omani sovereign fund and Brookfield's Radiant to develop a 150 MW AI data centre in Salalah, with joint investment expected to exceed $1.5 billion and the first 50 MW targeted for H1 2028. The planned deployment is based on Nvidia Vera Rubin architecture — an intended platform, not a confirmed shipment, and U.S. export licensing remains part of the path.</p>
-<p style="font-family:Arial,Helvetica,sans-serif;font-size:13px;margin:0;"><a href="https://www.globenewswire.com/news-release/2026/12/14/3421003/0/en/omantel-leads-consortium-for-an-ai-data-centre-development-in-oman.html" style="color:#b45309;">Source: Omantel via GlobeNewswire, December 14, 2026</a></p>
-</div>
-<div style="background:#ffffff;border-radius:16px;padding:24px 28px;box-shadow:0 2px 12px rgba(15,23,42,0.06);margin-bottom:16px;">
-<p style="font-family:Arial,Helvetica,sans-serif;font-size:12px;letter-spacing:2px;text-transform:uppercase;color:#64748b;margin:0 0 8px;">07 · Interconnect</p>
-<h2 style="font-size:24px;line-height:1.2;color:#0f172a;margin:0 0 12px;">Black Box wins $500M+ hyperscaler fiber order, its largest ever</h2>
-<p style="font-size:16px;line-height:1.65;margin:0 0 12px;">Black Box announced December 14 orders worth over $500 million from an unnamed leading hyperscaler for a U.S. data centre project — about $200 million of interim authorisations converted to a definitive order plus over $300 million of new business, executed over 24–36 months. The work is mission-critical fiber connectivity and network services for high-density, low-latency AI workloads: the interconnect layer is now a half-billion-dollar line item on its own.</p>
-<p style="font-family:Arial,Helvetica,sans-serif;font-size:13px;margin:0;"><a href="https://www.blackbox.com/insights/news/detail/2026/12/14/black-box-500-million-hyperscaler-data-center-order" style="color:#b45309;">Source: Black Box, December 14, 2026</a></p>
-</div>
-<div style="background:#ffffff;border-radius:16px;padding:24px 28px;box-shadow:0 2px 12px rgba(15,23,42,0.06);margin-bottom:16px;">
-<p style="font-family:Arial,Helvetica,sans-serif;font-size:12px;letter-spacing:2px;text-transform:uppercase;color:#64748b;margin:0 0 8px;">08 · Markets</p>
-<h2 style="font-size:24px;line-height:1.2;color:#0f172a;margin:0 0 12px;">Chip stocks lead Monday's selloff; SOXX down over 3%</h2>
-<p style="font-size:16px;line-height:1.65;margin:0 0 12px;">Stocks closed lower December 14, with the S&amp;P 500 and Nasdaq each down 1.2% and the Dow down 1%. Nvidia fell about 3%, Intel, Texas Instruments and Qualcomm each tumbled about 5%, Applied Materials dropped 4%, AMD fell about 3%, and Broadcom and Micron finished slightly lower, while Anthropic closed about 1% higher after an intraday record. Investopedia attributes the mood to AI-trade and rate concerns — reported context, not a proven single cause.</p>
-<p style="font-family:Arial,Helvetica,sans-serif;font-size:13px;margin:0;"><a href="https://www.investopedia.com/stock-market-today-dow-jones-s-and-p-500-nasdaq-12142026-12377605" style="color:#b45309;">Source: Investopedia, December 14, 2026</a></p>
-</div>
-<p style="text-align:center;font-style:italic;color:#64748b;font-size:15px;margin:32px 0 0;">by Your Tech Sommelier</p>
 </div>
 </div>
 
@@ -2684,11 +2647,11 @@
       const item = issues[key];
       if (!item) return;
       currentIssue = key;
+      $('#hardwareDailyDec20').hidden = true;
       $('#hardwareDailyDec19').hidden = true;
       $('#hardwareDailyDec18').hidden = true;
       $('#hardwareDailyDec17').hidden = true;
       $('#hardwareDailyDec16').hidden = true;
-      $('#hardwareDailyDec15').hidden = true;
       $('#issue').hidden = false;
       keepBlogTitle();
       $('#issueDate').textContent = item.date;
@@ -2739,18 +2702,18 @@
       window.scrollTo({ top: 0, behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth' });
     }
 
-    let currentIssue = '2026-12-19';
+    let currentIssue = '2026-12-20';
     let currentAiIssue = '2026-12-19';
     let currentSection = 'hardware';
 
     function renderHardwareIssue(key) {
       currentIssue = key;
       const hardwareIssues = {
+        '2026-12-20': { panel: '#hardwareDailyDec20', date: 'Sunday, December 20, 2026', stories: '7 stories', title: 'AI Hardware Daily — December 20, 2026' },
         '2026-12-19': { panel: '#hardwareDailyDec19', date: 'Saturday, December 19, 2026', stories: '7 stories', title: 'AI Hardware Daily — December 19, 2026' },
         '2026-12-18': { panel: '#hardwareDailyDec18', date: 'Friday, December 18, 2026', stories: '7 stories', title: 'AI Hardware Daily — December 18, 2026' },
         '2026-12-17': { panel: '#hardwareDailyDec17', date: 'Thursday, December 17, 2026', stories: '8 stories', title: 'AI Hardware Daily — December 17, 2026' },
         '2026-12-16': { panel: '#hardwareDailyDec16', date: 'Wednesday, December 16, 2026', stories: '8 stories', title: 'AI Hardware Daily — December 16, 2026' },
-        '2026-12-15': { panel: '#hardwareDailyDec15', date: 'Tuesday, December 15, 2026', stories: '8 stories', title: 'AI Hardware Daily — December 15, 2026' },
       };
       const selected = hardwareIssues[key];
       if (!selected) {
@@ -2887,11 +2850,11 @@
         btn.setAttribute('aria-pressed', String(btn.dataset.section === section));
       });
       $('#issue').hidden = true;
+      $('#hardwareDailyDec20').hidden = true;
       $('#hardwareDailyDec19').hidden = true;
       $('#hardwareDailyDec18').hidden = true;
       $('#hardwareDailyDec17').hidden = true;
       $('#hardwareDailyDec16').hidden = true;
-      $('#hardwareDailyDec15').hidden = true;
       $('#aiTrendWeeklyDec18').hidden = true;
       $('#aiTrendWeeklyDec11').hidden = true;
       $('#aiTrendWeeklyDec04').hidden = true;
@@ -2917,7 +2880,7 @@
       }
     }
 
-    renderHardwareIssue('2026-12-19');
+    renderHardwareIssue('2026-12-20');
   </script>
 </body>
 </html>
