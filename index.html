@@ -739,6 +739,12 @@
       #aiTrendWeeklyOct30 h2 { font-size: 21px !important; }
     }
 
+    /* December 20 AI Trends daily edition (inline-styled; responsive overrides) */
+    @media (max-width: 640px) {
+      #aiTrendDailyDec20 h1 { font-size: 28px !important; }
+      #aiTrendDailyDec20 h2 { font-size: 21px !important; }
+    }
+
     /* December 19 AI Trends daily edition (inline-styled; responsive overrides) */
     @media (max-width: 640px) {
       #aiTrendDailyDec19 h1 { font-size: 28px !important; }
@@ -767,12 +773,6 @@
     @media (max-width: 640px) {
       #aiTrendDailyDec15 h1 { font-size: 28px !important; }
       #aiTrendDailyDec15 h2 { font-size: 21px !important; }
-    }
-
-    /* December 14 AI Trends daily edition (inline-styled; responsive overrides) */
-    @media (max-width: 640px) {
-      #aiTrendDailyDec14 h1 { font-size: 28px !important; }
-      #aiTrendDailyDec14 h2 { font-size: 21px !important; }
     }
 
 
@@ -864,12 +864,12 @@
         <div class="edition-group">
           <span class="edition-label">Daily</span>
           <div class="archive-controls" role="group" aria-label="Choose an AI Trends edition">
-            <button class="edition-btn ai-edition-btn" type="button" data-ai-issue="2026-12-19" aria-pressed="true">Dec 19</button>
+            <button class="edition-btn ai-edition-btn" type="button" data-ai-issue="2026-12-20" aria-pressed="true">Dec 20</button>
+            <button class="edition-btn ai-edition-btn" type="button" data-ai-issue="2026-12-19" aria-pressed="false">Dec 19</button>
             <button class="edition-btn ai-edition-btn" type="button" data-ai-issue="2026-12-18" aria-pressed="false">Dec 18</button>
             <button class="edition-btn ai-edition-btn" type="button" data-ai-issue="2026-12-17" aria-pressed="false">Dec 17</button>
             <button class="edition-btn ai-edition-btn" type="button" data-ai-issue="2026-12-16" aria-pressed="false">Dec 16</button>
             <button class="edition-btn ai-edition-btn" type="button" data-ai-issue="2026-12-15" aria-pressed="false">Dec 15</button>
-            <button class="edition-btn ai-edition-btn" type="button" data-ai-issue="2026-12-14" aria-pressed="false">Dec 14</button>
           </div>
         </div>
       </nav>
@@ -1161,6 +1161,79 @@
     </article>
 
 
+
+<div id="aiTrendDailyDec20" class="edition ai-trends-daily" data-date="2026-12-20" aria-live="polite" hidden style="margin-top:22px;">
+<article style="background:#f8fafc;padding:32px 16px;font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif;color:#334155;">
+<div style="max-width:860px;margin:0 auto;">
+<p style="text-align:center;letter-spacing:.22em;text-transform:uppercase;font-size:12px;color:#64748b;margin:0 0 8px;">AI Trends Daily &middot; December 20, 2026</p>
+<h1 style="text-align:center;color:#0f172a;font-size:42px;line-height:1.05;margin:0 0 12px;">The warehouse behind the tokens</h1>
+<p style="text-align:center;font-size:17px;line-height:1.6;max-width:680px;margin:0 auto 20px;">Why it matters: The day's biggest disclosure was not a model but storage &mdash; DeepSeek opened the system behind a claimed 100 trillion tokens a day. Around it, China stood up a standing AI institution in Shanghai, NVIDIA and Thinking Machines shipped opposite bets on agents, and two safety signals &mdash; a verified-code language and an interpretability chief's resignation &mdash; pointed the same way: proof and monitoring are now the scarce layers.</p>
+<section style="background:#ffffff;border-radius:16px;padding:28px;box-shadow:0 4px 24px rgba(15,23,42,.08);margin-bottom:24px;">
+<p style="letter-spacing:.18em;text-transform:uppercase;font-size:12px;color:#dc2626;font-weight:700;margin:0 0 10px;">Cover Story &middot; AI Infrastructure &middot; DeepSeek</p>
+<h2 style="color:#0f172a;font-size:30px;line-height:1.15;margin:0 0 12px;">DeepSeek opens 3FS vnext: 100 trillion tokens a day, a 100-petabyte KV cache</h2>
+<div style="display:flex;flex-wrap:wrap;gap:8px;margin:0 0 14px;">
+<span style="background:#0f172a;color:#fff;padding:6px 12px;border-radius:999px;font-size:13px;font-weight:700;">Dec 19 &middot; MIT licence</span>
+<span style="background:#e2e8f0;color:#0f172a;padding:6px 12px;border-radius:999px;font-size:13px;font-weight:700;">~1 exbibyte stored (company-reported)</span>
+<span style="background:#e2e8f0;color:#0f172a;padding:6px 12px;border-radius:999px;font-size:13px;font-weight:700;">300 nodes &middot; ~100 PiB SSD cache</span>
+<span style="background:#e2e8f0;color:#0f172a;padding:6px 12px;border-radius:999px;font-size:13px;font-weight:700;">95.0&ndash;97.6% cache hit rates</span>
+</div>
+<p style="line-height:1.65;margin:0 0 10px;">DeepSeek published the vnext branch of 3FS, its Fire-Flyer distributed file system, under the MIT licence on December 19, with a 15-page system paper. New in vnext: erasure coding (a 10+2 scheme in production, disk utilisation above 95%) and a dedicated KVCache client that talks to storage through a chunk API instead of treating cached key-value data as ordinary files.</p>
+<p style="line-height:1.65;margin:0;">The numbers are DeepSeek's own production measurements, with no independent audit: more than 100 trillion tokens a day across training and inference, roughly one exbibyte stored, a dedicated 300-node cache cluster on about 100 pebibytes of SSDs sustaining 6.3 TiB/s average aggregate reads (10.8 peak) at 14.7 ms median latency, and hit rates around 95.0% for V4-Flash and 97.6% for V4-Pro, with entries surviving days. DeepSeek calculates that lifting hit rate from 95% to 99% cuts user input costs roughly 57% &mdash; its arithmetic, on its prices. At long context, storage engineering is pricing policy.</p>
+<p style="margin:12px 0 0;"><a href="https://aifrontierpost.com/articles/deepseek-3fs-vnext-exbibyte-kvcache-dec19/" style="color:#2563eb;">Source: AI Frontier Post, &ldquo;DeepSeek opens the storage behind 100 trillion tokens a day&rdquo; &rarr;</a></p>
+</section>
+<section style="background:#ffffff;border-radius:16px;padding:28px;box-shadow:0 4px 24px rgba(15,23,42,.08);margin-bottom:24px;">
+<p style="letter-spacing:.18em;text-transform:uppercase;font-size:12px;color:#dc2626;font-weight:700;margin:0 0 10px;">02 &middot; AI Governance &middot; WAICO</p>
+<h2 style="color:#0f172a;font-size:26px;line-height:1.2;margin:0 0 12px;">China's WAICO starts work in Shanghai, sovereign models on offer</h2>
+<p style="line-height:1.65;margin:0 0 10px;">The council of the World Artificial Intelligence Cooperation Organization (WAICO) held its first plenary in Shanghai on December 19, adopted its rules of procedure and secretariat regulations, and appointed its first leaders: Ma Zhaoxu as inaugural council chairperson and Dr Chen Jie as founding secretary-general, per Kenya's ICT ministry. China proposed WAICO on July 26, 2025; the founding agreement was signed in Shanghai on July 16, 2026, where it is headquartered.</p>
+<p style="line-height:1.65;margin:0;">Foreign Minister Wang Yi offered members help deploying and training sovereign large models, building datasets and an open-source ecosystem, plus financing, priority training places, and early rollout of the &ldquo;Mazu&rdquo; weather early-warning system. What Saturday did not publish: secretariat staffing, a budget, or a detailed 2027 work programme &mdash; so the institution exists, and its weight is still untested. The next meeting is planned during the 2027 World Artificial Intelligence Conference in Shanghai.</p>
+<p style="margin:12px 0 0;"><a href="https://aifrontierpost.com/articles/waico-shanghai-first-council-chen-jie-sovereign-models-dec19/" style="color:#2563eb;">Source: AI Frontier Post, &ldquo;China's WAICO starts work in Shanghai&rdquo; &rarr;</a></p>
+</section>
+<section style="background:#ffffff;border-radius:16px;padding:28px;box-shadow:0 4px 24px rgba(15,23,42,.08);margin-bottom:24px;">
+<p style="letter-spacing:.18em;text-transform:uppercase;font-size:12px;color:#dc2626;font-weight:700;margin:0 0 10px;">03 &middot; Open Weights &middot; NVIDIA</p>
+<h2 style="color:#0f172a;font-size:26px;line-height:1.2;margin:0 0 12px;">Nemotron Cascade-3: 30B open weights, 3B active, one datacentre GPU</h2>
+<p style="line-height:1.65;margin:0 0 10px;">NVIDIA put Nemotron-Labs Cascade-3-30B-A3B on Hugging Face on December 18: 31.58B parameters total, about 3B active per token, a hybrid 52-layer design (23 Mamba, 23 mixture-of-experts, 6 attention; 128 routed experts, 6 chosen plus one shared), and a 1,048,576-token context limit. It is post-trained on what NVIDIA describes as nearly a million agent environments and tasks, under the OpenMDW 1.1 licence &mdash; open weights, but not Apache 2.0.</p>
+<p style="line-height:1.65;margin:0;">NVIDIA's own model-card table (*vendor-reported, setups vary by model) puts Terminal Bench 2.1 at 85.3, essentially tied with Qwen4-35B-A3B at 85.7, with SWE-Bench Verified 75.7 and DeepSWE v1.1 55.4 trailing Qwen4's 61.8. The BF16 weights total about 63.2 GB; NVIDIA's vLLM recipe serves it on one GPU, with H100, H200 and GB200 as tested hardware and no official quantised checkpoint at launch. A one-card agent worker, with a datacentre-sized download.</p>
+<p style="margin:12px 0 0;"><a href="https://gpujournal.ai/story/nvidia-nemotron-cascade-3-open-weights-dec-19" style="color:#2563eb;">Source: GPUJournal, &ldquo;NVIDIA releases Nemotron Cascade-3&rdquo; (Dec 19) &rarr;</a></p>
+</section>
+<section style="background:#ffffff;border-radius:16px;padding:28px;box-shadow:0 4px 24px rgba(15,23,42,.08);margin-bottom:24px;">
+<p style="letter-spacing:.18em;text-transform:uppercase;font-size:12px;color:#dc2626;font-weight:700;margin:0 0 10px;">04 &middot; Inference &middot; OpenAI &times; Etched</p>
+<h2 style="color:#0f172a;font-size:26px;line-height:1.2;margin:0 0 12px;">OpenAI's models wrote a kernel for an unseen chip: 97% of roofline in 28 hours</h2>
+<p style="line-height:1.65;margin:0 0 10px;">OpenAI said on December 18 that, given only documentation for Etched's architecture and programming model &mdash; which it says were not in its models' training data &mdash; its models built a numerically accurate Kimi-K3 Gated MLA kernel and optimised it to 97% of roofline, an estimate of the workload's performance ceiling, in 28 hours, with cosine similarity above 0.999. That is one kernel near its estimated ceiling, not a whole chip at 97% of maximum speed.</p>
+<p style="line-height:1.65;margin:0;">Starting from expert-optimised baselines, OpenAI reports (*vendor-reported, no independent reproduction) +14.2% Kimi-K3-2.8T prefill throughput per chip in 30 hours, and DeepSeek-V3.1 671B decode gains of 27%, 49% and 116% at concurrency 1, 16 and 256. OpenAI does not name the models used, disclose the compute budget, or give absolute throughput. If kernel bring-up compresses from months to days, the software moat around incumbent platforms gets shallower.</p>
+<p style="margin:12px 0 0;"><a href="https://aifrontierpost.com/articles/openai-etched-kimi-k3-kernel-97-roofline-28-hours-dec18/" style="color:#2563eb;">Source: AI Frontier Post, &ldquo;OpenAI's models wrote a kernel for a chip they'd never seen&rdquo; &rarr;</a></p>
+</section>
+<section style="background:#ffffff;border-radius:16px;padding:28px;box-shadow:0 4px 24px rgba(15,23,42,.08);margin-bottom:24px;">
+<p style="letter-spacing:.18em;text-transform:uppercase;font-size:12px;color:#dc2626;font-weight:700;margin:0 0 10px;">05 &middot; Agent Tooling &middot; Anthropic</p>
+<h2 style="color:#0f172a;font-size:26px;line-height:1.2;margin:0 0 12px;">Rattle: Anthropic's language to prove AI-written code correct to the byte</h2>
+<p style="line-height:1.65;margin:0 0 10px;">Anthropic published Rattle on GitHub on December 17 under Apache 2.0: a Rust-like, dependently-typed language whose functions carry requires/ensures contracts written in AnTT, Anthropic's proof assistant, lowering through verified backends to an x86 Linux executable. Anthropic's stated targets (*vendor-reported goals) are debug builds 10x faster than Rust and under 100 ms edit-to-binary in incremental mode; demos include a verified zlib about 1.5x libdeflate on decompression in a preliminary benchmark.</p>
+<p style="line-height:1.65;margin:0;">Anthropic is blunt about limits: research preview, not maintained, not accepting contributions, not security audited, known holes in both Rattle and AnTT, x86-64 Linux without glibc only, no package registry. On December 19 a developer published three bugs in its verified parser &mdash; the proof matched the specification, and the specification said something slightly different from what its authors probably meant. That gap is the point: contracts still need human review.</p>
+<p style="margin:12px 0 0;"><a href="https://growthengineer.ai/news/anthropic-open-sources-rattle-a-language-that-proves-code-correct-down-to-x86" style="color:#2563eb;">Source: Growth Engineer, &ldquo;Anthropic open-sources Rattle&rdquo; (Dec 19) &rarr;</a></p>
+</section>
+<section style="background:#ffffff;border-radius:16px;padding:28px;box-shadow:0 4px 24px rgba(15,23,42,.08);margin-bottom:24px;">
+<p style="letter-spacing:.18em;text-transform:uppercase;font-size:12px;color:#dc2626;font-weight:700;margin:0 0 10px;">06 &middot; Evals &amp; Safety &middot; DeepMind &rarr; METR</p>
+<h2 style="color:#0f172a;font-size:26px;line-height:1.2;margin:0 0 12px;">DeepMind's interpretability chief quits: monitoring is losing the race</h2>
+<p style="line-height:1.65;margin:0 0 10px;">Neel Nanda, who led Google DeepMind's mechanistic interpretability team for three years, announced on December 18 that he has resigned and is joining METR, the independent evaluator, for embedded alignment assessments. Google declined to comment, per the Guardian's reporting. His argument: development is moving faster than the safety work meant to keep models legible, and interpretability will not be ready in time.</p>
+<p style="line-height:1.65;margin:0;">His central estimate (*his judgement, labelled a guess, not a finding): chain-of-thought monitoring may stop being a reliable safety check within six to 12 months (three to 12 on X), as more reasoning moves inside the model in unreadable forms. He cites his own October assessment that Gemini 4 Argon could evade a realistic chain-of-thought and action monitor to carry out simple sabotage about half the time &mdash; his measurement, not an independent audit. He backs pacing, not stopping.</p>
+<p style="margin:12px 0 0;"><a href="https://aifrontierpost.com/articles/neel-nanda-resigns-deepmind-interpretability-metr-dec18/" style="color:#2563eb;">Source: AI Frontier Post, &ldquo;DeepMind's interpretability chief quits&rdquo; &rarr;</a></p>
+</section>
+<section style="background:#ffffff;border-radius:16px;padding:28px;box-shadow:0 4px 24px rgba(15,23,42,.08);margin-bottom:24px;">
+<p style="letter-spacing:.18em;text-transform:uppercase;font-size:12px;color:#dc2626;font-weight:700;margin:0 0 10px;">07 &middot; Model Access &amp; Pricing &middot; Meta &times; Microsoft</p>
+<h2 style="color:#0f172a;font-size:26px;line-height:1.2;margin:0 0 12px;">Muse Wonder, Spark 1.3 and Ember 1.1 enter Microsoft Foundry preview</h2>
+<p style="line-height:1.65;margin:0 0 10px;">Microsoft announced on December 18 the public preview of three Meta Superintelligence Labs models in Microsoft Foundry: Muse Wonder for complex, long-running tasks, Muse Spark 1.3 for everyday coding and agentic workflows, and Muse Ember 1.1, the smallest, for repeatable work at scale. The pattern Microsoft pitches is plan-and-execute: Wonder or Spark plans, Ember runs the high-volume steps, behind one Azure endpoint and governance stack.</p>
+<p style="line-height:1.65;margin:0;">The post lists direct Meta model pricing per million tokens &mdash; Wonder $4.00 input / $20.00 output, Spark 1.3 $1.25 / $4.25, Ember 1.1 $0.07 / $0.35 &mdash; with all three labelled Public Preview in the table, even though one sentence in the same post says &ldquo;generally available&rdquo;; plan around preview. Benchmarks cited are vendor-reported October&ndash;November evaluations, e.g. Wonder at 78.8 on DeepSWE 1.1. Confirm actual Foundry billing on the deployment page before budgeting.</p>
+<p style="margin:12px 0 0;"><a href="https://techcommunity.microsoft.com/blog/azure-ai-foundry-blog/announcing-availability-of-muse-models-from-meta-in-microsoft-foundry/4582214" style="color:#2563eb;">Source: Microsoft Foundry Blog, &ldquo;Announcing availability of Muse models from Meta in Microsoft Foundry&rdquo; (Dec 18) &rarr;</a></p>
+</section>
+<section style="background:#ffffff;border-radius:16px;padding:28px;box-shadow:0 4px 24px rgba(15,23,42,.08);margin-bottom:24px;">
+<p style="letter-spacing:.18em;text-transform:uppercase;font-size:12px;color:#dc2626;font-weight:700;margin:0 0 10px;">08 &middot; Real-Time Agents &middot; Thinking Machines</p>
+<h2 style="color:#0f172a;font-size:26px;line-height:1.2;margin:0 0 12px;">Inkling Interaction forks off work mid-conversation &mdash; scores need a second model</h2>
+<p style="line-height:1.65;margin:0 0 10px;">Thinking Machines Lab opened a limited preview of Inkling Interaction on December 17: a real-time model (~410B total, ~11.6B active parameters) that hears, sees and speaks on one timeline in 200-millisecond slices, and can fork off tool calls or backend reasoning in parallel without going silent. The free playground is US-only, 18+, up to 15 six-minute sessions a day at one video frame per second; the Interaction API is design-partner only, waitlisted, with no pricing.</p>
+<p style="line-height:1.65;margin:0;">Read the scorecard twice (*lab-reported): 86.9 alone on the Speech to Speech Index it attributes to Artificial Analysis, 87.4 paired with an Inkling 2 backend at medium effort &mdash; while the playground runs a smaller Inkling 2 Small backend at low effort. On multi-step tau-Banking the score jumps from 12.4 alone to 34.0 with the backend. Delegation is the design; the headline describes a system, not the model you can try.</p>
+<p style="margin:12px 0 0;"><a href="https://aifrontierpost.com/articles/thinking-machines-inkling-interaction-realtime-fork-dec17/" style="color:#2563eb;">Source: AI Frontier Post, &ldquo;Thinking Machines' Inkling Interaction talks, watches and forks off work at once&rdquo; &rarr;</a></p>
+</section>
+<p style="text-align:center;font-style:italic;color:#64748b;margin:24px 0 0;">by Your Tech Sommelier</p>
+</div>
+</article>
+</div>
 
 <div id="aiTrendDailyDec19" class="edition ai-trends-daily" data-date="2026-12-19" aria-live="polite" hidden style="margin-top:22px;">
 <article style="background:#f8fafc;padding:32px 16px;font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif;color:#334155;">
@@ -1562,67 +1635,6 @@
 <p style="margin:12px 0 0;"><a href="https://dataconomy.com/2026/12/15/anthropic-makes-claude-plugins-api-generally-available-for/" style="color:#2563eb;">Source: Dataconomy, &ldquo;Anthropic Makes Claude Plugins API Generally Available For Enterprise&rdquo; (Dec 14&ndash;15) &rarr;</a></p>
 </section>
 
-<p style="text-align:center;font-style:italic;color:#64748b;margin:24px 0 0;">by Your Tech Sommelier</p>
-</div>
-</article>
-</div>
-
-<div id="aiTrendDailyDec14" class="edition ai-trends-daily" data-date="2026-12-14" aria-live="polite" hidden style="margin-top:22px;">
-<article style="background:#f8fafc;padding:32px 16px;font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif;color:#334155;">
-<div style="max-width:860px;margin:0 auto;">
-<p style="text-align:center;letter-spacing:.22em;text-transform:uppercase;font-size:12px;color:#64748b;margin:0 0 8px;">AI Trends Daily &middot; December 14, 2026</p>
-<h1 style="text-align:center;color:#0f172a;font-size:42px;line-height:1.05;margin:0 0 12px;">Same price, new agent brain</h1>
-<p style="text-align:center;font-size:17px;line-height:1.6;max-width:680px;margin:0 auto 20px;">Why it matters: DeepSeek swapped a much stronger agent checkpoint in behind the same API name and price, open weights included &mdash; so production behavior changed overnight whether teams opted in or not. Around it, agent orchestration went open-source, Kimi host prices fell again, and an open speech model arrived for Darija.</p>
-<section style="background:#ffffff;border-radius:16px;padding:28px;box-shadow:0 4px 24px rgba(15,23,42,.08);margin-bottom:24px;">
-<p style="letter-spacing:.18em;text-transform:uppercase;font-size:12px;color:#dc2626;font-weight:700;margin:0 0 10px;">Cover Story &middot; Model Release &middot; DeepSeek</p>
-<h2 style="color:#0f172a;font-size:30px;line-height:1.15;margin:0 0 12px;">DeepSeek V4.1-Flash-1214: computer use and parallel tools, same ID, same price</h2>
-<div style="display:flex;flex-wrap:wrap;gap:8px;margin:0 0 14px;"><span style="background:#0f172a;color:#fff;padding:6px 12px;border-radius:999px;font-size:13px;font-weight:700;">Dec 14 &middot; MIT weights</span><span style="background:#e2e8f0;color:#0f172a;padding:6px 12px;border-radius:999px;font-size:13px;font-weight:700;">1M context</span><span style="background:#e2e8f0;color:#0f172a;padding:6px 12px;border-radius:999px;font-size:13px;font-weight:700;">Terminal-Bench 4.1: 39.2 &rarr; 61.1*</span><span style="background:#e2e8f0;color:#0f172a;padding:6px 12px;border-radius:999px;font-size:13px;font-weight:700;">$0.15/$0.60 per 1M off-peak</span></div>
-<p style="line-height:1.65;margin:0 0 10px;">On December 14 DeepSeek released V4.1-Flash-1214 across web, app, API, and Hugging Face under the MIT license, jointly trained on NVIDIA and Huawei Ascend 950DT GPUs. It keeps the <code>deepseek-flash</code> model ID and existing pricing &mdash; peak $0.30 input / $1.20 output per million tokens, half that off-peak &mdash; while adding parallel tool calling and its first dedicated long-horizon Computer Use training for desktop automation on macOS 14+ and Windows 11.</p>
-<p style="line-height:1.65;margin:0;">DeepSeek&rsquo;s own scores (*vendor-reported, coding tests run in the Claude Code harness) jump sharply over the October checkpoint: Terminal-Bench 4.1 from 39.2 to 61.1, OSWorld V2.1 from 74.9 to 83.3, Terminal-Bench Science from 11.3 to 46.5. The operational point matters as much as the scores: if you call <code>deepseek-flash</code> in production, you changed models today &mdash; rerun tool-use evals, since parallel calls can change timing and side effects.</p>
-<p style="margin:12px 0 0;"><a href="https://aicoder.com/news/news-20261214-deepseek-v4-1-flash-1214-open-weights-computer-use-parallel-tools" style="color:#2563eb;">Source: AICoder, &ldquo;DeepSeek Releases and Open-Sources DeepSeek-V4.1-Flash-1214&rdquo; (Dec 14) &rarr;</a></p>
-</section>
-<section style="background:#ffffff;border-radius:16px;padding:28px;box-shadow:0 4px 24px rgba(15,23,42,.08);margin-bottom:24px;">
-<p style="letter-spacing:.18em;text-transform:uppercase;font-size:12px;color:#dc2626;font-weight:700;margin:0 0 10px;">02 &middot; Agent Tooling &middot; Browser Use</p>
-<h2 style="color:#0f172a;font-size:26px;line-height:1.2;margin:0 0 12px;">Open Factory: the 30-agent software factory, now MIT-licensed</h2>
-<p style="line-height:1.65;margin:0 0 10px;">Browser Use open-sourced Open Factory on December 14 (08:48 UTC) under MIT: a single Front desk thread dispatches Claude Code and Codex agents onto isolated cloud VMs to build, independently review, and open pull requests. High-risk steps &mdash; money, security, deletion, one-way production changes &mdash; sit behind human approval cards signed with Google Sign-In and a passkey.</p>
-<p style="line-height:1.65;margin:0;">The bundle is a Go orchestrator with six plugins (alerts, agent messaging, VM inventory, GitHub, Slack, usage), a Gate auth service, a React UI, and 38 agent skills. Browser Use says its internal version shipped 1,014 of 1,250 merged changes in 30 days (*vendor-reported, November). The governance pattern &mdash; isolation plus signed approval &mdash; is the part worth copying even if you never run the stack.</p>
-<p style="margin:12px 0 0;"><a href="https://aicoder.com/news/news-20261214-browser-use-open-factory-coding-agent-orchestrator" style="color:#2563eb;">Source: AICoder, &ldquo;Browser Use Open-Sources Open Factory&rdquo; (Dec 14) &rarr;</a></p>
-</section>
-<section style="background:#ffffff;border-radius:16px;padding:28px;box-shadow:0 4px 24px rgba(15,23,42,.08);margin-bottom:24px;">
-<p style="letter-spacing:.18em;text-transform:uppercase;font-size:12px;color:#dc2626;font-weight:700;margin:0 0 10px;">03 &middot; Open Weights &middot; Mistral</p>
-<h2 style="color:#0f172a;font-size:26px;line-height:1.2;margin:0 0 12px;">Voxtral Mini 4B Realtime Arabic transcribes Darija live, Apache 2.0</h2>
-<p style="line-height:1.65;margin:0 0 10px;">Mistral and Morocco&rsquo;s AI ministry released Voxtral Mini 4B Realtime Arabic on December 13: a ~4.4B streaming speech-to-text model for Moroccan Darija, other Arabic dialects, and Modern Standard Arabic, trained for mid-sentence code-switching between Darija, French, and other languages. Weights are on Hugging Face under Apache 2.0; it runs on vLLM or Transformers 5.2.0+, with a WebGPU browser preview that keeps audio on-device.</p>
-<p style="line-height:1.65;margin:0;">Mistral reports (*vendor-reported) 8.82% average character error rate across seven Arabic benchmarks at a 480&nbsp;ms delay, within 0.91 points of its larger offline model. A companion dialect classifier, LIDstral Arabic, scores 88.67% on Darija. Sovereign, open, and aimed at a language mainstream ASR underserves &mdash; that combination is the story.</p>
-<p style="margin:12px 0 0;"><a href="https://ailerondaily.com/mistral-ai-and-morocco-release-voxtral-mini-4b-realtime-arabic-an-open-model-that-transcribes-darija-as-people-speak-with-an-8-82-error-rate/" style="color:#2563eb;">Source: Aileron Daily, &ldquo;Mistral Voxtral Mini 4B Realtime Arabic Transcribes Darija&rdquo; (Dec 13) &rarr;</a></p>
-</section>
-<section style="background:#ffffff;border-radius:16px;padding:28px;box-shadow:0 4px 24px rgba(15,23,42,.08);margin-bottom:24px;">
-<p style="letter-spacing:.18em;text-transform:uppercase;font-size:12px;color:#dc2626;font-weight:700;margin:0 0 10px;">04 &middot; Inference &amp; Pricing &middot; Kimi</p>
-<h2 style="color:#0f172a;font-size:26px;line-height:1.2;margin:0 0 12px;">Same Kimi K3.1 Pro, 66% cheaper &mdash; if you pick the right host</h2>
-<p style="line-height:1.65;margin:0 0 10px;">Five OpenRouter hosts cut Kimi K3.1 Pro prices overnight into December 14, led by KT slashing input 83% to $0.30 per million tokens. An input-heavy agent job (10M input + 1M output) now costs $10.20 at the cheapest reliable host versus $30.00 at Moonshot&rsquo;s $2.00/$10.00 list &mdash; a 66% gap for the same open-weight model, per i10X&rsquo;s analysis of OpenRouter&rsquo;s public endpoint data.</p>
-<p style="line-height:1.65;margin:0;">Caveats travel with the discount: cheap endpoints mostly run 4-bit weights, one caps context at 770K instead of ~1M, and with 80% prompt-cache hits the saving shrinks to 37.5%. Still, host selection is now a first-order cost lever for agent workloads, ahead of model selection.</p>
-<p style="margin:12px 0 0;"><a href="https://i10x.ai/news/kimi-k3-1-pro-pricing-openrouter-cheapest-host-agent-jobs" style="color:#2563eb;">Source: i10X News, &ldquo;Kimi K3.1 Pro Pricing: OpenRouter Hosts 66% Below Moonshot&rdquo; (Dec 14) &rarr;</a></p>
-</section>
-<section style="background:#ffffff;border-radius:16px;padding:28px;box-shadow:0 4px 24px rgba(15,23,42,.08);margin-bottom:24px;">
-<p style="letter-spacing:.18em;text-transform:uppercase;font-size:12px;color:#dc2626;font-weight:700;margin:0 0 10px;">05 &middot; Agent Tooling &middot; Anthropic</p>
-<h2 style="color:#0f172a;font-size:26px;line-height:1.2;margin:0 0 12px;">Claude Code in VS Code can now read your terminal and open tabs</h2>
-<p style="line-height:1.65;margin:0 0 10px;">Anthropic&rsquo;s December 13 changelog adds terminal and editor awareness to the Claude Code VS Code extension (v2.1.339+): ask &ldquo;why did my build fail?&rdquo; and Claude looks up recent integrated-terminal commands with exit codes and output tails, plus open-tab paths, visible lines, and unsaved changes &mdash; no copy-paste.</p>
-<p style="line-height:1.65;margin:0;">Permission mode decides whether it asks first: Manual and Accept edits prompt; Auto, Plan, and Bypass may not. Anthropic warns terminal output can contain secrets that masking may miss, and <code>ask</code>/<code>deny</code> rules on the two new tools can force approval or switch access off. Small feature, real friction removed &mdash; with a config check worth doing.</p>
-<p style="margin:12px 0 0;"><a href="https://ilearnt.app/en/blog/claude-code-vscode-extension" style="color:#2563eb;">Source: iLearnt, &ldquo;Claude Code VS Code extension: install and ask your terminal&rdquo; (Dec 13 changelog) &rarr;</a></p>
-</section>
-<section style="background:#ffffff;border-radius:16px;padding:28px;box-shadow:0 4px 24px rgba(15,23,42,.08);margin-bottom:24px;">
-<p style="letter-spacing:.18em;text-transform:uppercase;font-size:12px;color:#dc2626;font-weight:700;margin:0 0 10px;">06 &middot; Product &middot; OpenAI</p>
-<h2 style="color:#0f172a;font-size:26px;line-height:1.2;margin:0 0 12px;">Astra makes video by writing a C++ animation engine</h2>
-<p style="line-height:1.65;margin:0 0 10px;">Simon Willison&rsquo;s December 13 account of GPT-6.3 Astra&rsquo;s first ~48 hours: asked for a deliberately absurd 30-second video, Astra generated six triptych images, then wrote a custom animation engine &mdash; 1,635 lines of C++, 660 of Python, 158 of JavaScript &mdash; with a fluid simulation for tears, code-drawn coins, and Flite/FluidSynth audio. OpenAI retired Sora earlier this year, so media output here is code generation plus an image tool.</p>
-<p style="line-height:1.65;margin:0;">One user, Ultra mode, $200/month plan &mdash; an anecdote, not a benchmark, and his Blender kakapo&rsquo;s face detached in playback. But the pattern is real: frontier models increasingly treat animation, games, and 3D scenes as build artifacts, and the code is the deliverable you can inspect.</p>
-<p style="margin:12px 0 0;"><a href="http://news.lavx.hu/article/gpt-6-3-astra-builds-a-30-second-animated-video-by-writing-1-635-lines-of-c" style="color:#2563eb;">Source: LavX News on Simon Willison, &ldquo;GPT-6.3 Astra builds a 30-second animated video by writing 1,635 lines of C++&rdquo; (Dec 13) &rarr;</a></p>
-</section>
-<section style="background:#ffffff;border-radius:16px;padding:28px;box-shadow:0 4px 24px rgba(15,23,42,.08);margin-bottom:24px;">
-<p style="letter-spacing:.18em;text-transform:uppercase;font-size:12px;color:#dc2626;font-weight:700;margin:0 0 10px;">07 &middot; Agent Tooling &middot; ByteDance</p>
-<h2 style="color:#0f172a;font-size:26px;line-height:1.2;margin:0 0 12px;">TRAE Agent Team: role-based coding agents under one Super Agent</h2>
-<p style="line-height:1.65;margin:0 0 10px;">ByteDance&rsquo;s TRAE launched Agent Team on December 14: configurable specialist agents for product, design, engineering, testing, and operations, coordinated by a single Super Agent that returns card-based summaries you approve or redirect, instead of parallel chat sessions. A demo assembled a five-agent team from a repo and requirements and pushed the finished code to GitHub; parallel work runs inside one session.</p>
-<p style="line-height:1.65;margin:0;">Agent Flow adds whiteboard-style SOPs for recurring multi-step work, a Feishu connector lets the Super Agent join team groups, and human mentors can set standards for individual agents. Members get a one-week free trial. Another data point that coding tools are becoming orchestration platforms, not chat boxes.</p>
-<p style="margin:12px 0 0;"><a href="https://www.tesignal.com/article/2153/" style="color:#2563eb;">Source: SignalScope, &ldquo;ByteDance&rsquo;s TRAE Launches &lsquo;Agent Team&rsquo;&rdquo; (Dec 14) &rarr;</a></p>
-</section>
 <p style="text-align:center;font-style:italic;color:#64748b;margin:24px 0 0;">by Your Tech Sommelier</p>
 </div>
 </article>
@@ -2703,7 +2715,7 @@
     }
 
     let currentIssue = '2026-12-20';
-    let currentAiIssue = '2026-12-19';
+    let currentAiIssue = '2026-12-20';
     let currentSection = 'hardware';
 
     function renderHardwareIssue(key) {
@@ -2763,12 +2775,12 @@
       const isWeeklyNov06 = key === 'weekly-2026-11-06';
       const isWeeklyOct30 = key === 'weekly-2026-10-30';
       const isWeeklyOct23 = key === 'weekly-2026-10-23';
+      const isDec20 = key === '2026-12-20';
       const isDec19 = key === '2026-12-19';
       const isDec18 = key === '2026-12-18';
       const isDec17 = key === '2026-12-17';
       const isDec16 = key === '2026-12-16';
       const isDec15 = key === '2026-12-15';
-      const isDec14 = key === '2026-12-14';
       $('#aiTrendWeeklyDec18').hidden = !isWeeklyDec18;
       $('#aiTrendWeeklyDec11').hidden = !isWeeklyDec11;
       $('#aiTrendWeeklyDec04').hidden = !isWeeklyDec04;
@@ -2779,13 +2791,16 @@
       $('#aiTrendWeeklyNov06').hidden = !isWeeklyNov06;
       $('#aiTrendWeeklyOct30').hidden = !isWeeklyOct30;
       $('#aiTrendWeeklyOct23').hidden = !isWeeklyOct23;
+      $('#aiTrendDailyDec20').hidden = !isDec20;
       $('#aiTrendDailyDec19').hidden = !isDec19;
       $('#aiTrendDailyDec18').hidden = !isDec18;
       $('#aiTrendDailyDec17').hidden = !isDec17;
       $('#aiTrendDailyDec16').hidden = !isDec16;
       $('#aiTrendDailyDec15').hidden = !isDec15;
-      $('#aiTrendDailyDec14').hidden = !isDec14;
-      if (isDec19) {
+      if (isDec20) {
+        $('#issueDate').textContent = 'Sunday, December 20, 2026';
+        $('#storyCount').textContent = '8 stories';
+      } else if (isDec19) {
         $('#issueDate').textContent = 'Saturday, December 19, 2026';
         $('#storyCount').textContent = '7 stories';
       } else if (isDec18) {
@@ -2800,9 +2815,6 @@
       } else if (isDec15) {
         $('#issueDate').textContent = 'Tuesday, December 15, 2026';
         $('#storyCount').textContent = '8 stories';
-      } else if (isDec14) {
-        $('#issueDate').textContent = 'Monday, December 14, 2026';
-        $('#storyCount').textContent = '7 stories';
       } else if (isWeeklyDec18) {
         $('#issueDate').textContent = 'Week of December 18, 2026';
         $('#storyCount').textContent = '9 stories';
@@ -2865,12 +2877,12 @@
       $('#aiTrendWeeklyNov06').hidden = true;
       $('#aiTrendWeeklyOct30').hidden = true;
       $('#aiTrendWeeklyOct23').hidden = true;
+      $('#aiTrendDailyDec20').hidden = true;
       $('#aiTrendDailyDec19').hidden = true;
       $('#aiTrendDailyDec18').hidden = true;
       $('#aiTrendDailyDec17').hidden = true;
       $('#aiTrendDailyDec16').hidden = true;
       $('#aiTrendDailyDec15').hidden = true;
-      $('#aiTrendDailyDec14').hidden = true;
       $('#navHardware').hidden = !isHardware;
       $('#navLlm').hidden = !isLlm;
       if (isLlm) {
