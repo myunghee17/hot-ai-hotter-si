@@ -739,6 +739,12 @@
       #aiTrendWeeklyOct30 h2 { font-size: 21px !important; }
     }
 
+    /* December 23 AI Trends daily edition (inline-styled; responsive overrides) */
+    @media (max-width: 640px) {
+      #aiTrendDailyDec23 h1 { font-size: 28px !important; }
+      #aiTrendDailyDec23 h2 { font-size: 21px !important; }
+    }
+
     /* December 22 AI Trends daily edition (inline-styled; responsive overrides) */
     @media (max-width: 640px) {
       #aiTrendDailyDec22 h1 { font-size: 28px !important; }
@@ -769,11 +775,6 @@
       #aiTrendDailyDec18 h2 { font-size: 21px !important; }
     }
 
-    /* December 17 AI Trends daily edition (inline-styled; responsive overrides) */
-    @media (max-width: 640px) {
-      #aiTrendDailyDec17 h1 { font-size: 28px !important; }
-      #aiTrendDailyDec17 h2 { font-size: 21px !important; }
-    }
 
 
 
@@ -868,12 +869,12 @@
         <div class="edition-group">
           <span class="edition-label">Daily</span>
           <div class="archive-controls" role="group" aria-label="Choose an AI Trends edition">
-            <button class="edition-btn ai-edition-btn" type="button" data-ai-issue="2026-12-22" aria-pressed="true">Dec 22</button>
+            <button class="edition-btn ai-edition-btn" type="button" data-ai-issue="2026-12-23" aria-pressed="true">Dec 23</button>
+            <button class="edition-btn ai-edition-btn" type="button" data-ai-issue="2026-12-22" aria-pressed="false">Dec 22</button>
             <button class="edition-btn ai-edition-btn" type="button" data-ai-issue="2026-12-21" aria-pressed="false">Dec 21</button>
             <button class="edition-btn ai-edition-btn" type="button" data-ai-issue="2026-12-20" aria-pressed="false">Dec 20</button>
             <button class="edition-btn ai-edition-btn" type="button" data-ai-issue="2026-12-19" aria-pressed="false">Dec 19</button>
             <button class="edition-btn ai-edition-btn" type="button" data-ai-issue="2026-12-18" aria-pressed="false">Dec 18</button>
-            <button class="edition-btn ai-edition-btn" type="button" data-ai-issue="2026-12-17" aria-pressed="false">Dec 17</button>
           </div>
         </div>
       </nav>
@@ -1105,6 +1106,72 @@
     </article>
 
 
+
+<div id="aiTrendDailyDec23" class="edition ai-trends-daily" data-date="2026-12-23" aria-live="polite" hidden style="margin-top:22px;">
+<article style="background:#f8fafc;padding:32px 16px;font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif;color:#334155;">
+<div style="max-width:860px;margin:0 auto;">
+<p style="text-align:center;letter-spacing:.22em;text-transform:uppercase;font-size:12px;color:#64748b;margin:0 0 8px;">AI Trends Daily &middot; December 23, 2026</p>
+<h1 style="text-align:center;color:#0f172a;font-size:42px;line-height:1.05;margin:0 0 12px;">Cheap, open, and still unreliable</h1>
+<p style="text-align:center;font-size:17px;line-height:1.6;max-width:680px;margin:0 auto 20px;">Why it matters: Dec 22 pushed the other way from the gated frontier &mdash; a $0.30 Flash model from Moonshot, Mistral betting on open science, and developers donating agent logs to the public domain. Two new benchmarks supply the cold water: frontier agents still fully finish only a minority of real enterprise and science tasks.</p>
+<section style="background:#ffffff;border-radius:16px;padding:28px;box-shadow:0 4px 24px rgba(15,23,42,.08);margin-bottom:24px;">
+<p style="letter-spacing:.18em;text-transform:uppercase;font-size:12px;color:#dc2626;font-weight:700;margin:0 0 10px;">Cover Story &middot; Model Release &middot; Moonshot AI</p>
+<h2 style="color:#0f172a;font-size:30px;line-height:1.15;margin:0 0 12px;">Kimi K3.2 Flash: 1M context at $0.30 &mdash; with a 3.4&times; token catch</h2>
+<div style="display:flex;flex-wrap:wrap;gap:8px;margin:0 0 14px;">
+<span style="background:#0f172a;color:#fff;padding:6px 12px;border-radius:999px;font-size:13px;font-weight:700;">Dec 22, 2026</span>
+<span style="background:#e2e8f0;color:#0f172a;padding:6px 12px;border-radius:999px;font-size:13px;font-weight:700;">$0.30 / $1.20 per 1M tokens (announced API)</span>
+<span style="background:#e2e8f0;color:#0f172a;padding:6px 12px;border-radius:999px;font-size:13px;font-weight:700;">1M context, image + video in</span>
+<span style="background:#e2e8f0;color:#0f172a;padding:6px 12px;border-radius:999px;font-size:13px;font-weight:700;">AA Index 43, tied with K3.1 Pro</span>
+</div>
+<p style="line-height:1.65;margin:0 0 10px;">Moonshot released Kimi K3.2 Flash on Dec 22 across Kimi.com, the Kimi app, Kimi Work, and Kimi Code, positioning it as a faster, cheaper everyday model with a 1M-token context and native image and video input. Announced API pricing is $0.30 per million input tokens and $1.20 output, with cached input at $0.006 (98% below uncached) &mdash; but the API and open weights are not live yet; Moonshot says both arrive in the coming weeks, with no parameter count or weight licence disclosed.</p>
+<p style="line-height:1.65;margin:0 0 10px;">Artificial Analysis scores it 43 on Intelligence Index v5.1, level with the far larger K3.1 Pro &mdash; yet measures about 277,000 output tokens per task, roughly 3.4&times; K3.1 Pro, so the headline discount shrinks per completed task. Moonshot itself warns the model over-explains and overthinks at Max effort, and says (vendor claim, no third-party throughput yet) it is optimised for Huawei Ascend 950DT and Alibaba T-Head Zhenwu M890 accelerators without quality loss.</p>
+<p style="margin:0;"><a href="https://themodelatlas.com/blog/kimi-k3-2-flash-explained/" style="color:#2563eb;font-weight:600;">Source: The Model Atlas on Moonshot&rsquo;s Dec 22 release</a></p>
+</section>
+<section style="background:#ffffff;border-radius:14px;padding:22px;box-shadow:0 2px 14px rgba(15,23,42,.06);margin-bottom:16px;">
+<p style="letter-spacing:.16em;text-transform:uppercase;font-size:12px;color:#64748b;font-weight:700;margin:0 0 8px;">02 &middot; Open Science &middot; Mistral</p>
+<h3 style="color:#0f172a;font-size:22px;line-height:1.2;margin:0 0 10px;">Mistral Discovery: a Bell Labs for open models, datasets, and traces</h3>
+<p style="line-height:1.65;margin:0 0 10px;">Mistral launched Mistral Discovery on Dec 22, a research team of about a dozen scientists &mdash; already operating for a few months, set to grow in 2027 &mdash; working with partners including CNRS, INRIA, and CERN on physics, chemistry, materials, and mathematics. Its two missions are fundamental research with outside scientists and using hard science problems to shape the next generation of open models, releasing methodologies, datasets, and thinking traces for reproduction.</p>
+<p style="line-height:1.65;margin:0 0 10px;">The launch claims are Mistral-reported, not independently verified: Mistral 5 Flash and Nano lead open-weight models on frontier physics and maths benchmarks, ahead of Claude Fable 5.1 on CritPt and RiemannBench, and its smallest model produced four Erd&#337;s-problem solutions on a student laptop for under $3. Read it as a sovereignty pitch aimed squarely at rivals restricting research access.</p>
+<p style="margin:0;"><a href="https://mistral.ai/news/mistral-discovery/" style="color:#2563eb;font-weight:600;">Source: Mistral, Dec 22</a></p>
+</section>
+<section style="background:#ffffff;border-radius:14px;padding:22px;box-shadow:0 2px 14px rgba(15,23,42,.06);margin-bottom:16px;">
+<p style="letter-spacing:.16em;text-transform:uppercase;font-size:12px;color:#64748b;font-weight:700;margin:0 0 8px;">03 &middot; Enterprise Agents &middot; Scale AI</p>
+<h3 style="color:#0f172a;font-size:22px;line-height:1.2;margin:0 0 10px;">Agentic Co.: the best frontier agent fully finishes 23.6% of real company work</h3>
+<p style="line-height:1.65;margin:0 0 10px;">Scale Labs released Enterprise Atlas: Agentic Co. on Dec 22, rebuilding five years of de-identified operating data from one U.S. startup into 55 tasks across 10 connected apps and 303 MCP tools. Across 14 models at maximum reasoning effort, Gemini 4 Neon led with a 74.2% average rubric score but fully passed only 23.6% of attempts; the median model passed 1%, and five never finished a single task.</p>
+<p style="line-height:1.65;margin:0 0 10px;">The dominant failure is evidence, not reasoning theatre: 32% of failed runs acted on stale or superseded records, and Scale&rsquo;s analysis attributes 70% of failures to retrieval &mdash; 42% never finding the key record, 28% missing its later update. Partial credit is not reliability when one wrong balance or recipient sinks the deliverable.</p>
+<p style="margin:0;"><a href="https://labs.scale.com/blog/agentic-co" style="color:#2563eb;font-weight:600;">Source: Scale Labs, Dec 22</a></p>
+</section>
+<section style="background:#ffffff;border-radius:14px;padding:22px;box-shadow:0 2px 14px rgba(15,23,42,.06);margin-bottom:16px;">
+<p style="letter-spacing:.16em;text-transform:uppercase;font-size:12px;color:#64748b;font-weight:700;margin:0 0 8px;">04 &middot; Science Evals &middot; Artificial Analysis</p>
+<h3 style="color:#0f172a;font-size:22px;line-height:1.2;margin:0 0 10px;">VIALS-AA v2: top four within 2 points &mdash; tools move Gemini from 30% to 71%</h3>
+<p style="line-height:1.65;margin:0 0 10px;">Artificial Analysis and Handshake AI launched VIALS-AA v2 on Dec 22, adding 50 private tasks to 161 public ones (211 total) for visual reasoning over gel blots, flow cytometry plots, plasmid maps, and phylogenies, each run three times in the Stirrup harness with code and image tools. Gemini 4 Neon (xhigh) leads at 71% pass^3, ahead of GPT-6.3 Astra at 70% and Claude Fable 5.2 and Sonnet 5.6 tied at 69%.</p>
+<p style="line-height:1.65;margin:0 0 10px;">Two qualifiers matter more than the ranking: on public tasks Gemini averages 71% with tools versus 30% without (Astra 70% versus 62%), and Anthropic&rsquo;s biology safeguards routed 20% of Sonnet 5.6 attempts and 16% of Opus 5.6 attempts to an older fallback model &mdash; so part of those scores is not the named model at all.</p>
+<p style="margin:0;"><a href="https://artificialanalysis.ai/articles/vials-aa-v2" style="color:#2563eb;font-weight:600;">Source: Artificial Analysis, Dec 22</a></p>
+</section>
+<section style="background:#ffffff;border-radius:14px;padding:22px;box-shadow:0 2px 14px rgba(15,23,42,.06);margin-bottom:16px;">
+<p style="letter-spacing:.16em;text-transform:uppercase;font-size:12px;color:#64748b;font-weight:700;margin:0 0 8px;">05 &middot; Self-Improvement &middot; Anthropic</p>
+<h3 style="color:#0f172a;font-size:22px;line-height:1.2;margin:0 0 10px;">Anthropic&rsquo;s 14-day speed limit held &mdash; while agents lead half its R&amp;D</h3>
+<p style="line-height:1.65;margin:0 0 10px;">Anthropic reported Dec 21&ndash;22 on its first 14-day waiting period: internal Model 8, finished Dec 3 and stronger at ML research and kernel writing, was kept off capabilities research, with an estimated 0.3% of its compute going to paused work versus about 12% for Model 7 in its first 14 days. Enforcement was voluntary compliance plus agent-assisted review &mdash; Anthropic&rsquo;s own estimate, by its own classifier, so treat it as a pilot result, not an audit.</p>
+<p style="line-height:1.65;margin:0 0 10px;">The same disclosure says about half of Anthropic&rsquo;s AI R&amp;D work reached Automation Level 4 by late November &mdash; AI does most of the task, a human supervises &mdash; up from under 1% in February, across 542 tracked workstreams; Anthropic calls the figures approximate and uncalibrated. The brake and the accelerator are being built by the same company, at the same time.</p>
+<p style="margin:0;"><a href="https://kivorent.news/stories/anthropic-model-8-pause-agents-half-ai-research" style="color:#2563eb;font-weight:600;">Source: Kivorent on Anthropic&rsquo;s Dec 21 report</a></p>
+</section>
+<section style="background:#ffffff;border-radius:14px;padding:22px;box-shadow:0 2px 14px rgba(15,23,42,.06);margin-bottom:16px;">
+<p style="letter-spacing:.16em;text-transform:uppercase;font-size:12px;color:#64748b;font-weight:700;margin:0 0 8px;">06 &middot; Agent Tooling &middot; Google</p>
+<h3 style="color:#0f172a;font-size:22px;line-height:1.2;margin:0 0 10px;">Antigravity goes native on phones: mission control for coding agents</h3>
+<p style="line-height:1.65;margin:0 0 10px;">Google released native Antigravity apps for Android and iOS on Dec 21, replacing the mobile web remote: start remote agents in Google&rsquo;s cloud with no laptop required, or pair with desktop/CLI to watch live progress, review diffs, and approve commands from the phone. Requirements are Android 14+ or iOS/iPadOS 26+, and availability excludes the EEA, UK, and Switzerland, with no date given for those regions.</p>
+<p style="line-height:1.65;margin:0 0 10px;">The phone is becoming the agent console &mdash; approvals and one-handed decisions on mobile, execution elsewhere. That shifts the bottleneck from where code runs to how fast a human can supervise it.</p>
+<p style="margin:0;"><a href="https://discuss.ai.google.dev/t/introducing-google-antigravity-on-android-and-ios/216782" style="color:#2563eb;font-weight:600;">Source: Google AI Developers Forum, Dec 21</a></p>
+</section>
+<section style="background:#ffffff;border-radius:14px;padding:22px;box-shadow:0 2px 14px rgba(15,23,42,.06);margin-bottom:16px;">
+<p style="letter-spacing:.16em;text-transform:uppercase;font-size:12px;color:#64748b;font-weight:700;margin:0 0 8px;">07 &middot; Open Data &middot; CommonTraces</p>
+<h3 style="color:#0f172a;font-size:22px;line-height:1.2;margin:0 0 10px;">CommonTraces: developers donate coding-agent logs to the public domain</h3>
+<p style="line-height:1.65;margin:0 0 10px;">CommonTraces, launched this week with terms effective Dec 20, asks developers to scrub Claude Code, Codex, Cursor, and other agent sessions locally &mdash; pattern rules, gitleaks, and a ~72M-parameter privacy model &mdash; then publish them under CC0 so open-weight builders can train on real sessions closed labs already see. By Dec 22&ndash;23 coverage the download page listed 1,674 traces, about 817.6 MB of text, free with no account.</p>
+<p style="line-height:1.65;margin:0 0 10px;">The project is candid that cleaning is &ldquo;not perfect&rdquo;: publish only after reading, because CC0 is permanent, deletion cannot recall copies, and closed labs may train on the data too. It is a commons built on irreversible generosity &mdash; valuable exactly because it is risky.</p>
+<p style="margin:0;"><a href="https://fosspost.org/blog/commontraces-launches-to-crowdsource-coding-agent-logs-for-open-weight-ai-research/" style="color:#2563eb;font-weight:600;">Source: FOSS Post, Dec 23</a></p>
+</section>
+<p style="text-align:center;font-style:italic;color:#64748b;margin:24px 0 0;">by Your Tech Sommelier</p>
+</div>
+</article>
+</div>
 
 <div id="aiTrendDailyDec22" class="edition ai-trends-daily" data-date="2026-12-22" aria-live="polite" hidden style="margin-top:22px;">
 <article style="background:#f8fafc;padding:32px 16px;font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif;color:#334155;">
@@ -1471,89 +1538,6 @@
 <p style="line-height:1.65;margin:0 0 10px;">ElevenLabs released Eleven Lipsync on December 17, its first lip-sync model: supply a source video and a new audio track, and each active speaker's mouth matches the new words while listeners and reaction shots keep their original expressions. It is available in ElevenAPI, ElevenCreative, and the ElevenLabs hosted MCP server, pairing with Eleven Dubbing v2.5 for a single-API localization stack.</p>
 <p style="line-height:1.65;margin:0;">The disclosed limit is timing: the model changes the mouth, not the length of the video, so translated scripts still need timing discipline, and ElevenLabs published no pricing or benchmarks at launch. Removing the most visible tell of AI dubbing &mdash; mismatched mouths &mdash; without a reshoot is the prize; the missing numbers are the caveat.</p>
 <p style="margin:12px 0 0;"><a href="https://testedintelligence.com/elevenlabs-eleven-lipsync/" style="color:#2563eb;">Source: Tested Intelligence, &ldquo;ElevenLabs Launches Eleven Lipsync&rdquo; (Dec 17) &rarr;</a></p>
-</section>
-
-<p style="text-align:center;font-style:italic;color:#64748b;margin:24px 0 0;">by Your Tech Sommelier</p>
-</div>
-</article>
-</div>
-
-<div id="aiTrendDailyDec17" class="edition ai-trends-daily" data-date="2026-12-17" aria-live="polite" hidden style="margin-top:22px;">
-<article style="background:#f8fafc;padding:32px 16px;font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif;color:#334155;">
-<div style="max-width:860px;margin:0 auto;">
-<p style="text-align:center;letter-spacing:.22em;text-transform:uppercase;font-size:12px;color:#64748b;margin:0 0 8px;">AI Trends Daily &middot; December 17, 2026</p>
-<h1 style="text-align:center;color:#0f172a;font-size:42px;line-height:1.05;margin:0 0 12px;">Capability, gated &mdash; and challenged</h1>
-<p style="text-align:center;font-size:17px;line-height:1.6;max-width:680px;margin:0 auto 20px;">Why it matters: On one day, Google shipped a frontier cyber model it will not sell to the public, four state attorneys general asked a court to halt high-risk model training until independent monitors verify safety, and the FTC settled with Google for a record $1 billion over Gemini for children. Meanwhile Perplexity open-sourced a 321B research team under MIT and robots stretched their task horizon tenfold &mdash; capability is accelerating, and access, oversight, and consent are becoming the product decisions.</p>
-
-<section style="background:#ffffff;border-radius:16px;padding:28px;box-shadow:0 4px 24px rgba(15,23,42,.08);margin-bottom:24px;">
-<p style="letter-spacing:.18em;text-transform:uppercase;font-size:12px;color:#dc2626;font-weight:700;margin:0 0 10px;">Cover Story &middot; Model Release &middot; Google DeepMind</p>
-<h2 style="color:#0f172a;font-size:30px;line-height:1.15;margin:0 0 12px;">Gemini Titanium: a frontier cyber model behind a vetted gate</h2>
-<div style="display:flex;flex-wrap:wrap;gap:8px;margin:0 0 14px;">
-<span style="background:#0f172a;color:#fff;padding:6px 12px;border-radius:999px;font-size:13px;font-weight:700;">Dec 16</span>
-<span style="background:#e2e8f0;color:#0f172a;padding:6px 12px;border-radius:999px;font-size:13px;font-weight:700;">140 Chromium flaws*</span>
-<span style="background:#e2e8f0;color:#0f172a;padding:6px 12px;border-radius:999px;font-size:13px;font-weight:700;">100+ zero-days / 48h*</span>
-<span style="background:#e2e8f0;color:#0f172a;padding:6px 12px;border-radius:999px;font-size:13px;font-weight:700;">$6 / $30 per 1M tokens</span>
-<span style="background:#e2e8f0;color:#0f172a;padding:6px 12px;border-radius:999px;font-size:13px;font-weight:700;">Fairwind Beacon only</span>
-</div>
-<p style="line-height:1.65;margin:0 0 10px;">Google DeepMind released Gemini Titanium on December 16, trained across seven security workflows &mdash; vulnerability discovery, exploitation, penetration testing, patching, reverse engineering, security operations, and AI red teaming &mdash; and offered only to approved partners through Fairwind Beacon, a new, more tightly vetted tier for critical-infrastructure operators, allied governments, and authorized testers. No mainstream release is planned.</p>
-<p style="line-height:1.65;margin:0;">Google reports (*vendor-reported, not independently replicated) that its Chrome team, using Titanium in CodeMender, found 140 previously unknown Chromium vulnerabilities and five times more verified flaws than competing models, and that five outside researchers reported 100+ zero-days in 48 hours, now in responsible disclosure. Access control, not capability, is the safety mechanism here &mdash; a precedent for how offensive-grade AI gets distributed.</p>
-<p style="margin:12px 0 0;"><a href="https://www.tech-quire.com/articles/google-deepmind-gemini-titanium-cybersecurity/" style="color:#2563eb;">Source: TechQuire, &ldquo;Google DeepMind launches Gemini Titanium&rdquo; (Dec 16) &rarr;</a></p>
-</section>
-
-<section style="background:#ffffff;border-radius:16px;padding:28px;box-shadow:0 4px 24px rgba(15,23,42,.08);margin-bottom:24px;">
-<p style="letter-spacing:.18em;text-transform:uppercase;font-size:12px;color:#dc2626;font-weight:700;margin:0 0 10px;">02 &middot; Policy &middot; State Lawsuit</p>
-<h2 style="color:#0f172a;font-size:26px;line-height:1.2;margin:0 0 12px;">Four states sue to pause high-risk models until monitors verify safety</h2>
-<p style="line-height:1.65;margin:0 0 10px;">The attorneys general of Rhode Island, Kentucky, New Hampshire, and New Mexico sued on December 16 in federal court in Rhode Island, naming OpenAI, Meta, Anthropic, Google, and SpaceX plus DeepSeek, Alibaba, Moonshot, and Z.ai. They seek no damages; a preliminary-injunction motion asks to halt development and deployment of &ldquo;high-risk&rdquo; models until independent third-party assessors verify safety, with incident reporting, whistleblower protections, and at least 10% of compute devoted to safety research.</p>
-<p style="line-height:1.65;margin:0;">Nothing is halted today &mdash; this is a filing, not a ruling. Anthropic said independent evaluation &ldquo;should be required by law&rdquo; while disputing the claims; OpenAI cited training pauses and support for federal regulation. The question now moves from safety reports to a courtroom.</p>
-<p style="margin:12px 0 0;"><a href="https://www.wvlt.tv/2026/12/16/four-states-sue-ai-companies-seeking-more-safety-measures-before-high-risk-ai-is-released/" style="color:#2563eb;">Source: Associated Press, &ldquo;AI companies sued by 4 states&rdquo; (Dec 16) &rarr;</a></p>
-</section>
-
-<section style="background:#ffffff;border-radius:16px;padding:28px;box-shadow:0 4px 24px rgba(15,23,42,.08);margin-bottom:24px;">
-<p style="letter-spacing:.18em;text-transform:uppercase;font-size:12px;color:#dc2626;font-weight:700;margin:0 0 10px;">03 &middot; Open Weights &middot; Perplexity</p>
-<h2 style="color:#0f172a;font-size:26px;line-height:1.2;margin:0 0 12px;">Hydra 1 Flash: a 321B research team, MIT-licensed</h2>
-<p style="line-height:1.65;margin:0 0 10px;">Perplexity released Hydra 1 Flash on December 16: a 321B mixture-of-experts model (8 of 288 experts active per token), post-trained from GLM-5.3-Flash with large-scale asynchronous reinforcement learning for single- and multi-agent web research. Weights are on Hugging Face under the MIT license in FP8-GPTQ format, with an open Rust harness and CLI; peers coordinate over a shared message board.</p>
-<p style="line-height:1.65;margin:0;">On Vals AI's Legal Research Bench v2, Hydra is the #1 open-weight model as of December 16 at 55.77% and $0.09 per task, versus 47.60% at $0.23 for its base. Perplexity reports (*vendor-reported) that scaling from one to four peers lifts its WANDR mean reward from 65.5% to 80.6% while cutting modeled latency &mdash; teamwork, trained in, not prompted on.</p>
-<p style="margin:12px 0 0;"><a href="https://huggingface.co/perplexity-ai/hydra-1-flash" style="color:#2563eb;">Source: Perplexity, Hydra 1 Flash model card on Hugging Face &rarr;</a></p>
-</section>
-
-<section style="background:#ffffff;border-radius:16px;padding:28px;box-shadow:0 4px 24px rgba(15,23,42,.08);margin-bottom:24px;">
-<p style="letter-spacing:.18em;text-transform:uppercase;font-size:12px;color:#dc2626;font-weight:700;margin:0 0 10px;">04 &middot; Voice Models &middot; Google</p>
-<h2 style="color:#0f172a;font-size:26px;line-height:1.2;margin:0 0 12px;">Gemini Live Duplex 1 sees, listens, and talks at once</h2>
-<p style="line-height:1.65;margin:0 0 10px;">Google's second launch of December 16: Gemini Live 1, a production voice-agent model replacing Gemini 4 Live just 14 days after its announcement, and Gemini Live Duplex 1, Google's first full-duplex model. Duplex 1 keeps watching your camera or screen while it speaks, offers brief acknowledgements without halting its train of thought, and can interrupt mid-thought to catch a mistake.</p>
-<p style="line-height:1.65;margin:0;">On the Artificial Analysis Speech-to-Speech Index, Duplex 1 debuts at #1 and Live 1 climbs to #3, per Google's announcement. Voice is moving from turn-taking walkie-talkie to shared conversational floor &mdash; with the evaluation, and the bystander-privacy questions, still catching up.</p>
-<p style="margin:12px 0 0;"><a href="https://9to5google.com/2026/12/16/gemini-live-duplex-1/" style="color:#2563eb;">Source: 9to5Google, &ldquo;Google launches &lsquo;Gemini Live 1&rsquo;&rdquo; (Dec 16) &rarr;</a></p>
-</section>
-
-<section style="background:#ffffff;border-radius:16px;padding:28px;box-shadow:0 4px 24px rgba(15,23,42,.08);margin-bottom:24px;">
-<p style="letter-spacing:.18em;text-transform:uppercase;font-size:12px;color:#dc2626;font-weight:700;margin:0 0 10px;">05 &middot; Media Models &middot; Meta</p>
-<h2 style="color:#0f172a;font-size:26px;line-height:1.2;margin:0 0 12px;">Muse Video 2 and Image 2: 30-second clips with synced sound</h2>
-<p style="line-height:1.65;margin:0 0 10px;">Meta introduced Muse Video 2 and Muse Image 2 on December 16, calling them its most capable models for creating and editing video and images. Video 2 generates individual clips up to 30 seconds with audio synchronized to the action, extends clips carrying forward motion, lighting, and audio, and stitches multi-scene stories; Image 2 improves realism and keyframe-level editing.</p>
-<p style="line-height:1.65;margin:0;">Both roll out across Muse, Instagram, Edits, WhatsApp, and Messenger, and to developers via the Meta Model API and Muse Code, with Content Seal invisible watermarking on generated media. Distribution is Meta's moat: the model arrives inside the feeds where the output will live.</p>
-<p style="margin:12px 0 0;"><a href="https://about.fb.com/news/2026/12/introducing-muse-image-2-muse-video-2-new-ai-features/?noamp=mobile" style="color:#2563eb;">Source: Meta, &ldquo;Tell Your Story With New Muse Image and Video Features&rdquo; (Dec 16) &rarr;</a></p>
-</section>
-
-<section style="background:#ffffff;border-radius:16px;padding:28px;box-shadow:0 4px 24px rgba(15,23,42,.08);margin-bottom:24px;">
-<p style="letter-spacing:.18em;text-transform:uppercase;font-size:12px;color:#dc2626;font-weight:700;margin:0 0 10px;">06 &middot; Robotics &middot; Physical Intelligence</p>
-<h2 style="color:#0f172a;font-size:26px;line-height:1.2;margin:0 0 12px;">&pi;1 stretches the robot task horizon from 39 seconds to nearly seven minutes</h2>
-<p style="line-height:1.65;margin:0 0 10px;">Physical Intelligence introduced &pi;1 on December 16, a robot foundation model that folds actions directly into multimodal pre-training alongside images, video, and text, rather than bolting control onto a vision-language model. Its mixture-of-transformers design pairs an 8B understanding backbone with a generation expert for actions and future frames and a value expert for reinforcement learning.</p>
-<p style="line-height:1.65;margin:0;">In the company's evaluation (*vendor-reported), &pi;1's physical task horizon &mdash; the expert-human task duration at which estimated progress reaches 50% &mdash; hit just under seven minutes, up from 39 seconds for &pi;0.7 eight months earlier, across 300+ instructions and 10,000+ episodes. That is task complexity handled, not a runtime limit, and access runs through a partner API beta with no public weights.</p>
-<p style="margin:12px 0 0;"><a href="https://www.tao.media/physical-intelligences-1-extends-robot-task-horizon-from-39-seconds-to-nearly-seven-minutes/" style="color:#2563eb;">Source: Tao Media, &ldquo;Physical Intelligence's &pi;1 Extends Robot Task Horizon&rdquo; &rarr;</a></p>
-</section>
-
-<section style="background:#ffffff;border-radius:16px;padding:28px;box-shadow:0 4px 24px rgba(15,23,42,.08);margin-bottom:24px;">
-<p style="letter-spacing:.18em;text-transform:uppercase;font-size:12px;color:#dc2626;font-weight:700;margin:0 0 10px;">07 &middot; Agent Tooling &middot; Replit</p>
-<h2 style="color:#0f172a;font-size:26px;line-height:1.2;margin:0 0 12px;">Replit buys Cline: the harness is the prize</h2>
-<p style="line-height:1.65;margin:0 0 10px;">Replit announced on December 16 that it has acquired Cline, the open-source AI coding agent with over 15 million downloads and more than 100,000 daily active users &mdash; its fourth and largest acquisition, with the entire Cline team joining immediately and no price disclosed. Cline stays open source under Apache 2.0.</p>
-<p style="line-height:1.65;margin:0;">The strategic logic is deployment and harness: Cline's on-premises technology complements Replit's cloud platform for enterprises that want control over where agents run and which models power them. Replit reports (*vendor-reported) that Cline's harness alone lifted an open-weight model's Terminal-Bench 2.1 score from 77.5% to 88.8% &mdash; same model, better scaffolding.</p>
-<p style="margin:12px 0 0;"><a href="https://replit.com/news/replit-acquires-cline" style="color:#2563eb;">Source: Replit, &ldquo;Replit Acquires Cline&rdquo; (Dec 16) &rarr;</a></p>
-</section>
-
-<section style="background:#ffffff;border-radius:16px;padding:28px;box-shadow:0 4px 24px rgba(15,23,42,.08);margin-bottom:24px;">
-<p style="letter-spacing:.18em;text-transform:uppercase;font-size:12px;color:#dc2626;font-weight:700;margin:0 0 10px;">08 &middot; Regulation &middot; FTC</p>
-<h2 style="color:#0f172a;font-size:26px;line-height:1.2;margin:0 0 12px;">Google to pay record $1 billion over Gemini for children</h2>
-<p style="line-height:1.65;margin:0 0 10px;">The FTC announced on December 16 that Google will pay a record $1 billion &mdash; the largest penalty ever under the Children's Online Privacy Protection Rule &mdash; to settle charges that it turned Gemini and Gemini-powered search on by default for children under 13 without clearly notifying parents or obtaining consent. The complaint alleged Google shipped the teen version to children in May 2025 without additional safeguards, despite internal warnings.</p>
-<p style="line-height:1.65;margin:0;">The proposed order, which takes effect when a judge signs it, requires an AI-free Search Web mode for under-13s, parental on/off controls for Gemini, and deletion of children's personal information collected through Gemini absent consent. Default-on is now a billion-dollar design choice.</p>
-<p style="margin:12px 0 0;"><a href="https://www.ftc.gov/news-events/news/press-releases/2026/12/ftc-will-require-google-pay-record-1-billion-settle-charges-it-violated-childrens-privacy-law" style="color:#2563eb;">Source: FTC, &ldquo;FTC Will Require Google to Pay Record $1 Billion&rdquo; (Dec 16) &rarr;</a></p>
 </section>
 
 <p style="text-align:center;font-style:italic;color:#64748b;margin:24px 0 0;">by Your Tech Sommelier</p>
@@ -2636,7 +2620,7 @@
     }
 
     let currentIssue = '2026-12-23';
-    let currentAiIssue = '2026-12-22';
+    let currentAiIssue = '2026-12-23';
     let currentSection = 'hardware';
 
     function renderHardwareIssue(key) {
@@ -2696,12 +2680,12 @@
       const isWeeklyNov06 = key === 'weekly-2026-11-06';
       const isWeeklyOct30 = key === 'weekly-2026-10-30';
       const isWeeklyOct23 = key === 'weekly-2026-10-23';
+      const isDec23 = key === '2026-12-23';
       const isDec22 = key === '2026-12-22';
       const isDec21 = key === '2026-12-21';
       const isDec20 = key === '2026-12-20';
       const isDec19 = key === '2026-12-19';
       const isDec18 = key === '2026-12-18';
-      const isDec17 = key === '2026-12-17';
       $('#aiTrendWeeklyDec18').hidden = !isWeeklyDec18;
       $('#aiTrendWeeklyDec11').hidden = !isWeeklyDec11;
       $('#aiTrendWeeklyDec04').hidden = !isWeeklyDec04;
@@ -2712,13 +2696,16 @@
       $('#aiTrendWeeklyNov06').hidden = !isWeeklyNov06;
       $('#aiTrendWeeklyOct30').hidden = !isWeeklyOct30;
       $('#aiTrendWeeklyOct23').hidden = !isWeeklyOct23;
+      $('#aiTrendDailyDec23').hidden = !isDec23;
       $('#aiTrendDailyDec22').hidden = !isDec22;
       $('#aiTrendDailyDec21').hidden = !isDec21;
       $('#aiTrendDailyDec20').hidden = !isDec20;
       $('#aiTrendDailyDec19').hidden = !isDec19;
       $('#aiTrendDailyDec18').hidden = !isDec18;
-      $('#aiTrendDailyDec17').hidden = !isDec17;
-      if (isDec22) {
+      if (isDec23) {
+        $('#issueDate').textContent = 'Wednesday, December 23, 2026';
+        $('#storyCount').textContent = '7 stories';
+      } else if (isDec22) {
         $('#issueDate').textContent = 'Tuesday, December 22, 2026';
         $('#storyCount').textContent = '7 stories';
       } else if (isDec21) {
@@ -2732,9 +2719,6 @@
         $('#storyCount').textContent = '7 stories';
       } else if (isDec18) {
         $('#issueDate').textContent = 'Friday, December 18, 2026';
-        $('#storyCount').textContent = '8 stories';
-      } else if (isDec17) {
-        $('#issueDate').textContent = 'Thursday, December 17, 2026';
         $('#storyCount').textContent = '8 stories';
       } else if (isWeeklyDec18) {
         $('#issueDate').textContent = 'Week of December 18, 2026';
@@ -2798,12 +2782,12 @@
       $('#aiTrendWeeklyNov06').hidden = true;
       $('#aiTrendWeeklyOct30').hidden = true;
       $('#aiTrendWeeklyOct23').hidden = true;
+      $('#aiTrendDailyDec23').hidden = true;
       $('#aiTrendDailyDec22').hidden = true;
       $('#aiTrendDailyDec21').hidden = true;
       $('#aiTrendDailyDec20').hidden = true;
       $('#aiTrendDailyDec19').hidden = true;
       $('#aiTrendDailyDec18').hidden = true;
-      $('#aiTrendDailyDec17').hidden = true;
       $('#navHardware').hidden = !isHardware;
       $('#navLlm').hidden = !isLlm;
       if (isLlm) {
