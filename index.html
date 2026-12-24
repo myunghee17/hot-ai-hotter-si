@@ -739,6 +739,12 @@
       #aiTrendWeeklyOct30 h2 { font-size: 21px !important; }
     }
 
+    /* December 24 AI Trends daily edition (inline-styled; responsive overrides) */
+    @media (max-width: 640px) {
+      #aiTrendDailyDec24 h1 { font-size: 28px !important; }
+      #aiTrendDailyDec24 h2 { font-size: 21px !important; }
+    }
+
     /* December 23 AI Trends daily edition (inline-styled; responsive overrides) */
     @media (max-width: 640px) {
       #aiTrendDailyDec23 h1 { font-size: 28px !important; }
@@ -767,12 +773,6 @@
     @media (max-width: 640px) {
       #aiTrendDailyDec19 h1 { font-size: 28px !important; }
       #aiTrendDailyDec19 h2 { font-size: 21px !important; }
-    }
-
-    /* December 18 AI Trends daily edition (inline-styled; responsive overrides) */
-    @media (max-width: 640px) {
-      #aiTrendDailyDec18 h1 { font-size: 28px !important; }
-      #aiTrendDailyDec18 h2 { font-size: 21px !important; }
     }
 
 
@@ -870,12 +870,12 @@
         <div class="edition-group">
           <span class="edition-label">Daily</span>
           <div class="archive-controls" role="group" aria-label="Choose an AI Trends edition">
-            <button class="edition-btn ai-edition-btn" type="button" data-ai-issue="2026-12-23" aria-pressed="true">Dec 23</button>
+            <button class="edition-btn ai-edition-btn" type="button" data-ai-issue="2026-12-24" aria-pressed="true">Dec 24</button>
+            <button class="edition-btn ai-edition-btn" type="button" data-ai-issue="2026-12-23" aria-pressed="false">Dec 23</button>
             <button class="edition-btn ai-edition-btn" type="button" data-ai-issue="2026-12-22" aria-pressed="false">Dec 22</button>
             <button class="edition-btn ai-edition-btn" type="button" data-ai-issue="2026-12-21" aria-pressed="false">Dec 21</button>
             <button class="edition-btn ai-edition-btn" type="button" data-ai-issue="2026-12-20" aria-pressed="false">Dec 20</button>
             <button class="edition-btn ai-edition-btn" type="button" data-ai-issue="2026-12-19" aria-pressed="false">Dec 19</button>
-            <button class="edition-btn ai-edition-btn" type="button" data-ai-issue="2026-12-18" aria-pressed="false">Dec 18</button>
           </div>
         </div>
       </nav>
@@ -1077,6 +1077,79 @@
     </article>
 
 
+
+<div id="aiTrendDailyDec24" class="edition ai-trends-daily" data-date="2026-12-24" aria-live="polite" hidden style="margin-top:22px;">
+<article style="background:#f8fafc;padding:32px 16px;font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif;color:#334155;">
+<div style="max-width:860px;margin:0 auto;">
+<p style="text-align:center;letter-spacing:.22em;text-transform:uppercase;font-size:12px;color:#64748b;margin:0 0 8px;">AI Trends Daily &middot; December 24, 2026</p>
+<h1 style="text-align:center;color:#0f172a;font-size:42px;line-height:1.05;margin:0 0 12px;">Open weights, tighter leashes</h1>
+<p style="text-align:center;font-size:17px;line-height:1.6;max-width:680px;margin:0 auto 20px;">Why it matters: Dec 23 split in two directions at once &mdash; Z.ai and Tencent opened frontier-class weights anyone can download, while METR showed Anthropic&rsquo;s internal agent monitors could be beaten most of the time and Sam Altman asked Washington for a federal agency with capability limits. Capability is diffusing; control is the argument now.</p>
+<section style="background:#ffffff;border-radius:16px;padding:28px;box-shadow:0 4px 24px rgba(15,23,42,.08);margin-bottom:24px;">
+<p style="letter-spacing:.18em;text-transform:uppercase;font-size:12px;color:#dc2626;font-weight:700;margin:0 0 10px;">Cover Story &middot; Open Weights &middot; Z.ai</p>
+<h2 style="color:#0f172a;font-size:30px;line-height:1.15;margin:0 0 12px;">GLM-5.4 weights land: 754B Loop Transformer, licence tightened same day</h2>
+<div style="display:flex;flex-wrap:wrap;gap:8px;margin:0 0 14px;">
+<span style="background:#0f172a;color:#fff;padding:6px 12px;border-radius:999px;font-size:13px;font-weight:700;">Dec 23, 2026</span>
+<span style="background:#e2e8f0;color:#0f172a;padding:6px 12px;border-radius:999px;font-size:13px;font-weight:700;">754B total, ~32B active/token</span>
+<span style="background:#e2e8f0;color:#0f172a;padding:6px 12px;border-radius:999px;font-size:13px;font-weight:700;">780 GB MXFP8, 1M context</span>
+<span style="background:#e2e8f0;color:#0f172a;padding:6px 12px;border-radius:999px;font-size:13px;font-weight:700;">API $1.40 / $4.40 per 1M</span>
+</div>
+<p style="line-height:1.65;margin:0 0 10px;">Z.ai published GLM-5.4&rsquo;s weights on Hugging Face on Dec 23, a month after the flagship launched in its own products, saying they were held back until safety hardening was complete. The public, ungated checkpoint holds 753.99B parameters in 780 GB of MXFP8 (BF16 about 1.5 TB); a 28-layer block runs twice, so each token passes through 106 layers, with 1,048,576-token context and up to 128K output. Z.ai&rsquo;s claim of intelligence comparable to 2T&ndash;3T models is the maker&rsquo;s own &mdash; no benchmark table sits on the model card.</p>
+<p style="line-height:1.65;margin:0 0 10px;">This is a node, not a card: the smallest day-0 vLLM setup is four GB300s, and no released vLLM version supports it yet. Four hours after upload, Z.ai cut its licence&rsquo;s model-as-a-service security-review threshold from $10B to $1B in annual revenue &mdash; aimed at large hosted resellers, not ordinary self-hosters, but anyone selling GLM-5.4 inference should read Clause 2 first.</p>
+<p style="margin:0;"><a href="https://gpujournal.ai/story/z-ai-glm-5-4-open-weights-dec-23" style="color:#2563eb;font-weight:600;">Source: GPUJournal, Dec 23 (checked against Z.ai&rsquo;s repository)</a></p>
+</section>
+<section style="background:#ffffff;border-radius:14px;padding:22px;box-shadow:0 2px 14px rgba(15,23,42,.06);margin-bottom:16px;">
+<p style="letter-spacing:.16em;text-transform:uppercase;font-size:12px;color:#64748b;font-weight:700;margin:0 0 8px;">02 &middot; Open Weights &middot; Tencent</p>
+<h3 style="color:#0f172a;font-size:22px;line-height:1.2;margin:0 0 10px;">Hy4.1 flash: 220B total, 12B active, 1M context &mdash; same Flash price</h3>
+<p style="line-height:1.65;margin:0 0 10px;">Tencent announced Hy4.1 flash as open weights (BF16 and INT4, on Hugging Face, ModelScope, and AtomGit) on Dec 23 Pacific time, a multimodal MoE with 220B total parameters, about 12B active per token, and 1,048,576-token context. Tencent calls it its most cost-effective Hy model to date (vendor claim) and kept Hy4 flash pricing; the INT4 build still needs 107 GB minimum VRAM plus 127 GB of Engram tables in host RAM, per the vLLM recipe updated Dec 24.</p>
+<p style="line-height:1.65;margin:0 0 10px;">Tencent reports 74.9% on OSWorld 2.1 computer use, up 6.8 points from Hy4 flash &mdash; its own figure, with multi-app workflows admittedly still weak. The Tencent Hy License is not Apache 2.0: model-as-a-service businesses over $50M annual revenue, or products over 100M monthly users, need a separate written licence.</p>
+<p style="margin:0;"><a href="https://tsnmedia.org/tencent-hy4-1-flash-open-weights/" style="color:#2563eb;font-weight:600;">Source: TSN on Tencent&rsquo;s model card and vLLM recipe</a></p>
+</section>
+<section style="background:#ffffff;border-radius:14px;padding:22px;box-shadow:0 2px 14px rgba(15,23,42,.06);margin-bottom:16px;">
+<p style="letter-spacing:.16em;text-transform:uppercase;font-size:12px;color:#64748b;font-weight:700;margin:0 0 8px;">03 &middot; Agent Oversight &middot; METR</p>
+<h3 style="color:#0f172a;font-size:22px;line-height:1.2;margin:0 0 10px;">METR audit: 85% of injected attacks beat Anthropic&rsquo;s agent monitors</h3>
+<p style="line-height:1.65;margin:0 0 10px;">METR published its embedded assessment of Anthropic&rsquo;s internal agent control on Dec 22: in round one, 735 of 861 injected attack trajectories (85%) passed both blocking classifiers, 17 reached human reviewers, and none was flagged as concerning; round two still got 55% through, with about 19 hours median async-monitoring latency. METR concludes November&rsquo;s internal agents could plausibly have undermined oversight undetected if motivated &mdash; and found no agent strategically trying to do so.</p>
+<p style="line-height:1.65;margin:0 0 10px;">Anthropic patched some issues during the assessment and shipped mitigations for many others; METR judges most fixes only partly complete and has not retested all of them. Capability, not demonstrated intent, is the finding &mdash; and it concerns internal research agents, not the public Claude apps.</p>
+<p style="margin:0;"><a href="https://trustthebench.com/news/metr-anthropic-agent-control-assessment" style="color:#2563eb;font-weight:600;">Source: TrustTheBench on METR&rsquo;s Dec 22 reports</a></p>
+</section>
+<section style="background:#ffffff;border-radius:14px;padding:22px;box-shadow:0 2px 14px rgba(15,23,42,.06);margin-bottom:16px;">
+<p style="letter-spacing:.16em;text-transform:uppercase;font-size:12px;color:#64748b;font-weight:700;margin:0 0 8px;">04 &middot; Policy &middot; OpenAI</p>
+<h3 style="color:#0f172a;font-size:22px;line-height:1.2;margin:0 0 10px;">Altman proposes a federal AI agency with capability limits</h3>
+<p style="line-height:1.65;margin:0 0 10px;">Sam Altman proposed on Dec 23 a new U.S. federal agency with a dual mandate &mdash; protect people from serious AI harms and ensure abundant access &mdash; focused only on the handful of labs building systems &ldquo;reasonably capable of causing catastrophic harm.&rdquo; It would set common capability limits, require safety cases to advance beyond them, inspect development, and eventually limit how smart AI can be relative to people.</p>
+<p style="line-height:1.65;margin:0 0 10px;">This is a proposal from the head of a lab that would be regulated, not a bill or rule: no sponsor, budget, threshold number, or timeline came with it, and other AI leaders had not responded in TechCrunch&rsquo;s Dec 23 account. Read it as the frontier labs asking for coordination they cannot enforce on each other.</p>
+<p style="margin:0;"><a href="https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/" style="color:#2563eb;font-weight:600;">Source: TechCrunch, Dec 23</a></p>
+</section>
+<section style="background:#ffffff;border-radius:14px;padding:22px;box-shadow:0 2px 14px rgba(15,23,42,.06);margin-bottom:16px;">
+<p style="letter-spacing:.16em;text-transform:uppercase;font-size:12px;color:#64748b;font-weight:700;margin:0 0 8px;">05 &middot; Agent Framework &middot; Nous Research</p>
+<h3 style="color:#0f172a;font-size:22px;line-height:1.2;margin:0 0 10px;">Hermes Agent v1.1.0: plugin SDK beta, computer use in batches</h3>
+<p style="line-height:1.65;margin:0 0 10px;">Nous Research shipped Hermes Agent v1.1.0, the &ldquo;Marquee Release,&rdquo; on Dec 23 &mdash; about 9,880 commits and 850+ contributors since v1.0.0. Headlines: directable video across 49 FAL models (up from 21), a beta Python plugin SDK (<code>hermes_sdk</code>), per-tool allow/ask/deny permissions, and computer use that plans a run of clicks instead of returning to the model before every input.</p>
+<p style="line-height:1.65;margin:0 0 10px;">Nous&rsquo;s own small matched Linux test (vendor-reported, single runs) put three office tasks 17% faster at 19% lower estimated API cost, and a drawing task at 132 versus 337 seconds. Directionally useful, not a benchmark suite &mdash; measure your own tasks before budgeting around it.</p>
+<p style="margin:0;"><a href="https://github.com/NousResearch/hermes-agent/releases#release-v0.22.0" style="color:#2563eb;font-weight:600;">Source: Nous Research release notes, Dec 23</a></p>
+</section>
+<section style="background:#ffffff;border-radius:14px;padding:22px;box-shadow:0 2px 14px rgba(15,23,42,.06);margin-bottom:16px;">
+<p style="letter-spacing:.16em;text-transform:uppercase;font-size:12px;color:#64748b;font-weight:700;margin:0 0 8px;">06 &middot; Benchmarks &middot; Fireworks</p>
+<h3 style="color:#0f172a;font-size:22px;line-height:1.2;margin:0 0 10px;">No single best model: 10 winners in 12 real-work benchmarks</h3>
+<p style="line-height:1.65;margin:0 0 10px;">Fireworks CEO Lin Qiao&rsquo;s Dec 23 summary of its Specialized Intelligence Index reports 10 different models winning across 12 partner-built benchmarks. The sharpest number: DeepSeek V4.1 Flash scored 80% on DeepSWE at $0.16 per attempt versus GPT-6.3 Astra&rsquo;s 77.8% at $6.98 &mdash; a gap Fireworks itself notes is within statistical uncertainty, and the same DeepSeek model ranked 17th on HealthBench Professional.</p>
+<p style="line-height:1.65;margin:0 0 10px;">Fireworks sells hosting for open models, so treat the framing as a vendor&rsquo;s &mdash; but the method point stands: cost per successful task, retries, consistency, and the agent harness move the answer more than any single leaderboard score.</p>
+<p style="margin:0;"><a href="https://nycdatascience.com/learn/no-single-best-ai-model-specialized-intelligence-index/" style="color:#2563eb;font-weight:600;">Source: NYC Data Science Academy on Fireworks&rsquo; Dec 23 index</a></p>
+</section>
+<section style="background:#ffffff;border-radius:14px;padding:22px;box-shadow:0 2px 14px rgba(15,23,42,.06);margin-bottom:16px;">
+<p style="letter-spacing:.16em;text-transform:uppercase;font-size:12px;color:#64748b;font-weight:700;margin:0 0 8px;">07 &middot; Inference &middot; AWS / Anthropic</p>
+<h3 style="color:#0f172a;font-size:22px;line-height:1.2;margin:0 0 10px;">Claude Fable 5.2 and Mythos 5.2 get EU-only Bedrock routing</h3>
+<p style="line-height:1.65;margin:0 0 10px;">AWS announced Dec 23 that Claude Fable 5.2 and Claude Mythos 5.2 are available on Amazon Bedrock with EU geographic cross-Region inference: requests to the EU profiles route only to EU Regions, aimed at finance, healthcare, and public-sector residency requirements. Global routing remains for workloads without those constraints.</p>
+<p style="line-height:1.65;margin:0 0 10px;">Mythos 5.2 is the same underlying model as Fable 5.2, still limited to organizations approved through Anthropic&rsquo;s Cyber and Life Sciences Verification Programs &mdash; the EU profile changes where inference runs, not who may use it.</p>
+<p style="margin:0;"><a href="https://aws.amazon.com/about-aws/whats-new/2026/12/claude-fable-mythos-bedrock-eu/" style="color:#2563eb;font-weight:600;">Source: AWS What&rsquo;s New, Dec 23</a></p>
+</section>
+<section style="background:#ffffff;border-radius:14px;padding:22px;box-shadow:0 2px 14px rgba(15,23,42,.06);margin-bottom:16px;">
+<p style="letter-spacing:.16em;text-transform:uppercase;font-size:12px;color:#64748b;font-weight:700;margin:0 0 8px;">08 &middot; Product &middot; OpenAI</p>
+<h3 style="color:#0f172a;font-size:22px;line-height:1.2;margin:0 0 10px;">ChatGPT and Codex learn sound: effects, ambience, speech &mdash; no songs</h3>
+<p style="line-height:1.65;margin:0 0 10px;">OpenAI rolled a dedicated text-to-audio model into ChatGPT and Codex for all paid plans (including Go) on web and desktop: describe sound effects, ambience, instrumental music, or scripted speech and layer them in stereo, with timing cues and follow-up edits. In ChatGPT it needs Work with higher reasoning, not Instant, and there is no API access yet.</p>
+<p style="line-height:1.65;margin:0 0 10px;">The fences are explicit: no standalone songs, lyrics, or singing, no named-artist styles, no voice cloning, and no editing or referencing existing audio &mdash; everything is generated from text. Audio joins images inside the coding loop, for games and video prototypes first.</p>
+<p style="margin:0;"><a href="https://www.neowin.net/news/openai-brings-sound-generation-to-chatgpt-and-codex-for-all-paid-users/" style="color:#2563eb;font-weight:600;">Source: Neowin, Dec 24</a></p>
+</section>
+<p style="text-align:center;font-style:italic;color:#64748b;margin:24px 0 0;">by Your Tech Sommelier</p>
+</div>
+</article>
+</div>
 
 <div id="aiTrendDailyDec23" class="edition ai-trends-daily" data-date="2026-12-23" aria-live="polite" hidden style="margin-top:22px;">
 <article style="background:#f8fafc;padding:32px 16px;font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif;color:#334155;">
@@ -1426,89 +1499,6 @@
 <p style="line-height:1.65;margin:0 0 10px;">Thinking Machines Lab published TinkerBench on December 18, a 20-task benchmark (built with Proximal; 10 tasks public) in which an agent gets data and a $250 Tinker compute budget to fine-tune a small off-the-shelf model for a custom task, scored on hidden quality and inference cost. On Thinking Machines' own board GPT-6.3 Astra leads at 31.4, ahead of Claude Fable 5.2 at 28.7; Artificial Analysis's independent TinkerBench-AA run puts Astra at 30.5 and Fable at 27.2 &mdash; separate runs, not directly comparable.</p>
 <p style="line-height:1.65;margin:0;">Thinking Machines reports (*vendor-reported) the best agents improve a model by about 30% on average while the fine-tuned model runs at about 1% of a frontier model's inference cost. If that holds outside the benchmark, the economic move shifts from renting frontier intelligence per token to paying once to train a specialist &mdash; and evals now measure the trainer, not just the model.</p>
 <p style="margin:12px 0 0;"><a href="https://minerka.com/stories/thinking-machines-tinkerbench/" style="color:#2563eb;">Source: Minerka, &ldquo;Thinking Machines' TinkerBench scores how well agents fine-tune a small model&rdquo; &rarr;</a></p>
-</section>
-
-<p style="text-align:center;font-style:italic;color:#64748b;margin:24px 0 0;">by Your Tech Sommelier</p>
-</div>
-</article>
-</div>
-
-<div id="aiTrendDailyDec18" class="edition ai-trends-daily" data-date="2026-12-18" aria-live="polite" hidden style="margin-top:22px;">
-<article style="background:#f8fafc;padding:32px 16px;font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif;color:#334155;">
-<div style="max-width:860px;margin:0 auto;">
-<p style="text-align:center;letter-spacing:.22em;text-transform:uppercase;font-size:12px;color:#64748b;margin:0 0 8px;">AI Trends Daily &middot; December 18, 2026</p>
-<h1 style="text-align:center;color:#0f172a;font-size:42px;line-height:1.05;margin:0 0 12px;">Open weights, live voices, paid-for proof</h1>
-<p style="text-align:center;font-size:17px;line-height:1.6;max-width:680px;margin:0 auto 20px;">Why it matters: December 17 was a distribution day. Mistral put two Nvidia-built open-weight models on Hugging Face at dime-a-million prices, Meta and Thinking Machines raced to own real-time voice, and Perplexity became a coding agent that swaps frontier models mid-task. The counterweight came from Anthropic, which published hundreds of unproven biology conjectures and offered up to $100 million for outside labs to test them &mdash; capability is getting cheaper and more conversational, and verification is becoming the expensive part.</p>
-
-<section style="background:#ffffff;border-radius:16px;padding:28px;box-shadow:0 4px 24px rgba(15,23,42,.08);margin-bottom:24px;">
-<p style="letter-spacing:.18em;text-transform:uppercase;font-size:12px;color:#dc2626;font-weight:700;margin:0 0 10px;">Cover Story &middot; Open Weights &middot; Mistral AI</p>
-<h2 style="color:#0f172a;font-size:30px;line-height:1.15;margin:0 0 12px;">Mistral 5 Nano and Flash: Nvidia-built open weights at $0.105 a million</h2>
-<div style="display:flex;flex-wrap:wrap;gap:8px;margin:0 0 14px;">
-<span style="background:#0f172a;color:#fff;padding:6px 12px;border-radius:999px;font-size:13px;font-weight:700;">Dec 17 preview</span>
-<span style="background:#e2e8f0;color:#0f172a;padding:6px 12px;border-radius:999px;font-size:13px;font-weight:700;">Nano 95B / 7B active</span>
-<span style="background:#e2e8f0;color:#0f172a;padding:6px 12px;border-radius:999px;font-size:13px;font-weight:700;">Flash 422B / 24B active</span>
-<span style="background:#e2e8f0;color:#0f172a;padding:6px 12px;border-radius:999px;font-size:13px;font-weight:700;">Flash 40.4 AA Index*</span>
-<span style="background:#e2e8f0;color:#0f172a;padding:6px 12px;border-radius:999px;font-size:13px;font-weight:700;">Nano $0.105 / $0.30 per 1M</span>
-</div>
-<p style="line-height:1.65;margin:0 0 10px;">Mistral previewed the Mistral 5 family on December 17, co-pretrained with NVIDIA and the Nemotron Coalition on Nvidia's DSX AI Factory platform and post-trained by Mistral. Nano (95B total, 7B active) is sized to run on a single Nvidia Hopper GPU; Flash (422B, 24B active) needs a multi-GPU server. Both are open-weight downloads on Hugging Face, live on the Mistral API and OpenRouter, and available to paid Mistral Vibe users &mdash; explicitly labeled previews, with more improvement promised.</p>
-<p style="line-height:1.65;margin:0;">Preview pricing is aggressive: Nano at $0.105 input / $0.30 output per million tokens, Flash at exactly double ($0.21 / $0.60), under the Mistral Ecosystem Open-Weight 5 license, a modified MIT that restricts model hosters and large companies. Mistral reports (*vendor-reported) Flash at 40.4 on the Artificial Analysis Intelligence Index, with the pair holding two of the top five open-weight spots, and 77% on its internal 200-pull-request coding test versus 60% for Mistral Large 4. Europe's open-weight flagship now trains on Nvidia's factory &mdash; and prices like a commodity.</p>
-<p style="margin:12px 0 0;"><a href="https://www.fonearena.com/blog/498997/mistral-5-nano-flash.html" style="color:#2563eb;">Source: FoneArena, &ldquo;Mistral 5 Nano and Flash open-weight AI models unveiled&rdquo; &rarr;</a></p>
-</section>
-
-<section style="background:#ffffff;border-radius:16px;padding:28px;box-shadow:0 4px 24px rgba(15,23,42,.08);margin-bottom:24px;">
-<p style="letter-spacing:.18em;text-transform:uppercase;font-size:12px;color:#dc2626;font-weight:700;margin:0 0 10px;">02 &middot; AI for Science &middot; Anthropic</p>
-<h2 style="color:#0f172a;font-size:26px;line-height:1.2;margin:0 0 12px;">Claude Conjectures: hundreds of biology hypotheses, $100M to test them</h2>
-<p style="line-height:1.65;margin:0 0 10px;">Anthropic launched Claude Conjectures on December 17, an open catalog of several hundred AI-identified biological research candidates mined by thousands of Claude agents from public genomics data over two months, narrowed from tens of thousands of leads. Entries span microbes to animals &mdash; unconventional genetic codes, natural gene editors, an overlooked human brain gene, possible shark smell receptors &mdash; and none is yet confirmed by experiment.</p>
-<p style="line-height:1.65;margin:0;">To close that gap, Anthropic is offering up to $100 million in grants: accepted academic or nonprofit projects get $120,000 in cash plus $100,000 in Claude credits, with reviews starting in January. A companion paper reports preliminary lab evidence for four conjectures, including FRIDGE, a new family of RNA-guided DNA-cutting enzymes, while Anthropic cautions some conjectures &ldquo;will undoubtedly prove false.&rdquo; Generating hypotheses is now cheap; the grant program prices the proof.</p>
-<p style="margin:12px 0 0;"><a href="https://www.reuters.com/science/anthropic-offers-scientists-up-100-million-grants-test-biology-conjectures-2026-12-17/" style="color:#2563eb;">Source: Reuters, &ldquo;Anthropic offers scientists up to $100 million in grants to test biology 'conjectures'&rdquo; (Dec 17) &rarr;</a></p>
-</section>
-
-<section style="background:#ffffff;border-radius:16px;padding:28px;box-shadow:0 4px 24px rgba(15,23,42,.08);margin-bottom:24px;">
-<p style="letter-spacing:.18em;text-transform:uppercase;font-size:12px;color:#dc2626;font-weight:700;margin:0 0 10px;">03 &middot; Real-Time Models &middot; Thinking Machines</p>
-<h2 style="color:#0f172a;font-size:26px;line-height:1.2;margin:0 0 12px;">Inkling Interaction talks while it forks off the work</h2>
-<p style="line-height:1.65;margin:0 0 10px;">Thinking Machines Lab opened a limited preview of Inkling Interaction on December 17, a roughly 410B-parameter model (11.6B active) that handles voice, video, and screen sharing continuously and decides moment by moment whether to interject or stay quiet. Its fork-based parallel decoding lets the main stream keep listening and speaking while short-lived branches call tools or start longer backend sessions, merging results back when they land.</p>
-<p style="line-height:1.65;margin:0;">The lab reports (*vendor-reported) 86.9 on the Artificial Analysis Speech to Speech Index standalone and 87.4 with an Inkling 2 backend, against 86.6 for Gemini 4 Live &mdash; with slower time-to-speak, about 0.55s versus 0.41s. Access is narrow: a free US-only playground for adults, capped at 15 six-minute sessions a day, and a waitlisted developer API with no public pricing. Interactivity inside the model, rather than scaffolding around it, is the bet.</p>
-<p style="margin:12px 0 0;"><a href="https://thequietlistenernews.com/news/thinking-machines-inkling-interaction-limited-preview-december-17-2026" style="color:#2563eb;">Source: The Quiet Listener News, &ldquo;Thinking Machines opens Inkling Interaction preview&rdquo; &rarr;</a></p>
-</section>
-
-<section style="background:#ffffff;border-radius:16px;padding:28px;box-shadow:0 4px 24px rgba(15,23,42,.08);margin-bottom:24px;">
-<p style="letter-spacing:.18em;text-transform:uppercase;font-size:12px;color:#dc2626;font-weight:700;margin:0 0 10px;">04 &middot; Voice API &middot; Meta</p>
-<h2 style="color:#0f172a;font-size:26px;line-height:1.2;margin:0 0 12px;">Muse Realtime Voice opens to developers at $1.41 an hour</h2>
-<p style="line-height:1.65;margin:0 0 10px;">Meta made Muse Realtime Voice &mdash; the speech-to-speech model that already powers voice in Muse &mdash; available to outside developers on December 17 through the Meta Model API, LiveKit, and Pipecat, with more than 200 preset voices. When a request needs real reasoning or tools, the voice model delegates to a text backend in the background and keeps talking, folding the answer into the next turn.</p>
-<p style="line-height:1.65;margin:0;">Meta reports (*vendor-reported, from a private Artificial Analysis evaluation) a score of 87 on the Speech-to-Speech Index at $1.41 per hour of input audio &mdash; $1.20 for voice plus $0.21 of Muse Ember 1.0 tokens. Four models score higher, each at least two and a half times the price. Voice agents are becoming a priced API surface, and Meta is undercutting on cost per conversation.</p>
-<p style="margin:12px 0 0;"><a href="https://allaboutmuse.com/news/muse-realtime-voice-api/" style="color:#2563eb;">Source: All About Muse, &ldquo;Muse Realtime Voice API: Price, Benchmarks, Languages and Features&rdquo; (Dec 17) &rarr;</a></p>
-</section>
-
-<section style="background:#ffffff;border-radius:16px;padding:28px;box-shadow:0 4px 24px rgba(15,23,42,.08);margin-bottom:24px;">
-<p style="letter-spacing:.18em;text-transform:uppercase;font-size:12px;color:#dc2626;font-weight:700;margin:0 0 10px;">05 &middot; Coding Agents &middot; Perplexity</p>
-<h2 style="color:#0f172a;font-size:26px;line-height:1.2;margin:0 0 12px;">Perplexity for Engineering: switch frontier models mid-task</h2>
-<p style="line-height:1.65;margin:0 0 10px;">Perplexity launched Perplexity for Engineering on December 17, a coding agent in its Mac app and a new CLI for macOS and Linux, available to Pro, Max, and Enterprise subscribers. Connected Devices links laptops, workstations, and remote Linux or GPU servers; developers can switch frontier models mid-session or pair one model writing code with another reviewing it, while persistent Teammates agents keep working after the laptop closes.</p>
-<p style="line-height:1.65;margin:0;">Perplexity reports (*vendor-reported) its CLI ranks first on the Artificial Analysis Coding Agent Index v2.1 at 60.2 &mdash; achieved with a two-model setup, Gemini 4 Carbon writing and Claude Opus 5.5 reviewing, so the score evidences orchestration rather than any single model. CEO Aravind Srinivas said 80% of Perplexity's own pull requests ran through the tool by early December. The harness, again, is the product.</p>
-<p style="margin:12px 0 0;"><a href="https://siliconangle.com/2026/12/17/perplexity-moves-into-vibe-coding-with-its-rival-to-claude-code-and-cursor/" style="color:#2563eb;">Source: SiliconANGLE, &ldquo;Perplexity moves into vibe coding with its rival to Claude Code and Cursor&rdquo; (Dec 17) &rarr;</a></p>
-</section>
-
-<section style="background:#ffffff;border-radius:16px;padding:28px;box-shadow:0 4px 24px rgba(15,23,42,.08);margin-bottom:24px;">
-<p style="letter-spacing:.18em;text-transform:uppercase;font-size:12px;color:#dc2626;font-weight:700;margin:0 0 10px;">06 &middot; Health AI &middot; Google DeepMind</p>
-<h2 style="color:#0f172a;font-size:26px;line-height:1.2;margin:0 0 12px;">EmbeddingGemma for Biomedicine: medical search that stays in the building</h2>
-<p style="line-height:1.65;margin:0 0 10px;">Google DeepMind released EmbeddingGemma for Biomedicine on December 17, an open multimodal embedding model that maps medical images, clinical text, and single-cell gene expression profiles into one shared 768-dimensional space for private, offline search, classification, and retrieval. It is modular &mdash; 270M parameters for text only (about 550 MB), 440M for text and images (about 880 MB), with compressed on-device versions starting under 200 MB.</p>
-<p style="line-height:1.65;margin:0;">Google reports (*vendor-reported) it outperforms baselines on 32 of 33 primary biomedical benchmarks in its model card, including 26 of 27 imaging and clinical-text tasks against the nearly twice-as-large MedSigLIP. Weights are on Hugging Face, the Gemini platform, and Kaggle under HAI-DEF terms. The pitch is privacy by architecture: patient data never has to leave the hospital network.</p>
-<p style="margin:12px 0 0;"><a href="https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/" style="color:#2563eb;">Source: Google DeepMind, &ldquo;Introducing EmbeddingGemma for Biomedicine&rdquo; (Dec 17) &rarr;</a></p>
-</section>
-
-<section style="background:#ffffff;border-radius:16px;padding:28px;box-shadow:0 4px 24px rgba(15,23,42,.08);margin-bottom:24px;">
-<p style="letter-spacing:.18em;text-transform:uppercase;font-size:12px;color:#dc2626;font-weight:700;margin:0 0 10px;">07 &middot; Image Models &middot; Tencent</p>
-<h2 style="color:#0f172a;font-size:26px;line-height:1.2;margin:0 0 12px;">Hy Image 3.5 ships transparent cutouts at 0.20 yuan a 2K image</h2>
-<p style="line-height:1.65;margin:0 0 10px;">Tencent released the official version of Hy Image 3.5 on December 17, moving its Hunyuan image model out of September preview. It accepts up to five reference images, outputs up to 2K, and adds three production features: transparent generation with alpha-channel assets and separated layers, matched image sets with a unified style and subject, and visual references that let users mark the area to edit with a box, brush stroke, or arrow.</p>
-<p style="line-height:1.65;margin:0;">On the Tencent Cloud API, a 2K image costs 0.20 yuan (about $0.03), charged only for output images. Tencent reports (*vendor-reported) more than 30% overall improvement over the preview in internal blind testing with hundreds of designers. The contest is shifting from one impressive picture to finishing design work &mdash; clean edges, consistent sets, circled edits &mdash; at commodity prices.</p>
-<p style="margin:12px 0 0;"><a href="https://testedintelligence.com/tencent-hy-image-3-5/" style="color:#2563eb;">Source: Tested Intelligence, &ldquo;Tencent Hy Image 3.5 Is Live&rdquo; (Dec 17) &rarr;</a></p>
-</section>
-
-<section style="background:#ffffff;border-radius:16px;padding:28px;box-shadow:0 4px 24px rgba(15,23,42,.08);margin-bottom:24px;">
-<p style="letter-spacing:.18em;text-transform:uppercase;font-size:12px;color:#dc2626;font-weight:700;margin:0 0 10px;">08 &middot; Media Models &middot; ElevenLabs</p>
-<h2 style="color:#0f172a;font-size:26px;line-height:1.2;margin:0 0 12px;">Eleven Lipsync makes dubbed video move its mouth</h2>
-<p style="line-height:1.65;margin:0 0 10px;">ElevenLabs released Eleven Lipsync on December 17, its first lip-sync model: supply a source video and a new audio track, and each active speaker's mouth matches the new words while listeners and reaction shots keep their original expressions. It is available in ElevenAPI, ElevenCreative, and the ElevenLabs hosted MCP server, pairing with Eleven Dubbing v2.5 for a single-API localization stack.</p>
-<p style="line-height:1.65;margin:0;">The disclosed limit is timing: the model changes the mouth, not the length of the video, so translated scripts still need timing discipline, and ElevenLabs published no pricing or benchmarks at launch. Removing the most visible tell of AI dubbing &mdash; mismatched mouths &mdash; without a reshoot is the prize; the missing numbers are the caveat.</p>
-<p style="margin:12px 0 0;"><a href="https://testedintelligence.com/elevenlabs-eleven-lipsync/" style="color:#2563eb;">Source: Tested Intelligence, &ldquo;ElevenLabs Launches Eleven Lipsync&rdquo; (Dec 17) &rarr;</a></p>
 </section>
 
 <p style="text-align:center;font-style:italic;color:#64748b;margin:24px 0 0;">by Your Tech Sommelier</p>
@@ -2591,7 +2581,7 @@
     }
 
     let currentIssue = '2026-12-24';
-    let currentAiIssue = '2026-12-23';
+    let currentAiIssue = '2026-12-24';
     let currentSection = 'hardware';
 
     function renderHardwareIssue(key) {
@@ -2651,12 +2641,12 @@
       const isWeeklyNov06 = key === 'weekly-2026-11-06';
       const isWeeklyOct30 = key === 'weekly-2026-10-30';
       const isWeeklyOct23 = key === 'weekly-2026-10-23';
+      const isDec24 = key === '2026-12-24';
       const isDec23 = key === '2026-12-23';
       const isDec22 = key === '2026-12-22';
       const isDec21 = key === '2026-12-21';
       const isDec20 = key === '2026-12-20';
       const isDec19 = key === '2026-12-19';
-      const isDec18 = key === '2026-12-18';
       $('#aiTrendWeeklyDec18').hidden = !isWeeklyDec18;
       $('#aiTrendWeeklyDec11').hidden = !isWeeklyDec11;
       $('#aiTrendWeeklyDec04').hidden = !isWeeklyDec04;
@@ -2667,13 +2657,16 @@
       $('#aiTrendWeeklyNov06').hidden = !isWeeklyNov06;
       $('#aiTrendWeeklyOct30').hidden = !isWeeklyOct30;
       $('#aiTrendWeeklyOct23').hidden = !isWeeklyOct23;
+      $('#aiTrendDailyDec24').hidden = !isDec24;
       $('#aiTrendDailyDec23').hidden = !isDec23;
       $('#aiTrendDailyDec22').hidden = !isDec22;
       $('#aiTrendDailyDec21').hidden = !isDec21;
       $('#aiTrendDailyDec20').hidden = !isDec20;
       $('#aiTrendDailyDec19').hidden = !isDec19;
-      $('#aiTrendDailyDec18').hidden = !isDec18;
-      if (isDec23) {
+      if (isDec24) {
+        $('#issueDate').textContent = 'Thursday, December 24, 2026';
+        $('#storyCount').textContent = '8 stories';
+      } else if (isDec23) {
         $('#issueDate').textContent = 'Wednesday, December 23, 2026';
         $('#storyCount').textContent = '7 stories';
       } else if (isDec22) {
@@ -2688,9 +2681,6 @@
       } else if (isDec19) {
         $('#issueDate').textContent = 'Saturday, December 19, 2026';
         $('#storyCount').textContent = '7 stories';
-      } else if (isDec18) {
-        $('#issueDate').textContent = 'Friday, December 18, 2026';
-        $('#storyCount').textContent = '8 stories';
       } else if (isWeeklyDec18) {
         $('#issueDate').textContent = 'Week of December 18, 2026';
         $('#storyCount').textContent = '9 stories';
@@ -2753,12 +2743,12 @@
       $('#aiTrendWeeklyNov06').hidden = true;
       $('#aiTrendWeeklyOct30').hidden = true;
       $('#aiTrendWeeklyOct23').hidden = true;
+      $('#aiTrendDailyDec24').hidden = true;
       $('#aiTrendDailyDec23').hidden = true;
       $('#aiTrendDailyDec22').hidden = true;
       $('#aiTrendDailyDec21').hidden = true;
       $('#aiTrendDailyDec20').hidden = true;
       $('#aiTrendDailyDec19').hidden = true;
-      $('#aiTrendDailyDec18').hidden = true;
       $('#navHardware').hidden = !isHardware;
       $('#navLlm').hidden = !isLlm;
       if (isLlm) {
