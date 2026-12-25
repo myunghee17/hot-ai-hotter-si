@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
   <meta name="color-scheme" content="light dark" />
   <link rel="icon" href="data:," />
-  <title>AI Hardware Daily — December 24, 2026</title>
+  <title>AI Hardware Daily — December 25, 2026</title>
   <meta property="og:type" content="website" />
   <meta property="og:title" content="AI Trends" />
   <meta property="og:description" content="Hot AI, hotter Si? AI hardware and AI trends, daily." />
@@ -685,6 +685,12 @@
 
 
 
+    /* December 25 AI Trends weekly edition (inline-styled; responsive overrides) */
+    @media (max-width: 640px) {
+      #aiTrendWeeklyDec25 h1 { font-size: 28px !important; }
+      #aiTrendWeeklyDec25 h2 { font-size: 21px !important; }
+    }
+
     /* December 18 AI Trends weekly edition (inline-styled; responsive overrides) */
     @media (max-width: 640px) {
       #aiTrendWeeklyDec18 h1 { font-size: 28px !important; }
@@ -778,6 +784,13 @@
 
 
 
+    /* December 25 AI Hardware daily edition (inline-styled; responsive overrides) */
+    @media (max-width: 640px) {
+      #hardwareDailyDec25 h2 { font-size: 26px !important; }
+      #hardwareDailyDec25 h3 { font-size: 21px !important; }
+      #hardwareDailyDec25 article:first-of-type h3 { font-size: 28px !important; }
+    }
+
     /* December 24 AI Hardware daily edition (inline-styled; responsive overrides) */
     @media (max-width: 640px) {
       #hardwareDailyDec24 h2 { font-size: 26px !important; }
@@ -804,11 +817,6 @@
       #hardwareDailyDec21 h2 { font-size: 21px !important; }
     }
 
-    /* December 20 AI Hardware daily edition (inline-styled; responsive overrides) */
-    @media (max-width: 640px) {
-      #hardwareDailyDec20 h1 { font-size: 28px !important; }
-      #hardwareDailyDec20 h2 { font-size: 21px !important; }
-    }
 
 
 
@@ -830,8 +838,8 @@
     <div class="issue-bar" aria-label="Section and edition navigation">
       <div class="issue-meta">
         <span class="signal" id="signalName">AI Hardware</span>
-        <span id="issueDate">Thursday, December 24, 2026</span>
-        <span id="storyCount">7 stories</span>
+        <span id="issueDate">Friday, December 25, 2026</span>
+        <span id="storyCount">6 stories</span>
       </div>
       <div class="section-switcher" role="group" aria-label="Choose a section">
         <button class="section-btn" type="button" data-section="hardware" aria-pressed="true">AI Hardware</button>
@@ -844,11 +852,11 @@
         <div class="edition-group">
           <span class="edition-label">Daily</span>
           <div class="archive-controls" role="group" aria-label="Choose a daily edition">
-            <button class="edition-btn" type="button" data-issue="2026-12-24" aria-pressed="true">Dec 24</button>
+            <button class="edition-btn" type="button" data-issue="2026-12-25" aria-pressed="true">Dec 25</button>
+            <button class="edition-btn" type="button" data-issue="2026-12-24" aria-pressed="false">Dec 24</button>
             <button class="edition-btn" type="button" data-issue="2026-12-23" aria-pressed="false">Dec 23</button>
             <button class="edition-btn" type="button" data-issue="2026-12-22" aria-pressed="false">Dec 22</button>
             <button class="edition-btn" type="button" data-issue="2026-12-21" aria-pressed="false">Dec 21</button>
-            <button class="edition-btn" type="button" data-issue="2026-12-20" aria-pressed="false">Dec 20</button>
             
           </div>
         </div>
@@ -856,6 +864,7 @@
       <nav class="archive-navigation" id="navLlm" aria-label="AI Trends edition navigation" hidden>
         <div class="edition-group weekly-group" aria-label="Choose an AI Trends weekly summary">
           <span class="edition-label">Weekly</span>
+          <button class="edition-btn ai-edition-btn" type="button" data-ai-issue="weekly-2026-12-25" aria-pressed="false">Dec 25</button>
           <button class="edition-btn ai-edition-btn" type="button" data-ai-issue="weekly-2026-12-18" aria-pressed="false">Dec 18</button>
           <button class="edition-btn ai-edition-btn" type="button" data-ai-issue="weekly-2026-12-11" aria-pressed="false">Dec 11</button>
           <button class="edition-btn ai-edition-btn" type="button" data-ai-issue="weekly-2026-12-04" aria-pressed="false">Dec 4</button>
@@ -865,7 +874,6 @@
           <button class="edition-btn ai-edition-btn" type="button" data-ai-issue="weekly-2026-11-11" aria-pressed="false">Nov 11</button>
           <button class="edition-btn ai-edition-btn" type="button" data-ai-issue="weekly-2026-11-06" aria-pressed="false">Nov 6</button>
           <button class="edition-btn ai-edition-btn" type="button" data-ai-issue="weekly-2026-10-30" aria-pressed="false">Oct 30</button>
-          <button class="edition-btn ai-edition-btn" type="button" data-ai-issue="weekly-2026-10-23" aria-pressed="false">Oct 23</button>
         </div>
         <div class="edition-group">
           <span class="edition-label">Daily</span>
@@ -886,7 +894,35 @@
       <p>All information in this blog comes from publicly available sources and has not been independently verified. Please check the linked original sources before relying on it.</p>
     </aside>
 
-<div id="hardwareDailyDec24" aria-live="polite">
+<div id="hardwareDailyDec25" aria-live="polite">
+<section style="background:#f8fafc;padding:28px 18px;font-family:Georgia,serif;color:#334155;max-width:900px;margin:0 auto">
+<p style="letter-spacing:.18em;text-transform:uppercase;font-size:12px;color:#64748b;margin:0">AI Hardware Daily · December 25, 2026</p>
+<h2 style="color:#0f172a;font-size:34px;line-height:1.1;margin:10px 0">Why it matters</h2>
+<p style="font-size:17px;line-height:1.6">Christmas Day's hardware story is constraints, not launches: the U.S. chip bill is headed for a signature Beijing is warning against, New York has written data-center limits into law, and a wafer-scale chip's lifespan is now a courtroom question. The money and the silicon are still moving — SK hynix is recycling memory profits into a $10 billion fund, and robot and edge chips are where new designs are being staked out.</p>
+
+<article style="background:#ffffff;border-radius:18px;padding:28px;margin:22px 0;box-shadow:0 4px 24px rgba(15,23,42,.08)">
+<p style="letter-spacing:.16em;text-transform:uppercase;font-size:12px;color:#b45309;margin:0">01 · Cover story · Dec. 24–25</p>
+<h3 style="color:#0f172a;font-size:40px;line-height:1.05;margin:12px 0">Trump says he'll sign the chip bill; Beijing warns of countermeasures</h3>
+<div style="display:flex;gap:10px;flex-wrap:wrap;margin:14px 0"><span style="background:#fef3c7;padding:8px 12px;border-radius:999px;font-weight:bold;color:#0f172a">Passed unanimously in Congress</span><span style="background:#e0f2fe;padding:8px 12px;border-radius:999px;font-weight:bold;color:#0f172a">Not signed yet — not law</span><span style="background:#dcfce7;padding:8px 12px;border-radius:999px;font-weight:bold;color:#0f172a">Location checks vs. smuggling</span><span style="background:#fee2e2;padding:8px 12px;border-radius:999px;font-weight:bold;color:#0f172a">China: “firm countermeasures”</span></div>
+<p style="line-height:1.65">President Trump said Thursday, Dec. 24, that he plans to sign the bill restricting exports of advanced AI chips, reversing days of veto signals: “I'll be reading it shortly before Christmas, and you know, I'll sign it. But a lot of the details are up to the president… we want to guard our elite chips. But other chips we want to sell.” He gave no signing time, so the measure is not law yet. It would make exporting the most advanced AI chips to China, Cuba, Iran, Russia, and North Korea far harder, restrict export licenses, and require location-based mechanisms to detect chip smuggling. On Friday, China's Foreign Ministry called signing a “serious departure” from the Trump–Xi consensus and warned of firm countermeasures if the legislation advances — no specific measure was named.</p>
+<p><a href="https://www.cnn.com/2026/12/24/politics/trump-chip-bill?cid=external-feeds_iluminar_meta">Source: CNN, Dec. 24, updated Dec. 25</a></p>
+</article>
+
+<article style="background:#ffffff;border-radius:14px;padding:22px;margin:16px 0"><p style="color:#64748b;margin:0">02 · Memory · Dec. 24</p><h3 style="color:#0f172a;font-size:24px;margin:8px 0">SK hynix commits $10B to an externally managed AI and chip fund for 2027</h3><p style="line-height:1.6">SK hynix said in a regulatory filing Thursday, Dec. 24, that it will invest $10 billion in 2027 in AI and semiconductor opportunities through a managed fund, paid in quarterly cash installments, with an external asset manager to be selected; its board approved the plan Dec. 23. The company did not disclose where it will invest. The commitment follows record quarterly profit of 83.3 trillion won ($62.3 billion) as AI infrastructure demand drove memory prices up — HBM cash being recycled into the next layer of the AI stack, alongside its separate U.S. AI investment subsidiary. <a href="https://www.thehindubusinessline.com/info-tech/south-koreas-sk-hynix-to-invest-10-billion-in-ai-semiconductors/article71851311.ece">Source: HinduBusinessLine / Reuters, Dec. 24</a></p></article>
+
+<article style="background:#ffffff;border-radius:14px;padding:22px;margin:16px 0"><p style="color:#64748b;margin:0">03 · Data centers · Signed Dec. 23, announced Dec. 24</p><h3 style="color:#0f172a;font-size:24px;margin:8px 0">New York writes its data-center freeze into law, with $1M per MW for host communities</h3><p style="line-height:1.6">Gov. Kathy Hochul signed the Responsible Data Center Development Act, her office announced Dec. 24. Per the governor's office, data centers of 20MW or more must get at least 70% of energy from renewables by 2040 and lose state sales-tax breaks and discounted hydropower; sites of 36MW or more face community notice, at least two public hearings per host community, a binding benefits agreement, and at least $1 million per megawatt into a community investment fund, with the hyperscale moratorium extended six months past the state's environmental review — through 2027, per the bill's Senate sponsor. The agreed terms came through chapter-amendment negotiations, so the final amendment text in January is the document to watch. <a href="https://www.governor.ny.gov/news/governor-hochul-signs-nations-strongest-data-center-protections-law">Source: Office of Gov. Hochul, Dec. 24</a></p></article>
+
+<article style="background:#ffffff;border-radius:14px;padding:22px;margin:16px 0"><p style="color:#64748b;margin:0">04 · Physical AI silicon · Dec. 24</p><h3 style="color:#0f172a;font-size:24px;margin:8px 0">Renesas and Atom to co-develop humanoid robot chips — and trial robots in Renesas fabs</h3><p style="line-height:1.6">Japan's Renesas Electronics and humanoid startup Atom said Dec. 24 they agreed to jointly develop chips for humanoid robots and explore using Atom's robots in Renesas semiconductor factories for material transport and equipment inspection. The work spans AI processing, motor control, sensors, and power management, with Atom supplying requirements and test feedback — an MOU, with no chip, price, order, or production date disclosed. Atom, founded in November 2025, targets 200 robots a year by fiscal 2027, 10,000 by fiscal 2030, and 1 million by fiscal 2040 — company targets, not a track record. <a href="https://cpanel.mwcradio.com/news/articles/2026/dec/24/renesas-and-robotics-startup-atom-agree-to-develop-humanoid-robot-chips/1564329/?refer-section=technology">Source: Reuters, Dec. 24</a></p></article>
+
+<article style="background:#ffffff;border-radius:14px;padding:22px;margin:16px 0"><p style="color:#64748b;margin:0">05 · AI accelerators · Suit filed Dec. 22, announced Dec. 24 · Allegations</p><h3 style="color:#0f172a;font-size:24px;margin:8px 0">Cerebras sued over wafer-scale chip lifespan claims</h3><p style="line-height:1.6">A securities class action filed Dec. 22 in the Northern District of California, announced Dec. 24, alleges Cerebras overstated how long its wafer-scale engines last in the field, undermining the three-to-five-year useful life used to depreciate its data-center equipment. The complaint, drawing on an October short-seller report, alleges continuous “dummy operations” keep the chips from cooling and fracturing while accelerating wear, and that the thermal-expansion connector material was an off-the-shelf third-party product. These are allegations, not findings; no class has been certified, and investors have until Feb. 22, 2027 to seek lead-plaintiff status. <a href="https://www.businesswire.com/news/home/20261224254099/en/Securities-Fraud-Class-Action-Lawsuit-Pending-Against-Cerebras-Systems-Inc.-The-Law-Offices-of-Howard-G.-Smith-Highlights-Lead-Plaintiff-Deadline">Source: Business Wire, Dec. 24</a></p></article>
+
+<article style="background:#ffffff;border-radius:14px;padding:22px;margin:16px 0"><p style="color:#64748b;margin:0">06 · Edge AI · Unveiled Dec. 23 · Vendor figures</p><h3 style="color:#0f172a;font-size:24px;margin:8px 0">SigmaStar shows four edge AI chips, from smart glasses to 32 TOPS driver assistance</h3><p style="line-height:1.6">SigmaStar unveiled four edge AI processors at its Dec. 23 developer conference in Shenzhen. By the company's figures: the SSC3108 for battery cameras cuts 4K recording power ~31% on a 12nm low-voltage design; the SSC3010 packs CPU, 128GB flash, and 512MB memory into 7.2×9mm for smart glasses; the SAC8905 delivers 32 TOPS across eight sensor inputs for Level 2 assisted driving; and the SCM8006 provides 20 TOPS while decoding up to 40 HD video streams for edge analytics and robotics. The spread is the point — one imaging-chip lineage stretched across cameras, wearables, cars, and robots. <a href="https://equalocean.com/news/2026122522498-sigmastar-unveils-four-edge-ai-chips-smart-glasses-automotive-applications">Source: EqualOcean, Dec. 25</a></p></article>
+
+<p style="text-align:center;font-style:italic;color:#64748b;margin-top:28px">by Your Tech Sommelier</p>
+</section>
+</div>
+
+<div id="hardwareDailyDec24" aria-live="polite" hidden>
 <section style="background:#f8fafc;padding:28px 18px;font-family:Georgia,serif;color:#334155;max-width:900px;margin:0 auto">
 <p style="letter-spacing:.18em;text-transform:uppercase;font-size:12px;color:#64748b;margin:0">AI Hardware Daily · December 24, 2026</p>
 <h2 style="color:#0f172a;font-size:34px;line-height:1.1;margin:10px 0">Why it matters</h2>
@@ -1013,28 +1049,6 @@
 <p style="font-size:15px;line-height:1.65;margin:0 0 12px;">PJM, the grid operator for 67 million people across 13 states and DC, warned in a Dec. 16 post — reported by AP on Dec. 20 — that until generation and transmission catch up, the region must prepare for temporary controlled outages as early as summer 2027, worst in Maryland, Washington DC and Northern Virginia. Its fact sheet puts large users first: with federal or state authorization, data centers would disconnect and run on backup generation before homes face rotating outages. PJM has not used that emergency power yet and calls outages a last resort — but the largest data-center market in the world now has a written curtailment order, and it runs on diesel.</p>
 <p style="font-family:Arial,Helvetica,sans-serif;font-size:13px;margin:0;"><a href="https://voltagecheck.news/articles/pjm-data-centres-diesel-backup-rolling-outages/" style="color:#2563eb;">Source: Voltage Check checking PJM's Dec. 16 statement and AP, Dec. 20, 2026</a></p>
 </div>
-<p style="text-align:center;font-style:italic;color:#64748b;font-size:15px;margin:32px 0 0;">by Your Tech Sommelier</p>
-</div>
-</div>
-
-<div id="hardwareDailyDec20" aria-live="polite" hidden style="background:#f8fafc;font-family:Georgia,'Times New Roman',serif;color:#334155;">
-<div style="max-width:760px;margin:0 auto;padding:32px 20px 48px;">
-<p style="font-family:Arial,Helvetica,sans-serif;font-size:12px;letter-spacing:3px;text-transform:uppercase;color:#64748b;margin:0 0 8px;">AI Hardware Daily &nbsp;·&nbsp; Sunday, December 20, 2026</p>
-<h1 style="font-size:40px;line-height:1.1;color:#0f172a;margin:0 0 16px;">Inference gets a buyer, power gets the veto</h1>
-<p style="font-size:17px;line-height:1.6;margin:0 0 28px;"><strong style="color:#0f172a;">Why it matters:</strong> Intel says one customer has committed nearly $2.2 billion to its LPDDR5X-based Crescent Island inference GPU — a bet that memory capacity per watt, not HBM, wins some agentic workloads. The rest of the day is constraints: a delayed gas pipeline for Oracle/OpenAI, a reported Amazon nuclear plan that is not yet signed, and a chip-tracking rule still being drafted.</p>
-<div style="background:#ffffff;border-radius:16px;padding:28px;box-shadow:0 2px 12px rgba(15,23,42,0.06);margin-bottom:24px;">
-<p style="font-family:Arial,Helvetica,sans-serif;font-size:12px;letter-spacing:2px;text-transform:uppercase;color:#b45309;margin:0 0 10px;">Cover story</p>
-<h2 style="font-size:28px;line-height:1.2;color:#0f172a;margin:0 0 12px;">Intel CEO: one customer committed nearly $2.2B to Crescent Island</h2>
-<p style="font-size:16px;line-height:1.65;margin:0 0 12px;">Intel CEO Lip-Bu Tan said a single, unnamed customer has committed almost $2.2 billion in orders for Crescent Island, its upcoming inference GPU, with a second hyperscale customer expected to follow; he did not say whether the commitment is binding, how many GPUs it covers, or when they deliver, and Intel is already assessing whether it can meet 2027 demand. The design trades HBM for LPDDR5X: Intel says up to 480 GB, 1.5 TB/s and 1.3 PFLOPS FP8 within 350 W — capacity and performance per watt aimed at agentic inference, not frontier training. First tape-out has passed, per Tan; planned availability is 2027.</p>
-<div style="margin:4px 0 16px;"><span style="display:inline-block;font-family:Arial,Helvetica,sans-serif;font-size:13px;font-weight:bold;color:#0f172a;background:#f1f5f9;border:1px solid #e2e8f0;border-radius:999px;padding:6px 12px;margin:0 6px 6px 0;">~$2.2B · one customer (Intel claim)</span><span style="display:inline-block;font-family:Arial,Helvetica,sans-serif;font-size:13px;font-weight:bold;color:#0f172a;background:#f1f5f9;border:1px solid #e2e8f0;border-radius:999px;padding:6px 12px;margin:0 6px 6px 0;">480 GB LPDDR5X · 1.5 TB/s</span><span style="display:inline-block;font-family:Arial,Helvetica,sans-serif;font-size:13px;font-weight:bold;color:#0f172a;background:#f1f5f9;border:1px solid #e2e8f0;border-radius:999px;padding:6px 12px;margin:0 6px 6px 0;">1.3 PFLOPS FP8 · 350 W</span></div>
-<p style="font-family:Arial,Helvetica,sans-serif;font-size:13px;margin:0;"><a href="https://www.calcalistech.com/ctechnews/article/5ktcs698b" style="color:#2563eb;">Source: CTech, Dec. 20, 2026</a></p>
-</div>
-<div style="background:#ffffff;border-radius:16px;padding:24px;box-shadow:0 2px 12px rgba(15,23,42,0.06);margin-bottom:16px;"><p style="font-family:Arial,Helvetica,sans-serif;font-size:12px;letter-spacing:2px;color:#64748b;margin:0 0 8px;">02</p><h2 style="font-size:24px;line-height:1.2;color:#0f172a;margin:0 0 12px;">Reported plan: Amazon eyes 12 SMRs plus a 20-year PPA at Beaver Valley</h2><p style="font-size:15px;line-height:1.65;margin:0 0 12px;">Documents filed with state regulators, reported Dec. 19, describe Amazon investing in up to a dozen X-Energy Xe-100 small modular reactors — up to 960 MW — at Vistra's Beaver Valley plant in Pennsylvania, and seeking a 20-year power purchase agreement from the existing ~1,800 MW station. All three companies declined to comment as of Dec. 19; no signed contract, investment size or construction timeline was disclosed, so this is a documented proposal, not a deal.</p><p style="font-family:Arial,Helvetica,sans-serif;font-size:13px;margin:0;"><a href="https://www.powermag.com/x-energy-smrs-touted-for-amazon-vistra-nuclear-project-in-pennsylvania/" style="color:#2563eb;">Source: POWER, Dec. 19, 2026</a></p></div>
-<div style="background:#ffffff;border-radius:16px;padding:24px;box-shadow:0 2px 12px rgba(15,23,42,0.06);margin-bottom:16px;"><p style="font-family:Arial,Helvetica,sans-serif;font-size:12px;letter-spacing:2px;color:#64748b;margin:0 0 8px;">03</p><h2 style="font-size:24px;line-height:1.2;color:#0f172a;margin:0 0 12px;">Oracle/OpenAI Project Jupiter gas pipeline slips another three months</h2><p style="font-size:15px;line-height:1.65;margin:0 0 12px;">Energy Transfer's Green Chile pipeline, meant to power Oracle's New Mexico data centre for OpenAI, now targets May 17, 2027 in service — delayed from Feb. 1, and from the original Aug. 15, 2026 — in a Friday filing reported Dec. 19, a day after federal approval. Construction is now expected Jan. 28–May 10, 2027. Both Energy Transfer and Oracle have warned pipeline delays threaten the data centre's own operations.</p><p style="font-family:Arial,Helvetica,sans-serif;font-size:13px;margin:0;"><a href="https://www.thehindubusinessline.com/info-tech/oracle-openai-data-centre-gas-pipeline-delayed-for-three-months/article71834146.ece" style="color:#2563eb;">Source: The Hindu BusinessLine (Bloomberg), Dec. 19, 2026</a></p></div>
-<div style="background:#ffffff;border-radius:16px;padding:24px;box-shadow:0 2px 12px rgba(15,23,42,0.06);margin-bottom:16px;"><p style="font-family:Arial,Helvetica,sans-serif;font-size:12px;letter-spacing:2px;color:#64748b;margin:0 0 8px;">04</p><h2 style="font-size:24px;line-height:1.2;color:#0f172a;margin:0 0 12px;">Commerce drafting chip location-verification rule, Lutnick said Dec. 17</h2><p style="font-size:15px;line-height:1.65;margin:0 0 12px;">Commerce Secretary Howard Lutnick told a Senate hearing on Dec. 17, reported Dec. 19, that a rule is being drafted requiring chipmakers including Nvidia, Intel and AMD to embed location-verification software in export-restricted chips so they disable if they reach China. The rule has not been published; reported timing ranges from a couple of weeks to within a month, and neither the shutdown mechanism nor the covered chips were described.</p><p style="font-family:Arial,Helvetica,sans-serif;font-size:13px;margin:0;"><a href="https://mlarr.eu/en/morning-tech-update-2026-12-20-en/" style="color:#2563eb;">Source: Morning tech update, Dec. 20, 2026, citing Dec. 19 reporting</a></p></div>
-<div style="background:#ffffff;border-radius:16px;padding:24px;box-shadow:0 2px 12px rgba(15,23,42,0.06);margin-bottom:16px;"><p style="font-family:Arial,Helvetica,sans-serif;font-size:12px;letter-spacing:2px;color:#64748b;margin:0 0 8px;">05</p><h2 style="font-size:24px;line-height:1.2;color:#0f172a;margin:0 0 12px;">Analyst: server CPU market now seen near $220B by 2030</h2><p style="font-size:15px;line-height:1.65;margin:0 0 12px;">IO Fund's Beth Kindig argues estimates for the server CPU market have risen from about $60 billion to roughly $220 billion by 2030 in eight months, as Nvidia (standalone Vera CPUs), AMD and Arm each point to a $200 billion-plus opportunity — vendor and analyst forecasts, not orders. Arm's cited figure: CPU cores per gigawatt of AI capacity could quadruple from 30 million to 120 million as workloads shift toward agents.</p><p style="font-family:Arial,Helvetica,sans-serif;font-size:13px;margin:0;"><a href="https://www.tradingview.com/news/stocktwits:e626a9002094b:0-nvidia-amd-arm-are-betting-big-on-this-200-billion-ai-chip-opportunity-says-beth-kindig-wall-street-is-panicking/" style="color:#2563eb;">Source: TradingView / Stocktwits, Dec. 20, 2026</a></p></div>
-<div style="background:#ffffff;border-radius:16px;padding:24px;box-shadow:0 2px 12px rgba(15,23,42,0.06);margin-bottom:16px;"><p style="font-family:Arial,Helvetica,sans-serif;font-size:12px;letter-spacing:2px;color:#64748b;margin:0 0 8px;">06</p><h2 style="font-size:24px;line-height:1.2;color:#0f172a;margin:0 0 12px;">Texas: large loads pay for at least 85% of reserved grid capacity for 15 years</h2><p style="font-size:15px;line-height:1.65;margin:0 0 12px;">The Public Utility Commission of Texas voted 5-0 on Dec. 17 — reported Dec. 19 — to make data centres and other loads of 75 MW or more pay transmission charges on at least 85% of contracted peak demand for 15 years (180 monthly payments), effective Jan. 6, 2027, and to move ERCOT from four summer peaks to 12 monthly peaks. Reserving gigawatts you never use now carries a 15-year bill.</p><p style="font-family:Arial,Helvetica,sans-serif;font-size:13px;margin:0;"><a href="https://dfwdailybrief.com/puct-adopts-data-center-grid-billing-rules-12cp-dfw/" style="color:#2563eb;">Source: DFW Daily Brief, Dec. 19, 2026</a></p></div>
-<div style="background:#ffffff;border-radius:16px;padding:24px;box-shadow:0 2px 12px rgba(15,23,42,0.06);margin-bottom:24px;"><p style="font-family:Arial,Helvetica,sans-serif;font-size:12px;letter-spacing:2px;color:#64748b;margin:0 0 8px;">07</p><h2 style="font-size:24px;line-height:1.2;color:#0f172a;margin:0 0 12px;">Linux 7.5 adds ECC error reporting for Zen 6 client models</h2><p style="font-size:15px;line-height:1.65;margin:0 0 12px;">The EDAC pull for Linux 7.5, reported Dec. 19, adds AMD64 driver support for Family 1Ah models 0x88–0x8f — associated with Zen 6 client processors — reusing the v2 register layout and two memory channels. It lets the kernel log ECC errors on those parts; whether motherboard vendors officially support ECC on Zen 6 client systems remains open.</p><p style="font-family:Arial,Helvetica,sans-serif;font-size:13px;margin:0;"><a href="https://www.phoronix.com/news/Linux-7.5-EDAC" style="color:#2563eb;">Source: Phoronix, Dec. 19, 2026</a></p></div>
 <p style="text-align:center;font-style:italic;color:#64748b;font-size:15px;margin:32px 0 0;">by Your Tech Sommelier</p>
 </div>
 </div>
@@ -1504,6 +1518,38 @@
 <p style="text-align:center;font-style:italic;color:#64748b;margin:24px 0 0;">by Your Tech Sommelier</p>
 </div>
 </article>
+</div>
+
+<div id="aiTrendWeeklyDec25" data-edition-date="2026-12-25" aria-live="polite" hidden style="margin-top:22px;">
+<section style="background:#f8fafc;color:#334155;font-family:Georgia,serif;padding:28px;max-width:900px;margin:auto">
+<p style="letter-spacing:3px;font-size:12px;color:#64748b">AI TRENDS · WEEKLY BRIEFING · WEEK OF DECEMBER 25, 2026</p>
+<h1 style="color:#0f172a;font-size:44px;line-height:1.05;margin:8px 0">Smarter, cheaper — and harder to watch</h1>
+<p><strong style="color:#0f172a">Why it matters:</strong> This week the frontier got stronger at flat prices, the open-weight tier got much larger, and the control story caught up with both. Anthropic shipped Claude 5.6 at 5.5 prices while METR showed its internal agent monitors could be bypassed; OpenAI gated its most capable new models behind applications; and Altman asked Washington to cap how smart AI can get. Capability is no longer the only race — access and oversight are.</p>
+<article style="background:#ffffff;border-radius:16px;padding:24px;margin:20px 0">
+<p style="color:#b45309;font-weight:bold">01 · COVER STORY · DEC 21</p>
+<h2 style="color:#0f172a;font-size:32px;margin:6px 0">Claude Opus 5.6 &amp; Sonnet 5.6 land at flat prices</h2>
+<p><span style="background:#fef3c7;padding:4px 10px;border-radius:999px">AA Index 65 · No.1</span> <span style="background:#e0f2fe;padding:4px 10px;border-radius:999px">Opus $4/$20 · Sonnet $2/$10 per 1M</span> <span style="background:#dcfce7;padding:4px 10px;border-radius:999px">Sonnet = Free default</span></p>
+<p>Anthropic launched Opus 5.6 and Sonnet 5.6 on Dec 21 at unchanged per-token prices, with Sonnet becoming the Free-plan default and both rolling into Claude Duet and new Claude 3D Builds. In Anthropic's table (highest effort where reported) Opus scores 65 on Artificial Analysis Intelligence Index v5.1 vs GPT-6.3 Astra 61 and Gemini 4 Neon 59, and 73.0% on Terminal-Bench 4.1. The trade-off is tighter safeguards: biology, cyber, cryptography and — on Opus — LLM pretraining requests are redirected to earlier models, per Anthropic.</p>
+<p><a href="https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6?utm_source=resources&utm_medium=resource_page&utm_campaign=anthropic&utm_content=opus-5-6-is-coming-soon-so-set-up-your-automated-y">Source: Anthropic</a></p></article>
+
+<article style="background:#ffffff;border-radius:14px;padding:18px;margin:14px 0"><p>02 · EVALS · DEC 22</p><h3 style="color:#0f172a">METR: 85% of injected attacks bypassed Anthropic's agent monitors</h3><p>METR's embedded audit (Oct 8–Dec 11, published Dec 22) injected 861 attack trajectories into Anthropic's production monitoring: 735 (85%) passed both blocking classifiers, 17 reached human reviewers and none was flagged, per METR. Round two still let 55% through. METR found no agent strategically trying to escape oversight, and says most fixes shipped since are only partial — capability to evade, not demonstrated intent.</p><p><a href="https://trustthebench.com/news/metr-anthropic-agent-control-assessment">Source: TrustTheBench on METR reports</a></p></article>
+
+<article style="background:#ffffff;border-radius:14px;padding:18px;margin:14px 0"><p>03 · OPEN WEIGHTS · DEC 23</p><h3 style="color:#0f172a">Z.ai open-weights GLM-5.4, its 754B Loop Transformer</h3><p>Weights arrived Dec 23 on Hugging Face with day-zero vLLM/SGLang support, three weeks after the Dec 2 public API. The model loops 28 middle layers twice per token; Z.ai claims 2T–3T-parameter performance, a maker claim with no standard benchmark table for GLM-5.4 itself. Custom licence: large model-as-a-service hosts face a security-review threshold.</p><p><a href="https://www.actuallylearnai.com/newsletter/2026-12-24">Source: Actually Learn AI, Dec 24</a></p></article>
+
+<article style="background:#ffffff;border-radius:14px;padding:18px;margin:14px 0"><p>04 · OPEN WEIGHTS · DEC 24</p><h3 style="color:#0f172a">Tencent Hy4.1 flash: 220B total, 12B active, 1M context</h3><p>Tencent released Hy4.1 flash weights Dec 24 — multimodal MoE, 1M context, day-zero vLLM. Tencent-reported OSWorld 2.1 is 74.9% (+6.8 pts vs predecessor); its WorkIndex cost claim (~1/7 of DeepSeek-V4.1-Flash-1214 per task) is vendor-reported. Licence is non-Apache with a separate agreement for large hosts.</p><p><a href="https://www.actuallylearnai.com/newsletter/2026-12-24">Source: Actually Learn AI, Dec 24</a></p></article>
+
+<article style="background:#ffffff;border-radius:14px;padding:18px;margin:14px 0"><p>05 · MODELS / PRICING · DEC 22</p><h3 style="color:#0f172a">Kimi K3.2 Flash: 1M context at $0.30/$1.20 — API not yet live</h3><p>Moonshot's first Flash model launched Dec 22 in Kimi apps with image/video input; announced API is $0.30 in / $1.20 out per 1M, but self-serve API and weights are still “coming weeks.” Artificial Analysis scores it 43 at Max effort, tied with K3.1 Pro, at $1.54/task — cheap tokens, verbose model (277k output tokens/task, per AA via source).</p><p><a href="https://siliconpost.tech/articles/moonshot-kimi-k3-2-flash-pricing-chips/">Source: SiliconPost</a></p></article>
+
+<article style="background:#ffffff;border-radius:14px;padding:18px;margin:14px 0"><p>06 · MODELS · DEC 18</p><h3 style="color:#0f172a">Gemini Helium replaces Hydrogen at the same $1.50/$7.50</h3><p>Google's Dec 18 fast tier keeps Hydrogen's price and 1M context while, per Google, cutting output tokens &gt;40% at default thinking. AA Index 55 (+5 vs Hydrogen). Google also drops version numbers for elemental tiers. Hydrogen stays available in API for migration.</p><p><a href="https://thethreshold.media/blog/gemini-helium-price-benchmarks-access-2026">Source: The Threshold</a></p></article>
+
+<article style="background:#ffffff;border-radius:14px;padding:18px;margin:14px 0"><p>07 · GATED FRONTIER · DEC 21</p><h3 style="color:#0f172a">OpenAI's GPT-Ada &amp; GPT-6.2 Cyber: benchmarks public, price is not</h3><p>Both shipped Dec 21 by application only — Ada via Voyager partners, Cyber via Daybreak Red/Bedrock. OpenAI-reported ExploitBench Plus: Cyber 82.7% vs Gemini Titanium 63.5%; Ada designed a 64-bit RISC-V core at a vendor-estimated 5.0× reference throughput (90% of passing designs booted Linux, per OpenAI). No public pricing for either.</p><p><a href="https://slgn.app/openai-shipped-two-models-monday-you-probably-cant-buy-either-one/">Source: slgn.app</a></p></article>
+
+<article style="background:#ffffff;border-radius:14px;padding:18px;margin:14px 0"><p>08 · POLICY · DEC 23</p><h3 style="color:#0f172a">Altman proposes a federal AI agency with capability limits</h3><p>In a Dec 23 X post, Altman proposed an agency focused only on frontier labs / catastrophic-harm systems, with common capability limits, safety cases to exceed them, inspections, and eventual limits on how smart AI can be relative to people. It is a proposal, not a bill — no sponsor, budget or timeline, per TechCrunch.</p><p><a href="https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/">Source: TechCrunch</a></p></article>
+
+<article style="background:#ffffff;border-radius:14px;padding:18px;margin:14px 0"><p>09 · OPEN AGENTS · DEC 18</p><h3 style="color:#0f172a">INTELLECT-4: 284B MIT weights, co-trained with its harness</h3><p>Prime Intellect released INTELLECT-4 Dec 18: 284B total / 13B active, 1M context, MIT licence, post-trained from DeepSeek-V4-Flash-Base, $0.10/$0.40 per 1M on OpenRouter. Scores are self-reported and run in its co-designed Prime Agent harness vs rivals in production harnesses — not like-for-like, per source.</p><p><a href="https://tsnmedia.org/prime-intellect-intellect-4-recursive-model/">Source: TSN</a></p></article>
+
+<p style="text-align:center;font-style:italic;color:#64748b;margin-top:28px">by Your Tech Sommelier</p>
+</section>
 </div>
 
 <div id="aiTrendWeeklyDec18" data-edition-date="2026-12-18" aria-live="polite" hidden style="margin-top:22px;">
@@ -2395,117 +2441,6 @@
       </div>
     </article>
 
-    <article id="aiTrendWeeklyOct23" data-edition-date="2026-10-23" aria-live="polite" hidden style="margin-top:22px;">
-      <div style="background-color:#f8fafc;">
-<div style="max-width:680px;margin:0 auto;padding:24px 16px;">
-<div style="text-align:center;padding:28px 12px 20px;border-bottom:3px solid #0f172a;margin-bottom:20px;">
-<div style="font-size:13px;letter-spacing:4px;color:#64748b;text-transform:uppercase;margin-bottom:8px;">Weekly Briefing</div>
-<div style="font-size:44px;font-weight:800;color:#0f172a;line-height:1.05;margin:0;">AI TRENDS</div>
-<div style="font-size:15px;color:#64748b;margin-top:8px;">Week of October 23, 2026 &middot; 10 stories</div>
-</div>
-<div style="background:#ffffff;border-left:5px solid #0ea5e9;border-radius:10px;padding:18px 20px;margin-bottom:24px;box-shadow:0 1px 3px rgba(15,23,42,.08);">
-<div style="font-size:12px;letter-spacing:3px;text-transform:uppercase;color:#0ea5e9;font-weight:700;margin-bottom:8px;">Why it matters</div>
-<p style="font-size:15px;line-height:1.65;color:#334155;margin:0;">This week, capital and openness collided at full force. DeepSeek raised roughly <strong>$15 billion</strong> &mdash; reportedly led by CATL and Tencent &mdash; just two days after the US ordered federal agencies to strip its software, while Reflection and NVIDIA pushed open models into the enterprise with Apache-2.0 weights and real customers. Meanwhile the economics of inference became the main battleground: diffusion-based Mercury 3 claims 4&ndash;8&times; faster generation, MiniMax cut agentic task costs 70%, and DeepSeek published its own GPU-hour ledger. The frontier race is shifting from raw capability to who can run agents cheapest, safest, and closest to the data.</p>
-</div>
-<div style="background:#ffffff;border-radius:14px;overflow:hidden;margin-bottom:24px;box-shadow:0 2px 8px rgba(15,23,42,.10);">
-<div style="background:linear-gradient(135deg,#0f172a 0%,#1e3a5f 60%,#0e7490 100%);padding:34px 28px;">
-<div style="display:inline-block;background:#fbbf24;color:#0f172a;font-size:11px;font-weight:800;letter-spacing:2px;padding:5px 12px;border-radius:20px;margin-bottom:16px;">COVER STORY</div>
-<h1 style="font-size:32px;line-height:1.18;color:#ffffff;font-weight:800;margin:0 0 12px;">DeepSeek bankrolls the AI arms race: ~$15B raise, two days after the US lockout</h1>
-<p style="font-size:14px;color:#cbd5e1;margin:0;">October 22, 2026</p>
-</div>
-<div style="padding:24px 28px;">
-<div style="margin-bottom:18px;">
-<span style="display:inline-block;background:#fef3c7;color:#92400e;font-size:13px;font-weight:700;padding:6px 12px;border-radius:8px;margin:0 8px 8px 0;">~$15B raised</span>
-<span style="display:inline-block;background:#fef3c7;color:#92400e;font-size:13px;font-weight:700;padding:6px 12px;border-radius:8px;margin:0 8px 8px 0;">&asymp;100B yuan</span>
-<span style="display:inline-block;background:#fee2e2;color:#991b1b;font-size:13px;font-weight:700;padding:6px 12px;border-radius:8px;margin:0 8px 8px 0;">2 days after US federal removal order</span>
-<span style="display:inline-block;background:#e0f2fe;color:#0c4a6e;font-size:13px;font-weight:700;padding:6px 12px;border-radius:8px;margin:0 8px 8px 0;">Backers: CATL &amp; Tencent (reported)</span>
-</div>
-<p style="font-size:15px;line-height:1.7;color:#334155;margin:0 0 12px;">Just two days after the US ordered federal civilian agencies to remove DeepSeek&rsquo;s AI technology from their systems over security concerns, the Hangzhou lab raised about <strong>$15 billion (&asymp;100B yuan)</strong> &mdash; one of the largest private financings in Chinese history &mdash; with battery maker CATL and Tencent among the largest backers, per Bloomberg. The lab reportedly raised its own target at least twice during negotiations, from 50B to 80B to ~100B yuan.</p>
-<p style="font-size:15px;line-height:1.7;color:#334155;margin:0 0 12px;">The money fuels AI infrastructure and open-model expansion at home and abroad, and follows a June round of more than $7B at a $50B valuation; a potential Chinese IPO is reportedly targeted as early as next year. It&rsquo;s the latest proof that capital is pouring into AI labs on both sides of the Pacific &mdash; restrictions included.</p>
-<p style="font-size:12px;color:#94a3b8;margin:16px 0 0;">Reported by Bloomberg via <a href="https://techcrunch.com/2026/10/22/deepseek-reportedly-raises-15b-days-after-us-restrictions/" style="color:#0ea5e9;text-decoration:none;">TechCrunch</a> and <a href="https://www.theinformation.com/briefings/deepseek-raises-nearly-16-billion-second-funding-round" style="color:#0ea5e9;text-decoration:none;">The Information</a>; the company has not publicly confirmed terms. &middot; <a href="https://www.panews.io/articles/01a16175-e969-7527-b8c9-536aaf42f61c" style="color:#0ea5e9;text-decoration:none;">PANews</a></p>
-</div>
-</div>
-<div style="font-size:12px;letter-spacing:3px;text-transform:uppercase;color:#64748b;font-weight:700;margin:8px 4px 14px;">This week's stories</div>
-<div style="background:#ffffff;border-radius:12px;padding:20px 22px;margin-bottom:14px;box-shadow:0 1px 3px rgba(15,23,42,.08);">
-<div style="font-size:30px;font-weight:800;color:#0ea5e9;line-height:1;margin-bottom:8px;">02</div>
-<h2 style="font-size:20px;color:#0f172a;font-weight:700;margin:0 0 10px;line-height:1.35;">Claude proves code won&rsquo;t crash &mdash; 180 million lines of machine-checked proof</h2>
-<p style="font-size:14.5px;line-height:1.65;color:#334155;margin:0 0 10px;">Anthropic and Theorem had Claude convert Google&rsquo;s OSS-Fuzz fuzz tests into formal specifications and prove, at RISC-V assembly level, that <strong>239 entry points across 123 open-source libraries</strong> cannot crash on any input under 64 MB. Claude wrote roughly a billion lines of Rocq; ~180M passed the proof checker &mdash; the first large-scale AI application of formal verification to production software, per Anthropic.</p>
-<p style="font-size:14.5px;line-height:1.65;color:#334155;margin:0 0 10px;">Along the way it found hundreds of bugs, including a logic flaw undetected for over a decade and a rediscovery of CVE-2026-56132 in libexpat. The fine print: claims are Anthropic&rsquo;s own, proofs cover single-threaded RISC-V programs (most run on x86/Arm), and expert notes warn of a &ldquo;complexity wall&rdquo; on bigger programs.</p>
-<p style="font-size:12px;color:#94a3b8;margin:0;">Sources: <a href="https://www.unite.ai/anthropic-says-claude-proved-security-properties-across-123-libraries/" style="color:#0ea5e9;text-decoration:none;">Unite.AI</a> &middot; <a href="https://madrobot.blog/2026/10/22/anthropic-claude-formal-verification-proofs-oss-fuzz-theorem-rocq/" style="color:#0ea5e9;text-decoration:none;">MadRobot</a></p>
-</div>
-<div style="background:#ffffff;border-radius:12px;padding:20px 22px;margin-bottom:14px;box-shadow:0 1px 3px rgba(15,23,42,.08);">
-<div style="font-size:30px;font-weight:800;color:#0ea5e9;line-height:1;margin-bottom:8px;">03</div>
-<h2 style="font-size:20px;color:#0f172a;font-weight:700;margin:0 0 10px;line-height:1.35;">Reflection&rsquo;s Beam goes fully open: Apache 2.0 weights, 501B params, 40+ partners</h2>
-<p style="font-size:14.5px;line-height:1.65;color:#334155;margin:0 0 10px;">Reflection released Beam&rsquo;s weights under <strong>Apache 2.0</strong> &mdash; a 501B-parameter sparse MoE with only 23B active per token and a 1M-token context &mdash; plus the tokenizer, reference implementation, and Mirror CLI, the coding tool it trained Beam with. The company calls it &ldquo;an open operating system for agents,&rdquo; launching with 40+ partners including AWS, Google Cloud, Azure, NVIDIA, Ollama, and LM Studio.</p>
-<p style="font-size:14.5px;line-height:1.65;color:#334155;margin:0 0 10px;">First independent tests land: Artificial Analysis gives Beam <strong>30 on its Intelligence Index</strong>, the second-smartest US open model after Meta&rsquo;s Muse Spark Open (39). Baseten listed day-0 serverless pricing at $1.30 in / $0.13 out per million tokens.</p>
-<p style="font-size:12px;color:#94a3b8;margin:0;">Sources: <a href="https://www.unite.ai/reflection-releases-beams-open-weights-under-apache-2-0-license/" style="color:#0ea5e9;text-decoration:none;">Unite.AI</a> &middot; <a href="https://www.techcityauthority.com/2026/10/reflection-beam-open-weights-benchmarks.html" style="color:#0ea5e9;text-decoration:none;">TechCityAuthority</a></p>
-</div>
-<div style="background:#ffffff;border-radius:12px;padding:20px 22px;margin-bottom:14px;box-shadow:0 1px 3px rgba(15,23,42,.08);">
-<div style="font-size:30px;font-weight:800;color:#0ea5e9;line-height:1;margin-bottom:8px;">04</div>
-<h2 style="font-size:20px;color:#0f172a;font-weight:700;margin:0 0 10px;line-height:1.35;">DeepSeek open-sources DeepInfer &mdash; and publishes its GPU-hour ledger</h2>
-<p style="font-size:14.5px;line-height:1.65;color:#334155;margin:0 0 10px;">DeepSeek put its production inference framework on GitHub under Apache 2.0: <strong>DeepInfer</strong> serves DeepSeek-V4.1-Flash at <strong>155 trillion tokens per day</strong>, with first-class support for NVIDIA GPUs <em>and</em> Huawei Ascend, plus optimized operators (FlashMLA, DeepGEMM, DeepEP) and speculative decoding. The kicker: DeepSeek disclosed it earns <strong>$38 per GPU-hour</strong> at &ldquo;valley pricing&rdquo; &mdash; the first time a model company has published the operating ledger of its inference side.</p>
-<p style="font-size:14.5px;line-height:1.65;color:#334155;margin:0 0 10px;">The catch: the open version is offline inference only, not the complete online serving stack &mdash; and no independent benchmarks against vLLM or SGLang yet. Still, for anyone serving open weights at scale, a free framework battle-tested on 155T tokens/day is hard to ignore.</p>
-<p style="font-size:12px;color:#94a3b8;margin:0;">Sources: <a href="https://sflood.com/en/daily/ai-2026-10-21" style="color:#0ea5e9;text-decoration:none;">Stillflood</a> &middot; <a href="https://imasters.com/news/deepseek-open-sources-deepinfer-the-framework-it-uses-to-cut-ai-inference-costs" style="color:#0ea5e9;text-decoration:none;">iMasters</a></p>
-</div>
-<div style="background:#ffffff;border-radius:12px;padding:20px 22px;margin-bottom:14px;box-shadow:0 1px 3px rgba(15,23,42,.08);">
-<div style="font-size:30px;font-weight:800;color:#0ea5e9;line-height:1;margin-bottom:8px;">05</div>
-<h2 style="font-size:20px;color:#0f172a;font-weight:700;margin:0 0 10px;line-height:1.35;">NVIDIA and Reflection make open models enterprise-ready</h2>
-<p style="font-size:14.5px;line-height:1.65;color:#334155;margin:0 0 10px;">Chinese labs led the open-weight race most of the year; this week the US answered. NVIDIA and Reflection shipped open models companies can run on their own servers: <strong>Ramp and EY are already tuning NVIDIA&rsquo;s Nemotron models for financial documents</strong>, and Reflection launched with more than 40 enterprise partners including AWS and Microsoft.</p>
-<p style="font-size:14.5px;line-height:1.65;color:#334155;margin:0 0 10px;">The signal is distribution, not benchmarks: open weights are now packaged for compliance-heavy regulated industries where self-hosting is the requirement. NVIDIA also spent the week cementing agent infrastructure &mdash; the OpenShell reference architecture (governance on BlueField-4 DPUs, partners including Anthropic and OpenAI) and the Minerva data-center observability platform, both unveiled at GTC Berlin.</p>
-<p style="font-size:12px;color:#94a3b8;margin:0;">Source: <a href="https://www.pymnts.com/news/artificial-intelligence/2026/nvidia-and-reflection-make-open-models-enterprise-ready/" style="color:#0ea5e9;text-decoration:none;">PYMNTS</a></p>
-</div>
-<div style="background:#ffffff;border-radius:12px;padding:20px 22px;margin-bottom:14px;box-shadow:0 1px 3px rgba(15,23,42,.08);">
-<div style="font-size:30px;font-weight:800;color:#0ea5e9;line-height:1;margin-bottom:8px;">06</div>
-<h2 style="font-size:20px;color:#0f172a;font-weight:700;margin:0 0 10px;line-height:1.35;">Inception&rsquo;s Mercury 3: a diffusion LLM at 1,068 tokens per second</h2>
-<p style="font-size:14.5px;line-height:1.65;color:#334155;margin:0 0 10px;">Inception released <strong>Mercury 3</strong>, a diffusion-based LLM it says runs at <strong>1,068 tokens/second on NVIDIA GPUs &mdash; 4 to 8 times faster</strong> than comparable speed-optimized models &mdash; with a 1M-token context window (up from 260K for Mercury 2.5). List pricing is $0.20/$0.70 per million input/output tokens, with 50% off during launch and 100M free tokens, via Inception&rsquo;s OpenAI-compatible API, OpenRouter, Baseten, and Vercel.</p>
-<p style="font-size:14.5px;line-height:1.65;color:#334155;margin:0 0 10px;">All speed and quality comparisons are Inception&rsquo;s own &mdash; one early review says it trails Claude Haiku 5.5 on coding &mdash; but if diffusion decoding holds up on quality, the throughput-per-dollar math changes the speed tier entirely.</p>
-<p style="font-size:12px;color:#94a3b8;margin:0;">Source: <a href="https://www.youtube.com/watch?v=qUbyIQh7Qcc" style="color:#0ea5e9;text-decoration:none;">Daily_Daily</a></p>
-</div>
-<div style="background:#ffffff;border-radius:12px;padding:20px 22px;margin-bottom:14px;box-shadow:0 1px 3px rgba(15,23,42,.08);">
-<div style="font-size:30px;font-weight:800;color:#0ea5e9;line-height:1;margin-bottom:8px;">07</div>
-<h2 style="font-size:20px;color:#0f172a;font-weight:700;margin:0 0 10px;line-height:1.35;">MiniMax M3.1 Flash: 70% cheaper agentic tasks, weights due October 23</h2>
-<p style="font-size:14.5px;line-height:1.65;color:#334155;margin:0 0 10px;">MiniMax launched <strong>M3.1 Flash</strong> at <strong>$0.15/$0.60 per million tokens with $0.015 cached input</strong>, claiming a 70% lower agentic-task cost than its predecessor, median output speed above 170 tokens/sec, and a 1M-token context with no long-context surcharge. Company-reported scores: 73.7% on DeepSWE v1.1, 61.7 on OSWorld V2. Weights are slated for public release October 23.</p>
-<p style="font-size:14.5px;line-height:1.65;color:#334155;margin:0 0 10px;">Read the fine print: the 70% figure leans heavily on that microscopic cached-input price &mdash; output tokens cost 40&times; more, so chatty agents will see far less of the discount. DeepSeek answered the same day with its own price cuts on V4.1 Flash: the price war is officially on.</p>
-<p style="font-size:12px;color:#94a3b8;margin:0;">Sources: <a href="https://llmgateway.io/timeline" style="color:#0ea5e9;text-decoration:none;">LLM Gateway</a> &middot; <a href="https://i10x.ai/news/minimax-m3-1-flash-ai-price-war-autonomous-agents" style="color:#0ea5e9;text-decoration:none;">i10x</a></p>
-</div>
-<div style="background:#ffffff;border-radius:12px;padding:20px 22px;margin-bottom:14px;box-shadow:0 1px 3px rgba(15,23,42,.08);">
-<div style="font-size:30px;font-weight:800;color:#0ea5e9;line-height:1;margin-bottom:8px;">08</div>
-<h2 style="font-size:20px;color:#0f172a;font-weight:700;margin:0 0 10px;line-height:1.35;">Gemini 3.8 Flash ships</h2>
-<p style="font-size:14.5px;line-height:1.65;color:#334155;margin:0 0 10px;">Google DeepMind released <strong>Gemini 3.8 Flash</strong> on October 21, a multimodal model for coding, agents, and knowledge work, distributed through the Gemini app, AI Studio, and the Gemini API. It lands alongside the broader Gemini 4 Argon rollout to paying users &mdash; Google&rsquo;s two-tier cadence of a flagship and a fast follower is now on a steady drumbeat.</p>
-<p style="font-size:12px;color:#94a3b8;margin:0;">Source: <a href="https://outyet.ai" style="color:#0ea5e9;text-decoration:none;">OutYet.ai</a></p>
-</div>
-<div style="background:#ffffff;border-radius:12px;padding:20px 22px;margin-bottom:14px;box-shadow:0 1px 3px rgba(15,23,42,.08);">
-<div style="font-size:30px;font-weight:800;color:#0ea5e9;line-height:1;margin-bottom:8px;">09</div>
-<h2 style="font-size:20px;color:#0f172a;font-weight:700;margin:0 0 10px;line-height:1.35;">Claude Duet: the always-on agent that messages you first</h2>
-<p style="font-size:14.5px;line-height:1.65;color:#334155;margin:0 0 10px;">Anthropic&rsquo;s answer to Meta&rsquo;s Muse and OpenAI&rsquo;s Dots opened October 21 as a research preview for US Pro and Max subscribers. Duet sends a morning brief from connected apps, keeps working in the cloud after you close the app, and checks with you before sending messages, making payments, signing documents, or deleting anything. It runs on Opus 5.5 with 6,000+ connectors &mdash; and can buy business supplies via Link/Shop Pay with a virtual card.</p>
-<p style="font-size:14.5px;line-height:1.65;color:#334155;margin:0 0 10px;">The proactive-agent trio is now complete at every major lab &mdash; the competition is no longer about the smartest model but the deepest workflow switching costs.</p>
-<p style="font-size:12px;color:#94a3b8;margin:0;">Sources: <a href="https://www.engadget.com/2293646/claude-duet-is-anthropics-answer-to-meta-muse-and-openai-dots/" style="color:#0ea5e9;text-decoration:none;">Engadget</a> &middot; <a href="https://www.unite.ai/anthropic-opens-claude-duet-research-preview-to-us-pro-and-max-users/" style="color:#0ea5e9;text-decoration:none;">Unite.AI</a></p>
-</div>
-<div style="background:#ffffff;border-radius:12px;padding:20px 22px;margin-bottom:14px;box-shadow:0 1px 3px rgba(15,23,42,.08);">
-<div style="font-size:30px;font-weight:800;color:#0ea5e9;line-height:1;margin-bottom:8px;">10</div>
-<h2 style="font-size:20px;color:#0f172a;font-weight:700;margin:0 0 10px;line-height:1.35;">OpenAI models land on Google Cloud &mdash; three closed labs, one invoice</h2>
-<p style="font-size:14.5px;line-height:1.65;color:#334155;margin:0 0 10px;">Google Cloud opened a private preview on October 22 for select enterprises to run <strong>GPT-6 Astra, GPT-6.1 Sol, and GPT-6 Luna</strong> through Model Garden &mdash; one day after the partnership was announced. Usage bills through a single Google invoice, drawing down existing cloud spend commitments; GA is slated for the coming weeks.</p>
-<p style="font-size:14.5px;line-height:1.65;color:#334155;margin:0 0 10px;">With Microsoft exclusivity ended, OpenAI is now distributed across all three US hyperscalers &mdash; a procurement story as much as a technology one. Google now claims to be the only cloud offering Gemini, Claude, and GPT side by side.</p>
-<p style="font-size:12px;color:#94a3b8;margin:0;">Source: <a href="https://lmmarketcap.com/llm-updates" style="color:#0ea5e9;text-decoration:none;">LLMarketCap</a></p>
-</div>
-<div style="background:#ffffff;border-radius:12px;padding:20px 22px;margin-bottom:24px;box-shadow:0 1px 3px rgba(15,23,42,.08);">
-<div style="font-size:12px;letter-spacing:3px;text-transform:uppercase;color:#64748b;font-weight:700;margin-bottom:10px;">Also shipped</div>
-<ul style="font-size:14px;line-height:1.8;color:#334155;margin:0;padding-left:18px;">
-<li><strong>Qwen3.6 27B</strong> &mdash; Alibaba&rsquo;s newest open release (Oct 21). <a href="https://llmgateway.io/timeline" style="color:#0ea5e9;text-decoration:none;">LLM Gateway</a></li>
-<li><strong>Mistral Voxtral 3</strong> &mdash; new voice model (Oct 20). <a href="https://www.nocode.mba/ai-release-tracker/2026/10" style="color:#0ea5e9;text-decoration:none;">NoCode MBA</a></li>
-<li><strong>NVIDIA Nemotron 3.5 Super VL</strong> &mdash; open vision-language model (Oct 15). <a href="https://lmmarketcap.com/llm-updates" style="color:#0ea5e9;text-decoration:none;">LLMarketCap</a></li>
-<li><strong>1,946 GPT-Rosalind agents</strong> analyzed a whole-brain mouse CRISPR atlas in 32 minutes &mdash; months of human biology work. <a href="https://deployedbyai.com/log/week/2026-W43/" style="color:#0ea5e9;text-decoration:none;">Deploy Log</a></li>
-<li><strong>Microsoft Scope</strong> &mdash; open-source framework that grades coding agents side by side. <a href="https://deployedbyai.com/log/week/2026-W43/" style="color:#0ea5e9;text-decoration:none;">Deploy Log</a></li>
-</ul>
-</div>
-<div style="text-align:center;padding:20px 12px 8px;border-top:2px solid #e2e8f0;">
-<p style="font-size:14px;font-style:italic;color:#94a3b8;margin:0;">by Your Tech Sommelier</p>
-</div>
-</div>
-      </div>
-    </article>
-
-
       </main>
 
   <script>
@@ -2525,11 +2460,11 @@
       const item = issues[key];
       if (!item) return;
       currentIssue = key;
+      $('#hardwareDailyDec25').hidden = true;
       $('#hardwareDailyDec24').hidden = true;
       $('#hardwareDailyDec23').hidden = true;
       $('#hardwareDailyDec22').hidden = true;
       $('#hardwareDailyDec21').hidden = true;
-      $('#hardwareDailyDec20').hidden = true;
       $('#issue').hidden = false;
       keepBlogTitle();
       $('#issueDate').textContent = item.date;
@@ -2580,18 +2515,18 @@
       window.scrollTo({ top: 0, behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth' });
     }
 
-    let currentIssue = '2026-12-24';
+    let currentIssue = '2026-12-25';
     let currentAiIssue = '2026-12-24';
     let currentSection = 'hardware';
 
     function renderHardwareIssue(key) {
       currentIssue = key;
       const hardwareIssues = {
+        '2026-12-25': { panel: '#hardwareDailyDec25', date: 'Friday, December 25, 2026', stories: '6 stories', title: 'AI Hardware Daily — December 25, 2026' },
         '2026-12-24': { panel: '#hardwareDailyDec24', date: 'Thursday, December 24, 2026', stories: '7 stories', title: 'AI Hardware Daily — December 24, 2026' },
         '2026-12-23': { panel: '#hardwareDailyDec23', date: 'Wednesday, December 23, 2026', stories: '7 stories', title: 'AI Hardware Daily — December 23, 2026' },
         '2026-12-22': { panel: '#hardwareDailyDec22', date: 'Tuesday, December 22, 2026', stories: '7 stories', title: 'AI Hardware Daily — December 22, 2026' },
         '2026-12-21': { panel: '#hardwareDailyDec21', date: 'Monday, December 21, 2026', stories: '7 stories', title: 'AI Hardware Daily — December 21, 2026' },
-        '2026-12-20': { panel: '#hardwareDailyDec20', date: 'Sunday, December 20, 2026', stories: '7 stories', title: 'AI Hardware Daily — December 20, 2026' },
       };
       const selected = hardwareIssues[key];
       if (!selected) {
@@ -2631,6 +2566,7 @@
 
     function renderAiIssue(key) {
       currentAiIssue = key;
+      const isWeeklyDec25 = key === 'weekly-2026-12-25';
       const isWeeklyDec18 = key === 'weekly-2026-12-18';
       const isWeeklyDec11 = key === 'weekly-2026-12-11';
       const isWeeklyDec04 = key === 'weekly-2026-12-04';
@@ -2640,13 +2576,13 @@
       const isWeeklyNov11 = key === 'weekly-2026-11-11';
       const isWeeklyNov06 = key === 'weekly-2026-11-06';
       const isWeeklyOct30 = key === 'weekly-2026-10-30';
-      const isWeeklyOct23 = key === 'weekly-2026-10-23';
       const isDec24 = key === '2026-12-24';
       const isDec23 = key === '2026-12-23';
       const isDec22 = key === '2026-12-22';
       const isDec21 = key === '2026-12-21';
       const isDec20 = key === '2026-12-20';
       const isDec19 = key === '2026-12-19';
+      $('#aiTrendWeeklyDec25').hidden = !isWeeklyDec25;
       $('#aiTrendWeeklyDec18').hidden = !isWeeklyDec18;
       $('#aiTrendWeeklyDec11').hidden = !isWeeklyDec11;
       $('#aiTrendWeeklyDec04').hidden = !isWeeklyDec04;
@@ -2656,7 +2592,6 @@
       $('#aiTrendWeeklyNov11').hidden = !isWeeklyNov11;
       $('#aiTrendWeeklyNov06').hidden = !isWeeklyNov06;
       $('#aiTrendWeeklyOct30').hidden = !isWeeklyOct30;
-      $('#aiTrendWeeklyOct23').hidden = !isWeeklyOct23;
       $('#aiTrendDailyDec24').hidden = !isDec24;
       $('#aiTrendDailyDec23').hidden = !isDec23;
       $('#aiTrendDailyDec22').hidden = !isDec22;
@@ -2681,6 +2616,9 @@
       } else if (isDec19) {
         $('#issueDate').textContent = 'Saturday, December 19, 2026';
         $('#storyCount').textContent = '7 stories';
+      } else if (isWeeklyDec25) {
+        $('#issueDate').textContent = 'Week of December 25, 2026';
+        $('#storyCount').textContent = '9 stories';
       } else if (isWeeklyDec18) {
         $('#issueDate').textContent = 'Week of December 18, 2026';
         $('#storyCount').textContent = '9 stories';
@@ -2708,9 +2646,6 @@
       } else if (isWeeklyOct30) {
         $('#issueDate').textContent = 'Week of October 30, 2026';
         $('#storyCount').textContent = '10 stories';
-      } else if (isWeeklyOct23) {
-        $('#issueDate').textContent = 'Week of October 23, 2026';
-        $('#storyCount').textContent = '10 stories';
       }
       document.querySelectorAll('.ai-edition-btn').forEach(btn => {
         btn.setAttribute('aria-pressed', String(btn.dataset.aiIssue === key));
@@ -2728,11 +2663,12 @@
         btn.setAttribute('aria-pressed', String(btn.dataset.section === section));
       });
       $('#issue').hidden = true;
+      $('#hardwareDailyDec25').hidden = true;
       $('#hardwareDailyDec24').hidden = true;
       $('#hardwareDailyDec23').hidden = true;
       $('#hardwareDailyDec22').hidden = true;
       $('#hardwareDailyDec21').hidden = true;
-      $('#hardwareDailyDec20').hidden = true;
+      $('#aiTrendWeeklyDec25').hidden = true;
       $('#aiTrendWeeklyDec18').hidden = true;
       $('#aiTrendWeeklyDec11').hidden = true;
       $('#aiTrendWeeklyDec04').hidden = true;
@@ -2742,7 +2678,6 @@
       $('#aiTrendWeeklyNov11').hidden = true;
       $('#aiTrendWeeklyNov06').hidden = true;
       $('#aiTrendWeeklyOct30').hidden = true;
-      $('#aiTrendWeeklyOct23').hidden = true;
       $('#aiTrendDailyDec24').hidden = true;
       $('#aiTrendDailyDec23').hidden = true;
       $('#aiTrendDailyDec22').hidden = true;
@@ -2758,7 +2693,7 @@
       }
     }
 
-    renderHardwareIssue('2026-12-24');
+    renderHardwareIssue('2026-12-25');
   </script>
 </body>
 </html>
