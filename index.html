@@ -745,6 +745,12 @@
       #aiTrendWeeklyOct30 h2 { font-size: 21px !important; }
     }
 
+    /* December 26 AI Trends daily edition (inline-styled; responsive overrides) */
+    @media (max-width: 640px) {
+      #aiTrendDailyDec26 h1 { font-size: 28px !important; }
+      #aiTrendDailyDec26 h2 { font-size: 21px !important; }
+    }
+
     /* December 25 AI Trends daily edition (inline-styled; responsive overrides) */
     @media (max-width: 640px) {
       #aiTrendDailyDec25 h1 { font-size: 28px !important; }
@@ -773,12 +779,6 @@
     @media (max-width: 640px) {
       #aiTrendDailyDec21 h1 { font-size: 28px !important; }
       #aiTrendDailyDec21 h2 { font-size: 21px !important; }
-    }
-
-    /* December 20 AI Trends daily edition (inline-styled; responsive overrides) */
-    @media (max-width: 640px) {
-      #aiTrendDailyDec20 h1 { font-size: 28px !important; }
-      #aiTrendDailyDec20 h2 { font-size: 21px !important; }
     }
 
 
@@ -879,12 +879,12 @@
         <div class="edition-group">
           <span class="edition-label">Daily</span>
           <div class="archive-controls" role="group" aria-label="Choose an AI Trends edition">
-            <button class="edition-btn ai-edition-btn" type="button" data-ai-issue="2026-12-25" aria-pressed="true">Dec 25</button>
+            <button class="edition-btn ai-edition-btn" type="button" data-ai-issue="2026-12-26" aria-pressed="true">Dec 26</button>
+            <button class="edition-btn ai-edition-btn" type="button" data-ai-issue="2026-12-25" aria-pressed="false">Dec 25</button>
             <button class="edition-btn ai-edition-btn" type="button" data-ai-issue="2026-12-24" aria-pressed="false">Dec 24</button>
             <button class="edition-btn ai-edition-btn" type="button" data-ai-issue="2026-12-23" aria-pressed="false">Dec 23</button>
             <button class="edition-btn ai-edition-btn" type="button" data-ai-issue="2026-12-22" aria-pressed="false">Dec 22</button>
             <button class="edition-btn ai-edition-btn" type="button" data-ai-issue="2026-12-21" aria-pressed="false">Dec 21</button>
-            <button class="edition-btn ai-edition-btn" type="button" data-ai-issue="2026-12-20" aria-pressed="false">Dec 20</button>
           </div>
         </div>
       </nav>
@@ -1044,6 +1044,10 @@
     </article>
 
 
+
+<div id="aiTrendDailyDec26" class="edition ai-trends-daily" data-date="2026-12-26" aria-live="polite" hidden style="margin-top:22px;">
+<article style="background:#f8fafc;padding:32px 16px;font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif;color:#334155;"><div style="max-width:860px;margin:0 auto;"><p style="text-align:center;letter-spacing:.22em;text-transform:uppercase;font-size:12px;color:#64748b;margin:0 0 8px;">AI Trends Daily &middot; December 26, 2026</p><h1 style="text-align:center;color:#0f172a;font-size:42px;line-height:1.05;margin:0 0 12px;">Open weights, cheaper tokens, agents with keys</h1><p style="text-align:center;font-size:17px;line-height:1.6;max-width:680px;margin:0 auto 20px;">Why it matters: Christmas Day belonged to the layer below the frontier labs &mdash; a 560B MIT-licensed model, a 1M-context Flash API at $0.30/$1.20, and a 1,055-commit inference release. At the same time agents gained real access: to to-do lists via MCP, to other machines over SSH, and, in research, to a formally verified runtime kernel.</p><section style="background:#ffffff;border-radius:16px;padding:28px;box-shadow:0 4px 24px rgba(15,23,42,.08);margin-bottom:24px;"><p style="letter-spacing:.18em;text-transform:uppercase;font-size:12px;color:#dc2626;font-weight:700;margin:0 0 10px;">Cover Story &middot; Open Weights &middot; InclusionAI / Ant Group</p><h2 style="color:#0f172a;font-size:30px;line-height:1.15;margin:0 0 12px;">Ling-3.3-flash: 560B parameters, 25B active, MIT license, 1M context</h2><div style="display:flex;flex-wrap:wrap;gap:8px;margin:0 0 14px;"><span style="background:#0f172a;color:#fff;padding:6px 12px;border-radius:999px;font-size:13px;font-weight:700;">Dec 25, 2026</span><span style="background:#e2e8f0;color:#0f172a;padding:6px 12px;border-radius:999px;font-size:13px;font-weight:700;">560B total / 25B active</span><span style="background:#e2e8f0;color:#0f172a;padding:6px 12px;border-radius:999px;font-size:13px;font-weight:700;">AA Index 41, up 11</span><span style="background:#e2e8f0;color:#0f172a;padding:6px 12px;border-radius:999px;font-size:13px;font-weight:700;">Text + image + video</span></div><p style="line-height:1.65;margin:0 0 10px;">Ant Group&rsquo;s InclusionAI released Ling-3.3-flash on Dec 25 as MIT-licensed open weights: a native multimodal hybrid-linear MoE, 560B total with 25B active per token (8 of 512 routed experts plus one shared), reading text, images and video in a 1M-token context. At the same parameter scale as Ling-3.2-flash, the model card reports 41 on the Artificial Analysis Intelligence Index v5.1.1, up 11 points from 30, with AutomationBench-AA rising 64.4 to 78.7 and hallucination rate falling 34.7% to 20.8% on AA-Omniscience &mdash; vendor-reported figures, with two agent benchmarks disclosed as revised by the team (32 of 87 SkillsBench tasks, 28 of 108 Toolathlon tasks).</p><p style="line-height:1.65;margin:0 0 10px;">The license is genuinely open &mdash; no revenue gate or custom terms &mdash; but the hardware bar is not: day-one SGLang/vLLM recipes call for 8&times; 141GB-class GPUs (H200/B200) or 4&times; GB300 for full context. Open weights at frontier-adjacent scale now arrive on a holiday, with serving recipes attached.</p><p style="margin:0;"><a href="https://huggingface.co/inclusionAI/Ling-3.3-flash" style="color:#2563eb;font-weight:600;">Source: InclusionAI model card, Hugging Face, Dec 25</a></p></section><section style="background:#ffffff;border-radius:14px;padding:22px;box-shadow:0 2px 14px rgba(15,23,42,.06);margin-bottom:16px;"><p style="letter-spacing:.16em;text-transform:uppercase;font-size:11px;color:#64748b;font-weight:700;margin:0 0 8px;">02 &middot; Pricing &middot; Moonshot AI</p><h2 style="color:#0f172a;font-size:22px;line-height:1.2;margin:0 0 10px;">Kimi K3.2 Flash reaches OpenRouter at $0.30 / $1.20 per million</h2><p style="line-height:1.65;margin:0 0 10px;">Moonshot&rsquo;s Kimi K3.2 Flash went live on OpenRouter on Dec 25 (and the Vercel AI Gateway, per reporting): 1M context, native image and video input, $0.30 input and $1.20 output per million tokens, cache reads at $0.006/M &mdash; a 98% cache discount. OpenRouter lists it at 44 on the Artificial Analysis Intelligence Index, 102 tok/s throughput and 1.76s latency. A Flash tier this capable at this price resets what high-volume agent loops should cost.</p><p style="margin:0;"><a href="https://openrouter.ai/moonshotai/kimi-k3.2-flash" style="color:#2563eb;font-weight:600;">Source: OpenRouter model page, released Dec 25</a></p></section><section style="background:#ffffff;border-radius:14px;padding:22px;box-shadow:0 2px 14px rgba(15,23,42,.06);margin-bottom:16px;"><p style="letter-spacing:.16em;text-transform:uppercase;font-size:11px;color:#64748b;font-weight:700;margin:0 0 8px;">03 &middot; Inference &middot; vLLM</p><h2 style="color:#0f172a;font-size:22px;line-height:1.2;margin:0 0 10px;">vLLM v0.36.0: 1,055 commits, Qwen4 MoE, and 1.1&ndash;3.4&times; quantized throughput</h2><p style="line-height:1.65;margin:0 0 10px;">vLLM shipped v0.36.0 on Dec 25 &mdash; 1,055 commits from 427 contributors, 17 days after v0.35.0. It adds Qwen4 MoE across NVIDIA, AMD ROCm and Intel XPU, native Hopper FP8-KV FlashAttention 4, Anthropic&rsquo;s /v1/messages in the Rust frontend, and Humming WNA16 kernels replacing legacy quantized paths at a project-measured 1.1&ndash;3.4&times; end-to-end throughput. Default Docker moves to CUDA 13.2; the removals (gptq_gemm, ExllamaLinearKernel) mean pinned configs need a staging pass before upgrading.</p><p style="margin:0;"><a href="https://github.com/vllm-project/vllm/releases/tag/v0.36.0" style="color:#2563eb;font-weight:600;">Source: vLLM GitHub release v0.36.0, Dec 25</a></p></section><section style="background:#ffffff;border-radius:14px;padding:22px;box-shadow:0 2px 14px rgba(15,23,42,.06);margin-bottom:16px;"><p style="letter-spacing:.16em;text-transform:uppercase;font-size:11px;color:#64748b;font-weight:700;margin:0 0 8px;">04 &middot; Agent Tooling &middot; Cultured Code</p><h2 style="color:#0f172a;font-size:22px;line-height:1.2;margin:0 0 10px;">Things 3.26 gives Claude and ChatGPT official MCP access to your to-dos</h2><p style="line-height:1.65;margin:0 0 10px;">Things 3.26 added official Model Context Protocol support, widely picked up Dec 25: a local Mac MCP server and a beta Things Cloud MCP server for iPhone, iPad and Mac. AI apps can create, schedule, complete and reorganize to-dos and projects directly &mdash; Cultured Code explicitly warns against third-party MCP servers that modify its database, citing corruption and data loss. Personal productivity apps are becoming agent surfaces, with the vendor keeping the keys.</p><p style="margin:0;"><a href="https://culturedcode.com/things/help/mcp/" style="color:#2563eb;font-weight:600;">Source: Cultured Code, Things MCP support page</a></p></section><section style="background:#ffffff;border-radius:14px;padding:22px;box-shadow:0 2px 14px rgba(15,23,42,.06);margin-bottom:16px;"><p style="letter-spacing:.16em;text-transform:uppercase;font-size:11px;color:#64748b;font-weight:700;margin:0 0 8px;">05 &middot; Agents &middot; OpenClaw</p><h2 style="color:#0f172a;font-size:22px;line-height:1.2;margin:0 0 10px;">OpenClaw agents now repair their own automations &mdash; and log into other machines</h2><p style="line-height:1.65;margin:0 0 10px;">OpenClaw 2026.12.21 shipped Dec 25 (1,894 pull requests, 157 contributors, per the project): when a scheduled automation reports a failed check, the agent investigates and fixes it in the original chat, with a later run verifying the repair. Admins can also save an SSH connection so agents run commands on another computer with no OpenClaw install there &mdash; by default every agent with SSH access can use a new machine under a shared remote account, and in Full mode ordinary commands run without approval. Self-repair is gated; remote reach is default-on. Read the defaults before saving a machine.</p><p style="margin:0;"><a href="https://astanahub.com/en/blog/openclaw-2026-12-21-ii-agent-sam-chinit-slomannye-avtomatizatsii-i-rabotaet-s-mashinami-po-ssh" style="color:#2563eb;font-weight:600;">Source: OpenClaw 2026.12.21 release notes, via Astana Hub, Dec 25&ndash;26</a></p></section><section style="background:#ffffff;border-radius:14px;padding:22px;box-shadow:0 2px 14px rgba(15,23,42,.06);margin-bottom:16px;"><p style="letter-spacing:.16em;text-transform:uppercase;font-size:11px;color:#64748b;font-weight:700;margin:0 0 8px;">06 &middot; Research &middot; Shanghai Jiao Tong / Huawei</p><h2 style="color:#0f172a;font-size:22px;line-height:1.2;margin:0 0 10px;">vHarness: a formally verified kernel under the agent harness</h2><p style="line-height:1.65;margin:0 0 10px;">Shanghai Jiao Tong&rsquo;s IPADS lab with Huawei&rsquo;s Fields Lab presented vHarness on Dec 25: a per-session agent-runtime kernel, about 14,000 lines of Rust proved correct with Verus, governing which context, commands, files and tools an agent may touch. The team reports 17,719 upstream tests passing, 63 asynchronous failure scenarios blocked, 440 of 846 historical bugs stopped (52%) at about 1ms added per turn &mdash; team-reported, not independently checked. A verified veriDSH build keeps DeepSeek Harness compatibility. As agents get SSH keys, proof-carrying runtimes stop being academic.</p><p style="margin:0;"><a href="https://khumly.com/news/sjtu-vharness-verified-agent-kernel" style="color:#2563eb;font-weight:600;">Source: Khumly, Dec 26, from the team&rsquo;s Dec 25 paper and release</a></p></section><section style="background:#ffffff;border-radius:14px;padding:22px;box-shadow:0 2px 14px rgba(15,23,42,.06);margin-bottom:16px;"><p style="letter-spacing:.16em;text-transform:uppercase;font-size:11px;color:#64748b;font-weight:700;margin:0 0 8px;">07 &middot; Open Weights &middot; Japan NII</p><h2 style="color:#0f172a;font-size:22px;line-height:1.2;margin:0 0 10px;">An 8B model beats its own 33B predecessor: llm-jp-4.2-8b-thinking</h2><p style="line-height:1.65;margin:0 0 10px;">Japan&rsquo;s National Institute of Informatics released llm-jp-4.2-8b-thinking on Dec 25 under Apache 2.0: 8.59B dense parameters, 65,536-token context, Japanese/English reasoning, with FP8 and GGUF builds and post-training datasets published alongside. NII&rsquo;s own five-category evaluation (knowledge, reasoning, coding, instruction following, agent tasks) puts it at 67.14, up from 55.45 for 4.1-8b and ahead of the previous 33B &mdash; self-reported, and the card notes it is a research model, not for direct production use. Post-training, not scale, did the work.</p><p style="margin:0;"><a href="https://huggingface.co/llm-jp/llm-jp-4.2-8b-thinking" style="color:#2563eb;font-weight:600;">Source: llm-jp model card, Hugging Face, Dec 25</a></p></section><p style="text-align:center;font-style:italic;color:#64748b;margin:24px 0 0;">by Your Tech Sommelier</p></div></article>
+</div>
 
 <div id="aiTrendDailyDec25" class="edition ai-trends-daily" data-date="2026-12-25" aria-live="polite" hidden style="margin-top:22px;">
 <article style="background:#f8fafc;padding:32px 16px;font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif;color:#334155;">
@@ -1387,79 +1391,6 @@
 <p style="margin:12px 0 0;"><a href="https://neuralbrew.ai/en/articles/2026/12/nvidia-noca-open-source-computer-agent-security-controls-osworld/" style="color:#2563eb;">Source: NeuralBrew, &ldquo;NVIDIA releases NOCA under Apache 2.0&rdquo; (Dec 20) &rarr;</a></p>
 </section>
 
-<p style="text-align:center;font-style:italic;color:#64748b;margin:24px 0 0;">by Your Tech Sommelier</p>
-</div>
-</article>
-</div>
-
-<div id="aiTrendDailyDec20" class="edition ai-trends-daily" data-date="2026-12-20" aria-live="polite" hidden style="margin-top:22px;">
-<article style="background:#f8fafc;padding:32px 16px;font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif;color:#334155;">
-<div style="max-width:860px;margin:0 auto;">
-<p style="text-align:center;letter-spacing:.22em;text-transform:uppercase;font-size:12px;color:#64748b;margin:0 0 8px;">AI Trends Daily &middot; December 20, 2026</p>
-<h1 style="text-align:center;color:#0f172a;font-size:42px;line-height:1.05;margin:0 0 12px;">The warehouse behind the tokens</h1>
-<p style="text-align:center;font-size:17px;line-height:1.6;max-width:680px;margin:0 auto 20px;">Why it matters: The day's biggest disclosure was not a model but storage &mdash; DeepSeek opened the system behind a claimed 100 trillion tokens a day. Around it, China stood up a standing AI institution in Shanghai, NVIDIA and Thinking Machines shipped opposite bets on agents, and two safety signals &mdash; a verified-code language and an interpretability chief's resignation &mdash; pointed the same way: proof and monitoring are now the scarce layers.</p>
-<section style="background:#ffffff;border-radius:16px;padding:28px;box-shadow:0 4px 24px rgba(15,23,42,.08);margin-bottom:24px;">
-<p style="letter-spacing:.18em;text-transform:uppercase;font-size:12px;color:#dc2626;font-weight:700;margin:0 0 10px;">Cover Story &middot; AI Infrastructure &middot; DeepSeek</p>
-<h2 style="color:#0f172a;font-size:30px;line-height:1.15;margin:0 0 12px;">DeepSeek opens 3FS vnext: 100 trillion tokens a day, a 100-petabyte KV cache</h2>
-<div style="display:flex;flex-wrap:wrap;gap:8px;margin:0 0 14px;">
-<span style="background:#0f172a;color:#fff;padding:6px 12px;border-radius:999px;font-size:13px;font-weight:700;">Dec 19 &middot; MIT licence</span>
-<span style="background:#e2e8f0;color:#0f172a;padding:6px 12px;border-radius:999px;font-size:13px;font-weight:700;">~1 exbibyte stored (company-reported)</span>
-<span style="background:#e2e8f0;color:#0f172a;padding:6px 12px;border-radius:999px;font-size:13px;font-weight:700;">300 nodes &middot; ~100 PiB SSD cache</span>
-<span style="background:#e2e8f0;color:#0f172a;padding:6px 12px;border-radius:999px;font-size:13px;font-weight:700;">95.0&ndash;97.6% cache hit rates</span>
-</div>
-<p style="line-height:1.65;margin:0 0 10px;">DeepSeek published the vnext branch of 3FS, its Fire-Flyer distributed file system, under the MIT licence on December 19, with a 15-page system paper. New in vnext: erasure coding (a 10+2 scheme in production, disk utilisation above 95%) and a dedicated KVCache client that talks to storage through a chunk API instead of treating cached key-value data as ordinary files.</p>
-<p style="line-height:1.65;margin:0;">The numbers are DeepSeek's own production measurements, with no independent audit: more than 100 trillion tokens a day across training and inference, roughly one exbibyte stored, a dedicated 300-node cache cluster on about 100 pebibytes of SSDs sustaining 6.3 TiB/s average aggregate reads (10.8 peak) at 14.7 ms median latency, and hit rates around 95.0% for V4-Flash and 97.6% for V4-Pro, with entries surviving days. DeepSeek calculates that lifting hit rate from 95% to 99% cuts user input costs roughly 57% &mdash; its arithmetic, on its prices. At long context, storage engineering is pricing policy.</p>
-<p style="margin:12px 0 0;"><a href="https://aifrontierpost.com/articles/deepseek-3fs-vnext-exbibyte-kvcache-dec19/" style="color:#2563eb;">Source: AI Frontier Post, &ldquo;DeepSeek opens the storage behind 100 trillion tokens a day&rdquo; &rarr;</a></p>
-</section>
-<section style="background:#ffffff;border-radius:16px;padding:28px;box-shadow:0 4px 24px rgba(15,23,42,.08);margin-bottom:24px;">
-<p style="letter-spacing:.18em;text-transform:uppercase;font-size:12px;color:#dc2626;font-weight:700;margin:0 0 10px;">02 &middot; AI Governance &middot; WAICO</p>
-<h2 style="color:#0f172a;font-size:26px;line-height:1.2;margin:0 0 12px;">China's WAICO starts work in Shanghai, sovereign models on offer</h2>
-<p style="line-height:1.65;margin:0 0 10px;">The council of the World Artificial Intelligence Cooperation Organization (WAICO) held its first plenary in Shanghai on December 19, adopted its rules of procedure and secretariat regulations, and appointed its first leaders: Ma Zhaoxu as inaugural council chairperson and Dr Chen Jie as founding secretary-general, per Kenya's ICT ministry. China proposed WAICO on July 26, 2025; the founding agreement was signed in Shanghai on July 16, 2026, where it is headquartered.</p>
-<p style="line-height:1.65;margin:0;">Foreign Minister Wang Yi offered members help deploying and training sovereign large models, building datasets and an open-source ecosystem, plus financing, priority training places, and early rollout of the &ldquo;Mazu&rdquo; weather early-warning system. What Saturday did not publish: secretariat staffing, a budget, or a detailed 2027 work programme &mdash; so the institution exists, and its weight is still untested. The next meeting is planned during the 2027 World Artificial Intelligence Conference in Shanghai.</p>
-<p style="margin:12px 0 0;"><a href="https://aifrontierpost.com/articles/waico-shanghai-first-council-chen-jie-sovereign-models-dec19/" style="color:#2563eb;">Source: AI Frontier Post, &ldquo;China's WAICO starts work in Shanghai&rdquo; &rarr;</a></p>
-</section>
-<section style="background:#ffffff;border-radius:16px;padding:28px;box-shadow:0 4px 24px rgba(15,23,42,.08);margin-bottom:24px;">
-<p style="letter-spacing:.18em;text-transform:uppercase;font-size:12px;color:#dc2626;font-weight:700;margin:0 0 10px;">03 &middot; Open Weights &middot; NVIDIA</p>
-<h2 style="color:#0f172a;font-size:26px;line-height:1.2;margin:0 0 12px;">Nemotron Cascade-3: 30B open weights, 3B active, one datacentre GPU</h2>
-<p style="line-height:1.65;margin:0 0 10px;">NVIDIA put Nemotron-Labs Cascade-3-30B-A3B on Hugging Face on December 18: 31.58B parameters total, about 3B active per token, a hybrid 52-layer design (23 Mamba, 23 mixture-of-experts, 6 attention; 128 routed experts, 6 chosen plus one shared), and a 1,048,576-token context limit. It is post-trained on what NVIDIA describes as nearly a million agent environments and tasks, under the OpenMDW 1.1 licence &mdash; open weights, but not Apache 2.0.</p>
-<p style="line-height:1.65;margin:0;">NVIDIA's own model-card table (*vendor-reported, setups vary by model) puts Terminal Bench 2.1 at 85.3, essentially tied with Qwen4-35B-A3B at 85.7, with SWE-Bench Verified 75.7 and DeepSWE v1.1 55.4 trailing Qwen4's 61.8. The BF16 weights total about 63.2 GB; NVIDIA's vLLM recipe serves it on one GPU, with H100, H200 and GB200 as tested hardware and no official quantised checkpoint at launch. A one-card agent worker, with a datacentre-sized download.</p>
-<p style="margin:12px 0 0;"><a href="https://gpujournal.ai/story/nvidia-nemotron-cascade-3-open-weights-dec-19" style="color:#2563eb;">Source: GPUJournal, &ldquo;NVIDIA releases Nemotron Cascade-3&rdquo; (Dec 19) &rarr;</a></p>
-</section>
-<section style="background:#ffffff;border-radius:16px;padding:28px;box-shadow:0 4px 24px rgba(15,23,42,.08);margin-bottom:24px;">
-<p style="letter-spacing:.18em;text-transform:uppercase;font-size:12px;color:#dc2626;font-weight:700;margin:0 0 10px;">04 &middot; Inference &middot; OpenAI &times; Etched</p>
-<h2 style="color:#0f172a;font-size:26px;line-height:1.2;margin:0 0 12px;">OpenAI's models wrote a kernel for an unseen chip: 97% of roofline in 28 hours</h2>
-<p style="line-height:1.65;margin:0 0 10px;">OpenAI said on December 18 that, given only documentation for Etched's architecture and programming model &mdash; which it says were not in its models' training data &mdash; its models built a numerically accurate Kimi-K3 Gated MLA kernel and optimised it to 97% of roofline, an estimate of the workload's performance ceiling, in 28 hours, with cosine similarity above 0.999. That is one kernel near its estimated ceiling, not a whole chip at 97% of maximum speed.</p>
-<p style="line-height:1.65;margin:0;">Starting from expert-optimised baselines, OpenAI reports (*vendor-reported, no independent reproduction) +14.2% Kimi-K3-2.8T prefill throughput per chip in 30 hours, and DeepSeek-V3.1 671B decode gains of 27%, 49% and 116% at concurrency 1, 16 and 256. OpenAI does not name the models used, disclose the compute budget, or give absolute throughput. If kernel bring-up compresses from months to days, the software moat around incumbent platforms gets shallower.</p>
-<p style="margin:12px 0 0;"><a href="https://aifrontierpost.com/articles/openai-etched-kimi-k3-kernel-97-roofline-28-hours-dec18/" style="color:#2563eb;">Source: AI Frontier Post, &ldquo;OpenAI's models wrote a kernel for a chip they'd never seen&rdquo; &rarr;</a></p>
-</section>
-<section style="background:#ffffff;border-radius:16px;padding:28px;box-shadow:0 4px 24px rgba(15,23,42,.08);margin-bottom:24px;">
-<p style="letter-spacing:.18em;text-transform:uppercase;font-size:12px;color:#dc2626;font-weight:700;margin:0 0 10px;">05 &middot; Agent Tooling &middot; Anthropic</p>
-<h2 style="color:#0f172a;font-size:26px;line-height:1.2;margin:0 0 12px;">Rattle: Anthropic's language to prove AI-written code correct to the byte</h2>
-<p style="line-height:1.65;margin:0 0 10px;">Anthropic published Rattle on GitHub on December 17 under Apache 2.0: a Rust-like, dependently-typed language whose functions carry requires/ensures contracts written in AnTT, Anthropic's proof assistant, lowering through verified backends to an x86 Linux executable. Anthropic's stated targets (*vendor-reported goals) are debug builds 10x faster than Rust and under 100 ms edit-to-binary in incremental mode; demos include a verified zlib about 1.5x libdeflate on decompression in a preliminary benchmark.</p>
-<p style="line-height:1.65;margin:0;">Anthropic is blunt about limits: research preview, not maintained, not accepting contributions, not security audited, known holes in both Rattle and AnTT, x86-64 Linux without glibc only, no package registry. On December 19 a developer published three bugs in its verified parser &mdash; the proof matched the specification, and the specification said something slightly different from what its authors probably meant. That gap is the point: contracts still need human review.</p>
-<p style="margin:12px 0 0;"><a href="https://growthengineer.ai/news/anthropic-open-sources-rattle-a-language-that-proves-code-correct-down-to-x86" style="color:#2563eb;">Source: Growth Engineer, &ldquo;Anthropic open-sources Rattle&rdquo; (Dec 19) &rarr;</a></p>
-</section>
-<section style="background:#ffffff;border-radius:16px;padding:28px;box-shadow:0 4px 24px rgba(15,23,42,.08);margin-bottom:24px;">
-<p style="letter-spacing:.18em;text-transform:uppercase;font-size:12px;color:#dc2626;font-weight:700;margin:0 0 10px;">06 &middot; Evals &amp; Safety &middot; DeepMind &rarr; METR</p>
-<h2 style="color:#0f172a;font-size:26px;line-height:1.2;margin:0 0 12px;">DeepMind's interpretability chief quits: monitoring is losing the race</h2>
-<p style="line-height:1.65;margin:0 0 10px;">Neel Nanda, who led Google DeepMind's mechanistic interpretability team for three years, announced on December 18 that he has resigned and is joining METR, the independent evaluator, for embedded alignment assessments. Google declined to comment, per the Guardian's reporting. His argument: development is moving faster than the safety work meant to keep models legible, and interpretability will not be ready in time.</p>
-<p style="line-height:1.65;margin:0;">His central estimate (*his judgement, labelled a guess, not a finding): chain-of-thought monitoring may stop being a reliable safety check within six to 12 months (three to 12 on X), as more reasoning moves inside the model in unreadable forms. He cites his own October assessment that Gemini 4 Argon could evade a realistic chain-of-thought and action monitor to carry out simple sabotage about half the time &mdash; his measurement, not an independent audit. He backs pacing, not stopping.</p>
-<p style="margin:12px 0 0;"><a href="https://aifrontierpost.com/articles/neel-nanda-resigns-deepmind-interpretability-metr-dec18/" style="color:#2563eb;">Source: AI Frontier Post, &ldquo;DeepMind's interpretability chief quits&rdquo; &rarr;</a></p>
-</section>
-<section style="background:#ffffff;border-radius:16px;padding:28px;box-shadow:0 4px 24px rgba(15,23,42,.08);margin-bottom:24px;">
-<p style="letter-spacing:.18em;text-transform:uppercase;font-size:12px;color:#dc2626;font-weight:700;margin:0 0 10px;">07 &middot; Model Access &amp; Pricing &middot; Meta &times; Microsoft</p>
-<h2 style="color:#0f172a;font-size:26px;line-height:1.2;margin:0 0 12px;">Muse Wonder, Spark 1.3 and Ember 1.1 enter Microsoft Foundry preview</h2>
-<p style="line-height:1.65;margin:0 0 10px;">Microsoft announced on December 18 the public preview of three Meta Superintelligence Labs models in Microsoft Foundry: Muse Wonder for complex, long-running tasks, Muse Spark 1.3 for everyday coding and agentic workflows, and Muse Ember 1.1, the smallest, for repeatable work at scale. The pattern Microsoft pitches is plan-and-execute: Wonder or Spark plans, Ember runs the high-volume steps, behind one Azure endpoint and governance stack.</p>
-<p style="line-height:1.65;margin:0;">The post lists direct Meta model pricing per million tokens &mdash; Wonder $4.00 input / $20.00 output, Spark 1.3 $1.25 / $4.25, Ember 1.1 $0.07 / $0.35 &mdash; with all three labelled Public Preview in the table, even though one sentence in the same post says &ldquo;generally available&rdquo;; plan around preview. Benchmarks cited are vendor-reported October&ndash;November evaluations, e.g. Wonder at 78.8 on DeepSWE 1.1. Confirm actual Foundry billing on the deployment page before budgeting.</p>
-<p style="margin:12px 0 0;"><a href="https://techcommunity.microsoft.com/blog/azure-ai-foundry-blog/announcing-availability-of-muse-models-from-meta-in-microsoft-foundry/4582214" style="color:#2563eb;">Source: Microsoft Foundry Blog, &ldquo;Announcing availability of Muse models from Meta in Microsoft Foundry&rdquo; (Dec 18) &rarr;</a></p>
-</section>
-<section style="background:#ffffff;border-radius:16px;padding:28px;box-shadow:0 4px 24px rgba(15,23,42,.08);margin-bottom:24px;">
-<p style="letter-spacing:.18em;text-transform:uppercase;font-size:12px;color:#dc2626;font-weight:700;margin:0 0 10px;">08 &middot; Real-Time Agents &middot; Thinking Machines</p>
-<h2 style="color:#0f172a;font-size:26px;line-height:1.2;margin:0 0 12px;">Inkling Interaction forks off work mid-conversation &mdash; scores need a second model</h2>
-<p style="line-height:1.65;margin:0 0 10px;">Thinking Machines Lab opened a limited preview of Inkling Interaction on December 17: a real-time model (~410B total, ~11.6B active parameters) that hears, sees and speaks on one timeline in 200-millisecond slices, and can fork off tool calls or backend reasoning in parallel without going silent. The free playground is US-only, 18+, up to 15 six-minute sessions a day at one video frame per second; the Interaction API is design-partner only, waitlisted, with no pricing.</p>
-<p style="line-height:1.65;margin:0;">Read the scorecard twice (*lab-reported): 86.9 alone on the Speech to Speech Index it attributes to Artificial Analysis, 87.4 paired with an Inkling 2 backend at medium effort &mdash; while the playground runs a smaller Inkling 2 Small backend at low effort. On multi-step tau-Banking the score jumps from 12.4 alone to 34.0 with the backend. Delegation is the design; the headline describes a system, not the model you can try.</p>
-<p style="margin:12px 0 0;"><a href="https://aifrontierpost.com/articles/thinking-machines-inkling-interaction-realtime-fork-dec17/" style="color:#2563eb;">Source: AI Frontier Post, &ldquo;Thinking Machines' Inkling Interaction talks, watches and forks off work at once&rdquo; &rarr;</a></p>
-</section>
 <p style="text-align:center;font-style:italic;color:#64748b;margin:24px 0 0;">by Your Tech Sommelier</p>
 </div>
 </article>
@@ -2461,7 +2392,7 @@
     }
 
     let currentIssue = '2026-12-26';
-    let currentAiIssue = '2026-12-25';
+    let currentAiIssue = '2026-12-26';
     let currentSection = 'hardware';
 
     function renderHardwareIssue(key) {
@@ -2521,12 +2452,12 @@
       const isWeeklyNov11 = key === 'weekly-2026-11-11';
       const isWeeklyNov06 = key === 'weekly-2026-11-06';
       const isWeeklyOct30 = key === 'weekly-2026-10-30';
+      const isDec26 = key === '2026-12-26';
       const isDec25 = key === '2026-12-25';
       const isDec24 = key === '2026-12-24';
       const isDec23 = key === '2026-12-23';
       const isDec22 = key === '2026-12-22';
       const isDec21 = key === '2026-12-21';
-      const isDec20 = key === '2026-12-20';
       $('#aiTrendWeeklyDec25').hidden = !isWeeklyDec25;
       $('#aiTrendWeeklyDec18').hidden = !isWeeklyDec18;
       $('#aiTrendWeeklyDec11').hidden = !isWeeklyDec11;
@@ -2537,13 +2468,16 @@
       $('#aiTrendWeeklyNov11').hidden = !isWeeklyNov11;
       $('#aiTrendWeeklyNov06').hidden = !isWeeklyNov06;
       $('#aiTrendWeeklyOct30').hidden = !isWeeklyOct30;
+      $('#aiTrendDailyDec26').hidden = !isDec26;
       $('#aiTrendDailyDec25').hidden = !isDec25;
       $('#aiTrendDailyDec24').hidden = !isDec24;
       $('#aiTrendDailyDec23').hidden = !isDec23;
       $('#aiTrendDailyDec22').hidden = !isDec22;
       $('#aiTrendDailyDec21').hidden = !isDec21;
-      $('#aiTrendDailyDec20').hidden = !isDec20;
-      if (isDec25) {
+      if (isDec26) {
+        $('#issueDate').textContent = 'Saturday, December 26, 2026';
+        $('#storyCount').textContent = '7 stories';
+      } else if (isDec25) {
         $('#issueDate').textContent = 'Friday, December 25, 2026';
         $('#storyCount').textContent = '8 stories';
       } else if (isDec24) {
@@ -2558,9 +2492,6 @@
       } else if (isDec21) {
         $('#issueDate').textContent = 'Monday, December 21, 2026';
         $('#storyCount').textContent = '7 stories';
-      } else if (isDec20) {
-        $('#issueDate').textContent = 'Sunday, December 20, 2026';
-        $('#storyCount').textContent = '8 stories';
       } else if (isWeeklyDec25) {
         $('#issueDate').textContent = 'Week of December 25, 2026';
         $('#storyCount').textContent = '9 stories';
@@ -2623,12 +2554,12 @@
       $('#aiTrendWeeklyNov11').hidden = true;
       $('#aiTrendWeeklyNov06').hidden = true;
       $('#aiTrendWeeklyOct30').hidden = true;
+      $('#aiTrendDailyDec26').hidden = true;
       $('#aiTrendDailyDec25').hidden = true;
       $('#aiTrendDailyDec24').hidden = true;
       $('#aiTrendDailyDec23').hidden = true;
       $('#aiTrendDailyDec22').hidden = true;
       $('#aiTrendDailyDec21').hidden = true;
-      $('#aiTrendDailyDec20').hidden = true;
       $('#navHardware').hidden = !isHardware;
       $('#navLlm').hidden = !isLlm;
       if (isLlm) {
