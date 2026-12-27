@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
   <meta name="color-scheme" content="light dark" />
   <link rel="icon" href="data:," />
-  <title>AI Hardware Daily — December 26, 2026</title>
+  <title>AI Hardware Daily — December 27, 2026</title>
   <meta property="og:type" content="website" />
   <meta property="og:title" content="AI Trends" />
   <meta property="og:description" content="Hot AI, hotter Si? AI hardware and AI trends, daily." />
@@ -784,6 +784,13 @@
 
 
 
+    /* December 27 AI Hardware daily edition (inline-styled; responsive overrides) */
+    @media (max-width: 640px) {
+      #hardwareDailyDec27 h2 { font-size: 26px !important; }
+      #hardwareDailyDec27 h3 { font-size: 21px !important; }
+      #hardwareDailyDec27 section { padding: 20px 16px !important; }
+    }
+
     /* December 26 AI Hardware daily edition (inline-styled; responsive overrides) */
     @media (max-width: 640px) {
       #hardwareDailyDec26 h2 { font-size: 26px !important; }
@@ -839,8 +846,8 @@
     <div class="issue-bar" aria-label="Section and edition navigation">
       <div class="issue-meta">
         <span class="signal" id="signalName">AI Hardware</span>
-        <span id="issueDate">Saturday, December 26, 2026</span>
-        <span id="storyCount">6 stories</span>
+        <span id="issueDate">Sunday, December 27, 2026</span>
+        <span id="storyCount">8 stories</span>
       </div>
       <div class="section-switcher" role="group" aria-label="Choose a section">
         <button class="section-btn" type="button" data-section="hardware" aria-pressed="true">AI Hardware</button>
@@ -853,7 +860,8 @@
         <div class="edition-group">
           <span class="edition-label">Daily</span>
           <div class="archive-controls" role="group" aria-label="Choose a daily edition">
-            <button class="edition-btn" type="button" data-issue="2026-12-26" aria-pressed="true">Dec 26</button>
+            <button class="edition-btn" type="button" data-issue="2026-12-27" aria-pressed="true">Dec 27</button>
+            <button class="edition-btn" type="button" data-issue="2026-12-26" aria-pressed="false">Dec 26</button>
             <button class="edition-btn" type="button" data-issue="2026-12-25" aria-pressed="false">Dec 25</button>
             <button class="edition-btn" type="button" data-issue="2026-12-24" aria-pressed="false">Dec 24</button>
             <button class="edition-btn" type="button" data-issue="2026-12-23" aria-pressed="false">Dec 23</button>
@@ -895,7 +903,26 @@
       <p>All information in this blog comes from publicly available sources and has not been independently verified. Please check the linked original sources before relying on it.</p>
     </aside>
 
-<div id="hardwareDailyDec26" aria-live="polite">
+<div id="hardwareDailyDec27" aria-live="polite">
+<section style="background:#f8fafc;color:#334155;font-family:Georgia,serif;padding:28px;border-radius:16px;max-width:860px;margin:0 auto">
+<p style="letter-spacing:.18em;text-transform:uppercase;color:#0369a1;font-size:12px">AI Hardware Daily · December 27, 2026</p>
+<h2 style="color:#0f172a;font-size:38px;line-height:1.05;margin:8px 0">SK hynix starts HBM4E production early — with the shorter stack</h2>
+<p><strong style="color:#0f172a">Why it matters:</strong> Memory, not logic, set the day's pace: SK hynix pulled HBM4E into production, while two Chinese designs and an analog startup all attacked the same problem — moving weights costs more than computing on them. At the other end, a 6 GW campus fight shows power and permits still gate the biggest builds.</p>
+<div><span style="background:#e0f2fe;color:#0f172a;padding:6px 10px;border-radius:999px">8-high · 32GB</span> <span style="background:#e0f2fe;color:#0f172a;padding:6px 10px;border-radius:999px">&gt;16 Gbps/pin (company claim)</span> <span style="background:#e0f2fe;color:#0f172a;padding:6px 10px;border-radius:999px">&gt;20% power efficiency vs HBM4 (company claim)</span></div>
+<p>SK hynix said Dec 27 it has completed HBM4E development and started early mass production of the 8-high, 32GB stack — eight 32Gb DRAM dies on its 1c process over a 12nm base die, bonded with Advanced MR-MUF — rather than the 12-high, 48GB part it sampled in June. The company says customer demand shifted toward more, shorter stacks, and early production lets it supply production-grade qualification units to multiple global customers; it named no customers, volumes, or prices, and its speed and efficiency figures are not independently verified. Mass production for qualification is not yet volume shipment inside accelerators.</p>
+<p><a href="https://news.skhynix.com/en/mass-production-hbm4e/">Source: SK hynix, Dec 27</a> · <a href="https://www.gurufocus.com/news/9272773/sk-hynix-completes-development-and-begins-mass-production-of-hbm4e">PR Newswire release</a></p>
+<article style="background:#ffffff;padding:18px;border-radius:12px;margin:16px 0"><h3 style="color:#0f172a">02 · New Unigroup's Tiansheng-1 stacks DRAM on logic <small>(announced Dec 26; powered on Dec 23)</small></h3><p>New Unigroup said Dec 26 its Zhiao Tong unit powered on Tiansheng-1 in Tianjin on Dec 23 and passed all planned tests, calling it a 3D near-memory general-purpose GPU (company claim). The tested chip stacks four DRAM layers on two logic layers; the architecture supports up to eight layers and 120GB per chip. No benchmarks, power, yield, price, or production schedule were disclosed — bring-up, not a shipping accelerator.</p><p><a href="https://timesof.ai/2026/12/new-unigroup-tiansheng-1-stacked-dram-ai-chip">Source: Times of AI on IT Home / ICViews, Dec 26</a></p></article>
+<article style="background:#ffffff;padding:18px;border-radius:12px;margin:16px 0"><h3 style="color:#0f172a">03 · Mythic's analog Vanguard targets 120 TOPS/W <small>(IEEE Spectrum, Dec 26; vendor claim)</small></h3><p>Mythic AI plans to finalize its Vanguard hybrid analog-digital inference chip in Q1 2027 and sample it late in 2027, computing in analog flash memory where weights sit and leaving nonlinear work to digital logic. The 120 TOPS/W figure is Mythic's claim, without published test conditions; outside experts warn reloading weights from external memory can erase the gain on large models. Inference only — Mythic says it cannot and does not want to train LLMs on it.</p><p><a href="https://chipdispatch.com/articles/120-tops-per-watt-mythic-s-vanguard-analog-chip-skips-llm-training">Source: Chip Dispatch on IEEE Spectrum, Dec 26</a></p></article>
+<article style="background:#ffffff;padding:18px;border-radius:12px;margin:16px 0"><h3 style="color:#0f172a">04 · HiSilicon's sub-$2 edge chip packs an NPU into wearables <small>(Dec 26)</small></h3><p>HiSilicon introduced the Hi3322V on Dec 26 in Wuhan: dual RISC-V cores (266 MHz main, 64 MHz connectivity), a 50 GOPS INT8 Nano NPU, graphics, audio DSP, NearLink 2.0 and Bluetooth 6.0 in one die for watches, screened speakers, appliance displays and two-wheeler dashboards. The under-$2 price versus $3–4 rivals is a company conference claim relayed by IT Home; the product page lists no price or first-device date.</p><p><a href="https://riscvlinux.com/hisilicon-hi3322v100-risc-v-wearables/">Source: RISC-V Linux on IT Home, Dec 26</a></p></article>
+<article style="background:#ffffff;padding:18px;border-radius:12px;margin:16px 0"><h3 style="color:#0f172a">05 · NVIDIA holds GPUs, AMD takes server share <small>(analyst data, Dec 26)</small></h3><p>A Dec 26 assessment citing Jon Peddie Research puts NVIDIA at about 89% of Q3 2026 desktop add-in GPU shipments versus AMD's 9%, while Mercury Research gives AMD a record 35.5% of server CPU shipments, up from 27.8% a year earlier. Data-center revenue shows the scale gap: AMD $8.5B (+97%) versus NVIDIA $107.6B (+110%) in their latest quarters, with different mixes and periods. AMD's claim of up to 30% more MI455X inference throughput than Vera Rubin is its own test configuration.</p><p><a href="https://pbxscience.com/nvidia-keeps-a-wide-lead-over-amd-but-the-race-is-not-over/">Source: PBX Science, Dec 26</a></p></article>
+<article style="background:#ffffff;padding:18px;border-radius:12px;margin:16px 0"><h3 style="color:#0f172a">06 · Four appeals challenge SpaceX's 6 GW Colossus 3 <small>(county confirmed Dec 24; reported Dec 26)</small></h3><p>Cochise County confirmed four appeals against the Dec 9 special-use approval for SpaceX's planned $50B, up-to-6 GW Colossus 3 campus near Willcox, Arizona, sending the fight to the Board of Supervisors, with a hearing sought around Jan 15 and a Jan 5 work session on the development agreement. Appellants cite wildlife, water, notice, and a site expansion from about 747 to 1,351 acres after the comment deadline. Supervisors must still approve a development agreement before building permits.</p><p><a href="https://teslanewswire.com/articles/four-appeals-challenge-spacex-colossus-3-special-use-permit-cochise-county-supervisors-dec-2026">Source: Tesla News Wire, Dec 26</a></p></article>
+<article style="background:#ffffff;padding:18px;border-radius:12px;margin:16px 0"><h3 style="color:#0f172a">07 · Pramatra gets Rs 30 crore backing for a photonic QKD chip <small>(disclosed Dec 26)</small></h3><p>Bengaluru startup Pramatra Space disclosed Dec 26 that it secured Rs 30 crore in committed government-backed financing — half of a Rs 60 crore project — for a photonic integrated-circuit hybrid quantum key distribution platform aimed at data centres, banks, telecom and satellite users. The company says the chip was validated at IIT Madras; no launch date, customer, or disbursement was announced, so this is a financing milestone, not a product launch.</p><p><a href="https://trendinone.com/news/pramatra-space-rs-30-crore-rdi-quantum-december-2026">Source: TrendInOne, Dec 27 on Dec 26 disclosure</a></p></article>
+<article style="background:#ffffff;padding:18px;border-radius:12px;margin:16px 0"><h3 style="color:#0f172a">08 · Musk claims 220,000 GB300s train a 3.6T model in ~20 days <small>(Musk post, Dec 25; reported Dec 26)</small></h3><p>Elon Musk said Dec 25 that SpaceX now needs about 20 days to train a 3.6-trillion-parameter looped model over roughly 130 trillion tokens on 220,000 NVIDIA GB300s, crediting a first-principles C/C++ stack after the old JAX stack capped near 45,000 GPUs. That is a founder claim with no technical report, logs, or benchmarks, and the 20 days is a forecast for a run not shown finished — treat the scale as claimed, not measured.</p><p><a href="https://chipdispatch.com/articles/spacex-trains-3-6t-parameter-looped-model-in-20-days-on-220k-gb300s">Source: Chip Dispatch, Dec 26</a></p></article>
+<p style="text-align:center;font-style:italic;color:#64748b">by Your Tech Sommelier</p>
+</section>
+</div>
+
+<div id="hardwareDailyDec26" aria-live="polite" hidden>
 <section style="background:#f8fafc;color:#334155;font-family:Georgia,serif;padding:28px;border-radius:16px;max-width:860px;margin:0 auto"><p style="letter-spacing:.18em;text-transform:uppercase;color:#0369a1;font-size:12px">AI Hardware Daily · December 26, 2026</p><h2 style="color:#0f172a;font-size:38px;line-height:1.05;margin:8px 0">China promises countermeasures as the chip bill nears signature</h2><p><strong style="color:#0f172a">Why it matters:</strong> A quiet Christmas window, but the policy ground moved: Beijing hardened its warning on Dec 25, used-GPU resellers are already stranded, and forecasters are trimming 2027 AI-server growth. The next hardware bottleneck may be permission, not silicon.</p><div><span style="background:#e0f2fe;color:#0f172a;padding:6px 10px;border-radius:999px">331–0 House vote</span> <span style="background:#e0f2fe;color:#0f172a;padding:6px 10px;border-radius:999px">Not signed yet</span> <span style="background:#e0f2fe;color:#0f172a;padding:6px 10px;border-radius:999px">Jan 10 rare-earth date</span></div><p>China's Commerce Ministry said Dec 25 it will take “resolute countermeasures” if the Export Controls Modernization Act is implemented, warning of “massive disruption and chaos” in supply chains. President Trump said Dec 24 he will sign it and not veto; no source read confirms a signature yet, and Beijing named no specific measure. Reuters reported Dec 23 that rare-earth restrictions, possibly including foreign-made equipment containing Chinese rare earths, are being considered — a consideration, not a decision.</p><p><a href="https://www.tbsnews.net/worldbiz/usa/trump-sign-bill-restricting-chinas-access-ai-chips-beijing-threatens-retaliation">Source: TBS News / Reuters</a> · <a href="https://www.ainvest.com/news/trump-says-he-will-sign-the-chip-bill-the-real-deadline-is-january-10-2612/">Jan 10 context</a></p><article style="background:#ffffff;padding:18px;border-radius:12px;margin:16px 0"><h3 style="color:#0f172a">02 · TrendForce trims 2027 AI-server growth again <small>(analyst forecast, Dec 23)</small></h3><p>TrendForce cut 2027 global AI-server shipment growth to 28–29% year over year, with 2028 at about 8% — its second December downgrade, from 36% earlier. It cites remote-access export controls, data-center policy uncertainty, and shortages of HBM, CPUs, substrates and MLCCs. Growth remains strong; the ceiling is access and components.</p><p><a href="https://www.trendforce.com/presscenter/news/20261223-13370.html">Source: TrendForce</a></p></article><article style="background:#ffffff;padding:18px;border-radius:12px;margin:16px 0"><h3 style="color:#0f172a">03 · Rubin already drove ~31% of Nvidia's shipped compute <small>(Epoch estimate, Dec 23)</small></h3><p>Epoch AI estimates Nvidia sold about 200,000 Rubin GPUs in the quarter ended Oct 25, 2026 — median 210,000, range 170,000–240,000 — equal to nearly 1.8 million H100-equivalents. Nvidia does not disclose unit counts; Epoch worked back from revenue, and sold is not installed. Its inference model puts Rubin only about 20% ahead per dollar, well below the 3.5× peak-FP8 spec gap over GB300.</p><p><a href="https://dealroom.co/news/184933-rubin-drove-31-of-nvidia-s-ai-compute-in-debut-quarter-epoch-estimates/">Source: Dealroom on Epoch AI</a></p></article><article style="background:#ffffff;padding:18px;border-radius:12px;margin:16px 0"><h3 style="color:#0f172a">04 · Used Nvidia GPUs pile up as export buyers vanish <small>(Dec 24)</small></h3><p>Tom's Hardware reported resellers stuck with ready-to-ship AI servers after fresh restrictions cut off legal pathways to Chinese buyers, including through brokers. GPU Mart's founder called it a “supply shock,” but analysts cited put resale at about $1B a year versus $25–30B of GPU compute at the largest operators — a glut, not yet a price collapse, and consumer GeForce pricing was unchanged.</p><p><a href="https://diesignal.com/articles/bis-export-rule-redirects-nvidia-ai-gpus-into-a-secondhand-glut">Source: Die Signal summarizing Tom's Hardware / Guardian</a></p></article><article style="background:#ffffff;padding:18px;border-radius:12px;margin:16px 0"><h3 style="color:#0f172a">05 · ICY Tech bets on MRAM weight-resident inference <small>(vendor targets, Dec 26)</small></h3><p>Beijing startup ICY Tech unveiled a uHBM/uLPU architecture storing model weights in persistent MRAM on-chip instead of external HBM3E. The company targets 24 TB/s on-chip read throughput and over 2,000 tokens/s for 4B-parameter models — design targets before tape-out, not measured silicon. Its earlier SpinPU-ED01 validation chip is the only verified step so far.</p><p><a href="https://dailyaibrief.com/news/icy-tech-uhbm-ulpu-mram-ai-inference-architecture-1RmGex2J">Source: Daily AI Brief</a></p></article><article style="background:#ffffff;padding:18px;border-radius:12px;margin:16px 0"><h3 style="color:#0f172a">06 · CES 2027: AMD and Intel confirmed Jan 5, products not named <small>(checked Dec 25)</small></h3><p>AMD's keynote is Jan 5 at 10:00 AM PT with Jack Huynh; Intel's Global Flagship Event follows Jan 5 at 3:00 PM PT, ahead of CES Jan 6–9 in Las Vegas. Neither company has named a product, so Zen 6 / Nova Lake specifics remain unconfirmed until they say them. Nvidia's reported Jan 5 media event was not on the official schedule as of the Dec 25 check.</p><p><a href="https://thetechdrops.com/answers/amd-intel-qualcomm-ces-2027-keynotes-laptop-chips">Source: The Tech Drop</a> · <a href="https://mlarr.eu/en/morning-tech-update-2026-12-26-en/">Morning tech update, Dec 26</a></p></article><p style="text-align:center;font-style:italic;color:#64748b">by Your Tech Sommelier</p></section>
 </div>
 
@@ -2336,6 +2363,7 @@
       const item = issues[key];
       if (!item) return;
       currentIssue = key;
+      $('#hardwareDailyDec27').hidden = true;
       $('#hardwareDailyDec26').hidden = true;
       $('#hardwareDailyDec25').hidden = true;
       $('#hardwareDailyDec24').hidden = true;
@@ -2391,13 +2419,14 @@
       window.scrollTo({ top: 0, behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth' });
     }
 
-    let currentIssue = '2026-12-26';
+    let currentIssue = '2026-12-27';
     let currentAiIssue = '2026-12-26';
     let currentSection = 'hardware';
 
     function renderHardwareIssue(key) {
       currentIssue = key;
       const hardwareIssues = {
+        '2026-12-27': { panel: '#hardwareDailyDec27', date: 'Sunday, December 27, 2026', stories: '8 stories', title: 'AI Hardware Daily — December 27, 2026' },
         '2026-12-26': { panel: '#hardwareDailyDec26', date: 'Saturday, December 26, 2026', stories: '6 stories', title: 'AI Hardware Daily — December 26, 2026' },
         '2026-12-25': { panel: '#hardwareDailyDec25', date: 'Friday, December 25, 2026', stories: '6 stories', title: 'AI Hardware Daily — December 25, 2026' },
         '2026-12-24': { panel: '#hardwareDailyDec24', date: 'Thursday, December 24, 2026', stories: '7 stories', title: 'AI Hardware Daily — December 24, 2026' },
@@ -2539,6 +2568,7 @@
         btn.setAttribute('aria-pressed', String(btn.dataset.section === section));
       });
       $('#issue').hidden = true;
+      $('#hardwareDailyDec27').hidden = true;
       $('#hardwareDailyDec26').hidden = true;
       $('#hardwareDailyDec25').hidden = true;
       $('#hardwareDailyDec24').hidden = true;
@@ -2569,7 +2599,7 @@
       }
     }
 
-    renderHardwareIssue('2026-12-26');
+    renderHardwareIssue('2026-12-27');
   </script>
 </body>
 </html>
