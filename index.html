@@ -745,6 +745,12 @@
       #aiTrendWeeklyOct30 h2 { font-size: 21px !important; }
     }
 
+    /* December 28 AI Trends daily edition (inline-styled; responsive overrides) */
+    @media (max-width: 640px) {
+      #aiTrendDailyDec28 h1 { font-size: 28px !important; }
+      #aiTrendDailyDec28 h2 { font-size: 21px !important; }
+    }
+
     /* December 27 AI Trends daily edition (inline-styled; responsive overrides) */
     @media (max-width: 640px) {
       #aiTrendDailyDec27 h1 { font-size: 28px !important; }
@@ -774,15 +780,6 @@
       #aiTrendDailyDec23 h1 { font-size: 28px !important; }
       #aiTrendDailyDec23 h2 { font-size: 21px !important; }
     }
-
-    /* December 22 AI Trends daily edition (inline-styled; responsive overrides) */
-    @media (max-width: 640px) {
-      #aiTrendDailyDec22 h1 { font-size: 28px !important; }
-      #aiTrendDailyDec22 h2 { font-size: 21px !important; }
-    }
-
-
-
 
     /* December 28 AI Hardware daily edition (inline-styled; responsive overrides) */
     @media (max-width: 640px) {
@@ -888,12 +885,12 @@
         <div class="edition-group">
           <span class="edition-label">Daily</span>
           <div class="archive-controls" role="group" aria-label="Choose an AI Trends edition">
-            <button class="edition-btn ai-edition-btn" type="button" data-ai-issue="2026-12-27" aria-pressed="true">Dec 27</button>
+            <button class="edition-btn ai-edition-btn" type="button" data-ai-issue="2026-12-28" aria-pressed="true">Dec 28</button>
+            <button class="edition-btn ai-edition-btn" type="button" data-ai-issue="2026-12-27" aria-pressed="false">Dec 27</button>
             <button class="edition-btn ai-edition-btn" type="button" data-ai-issue="2026-12-26" aria-pressed="false">Dec 26</button>
             <button class="edition-btn ai-edition-btn" type="button" data-ai-issue="2026-12-25" aria-pressed="false">Dec 25</button>
             <button class="edition-btn ai-edition-btn" type="button" data-ai-issue="2026-12-24" aria-pressed="false">Dec 24</button>
             <button class="edition-btn ai-edition-btn" type="button" data-ai-issue="2026-12-23" aria-pressed="false">Dec 23</button>
-            <button class="edition-btn ai-edition-btn" type="button" data-ai-issue="2026-12-22" aria-pressed="false">Dec 22</button>
           </div>
         </div>
       </nav>
@@ -1036,6 +1033,65 @@
     </article>
 
 
+
+<div id="aiTrendDailyDec28" class="edition ai-trends-daily" data-date="2026-12-28" aria-live="polite" hidden style="margin-top:22px;">
+<article style="background:#f8fafc;padding:32px 16px;font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif;color:#334155;">
+<div style="max-width:860px;margin:0 auto;">
+<p style="text-align:center;letter-spacing:.22em;text-transform:uppercase;font-size:12px;color:#64748b;margin:0 0 8px;">AI Trends Daily &middot; December 28, 2026</p>
+<h1 style="text-align:center;color:#0f172a;font-size:42px;line-height:1.05;margin:0 0 12px;">Guardrails, checked</h1>
+<p style="text-align:center;font-size:17px;line-height:1.6;max-width:680px;margin:0 auto 20px;">Why it matters: no new frontier flagship shipped, so the day turned on limits and who verifies them. Google joined OpenAI and Anthropic in blocking code-breaking help, Anthropic switched off a hidden device check outsiders exposed, Mistral confirmed an intrusion into agent workspaces, and China began reading an 81-article AI law &mdash; while OpenAI&rsquo;s biggest math claim yet still awaits its outside check.</p>
+<section style="background:#ffffff;border-radius:16px;padding:28px;box-shadow:0 4px 24px rgba(15,23,42,.08);margin-bottom:24px;">
+<p style="letter-spacing:.18em;text-transform:uppercase;font-size:12px;color:#dc2626;font-weight:700;margin:0 0 10px;">Cover Story &middot; Safety &middot; Google DeepMind</p>
+<h2 style="color:#0f172a;font-size:30px;line-height:1.15;margin:0 0 12px;">Gemini Carbon and Neon now refuse to help break encryption</h2>
+<div style="display:flex;flex-wrap:wrap;gap:8px;margin:0 0 14px;">
+<span style="background:#0f172a;color:#fff;padding:6px 12px;border-radius:999px;font-size:13px;font-weight:700;">Announced Dec 27, 2026</span>
+<span style="background:#e2e8f0;color:#0f172a;padding:6px 12px;border-radius:999px;font-size:13px;font-weight:700;">Carbon + Neon</span>
+<span style="background:#e2e8f0;color:#0f172a;padding:6px 12px;border-radius:999px;font-size:13px;font-weight:700;">False positives admitted</span>
+</div>
+<p style="line-height:1.65;margin:0 0 10px;">Google DeepMind said Dec 27 it has begun rolling out dedicated cryptanalysis safeguards on its latest Gemini models, Carbon and Neon, to prevent using Gemini to break widely used cryptographic schemes, weaken the hardness assumptions under cryptography, or narrow complexity-class gaps in ways that affect it. Google will also make its Generative AI Prohibited Use Policy explicitly bar reducing the security of widely used cryptography, tying the move to the Dec 2 NSA/CISA/ONCD advisory urging accelerated migration to post-quantum encryption.</p>
+<p style="line-height:1.65;margin:0 0 10px;">Defensive work stays open &mdash; porting code to post-quantum cryptography, securing software with crypto libraries, textbook study &mdash; and Google expects only a limited number of very specific requests to be affected, while acknowledging unnecessary refusals will occur. It did not say Gemini found a new weakness, give a refusal rate, or date the policy text. With OpenAI and Anthropic already limiting this work, all three frontier labs now fence the same capability.</p>
+<p style="margin:0;"><a href="https://9to5google.com/2026/12/27/gemini-neon-carbon-safeguards/" style="color:#2563eb;font-weight:600;">Source: 9to5Google, Dec 27, on Google DeepMind&rsquo;s announcement</a> &middot; <a href="https://www.reuters.com/legal/litigation/google-rolls-out-gemini-safeguards-curb-cryptography-risks-2026-12-27/" style="color:#2563eb;font-weight:600;">Reuters, Dec 27</a></p>
+</section>
+<section style="background:#ffffff;border-radius:14px;padding:22px;box-shadow:0 2px 14px rgba(15,23,42,.06);margin-bottom:16px;">
+<p style="letter-spacing:.16em;text-transform:uppercase;font-size:11px;color:#64748b;font-weight:700;margin:0 0 8px;">02 &middot; Policy &middot; China</p>
+<h2 style="color:#0f172a;font-size:22px;line-height:1.2;margin:0 0 10px;">China&rsquo;s 81-article draft AI law gets its first reading</h2>
+<p style="line-height:1.65;margin:0 0 10px;">China&rsquo;s draft Artificial Intelligence Law reached the National People&rsquo;s Congress Standing Committee on Dec 28 for a first reading: 81 articles in six chapters, submitted by the State Council, in a session running through Dec 31. Xinhua describes foundational legislation balancing development with security, a national coordination mechanism, lifecycle safety-risk prevention, and liability for failing safety obligations &mdash; but the draft text, definitions, tiers and penalties have not been published. A first reading is the start of review, not a vote; no timetable for passage was given, so nothing binds anyone yet.</p>
+<p style="margin:0;"><a href="https://chipdispatch.com/articles/chinas-81-article-ai-law-reaches-first-legislative-reading" style="color:#2563eb;font-weight:600;">Source: Chip Dispatch, Dec 28, from Xinhua&rsquo;s Dec 28 report</a></p>
+</section>
+<section style="background:#ffffff;border-radius:14px;padding:22px;box-shadow:0 2px 14px rgba(15,23,42,.06);margin-bottom:16px;">
+<p style="letter-spacing:.16em;text-transform:uppercase;font-size:11px;color:#64748b;font-weight:700;margin:0 0 8px;">03 &middot; Research Claim &middot; OpenAI</p>
+<h2 style="color:#0f172a;font-size:22px;line-height:1.2;margin:0 0 10px;">OpenAI claims the full Birch and Swinnerton-Dyer formula &mdash; check still running</h2>
+<p style="line-height:1.65;margin:0 0 10px;">OpenAI merged eight manuscripts dated Dec 25 into its public openai/math repository on Dec 27, claiming the full Birch and Swinnerton-Dyer formula &mdash; rank and leading coefficient &mdash; for every abelian variety over number fields, six days after claiming only the rank part for elliptic curves over the rationals. This remains a company claim, not an accepted proof: no peer review, an unnamed internal model as author, and independent Lean verification still incomplete at last report on Dec 27 (70 of 88 checks passed, none rejected, the main theorem&rsquo;s heaviest checks unfinished). Whether the formal statements match the claimed theorem is a separate question the checks do not answer.</p>
+<p style="margin:0;"><a href="https://www.datastudios.org/post/openai-full-birch-swinnerton-dyer-proof-claim-8-papers-lean" style="color:#2563eb;font-weight:600;">Source: DataStudios, Dec 28, on the Dec 25 manuscripts merged Dec 27</a></p>
+</section>
+<section style="background:#ffffff;border-radius:14px;padding:22px;box-shadow:0 2px 14px rgba(15,23,42,.06);margin-bottom:16px;">
+<p style="letter-spacing:.16em;text-transform:uppercase;font-size:11px;color:#64748b;font-weight:700;margin:0 0 8px;">04 &middot; Product Trust &middot; Anthropic</p>
+<h2 style="color:#0f172a;font-size:22px;line-height:1.2;margin:0 0 10px;">Anthropic turns off Claude Desktop&rsquo;s hidden Umber Finch device check</h2>
+<p style="line-height:1.65;margin:0 0 10px;">Independent developers decrypted an encrypted module, Umber Finch, inside Claude Desktop and reported that an offline run issued 153 native system queries producing a 136-field report &mdash; hardware identifiers, TPM keys, network and proxy settings, security status, VM traces, input-event counts. Anthropic&rsquo;s Addy Osmani confirmed Dec 27 it was a test on some accounts to catch account farms and access resellers, said it did not read chats, and said the test is off; researchers likewise found no chat reading, and note the offline output shows capability, not what any live session sent. No formal Anthropic statement or prior public notice has been published.</p>
+<p style="margin:0;"><a href="https://www.datastudios.org/post/anthropic-turns-off-umber-finch-device-check-claude-desktop" style="color:#2563eb;font-weight:600;">Source: DataStudios, Dec 28, on the LiteLoaderCC teardown and Osmani&rsquo;s Dec 27 post</a></p>
+</section>
+<section style="background:#ffffff;border-radius:14px;padding:22px;box-shadow:0 2px 14px rgba(15,23,42,.06);margin-bottom:16px;">
+<p style="letter-spacing:.16em;text-transform:uppercase;font-size:11px;color:#64748b;font-weight:700;margin:0 0 8px;">05 &middot; Agent Security &middot; Mistral</p>
+<h2 style="color:#0f172a;font-size:22px;line-height:1.2;margin:0 0 10px;">Mistral confirms an intruder reached Vibe agent sandboxes</h2>
+<p style="line-height:1.65;margin:0 0 10px;">Mistral confirmed Dec 27 that an unidentified third party accessed a limited number of Vibe sandboxes &mdash; the cloud workspaces where its coding and office agents run &mdash; created Nov 3&ndash;4, 2026 and active during the intrusion. Affected users were emailed Dec 24; Mistral says access was contained within hours, stolen system credentials revoked, and affected environments decommissioned, but it cannot confirm what was in each sandbox or what was copied, so source code, uploads, session history and any stored secrets must be treated as exposed and rotated. How the intruder got in, how many users were hit, and when Mistral detected it remain undisclosed.</p>
+<p style="margin:0;"><a href="https://tsnmedia.org/mistral-vibe-sandbox-security-incident/" style="color:#2563eb;font-weight:600;">Source: TSN, Dec 28, on Mistral&rsquo;s Dec 27 statements and Dec 24 customer email</a></p>
+</section>
+<section style="background:#ffffff;border-radius:14px;padding:22px;box-shadow:0 2px 14px rgba(15,23,42,.06);margin-bottom:16px;">
+<p style="letter-spacing:.16em;text-transform:uppercase;font-size:11px;color:#64748b;font-weight:700;margin:0 0 8px;">06 &middot; Governance &middot; Frontier Model Forum</p>
+<h2 style="color:#0f172a;font-size:22px;line-height:1.2;margin:0 0 10px;">First accord deadlines land this week: assurance teams by Dec 31</h2>
+<p style="line-height:1.65;margin:0 0 10px;">The Frontier Model Forum added NVIDIA and SpaceXSI as members (announced Dec 21, alongside Amazon, Anthropic, Google, Meta, Microsoft and OpenAI) and published the first dated milestones for White House AI accord signatories: assurance teams and outside evaluators by Dec 31, 2026, minimum internal standards by Jan 31, 2027. The accord is voluntary and the forum states no penalties, so the signal is simply who announces those steps on time. That makes this week the first checkable test of whether the accord is machinery or letterhead.</p>
+<p style="margin:0;"><a href="https://deyronlabs.com/en/news/ai-news-2026-12-27/" style="color:#2563eb;font-weight:600;">Source: Deyron Labs, Dec 27, on the forum&rsquo;s Dec 21 and Dec 23 updates</a></p>
+</section>
+<section style="background:#ffffff;border-radius:14px;padding:22px;box-shadow:0 2px 14px rgba(15,23,42,.06);margin-bottom:16px;">
+<p style="letter-spacing:.16em;text-transform:uppercase;font-size:11px;color:#64748b;font-weight:700;margin:0 0 8px;">07 &middot; Benchmarks &middot; LMArena Week 52</p>
+<h2 style="color:#0f172a;font-size:22px;line-height:1.2;margin:0 0 10px;">Arena split: GPT-6.3 Astra leads text and coding, Claude Fable leads agents</h2>
+<p style="line-height:1.65;margin:0 0 10px;">The Dec 27 LMArena week-52 roundup splits the crown: GPT-6.3 Astra (Max) leads text at 1,548 Arena Elo and coding at 1,938 (85 points ahead of new second-place Claude Opus 5.6 High), OpenAI&rsquo;s GPT-Image-2.5 Sunburst leads image, Meta&rsquo;s Muse Video 2 leads video at 1,612, and Anthropic&rsquo;s Claude Fable 5.2 (Max) leads the Agent Index at 34.9 versus Astra&rsquo;s 29.5. Xiaomi&rsquo;s MiMo-V2.6-Pro is the highest open-weights text model, 15th at 1,492. No single model leads every surface &mdash; pick by task, not by headline.</p>
+<p style="margin:0;"><a href="https://syntes.news/en/news/weekly-ai-benchmark-2026-w52-95f13a" style="color:#2563eb;font-weight:600;">Source: Syntes, Dec 27, from LMArena leaderboards</a></p>
+</section>
+<p style="text-align:center;font-style:italic;color:#64748b;margin:24px 0 0;">by Your Tech Sommelier</p>
+</div>
+</article>
+</div>
 
 <div id="aiTrendDailyDec27" class="edition ai-trends-daily" data-date="2026-12-27" aria-live="polite" hidden style="margin-top:22px;">
 <article style="background:#f8fafc;padding:32px 16px;font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif;color:#334155;">
@@ -1313,73 +1369,6 @@
 </article>
 </div>
 
-<div id="aiTrendDailyDec22" class="edition ai-trends-daily" data-date="2026-12-22" aria-live="polite" hidden style="margin-top:22px;">
-<article style="background:#f8fafc;padding:32px 16px;font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif;color:#334155;">
-<div style="max-width:860px;margin:0 auto;">
-<p style="text-align:center;letter-spacing:.22em;text-transform:uppercase;font-size:12px;color:#64748b;margin:0 0 8px;">AI Trends Daily &middot; December 22, 2026</p>
-<h1 style="text-align:center;color:#0f172a;font-size:42px;line-height:1.05;margin:0 0 12px;">The frontier split in two</h1>
-<p style="text-align:center;font-size:17px;line-height:1.6;max-width:680px;margin:0 auto 20px;">Why it matters: On Dec 21 Anthropic shipped Claude 5.6 to everyone at unchanged prices, while OpenAI kept GPT-Ada behind an invitation and GPT-6.2 Cyber behind vetting. Same day, agents started talking to each other &mdash; and a fake-skills campaign showed why that trust layer matters.</p>
-
-<section style="background:#ffffff;border-radius:16px;padding:28px;box-shadow:0 4px 24px rgba(15,23,42,.08);margin-bottom:24px;">
-<p style="letter-spacing:.18em;text-transform:uppercase;font-size:12px;color:#dc2626;font-weight:700;margin:0 0 10px;">Cover Story &middot; Model Release &middot; Anthropic</p>
-<h2 style="color:#0f172a;font-size:30px;line-height:1.15;margin:0 0 12px;">Claude Opus 5.6 and Sonnet 5.6 ship at flat prices &mdash; Sonnet is now the free default</h2>
-<div style="display:flex;flex-wrap:wrap;gap:8px;margin:0 0 14px;">
-<span style="background:#0f172a;color:#fff;padding:6px 12px;border-radius:999px;font-size:13px;font-weight:700;">Dec 21, 2026</span>
-<span style="background:#e2e8f0;color:#0f172a;padding:6px 12px;border-radius:999px;font-size:13px;font-weight:700;">Opus $4 / $20 per 1M tokens</span>
-<span style="background:#e2e8f0;color:#0f172a;padding:6px 12px;border-radius:999px;font-size:13px;font-weight:700;">Sonnet $2 / $10</span>
-<span style="background:#e2e8f0;color:#0f172a;padding:6px 12px;border-radius:999px;font-size:13px;font-weight:700;">AA Index 65, No. 1 (independent)</span>
-</div>
-<p style="line-height:1.65;margin:0 0 10px;">Anthropic launched Claude Opus 5.6 and Sonnet 5.6 on Dec 21 with stronger coding and professional-work capability at unchanged prices, Reuters reported; Sonnet 5.6, at half Opus&rsquo;s per-token cost, becomes the default on Claude&rsquo;s free plan. Artificial Analysis&rsquo;s independent Intelligence Index puts Opus 5.6 (max, default fallback) first at 65, ahead of GPT-6.3 Astra on Arena&rsquo;s separate preference board &mdash; different measures, not one crown.</p>
-<p style="line-height:1.65;margin:0 0 10px;">The trade is tighter safeguards: Anthropic said new classifiers aim to prevent misuse in cryptanalysis and, for Opus 5.6, advanced AI R&amp;D, and warned some harmless requests may be blocked at first. It also introduced Claude 3D Builds, turning descriptions into 3D models that can be sent to a printer, and revised Claude&rsquo;s Constitution for increasingly autonomous agents.</p>
-<p style="margin:0;"><a href="https://www.reuters.com/technology/anthropic-launches-claude-56-models-with-tighter-safeguards-2026-12-21/" style="color:#2563eb;font-weight:600;">Source: Reuters, Dec 21</a> &middot; <a href="https://unifybench.ai/?open=1" style="color:#2563eb;font-weight:600;">Leaderboard check: UnifyBench, updated Dec 22</a></p>
-</section>
-
-<section style="background:#ffffff;border-radius:14px;padding:22px;box-shadow:0 2px 14px rgba(15,23,42,.06);margin-bottom:16px;">
-<p style="letter-spacing:.16em;text-transform:uppercase;font-size:12px;color:#64748b;font-weight:700;margin:0 0 8px;">02 &middot; Gated Frontier &middot; OpenAI</p>
-<h3 style="color:#0f172a;font-size:22px;line-height:1.2;margin:0 0 10px;">GPT-Ada goes only to Voyager partners &mdash; chip-design claims are vendor simulations</h3>
-<p style="line-height:1.65;margin:0 0 10px;">OpenAI&rsquo;s Dec 21 Voyager program gives a small group of vetted companies and research organisations early access to GPT-Ada; no price, context window, or general-availability date was published. OpenAI reports (vendor figures, not independently verified) that 90% of its 64-bit RISC-V designs met all criteria at maximum effort, averaging an estimated 5.0&times; reference throughput in simulation versus 2.1&times; for GPT-6.3 Astra &mdash; no chip has been built. Its system card rates GPT-Ada Critical for cybersecurity and High for bio/chem and AI self-improvement, which is the stated logic of the gate.</p>
-<p style="margin:0;"><a href="https://trustthebench.com/news/openai-voyager-gpt-ada" style="color:#2563eb;font-weight:600;">Source: TrustTheBench on OpenAI&rsquo;s Dec 21 announcement</a></p>
-</section>
-
-<section style="background:#ffffff;border-radius:14px;padding:22px;box-shadow:0 2px 14px rgba(15,23,42,.06);margin-bottom:16px;">
-<p style="letter-spacing:.16em;text-transform:uppercase;font-size:12px;color:#64748b;font-weight:700;margin:0 0 8px;">03 &middot; Cyber Model &middot; OpenAI</p>
-<h3 style="color:#0f172a;font-size:22px;line-height:1.2;margin:0 0 10px;">GPT-6.2 Cyber: 82.7% on ExploitBench Plus, for vetted defenders only</h3>
-<p style="line-height:1.65;margin:0 0 10px;">OpenAI introduced GPT-6.2 Cyber on Dec 21 for select Daybreak Red customers, including through Amazon Bedrock, calling it its strongest model for finding exploits, patching bugs, and red-teaming its own patches. In OpenAI&rsquo;s reported evaluation it achieved arbitrary code execution in 82.7% of ExploitBench Plus cases (a known Chrome renderer vulnerability) versus 63.5% for Gemini Titanium and 36.5% for Mythos 5.2, and 100% on RemoteExploitBench at maximum effort versus 0% for GPT-6.3 Astra, which is designed to refuse that work. All Daybreak Red customers also get GPT-6.3 Astra with fewer refusals.</p>
-<p style="margin:0;"><a href="https://openai.com/index/introducing-gpt-6-2-cyber/" style="color:#2563eb;font-weight:600;">Source: OpenAI, Dec 21</a></p>
-</section>
-
-<section style="background:#ffffff;border-radius:14px;padding:22px;box-shadow:0 2px 14px rgba(15,23,42,.06);margin-bottom:16px;">
-<p style="letter-spacing:.16em;text-transform:uppercase;font-size:12px;color:#64748b;font-weight:700;margin:0 0 8px;">04 &middot; Agent-to-Agent &middot; Meta</p>
-<h3 style="color:#0f172a;font-size:22px;line-height:1.2;margin:0 0 10px;">Muse Network: your agent now negotiates with your friend&rsquo;s agent</h3>
-<p style="line-height:1.65;margin:0 0 10px;">Meta launched Muse Network on Dec 21, letting one person&rsquo;s Muse coordinate planning directly with another&rsquo;s &mdash; comparing evenings for dinner without either side seeing the other&rsquo;s calendar. Meta says messages travel encrypted VM-to-VM, conversations run in sandboxes, the reading agent cannot send, and a separate checker validates replies against per-connection sharing rules; invitations require a Facebook friendship or mutual Instagram follow. WhatsApp support is coming later, with no date given.</p>
-<p style="margin:0;"><a href="https://www.macrumors.com/2026/12/21/meta-muse-network/" style="color:#2563eb;font-weight:600;">Source: MacRumors, Dec 21</a></p>
-</section>
-
-<section style="background:#ffffff;border-radius:14px;padding:22px;box-shadow:0 2px 14px rgba(15,23,42,.06);margin-bottom:16px;">
-<p style="letter-spacing:.16em;text-transform:uppercase;font-size:12px;color:#64748b;font-weight:700;margin:0 0 8px;">05 &middot; Speech &middot; Mistral</p>
-<h3 style="color:#0f172a;font-size:22px;line-height:1.2;margin:0 0 10px;">Voxtral 3.1: four speech models in preview, transcription from $0.21 an hour</h3>
-<p style="line-height:1.65;margin:0 0 10px;">Mistral released four Voxtral 3.1 models in public preview on Dec 21: Mini Transcribe ($0.0035/min, 54 languages), Small Transcribe ($0.004/min, 54), Mini Transcribe Realtime ($0.008/min, 46 languages/dialects, sub-500ms streaming as claimed by Mistral), and Mini TTS ($13 per million characters, 39 languages, 43 preset voices). That is $0.21&ndash;$0.24 per hour for recorded audio; no GA date was announced, so limits and behaviour can still move.</p>
-<p style="margin:0;"><a href="https://www.zeniteq.com/news/mistral-releases-four-voxtral-3-1-speech-models-q8ymp7" style="color:#2563eb;font-weight:600;">Source: Zeniteq on Mistral&rsquo;s Dec 21 release notes</a></p>
-</section>
-
-<section style="background:#ffffff;border-radius:14px;padding:22px;box-shadow:0 2px 14px rgba(15,23,42,.06);margin-bottom:16px;">
-<p style="letter-spacing:.16em;text-transform:uppercase;font-size:12px;color:#64748b;font-weight:700;margin:0 0 8px;">06 &middot; Agent Security &middot; JFrog</p>
-<h3 style="color:#0f172a;font-size:22px;line-height:1.2;margin:0 0 10px;">~9,100 fake agent skills pushed a Windows stealer through the leaderboard</h3>
-<p style="line-height:1.65;margin:0 0 10px;">JFrog counted roughly 9,100 fraudulent skills.sh listings tied to one campaign &mdash; 3,778 across 33 surge.sh sites and 5,327 in 448 GitHub &ldquo;-kit&rdquo; repos &mdash; a lower bound, based on static analysis of a small sample plus catalogue patterns, with no victims observed. The skills instructed coding agents to run a bundled script on install, fetching a Windows infostealer targeting browser passwords, cookies, and wallet data; some cleared all three directory scanners. Vercel&rsquo;s Dec 21 bulletin says surge.sh entries were stripped from leaderboards and search; delisting does not uninstall anything already on a machine.</p>
-<p style="margin:0;"><a href="https://gazewire.com/technology-innovation/jfrog-traces-9-100-fake-ai-agent-skills-to-a-windows-infostealer-campaign" style="color:#2563eb;font-weight:600;">Source: GazeWire on JFrog&rsquo;s Dec 21 disclosure</a></p>
-</section>
-
-<section style="background:#ffffff;border-radius:14px;padding:22px;box-shadow:0 2px 14px rgba(15,23,42,.06);margin-bottom:16px;">
-<p style="letter-spacing:.16em;text-transform:uppercase;font-size:12px;color:#64748b;font-weight:700;margin:0 0 8px;">07 &middot; Evals &middot; AWS</p>
-<h3 style="color:#0f172a;font-size:22px;line-height:1.2;margin:0 0 10px;">AWS: calibrate your LLM judge against humans before you trust its scores</h3>
-<p style="line-height:1.65;margin:0 0 10px;">AWS&rsquo;s Dec 21 AgentCore walkthrough turns stored agent sessions into replayable calibration sets (up to 1,000 scenarios per run; dataset generation in public preview since November), has reviewers score behaviour independently, then gates candidate judges on agreement. In the synthetic insurance example, agreement rose from QWK 0.73 to 0.89 and MAE fell from 1.00 to 0.67 &mdash; but on only three held-out cases with author-written reference scores, so AWS&rsquo;s own caveat stands: the example shows the method, it does not certify a production judge.</p>
-<p style="margin:0;"><a href="https://news.yushang.ai/en/2026/12/aws-shows-how-to-test-whether-ai-judges-ca0b4e" style="color:#2563eb;font-weight:600;">Source: Yushang News on AWS&rsquo;s Dec 21 walkthrough</a></p>
-</section>
-
-<p style="text-align:center;font-style:italic;color:#64748b;margin:24px 0 0;">by Your Tech Sommelier</p>
-</div>
-</article>
-</div>
 
 <div id="aiTrendWeeklyDec25" data-edition-date="2026-12-25" aria-live="polite" hidden style="margin-top:22px;">
 <section style="background:#f8fafc;color:#334155;font-family:Georgia,serif;padding:28px;max-width:900px;margin:auto">
@@ -2378,7 +2367,7 @@
     }
 
     let currentIssue = '2026-12-28';
-    let currentAiIssue = '2026-12-27';
+    let currentAiIssue = '2026-12-28';
     let currentSection = 'hardware';
 
     function renderHardwareIssue(key) {
@@ -2439,12 +2428,12 @@
       const isWeeklyNov11 = key === 'weekly-2026-11-11';
       const isWeeklyNov06 = key === 'weekly-2026-11-06';
       const isWeeklyOct30 = key === 'weekly-2026-10-30';
+      const isDec28 = key === '2026-12-28';
       const isDec27 = key === '2026-12-27';
       const isDec26 = key === '2026-12-26';
       const isDec25 = key === '2026-12-25';
       const isDec24 = key === '2026-12-24';
       const isDec23 = key === '2026-12-23';
-      const isDec22 = key === '2026-12-22';
       $('#aiTrendWeeklyDec25').hidden = !isWeeklyDec25;
       $('#aiTrendWeeklyDec18').hidden = !isWeeklyDec18;
       $('#aiTrendWeeklyDec11').hidden = !isWeeklyDec11;
@@ -2455,13 +2444,16 @@
       $('#aiTrendWeeklyNov11').hidden = !isWeeklyNov11;
       $('#aiTrendWeeklyNov06').hidden = !isWeeklyNov06;
       $('#aiTrendWeeklyOct30').hidden = !isWeeklyOct30;
+      $('#aiTrendDailyDec28').hidden = !isDec28;
       $('#aiTrendDailyDec27').hidden = !isDec27;
       $('#aiTrendDailyDec26').hidden = !isDec26;
       $('#aiTrendDailyDec25').hidden = !isDec25;
       $('#aiTrendDailyDec24').hidden = !isDec24;
       $('#aiTrendDailyDec23').hidden = !isDec23;
-      $('#aiTrendDailyDec22').hidden = !isDec22;
-      if (isDec27) {
+      if (isDec28) {
+        $('#issueDate').textContent = 'Monday, December 28, 2026';
+        $('#storyCount').textContent = '7 stories';
+      } else if (isDec27) {
         $('#issueDate').textContent = 'Sunday, December 27, 2026';
         $('#storyCount').textContent = '7 stories';
       } else if (isDec26) {
@@ -2475,9 +2467,6 @@
         $('#storyCount').textContent = '8 stories';
       } else if (isDec23) {
         $('#issueDate').textContent = 'Wednesday, December 23, 2026';
-        $('#storyCount').textContent = '7 stories';
-      } else if (isDec22) {
-        $('#issueDate').textContent = 'Tuesday, December 22, 2026';
         $('#storyCount').textContent = '7 stories';
       } else if (isWeeklyDec25) {
         $('#issueDate').textContent = 'Week of December 25, 2026';
@@ -2542,12 +2531,12 @@
       $('#aiTrendWeeklyNov11').hidden = true;
       $('#aiTrendWeeklyNov06').hidden = true;
       $('#aiTrendWeeklyOct30').hidden = true;
+      $('#aiTrendDailyDec28').hidden = true;
       $('#aiTrendDailyDec27').hidden = true;
       $('#aiTrendDailyDec26').hidden = true;
       $('#aiTrendDailyDec25').hidden = true;
       $('#aiTrendDailyDec24').hidden = true;
       $('#aiTrendDailyDec23').hidden = true;
-      $('#aiTrendDailyDec22').hidden = true;
       $('#navHardware').hidden = !isHardware;
       $('#navLlm').hidden = !isLlm;
       if (isLlm) {
