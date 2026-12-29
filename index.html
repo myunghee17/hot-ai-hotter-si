@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
   <meta name="color-scheme" content="light dark" />
   <link rel="icon" href="data:," />
-  <title>AI Hardware Daily — December 28, 2026</title>
+  <title>AI Hardware Daily — December 29, 2026</title>
   <meta property="og:type" content="website" />
   <meta property="og:title" content="AI Trends" />
   <meta property="og:description" content="Hot AI, hotter Si? AI hardware and AI trends, daily." />
@@ -781,6 +781,13 @@
       #aiTrendDailyDec23 h2 { font-size: 21px !important; }
     }
 
+    /* December 29 AI Hardware daily edition (inline-styled; responsive overrides) */
+    @media (max-width: 640px) {
+      #hardwareDailyDec29 h2 { font-size: 26px !important; }
+      #hardwareDailyDec29 h3 { font-size: 21px !important; }
+      #hardwareDailyDec29 section { padding: 20px 16px !important; }
+    }
+
     /* December 28 AI Hardware daily edition (inline-styled; responsive overrides) */
     @media (max-width: 640px) {
       #hardwareDailyDec28 h2 { font-size: 26px !important; }
@@ -816,13 +823,6 @@
       #hardwareDailyDec24 article:first-of-type h3 { font-size: 28px !important; }
     }
 
-    /* December 23 AI Hardware daily edition (inline-styled; responsive overrides) */
-    @media (max-width: 640px) {
-      #hardwareDailyDec23 h2 { font-size: 26px !important; }
-      #hardwareDailyDec23 h3 { font-size: 21px !important; }
-      #hardwareDailyDec23 article:first-of-type h3 { font-size: 28px !important; }
-    }
-
 
 
 
@@ -844,8 +844,8 @@
     <div class="issue-bar" aria-label="Section and edition navigation">
       <div class="issue-meta">
         <span class="signal" id="signalName">AI Hardware</span>
-        <span id="issueDate">Monday, December 28, 2026</span>
-        <span id="storyCount">6 stories</span>
+        <span id="issueDate">Tuesday, December 29, 2026</span>
+        <span id="storyCount">8 stories</span>
       </div>
       <div class="section-switcher" role="group" aria-label="Choose a section">
         <button class="section-btn" type="button" data-section="hardware" aria-pressed="true">AI Hardware</button>
@@ -858,12 +858,12 @@
         <div class="edition-group">
           <span class="edition-label">Daily</span>
           <div class="archive-controls" role="group" aria-label="Choose a daily edition">
-            <button class="edition-btn" type="button" data-issue="2026-12-28" aria-pressed="true">Dec 28</button>
+            <button class="edition-btn" type="button" data-issue="2026-12-29" aria-pressed="true">Dec 29</button>
+            <button class="edition-btn" type="button" data-issue="2026-12-28" aria-pressed="false">Dec 28</button>
             <button class="edition-btn" type="button" data-issue="2026-12-27" aria-pressed="false">Dec 27</button>
             <button class="edition-btn" type="button" data-issue="2026-12-26" aria-pressed="false">Dec 26</button>
             <button class="edition-btn" type="button" data-issue="2026-12-25" aria-pressed="false">Dec 25</button>
             <button class="edition-btn" type="button" data-issue="2026-12-24" aria-pressed="false">Dec 24</button>
-            <button class="edition-btn" type="button" data-issue="2026-12-23" aria-pressed="false">Dec 23</button>
             
           </div>
         </div>
@@ -901,7 +901,26 @@
       <p>All information in this blog comes from publicly available sources and has not been independently verified. Please check the linked original sources before relying on it.</p>
     </aside>
 
-<div id="hardwareDailyDec28" aria-live="polite">
+<div id="hardwareDailyDec29" aria-live="polite">
+<section style="background:#f8fafc;color:#334155;font-family:Georgia,serif;padding:28px;border-radius:16px;max-width:860px;margin:0 auto">
+<p style="letter-spacing:.18em;text-transform:uppercase;color:#0369a1;font-size:12px">AI Hardware Daily · December 29, 2026</p>
+<h2 style="color:#0f172a;font-size:38px;line-height:1.05;margin:8px 0">Moore Threads unveils S6000 and a 256-GPU supernode — claims first, revenue later</h2>
+<p><strong style="color:#0f172a">Why it matters:</strong> China's domestic-silicon push got its system-level showcase the same day Singapore charged Megaspeed over diverted NVIDIA servers and Tencent's Enflame bill was put at $322M. Enforcement is tightening on the old route to U.S. chips while Chinese buyers and vendors scale the alternative — but Moore Threads' own filing says the new products have generated no sales revenue yet.</p>
+<div><span style="background:#e0f2fe;color:#0f172a;padding:6px 10px;border-radius:999px">S6000: 3× S5000 AI compute (company claim)</span> <span style="background:#e0f2fe;color:#0f172a;padding:6px 10px;border-radius:999px">C256: 256 GPUs · 610 PFLOPS (claim)</span> <span style="background:#e0f2fe;color:#0f172a;padding:6px 10px;border-radius:999px">No prices or ship dates</span></div>
+<p>At its MUSA Developer Conference in Beijing on Dec 29, Moore Threads introduced the flagship MTT S6000 GPU (FP4–FP64; company claim: 3× the S5000's AI compute), the 16-chip SGX6000H server with 2.3TB of memory (claimed 5× prior training performance), the liquid-cooled 256-GPU C256 supernode, the T1000 inference card, and a KUAE 3.0 design for 100,000-GPU clusters aimed at 10-trillion-parameter models. Moore Threads claims C256 training throughput 6% above a competing flagship supernode on Kimi K3.1 Pro — its own test, no independent benchmark published. A filing the evening before said the products are in market introduction, in technical and order discussions, and have not yet generated sales revenue; no prices or delivery dates were announced.</p>
+<p><a href="https://www.trendforce.com/news/2026/12/29/news-moore-threads-unveils-s6000-eyes-100k-gpu-clusters-as-ceo-highlights-7x-u-s-china-ai-compute-gap/">Source: TrendForce, Dec 29</a> · <a href="https://growthengineer.ai/news/moore-threads-says-256-gpu-c256-supernode-trains-6-percent-faster-than-nvidia">Growth Engineer, Dec 29</a></p>
+<article style="background:#ffffff;padding:18px;border-radius:12px;margin:16px 0"><h3 style="color:#0f172a">02 · Singapore charges Megaspeed over 576 NVIDIA-chip servers <small>(Dec 28)</small></h3><p>Singapore prosecutors charged Megaspeed International on Dec 28 with two offences over the alleged illegal transfer of 576 servers containing NVIDIA H800 chips, valued at about $161.84M — 512 Dell servers ($142.8M) and 64 Asustek servers ($19.04M) allegedly moved with Aperia International to Superphi between January and May 2024. The charges are under Singapore's criminal-proceeds law, not U.S. export controls; conviction carries a fine of S$1M or twice the proceeds, whichever is higher, per charge. Megaspeed is the seventh company charged in the probe (five individuals also charged); the case returns to court Feb 22, 2027. These are allegations, not findings.</p><p><a href="https://www.cnn.com/2026/12/28/business/singapore-criminal-charges-megaspeed-nvidia-chips-intl-hnk?cid=external-feeds_iluminar_meta">Source: CNN, Dec 28</a> · <a href="https://digiconasia.net/news/singapore-authorities-charge-megaspeed-over-alleged-illegal-transfer-of-nvidia-chip-servers">DigiCon Asia, Dec 28</a></p></article>
+<article style="background:#ffffff;padding:18px;border-radius:12px;margin:16px 0"><h3 style="color:#0f172a">03 · Tencent bought $322M of Enflame AI chips and services in 11 months <small>(filing Dec 26; reported Dec 28–29)</small></h3><p>Enflame disclosed in a Dec 26 Shanghai filing that a Tencent affiliate bought 2.16B yuan (~$322M) of its AI chips and services in January–November 2026 — 86% of Enflame's comparable sales, up from 829.65M yuan in all of 2025. A proposed extension would supply an unspecified number of accelerators by end-2027 and guarantee delivery of Tencent orders through end-2028, subject to a Jan 12 shareholder vote; chip model and unit count are undisclosed as trade secrets. It is the clearest dollar figure yet on a Chinese hyperscaler's shift to domestic silicon as U.S. curbs narrow NVIDIA access.</p><p><a href="https://www.techinasia.com/news/tencent-buys-322m-ai-chips-services-enflame">Source: Tech in Asia, Dec 29</a> · <a href="https://aitechnews.digital/story/tencent-spent-322m-on-enflame-s-ai-chips-and-services-in-11-months-c786582eee5f/">AI Tech News, Dec 28</a></p></article>
+<article style="background:#ffffff;padding:18px;border-radius:12px;margin:16px 0"><h3 style="color:#0f172a">04 · Chip stocks recover Dec 28 as unsigned China curbs loom <small>(Dec 28 close; Dec 29 futures)</small></h3><p>After falling ~3% premarket Dec 28 on President Trump's Sunday statement that he will let the China AI-chip export bill become law without his signature, NVIDIA closed essentially flat at $141.85; Broadcom rose 1.44% to $404.12, AMD gained 0.63% to $484.13, Intel advanced 2.4% to $58.44, and Micron fell 1.81% to $746.26. Reuters reported U.S. futures slipping again early Dec 29, with Intel down 1.1% and AMD and Broadcom 0.6% lower premarket, NVIDIA flat. The law itself was covered in yesterday's edition; the new fact is the market shrugging, then wobbling again.</p><p><a href="https://www.reuters.com/business/us-stock-futures-slip-ai-trade-cuba-jitters-persist-yields-jump-2026-12-29/">Source: Reuters, Dec 29</a> · <a href="https://www.kotakneo.com/news/global-markets/ai-stocks-recover-from-early-selling-pressure-how-nvidia-broadcom-amd-and-intel-stocks-progressed-on-wall-street/">Kotak Neo on Dec 28 close</a></p></article>
+<article style="background:#ffffff;padding:18px;border-radius:12px;margin:16px 0"><h3 style="color:#0f172a">05 · U.S. removes CXMT from Pentagon's Chinese military companies list <small>(Dec 28)</small></h3><p>The Defense Department said in a Federal Register notice posted Dec 28 that it will remove ChangXin Memory Technologies (CXMT), China's top memory chipmaker, from its list of "Chinese military companies," in compliance with an Aug 18 D.C. Circuit decision after CXMT sued over the designation. The removal is "without prejudice" — the Pentagon reserves the right to relist CXMT. It is a legal-compliance step, not a clean bill of health, and it lands the same week Washington tightens AI-chip curbs on China.</p><p><a href="https://www.reuters.com/technology/us-removes-cxmt-pentagons-list-chinese-military-companies-notice-shows-2026-12-28/">Source: Reuters, Dec 28</a></p></article>
+<article style="background:#ffffff;padding:18px;border-radius:12px;margin:16px 0"><h3 style="color:#0f172a">06 · Munters wins record SEK 4.7B data-center cooling orders <small>(announced Dec 28)</small></h3><p>Munters said Dec 28 its Data Center Technologies unit received record orders totaling about SEK 4.7B for chilled-water computer room air handlers, coolant distribution units, and high-efficiency air-cooled chillers from an unnamed U.S. colocation company. Production will be in Texas and Virginia, with deliveries to multiple U.S. data centers from Q1 2028 through Q2 2029, booked in Q4 2026 order intake. Cooling booked two years out is a tell: operators are reserving the thermal layer for AI halls well before the chips arrive.</p><p><a href="https://www.munters.com/en-ca/news-media/press-releases/2026/munters-wins-record-orders-for-data-center-equipment-with-a-total-value-of-bsek-4.7">Source: Munters, Dec 28</a></p></article>
+<article style="background:#ffffff;padding:18px;border-radius:12px;margin:16px 0"><h3 style="color:#0f172a">07 · NVIDIA reported reshuffling chip-testing team as designs complexify <small>(Business Insider report, Dec 28)</small></h3><p>Business Insider reported Dec 28, citing a person familiar, that NVIDIA reorganized its System Level Test (SLT) organization earlier in December — the engineers who test manufactured chips under real-world conditions before shipment — with Liang Xue promoted to director leading a product development engineering group overseeing GPU/processor testing and performance evaluation. NVIDIA declined to comment; no headcount, timeline, defect, or delay was reported. Read it as validation capacity being reorganized for annual, more complex GPU generations, not as a quality signal either way.</p><p><a href="https://techculture.live/articles/nvidia-reshuffles-a-key-organization-for-testing-its-ai-chips-my74yvcm">Source: Business Insider via TechCulture, Dec 28</a></p></article>
+<article style="background:#ffffff;padding:18px;border-radius:12px;margin:16px 0"><h3 style="color:#0f172a">08 · Linux 7.5 makes Intel Crescent Island stable, starts AMD RDNA 5 <small>(Phoronix overview, Dec 28)</small></h3><p>Phoronix's Dec 28 overview of the Linux 7.5 DRM merge says Intel's Crescent Island — the GPU D Series AI inference accelerator — is now stable in kernel graphics code without the force_probe gate, alongside Nova Lake P graphics, while AMDGPU begins enabling GFX13 IP expected in RDNA 5 cards launching later in 2027 and AMDXDNA gains AIE4 NPU support. Linux 7.5 is still in development, so this is enablement landing ahead of 2027 hardware, not shipping product — but Crescent Island leaving force_probe is a concrete maturation marker.</p><p><a href="https://botshardware.com/news/linux-7-5-drm-amd-gfx13-intel-crescent-island-nova-lake-p.html">Source: BotsHardware on Phoronix, Dec 28</a> · <a href="https://fosswire.org/news/linux-75-drm-merge-brings-amd-gfx13-rdna5-enablement-intel-c">FOSS Wire, Dec 28</a></p></article>
+<p style="text-align:center;font-style:italic;color:#64748b">by Your Tech Sommelier</p>
+</section>
+</div>
+
+<div id="hardwareDailyDec28" aria-live="polite" hidden>
 <section style="background:#f8fafc;color:#334155;font-family:Georgia,serif;padding:28px;border-radius:16px;max-width:860px;margin:0 auto">
 <p style="letter-spacing:.18em;text-transform:uppercase;color:#0369a1;font-size:12px">AI Hardware Daily · December 28, 2026</p>
 <h2 style="color:#0f172a;font-size:38px;line-height:1.05;margin:8px 0">Trump won't sign the chip bill — and will let it become law anyway</h2>
@@ -989,10 +1008,6 @@
 <article style="background:#ffffff;border-radius:14px;padding:22px;margin:16px 0"><p style="color:#64748b;margin:0">07 · Custom silicon · Dec. 23</p><h3 style="color:#0f172a;font-size:24px;margin:8px 0">Shoucheng backs PolarCore, Yao-incubated chiplet startup for inference</h3><p style="line-height:1.6">Shoucheng Holdings invested in Xi'an-based PolarCore (Arctic Xiongxin) in an early-stage round announced in December, reported Dec. 23, with no amount disclosed. Incubated by Tsinghua academician Andrew Chi-Chih Yao, PolarCore builds cloud large-model inference and edge AI chips using chiplet heterogeneous and 3D integration; its Polar Stack series has completed silicon bring-up, with application verification and industrialization underway — bring-up is physical verification, not yet proven performance, reliability, or volume delivery. <a href="https://dealroom.co/news/184593-shoucheng-backs-yao-incubated-chiplet-startup-for-ai-inference-chips/">Source: Dealroom, Dec. 23</a></p></article>
 <p style="text-align:center;font-style:italic;color:#64748b;margin-top:28px">by Your Tech Sommelier</p>
 </section>
-</div>
-
-<div id="hardwareDailyDec23" aria-live="polite" hidden>
-<section style="background:#f8fafc;padding:28px 18px;font-family:Georgia,serif;color:#334155;max-width:900px;margin:0 auto"><p style="letter-spacing:.18em;text-transform:uppercase;font-size:12px;color:#64748b;margin:0">AI Hardware Daily · December 23, 2026</p><h2 style="color:#0f172a;font-size:34px;line-height:1.1;margin:10px 0">Why it matters</h2><p style="font-size:17px;line-height:1.6">Export controls are now reallocating AI-chip demand in real time: reported Chinese commitments are shifting toward Intel as Nvidia pauses shipments, tightens who it sells to, and absorbs a credit downgrade. Meanwhile HBM leadership, enterprise validation hubs, and gigawatt-scale power deals show the bottleneck moving from raw GPUs to memory, trust, and electricity.</p><article style="background:#ffffff;border-radius:18px;padding:28px;margin:22px 0;box-shadow:0 4px 24px rgba(15,23,42,.08)"><p style="letter-spacing:.16em;text-transform:uppercase;font-size:12px;color:#b45309;margin:0">01 · Cover story · Reported Dec. 22</p><h3 style="color:#0f172a;font-size:40px;line-height:1.05;margin:12px 0">Intel reportedly wins &gt;2 million Crescent Island commitments in China as Nvidia pauses</h3><div style="display:flex;gap:10px;flex-wrap:wrap;margin:14px 0"><span style="background:#fef3c7;padding:8px 12px;border-radius:999px;font-weight:bold;color:#0f172a">&gt;2M chips</span><span style="background:#e0f2fe;padding:8px 12px;border-radius:999px;font-weight:bold;color:#0f172a">$16–22B reported value</span><span style="background:#dcfce7;padding:8px 12px;border-radius:999px;font-weight:bold;color:#0f172a">$8k–$11k / chip</span><span style="background:#fee2e2;padding:8px 12px;border-radius:999px;font-weight:bold;color:#0f172a">Mass production Q2 2027</span></div><p style="line-height:1.65">Reuters reported Dec. 22, citing three people familiar, that ByteDance, Alibaba and Tencent are among customers committed to more than 2 million Intel Crescent Island (GPU D-Series) inference chips, pitched as an alternative to Nvidia's suspended RTX Pro 5500 shipments to China. The accounts conflict on firmness — one source said no firm orders yet, two said major cloud providers have already ordered — and Intel declined to discuss unnamed customers, so this is a reported commitment, not a confirmed order book. Intel reportedly told customers it can supply &gt;500,000 a year, targeting 1 million, which would take about two years to fill even at target output; the new congressional export bill, awaiting President Trump's signature, could still change the terms.</p><p><a href="https://cpanel.mwcradio.com/news/articles/2026/dec/22/exclusive-intel-wins-major-china-ai-chip-commitments-as-nvidia-falters/1563982/?refer-section=technology">Source: Reuters, Dec. 22</a></p></article><article style="background:#ffffff;border-radius:14px;padding:22px;margin:16px 0"><p style="color:#64748b;margin:0">02 · Nvidia · Dec. 22</p><h3 style="color:#0f172a;font-size:24px;margin:8px 0">Huang: sell outright only to “very trusted” partners, rent elsewhere</h3><p style="line-height:1.6">In his first major interview since reinstatement, on the <em>No Priors</em> podcast released Dec. 22, Jensen Huang said Nvidia will restrict outright advanced-chip sales to very trusted partners and retain ownership — effectively renting systems — where diversion is a concern, alongside a new compliance organization. It is a business-model answer to chip-tracking legislation: title retention gives Nvidia monitoring leverage a sale does not. <a href="https://launchpaddigitalfl.com/articles/money-nvidia-jensen-huang-restrict-chip-sales-trusted-partners-rent-ai-hardware-succession-team-dec-22-2026/">Source</a> · <a href="https://nypost.com/2026/12/22/business/nasdaq-tanks-nvidia-slides-as-new-china-chip-export-rules-spook-investors/">NY Post, Dec. 22</a></p></article><article style="background:#ffffff;border-radius:14px;padding:22px;margin:16px 0"><p style="color:#64748b;margin:0">03 · Nvidia credit · Dec. 22</p><h3 style="color:#0f172a;font-size:24px;margin:8px 0">S&amp;P cuts Nvidia to AA−, negative outlook — governance, not demand</h3><p style="line-height:1.6">S&amp;P Global lowered Nvidia one notch to AA− from AA on Dec. 22, keeping a negative outlook, citing disclosed material weaknesses in internal controls, executive-oversight deficiencies, and ongoing export-compliance investigations, while saying market position and financial strength remain strong. No investigation has established a violation in S&amp;P's account; the risk priced is unresolved oversight, which matters more as Nvidia backstops customer financing. NVDA closed Dec. 22 down about 4.6% amid the broader chip selloff. <a href="https://www.thehindubusinessline.com/info-tech/sp-cuts-nvidias-credit-rating-to-aa-over-management-oversight-failures/article71846826.ece">Source: Reuters via Hindu BusinessLine</a></p></article><article style="background:#ffffff;border-radius:14px;padding:22px;margin:16px 0"><p style="color:#64748b;margin:0">04 · AMD · Dec. 22</p><h3 style="color:#0f172a;font-size:24px;margin:8px 0">HCLTech opens AMD AI Factory Hub in Chennai</h3><p style="line-height:1.6">HCLTech launched an AMD AI Factory Hub in Chennai on Dec. 22 where enterprises can test and validate joint AI Factory solutions before scaling, combining Instinct GPUs, EPYC and Ryzen AI CPUs, ROCm, and AI PCs for local agentic apps. The pitch is deployment choice — data residency, privacy, and cost control — rather than a new chip, a sign AMD's enterprise bottleneck is validation as much as silicon. <a href="https://www.hcltech.com/press-releases/hcltech-launches-amd-ai-factory-hub">Source: HCLTech, Dec. 22</a></p></article><article style="background:#ffffff;border-radius:14px;padding:22px;margin:16px 0"><p style="color:#64748b;margin:0">05 · HBM · Analyst forecast, Dec. 21</p><h3 style="color:#0f172a;font-size:24px;margin:8px 0">Counterpoint forecasts Samsung passing SK hynix in 2027 HBM shipments, 40% to 37%</h3><p style="line-height:1.6">Counterpoint Research forecast Dec. 21 — an analyst estimate, not reported results — that Samsung's HBM shipment share rises 9 points to 40% in 2027 while SK hynix falls 9 points to 37% and Micron edges to 23%, reversing SK hynix's expected 46%-to-31% lead in 2026. All three began meaningful HBM4 revenue in Q3 2026, and HBM4 is expected to exceed a double-digit share of each supplier's revenue in 2027. <a href="https://counterpointresearch.com/en/insights/hbm-2027-samsung-shipment-share-lead">Source: Counterpoint, Dec. 21</a></p></article><article style="background:#ffffff;border-radius:14px;padding:22px;margin:16px 0"><p style="color:#64748b;margin:0">06 · Data centers · Announced Dec. 21</p><h3 style="color:#0f172a;font-size:24px;margin:8px 0">CoreWeave plans &gt;$6.1B, 140 MW Mississippi AI data center</h3><p style="line-height:1.6">Mississippi's governor announced Dec. 21 that CoreWeave plans more than $6.1 billion, in milestone-tied phases, for a 140 MW AI data center in Ellisville, with 40 full-time jobs, about 1,100 peak construction roles, and a $20 million community fund over 10 years. No construction start, energization date, or power source was disclosed, so this is announced capacity, not operating compute. <a href="https://www.datacenterdynamics.com/en/news/coreweave-plans-140mw-data-center-in-ellisville-mississippi/">Source: Data Center Dynamics</a></p></article><article style="background:#ffffff;border-radius:14px;padding:22px;margin:16px 0"><p style="color:#64748b;margin:0">07 · Edge memory · Announced Dec. 21</p><h3 style="color:#0f172a;font-size:24px;margin:8px 0">Longsys unveils pluggable LPDIMM LPDDR5/5X for AI PCs and edge boxes</h3><p style="line-height:1.6">Longsys announced Dec. 21 a pluggable LPDDR5/5X module in a SO-DIMM footprint for laptops, mini PCs, and edge AI devices, with vendor-claimed ~60% lower operating power and ~20% higher performance from internal testing — no independent benchmarks, pricing, OEMs, or JEDEC status yet, and it is not electrically drop-in compatible. A CES 2027 showcase is planned Jan. 6–9. <a href="https://innovative-production.jp/en/news/longsys-lpdimm-lpddr5x-sodimm-60pct-lower-power-ces-2027">Source</a></p></article><p style="text-align:center;font-style:italic;color:#64748b;margin-top:28px">by Your Tech Sommelier</p></section>
 </div>
 
 <article id="issue" aria-live="polite" hidden>
@@ -2310,12 +2325,12 @@
       const item = issues[key];
       if (!item) return;
       currentIssue = key;
+      $('#hardwareDailyDec29').hidden = true;
       $('#hardwareDailyDec28').hidden = true;
       $('#hardwareDailyDec27').hidden = true;
       $('#hardwareDailyDec26').hidden = true;
       $('#hardwareDailyDec25').hidden = true;
       $('#hardwareDailyDec24').hidden = true;
-      $('#hardwareDailyDec23').hidden = true;
       $('#issue').hidden = false;
       keepBlogTitle();
       $('#issueDate').textContent = item.date;
@@ -2366,19 +2381,19 @@
       window.scrollTo({ top: 0, behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth' });
     }
 
-    let currentIssue = '2026-12-28';
+    let currentIssue = '2026-12-29';
     let currentAiIssue = '2026-12-28';
     let currentSection = 'hardware';
 
     function renderHardwareIssue(key) {
       currentIssue = key;
       const hardwareIssues = {
+        '2026-12-29': { panel: '#hardwareDailyDec29', date: 'Tuesday, December 29, 2026', stories: '8 stories', title: 'AI Hardware Daily — December 29, 2026' },
         '2026-12-28': { panel: '#hardwareDailyDec28', date: 'Monday, December 28, 2026', stories: '6 stories', title: 'AI Hardware Daily — December 28, 2026' },
         '2026-12-27': { panel: '#hardwareDailyDec27', date: 'Sunday, December 27, 2026', stories: '8 stories', title: 'AI Hardware Daily — December 27, 2026' },
         '2026-12-26': { panel: '#hardwareDailyDec26', date: 'Saturday, December 26, 2026', stories: '6 stories', title: 'AI Hardware Daily — December 26, 2026' },
         '2026-12-25': { panel: '#hardwareDailyDec25', date: 'Friday, December 25, 2026', stories: '6 stories', title: 'AI Hardware Daily — December 25, 2026' },
         '2026-12-24': { panel: '#hardwareDailyDec24', date: 'Thursday, December 24, 2026', stories: '7 stories', title: 'AI Hardware Daily — December 24, 2026' },
-        '2026-12-23': { panel: '#hardwareDailyDec23', date: 'Wednesday, December 23, 2026', stories: '7 stories', title: 'AI Hardware Daily — December 23, 2026' },
       };
       const selected = hardwareIssues[key];
       if (!selected) {
@@ -2515,12 +2530,12 @@
         btn.setAttribute('aria-pressed', String(btn.dataset.section === section));
       });
       $('#issue').hidden = true;
+      $('#hardwareDailyDec29').hidden = true;
       $('#hardwareDailyDec28').hidden = true;
       $('#hardwareDailyDec27').hidden = true;
       $('#hardwareDailyDec26').hidden = true;
       $('#hardwareDailyDec25').hidden = true;
       $('#hardwareDailyDec24').hidden = true;
-      $('#hardwareDailyDec23').hidden = true;
       $('#aiTrendWeeklyDec25').hidden = true;
       $('#aiTrendWeeklyDec18').hidden = true;
       $('#aiTrendWeeklyDec11').hidden = true;
@@ -2546,7 +2561,7 @@
       }
     }
 
-    renderHardwareIssue('2026-12-28');
+    renderHardwareIssue('2026-12-29');
   </script>
 </body>
 </html>
