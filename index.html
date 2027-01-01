@@ -685,14 +685,6 @@
 
 
 
-    /* January 1 AI Trends weekly edition (inline-styled; responsive overrides) */
-    #aiTrendWeeklyJan01 span { display: inline-block; margin: 2px 0; }
-    @media (max-width: 640px) {
-      #aiTrendWeeklyJan01 h1 { font-size: 30px !important; }
-      #aiTrendWeeklyJan01 h2 { font-size: 24px !important; }
-      #aiTrendWeeklyJan01 h3 { font-size: 20px !important; }
-      #aiTrendWeeklyJan01 section { padding: 20px 16px !important; }
-    }
 
     /* December 25 AI Trends weekly edition (inline-styled; responsive overrides) */
     @media (max-width: 640px) {
@@ -885,7 +877,6 @@
       <nav class="archive-navigation" id="navLlm" aria-label="AI Trends edition navigation" hidden>
         <div class="edition-group weekly-group" aria-label="Choose an AI Trends weekly summary">
           <span class="edition-label">Weekly</span>
-          <button class="edition-btn ai-edition-btn" type="button" data-ai-issue="weekly-2027-01-01" aria-pressed="false">Jan 1</button>
           <button class="edition-btn ai-edition-btn" type="button" data-ai-issue="weekly-2026-12-25" aria-pressed="false">Dec 25</button>
           <button class="edition-btn ai-edition-btn" type="button" data-ai-issue="weekly-2026-12-18" aria-pressed="false">Dec 18</button>
           <button class="edition-btn ai-edition-btn" type="button" data-ai-issue="weekly-2026-12-11" aria-pressed="false">Dec 11</button>
@@ -1361,41 +1352,6 @@
 <p style="text-align:center;font-style:italic;color:#64748b;margin:24px 0 0;">by Your Tech Sommelier</p>
 </div>
 </article>
-</div>
-
-<div id="aiTrendWeeklyJan01" data-edition-date="2027-01-01" aria-live="polite" hidden style="margin-top:22px;">
-<section style="background:#f8fafc;color:#334155;font-family:Georgia,serif;padding:28px;max-width:900px;margin:auto">
-<p style="letter-spacing:3px;font-size:12px;color:#64748b">AI TRENDS · WEEKLY BRIEFING · WEEK OF JANUARY 1, 2027</p>
-<h1 style="color:#0f172a;font-size:44px;line-height:1.05;margin:8px 0">The moat is leaking — and the weights are escaping</h1>
-<p><strong style="color:#0f172a">Why it matters:</strong> The year's last week paired a frontier launch with a security reckoning: SpaceX opened Grok 5 in beta a day after reporting said its engineers had distilled Anthropic's models, Google disclosed stolen Gemini code, and Anthropic and Mistral reported intrusions of their own. At the same time, open weights got dramatically bigger and cheaper to train, while Google doubled its Flash API prices on Jan 1. In 2027, defending the model — and pricing it — matters as much as building it.</p>
-
-<article style="background:#ffffff;border-radius:16px;padding:24px;margin:20px 0">
-<p style="color:#b45309;font-weight:bold">01 · COVER STORY · DEC 31</p>
-<h2 style="color:#0f172a;font-size:32px;margin:6px 0">Grok 5 enters beta: 1.8T looped transformer, half-price API</h2>
-<p><span style="background:#fef3c7;padding:4px 10px;border-radius:999px">1.8T params · 100T tokens</span> <span style="background:#e0f2fe;padding:4px 10px;border-radius:999px">220,000 GPUs · 11 days</span> <span style="background:#dcfce7;padding:4px 10px;border-radius:999px">$2/$6 per 1M · 50% off in beta</span></p>
-<p>SpaceX Super Intelligence launched Grok 5 in beta on Dec 31 for coding, engineering and knowledge work, by application for users and through account teams for enterprise. The company says the 1.8-trillion-parameter looped transformer was trained on 100 trillion tokens on 220,000 NVIDIA GPUs in 11 days, designed around GB300 NVL72 racks, and served by a new in-house inference engine delivering 5× more tokens per GPU than Grok 4.7 (vendor claim). Its strongest claims are internal: Grok 5 exceeds all publicly available models on SpaceX/Tesla engineering benchmarks, per the company, with cost-per-task figures such as $4.27 vs Opus 5.6's $15.62 on its CodeBench 4.1 table. List API pricing is $2/M input, $6/M output, $0.20/M cached, halved during beta; a fuller safety model card is still upcoming.</p>
-<p><a href="https://spacexsi.com/news/grok-5">Source: SpaceX Super Intelligence</a></p></article>
-
-<article style="background:#ffffff;border-radius:14px;padding:18px;margin:14px 0"><p>02 · SECURITY · DEC 24–30</p><h3 style="color:#0f172a">Google says Gemini code was stolen; Anthropic foiled similar attempts</h3><p>Google said an attacker stole software code from Gemini 4 Hydrogen and Gemini 4 Carbon from a testing environment on Dec 24–25, and that it is cooperating with law enforcement; Alphabet's SEC disclosure said it found no signs of model tampering, insider involvement, or unauthorized access to customer, user or training data. A source told Reuters Anthropic detected and foiled similar break-in attempts around the same time, with no indication anything was stolen and no impact to code, data, models or weights. Reuters could not establish whether the same actor was responsible — that link remains unproven.</p><p><a href="https://www.reuters.com/technology/google-says-attacker-stole-code-two-gemini-ai-models-testing-environment-breach-2026-12-29/">Source: Reuters (Google)</a> · <a href="https://www.reuters.com/business/media-telecom/anthropic-saw-unsuccessful-hacking-attempts-around-same-time-google-ai-breach-2026-12-30/">Reuters (Anthropic)</a></p></article>
-
-<article style="background:#ffffff;border-radius:14px;padding:18px;margin:14px 0"><p>03 · DISTILLATION · DEC 30</p><h3 style="color:#0f172a">NYT: SpaceX engineers covertly trained Grok on Anthropic's answers</h3><p>The New York Times reported Dec 30, citing current and former employees, that SpaceX engineers used distillation — training Grok on Anthropic model outputs, a practice Anthropic's terms prohibit — until Anthropic complained and SpaceX/Tesla access was disabled last month, shutting down projects involving hundreds of workers. After an earlier January cutoff, some engineers reportedly used personal accounts and third-party services. Anthropic and SpaceX did not immediately respond to Reuters; the report lands one day before the Grok 5 beta, with no statement on whether Grok 5 itself was involved.</p><p><a href="https://www.reuters.com/business/media-telecom/spacex-covertly-used-anthropic-ai-train-grok-new-york-times-reports-2026-12-30/">Source: Reuters reporting NYT</a></p></article>
-
-<article style="background:#ffffff;border-radius:14px;padding:18px;margin:14px 0"><p>04 · SECURITY · DISCLOSED DEC 24–28</p><h3 style="color:#0f172a">Mistral Vibe sandboxes breached — code and keys may have been exposed</h3><p>Mistral notified affected customers starting Dec 24 that an unidentified third party accessed a limited number of Vibe sandboxes created Nov 3–4, 2026 and active during the attack; information shared after Nov 4 is not affected, per Mistral. It cannot confirm what data was in each sandbox or what was copied — source code, uploaded files, session history and stored credentials may have been present — and urged users to rotate secrets. Mistral says access was contained within hours, stolen credentials revoked and sandboxes decommissioned; customer count and attribution remain undisclosed.</p><p><a href="https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/">Source: BleepingComputer, quoting Mistral's customer notice</a></p></article>
-
-<article style="background:#ffffff;border-radius:14px;padding:18px;margin:14px 0"><p>05 · OPEN WEIGHTS · DEC 31</p><h3 style="color:#0f172a">River-1-Base: 2.66T open weights, 52.8B active, ~$7.5M run (vendor claim)</h3><p>River AI released the complete weights of River-1-Base on Dec 31: a 2.66T-parameter MoE activating 52.8B per token (50.4× sparsity, 1,536 experts/layer, top-16) with native 1,048,576-token context, under a permissive license requiring derivatives keep “River” in their name. River says a 4-person team built it in roughly 60 days on 15.42T tokens across 2,304 GB300 GPUs at 57.3% MFU, consuming ~1.38M GPU-hours — about $7.5M at an example $5.45/hr rate River chose itself. It is a base checkpoint, not a chat model, and every quality figure so far is River's own; the 4.96 TiB, 254-shard checkpoint is datacenter-scale.</p><p><a href="https://river.ai/river-1-base">Source: River AI</a> · <a href="https://huggingface.co/riverai-org/River-1-Base/tree/main">Hugging Face weights</a></p></article>
-
-<article style="background:#ffffff;border-radius:14px;padding:18px;margin:14px 0"><p>06 · MULTIMODAL · DEC 30</p><h3 style="color:#0f172a">Qwen-Image-3.5: edits that survive the 100th round (vendor claim)</h3><p>Alibaba ATH introduced Qwen-Image-3.5 for image generation and editing, claiming pixel-level consistency outside the edited region through more than 100 rounds — its demo runs to 500 successive edits. It accepts up to 10 reference images, generates native RGBA transparency, and renders text in dozens of languages, per Alibaba. Hosted access is via Model Studio; no downloadable weights were announced in the post.</p><p><a href="https://www.alibabacloud.com/blog/qwen-image-3-5-from-generation-to-the-100th-edit_603950">Source: Alibaba Cloud / Qwen Team</a></p></article>
-
-<article style="background:#ffffff;border-radius:14px;padding:18px;margin:14px 0"><p>07 · OPEN WEIGHTS · INFERENCE</p><h3 style="color:#0f172a">LLaDA3.0-Air-Preview drafts in parallel, verifies once — 3.27× faster (maker's tests)</h3><p>Ant Group's InclusionAI released LLaDA3.0-Air-Preview weights under MIT: a vision-language model built on the 124B-A5.5B Ling-3.2-Air MoE whose Self-Spec decoding uses block diffusion to draft tokens in parallel and one autoregressive pass to verify, with no separate draft model. InclusionAI reports 3.27× end-to-end speedup on general tasks vs autoregressive decoding on the same model (2.44× per step on agentic, 2.58× vision-language), plus 93.33 on AIME 2026 and 73.03 on Terminal-Bench 2.1 — all maker's numbers, with speed and quality measured separately, per its own limitations note.</p><p><a href="https://huggingface.co/inclusionAI/LLaDA3.0-Air-Preview">Source: InclusionAI model card (Hugging Face)</a></p></article>
-
-<article style="background:#ffffff;border-radius:14px;padding:18px;margin:14px 0"><p>08 · AGENTS · OPEN WEIGHTS</p><h3 style="color:#0f172a">MiniCPM-o 5.5: a 35B-A3B agent that watches, listens, speaks and calls tools at once</h3><p>OpenBMB's MiniCPM-o 5.5 weights are on Hugging Face: a 35B-A3B MoE the team calls a native full-duplex omni-modal agent, continuously processing live video and audio while speaking, reasoning and executing tool calls, and adapting when interrupted. Its CPM-o Desktop harness dispatches long-horizon background work to external coding agents such as Codex and Claude Code via AgentBus. Maker-reported scores include 76.6 on Omni-StreamingEval and 86.4 on FDB v1.5; on-device optimizations claim real-time interaction on an M4 iPad at 7.58 GiB footprint.</p><p><a href="https://huggingface.co/openbmb/MiniCPM-o-5_5">Source: OpenBMB model card (Hugging Face)</a></p></article>
-
-<article style="background:#ffffff;border-radius:14px;padding:18px;margin:14px 0"><p>09 · ROBOTICS · DEC 30</p><h3 style="color:#0f172a">Xiaomi-Robotics-2: 200+ unseen tasks, 20 hours on a factory station (vendor claim)</h3><p>Xiaomi announced Xiaomi-Robotics-2 on Dec 30, a generalist robot foundation model it says works out of the box on more than 200 open tasks in unseen scenes without extra fine-tuning, adapts to complex new tasks with under 2 hours of data per task on average, and ran continuously for 20 hours on a factory station. All figures are Xiaomi-reported demonstrations; weights and API access were not yet available in the announcement.</p><p><a href="https://robotics.xiaomi.com/">Source: Xiaomi Robotics</a></p></article>
-
-<article style="background:#ffffff;border-radius:14px;padding:18px;margin:14px 0"><p>10 · PRICING · JAN 1</p><h3 style="color:#0f172a">Gemini Flash prices double as introductory rates expire</h3><p>Google's Gemini API pricing page shows Gemini 3.8 Flash and 3.6 Flash standard paid rates rising Jan 1, 2027 from $0.75/$3.75 to $1.50/$7.50 per 1M input/output tokens (output including thinking tokens), with cached input doubling to $0.15 and cache storage to $1.00 per 1M tokens/hour; Batch/Flex and Priority tiers double likewise. The free tier remains free of charge. It is a scheduled expiry, not a surprise hike — but every paid Flash workload now costs twice December's rate with no model change.</p><p><a href="https://ai.google.dev/gemini-api/docs/pricing">Source: Google Gemini API pricing</a></p></article>
-
-<p style="text-align:center;font-style:italic;color:#64748b;margin-top:28px">by Your Tech Sommelier</p>
-</section>
 </div>
 
 <div id="aiTrendWeeklyDec25" data-edition-date="2026-12-25" aria-live="polite" hidden style="margin-top:22px;">
@@ -2337,7 +2293,6 @@
 
     function renderAiIssue(key) {
       currentAiIssue = key;
-      const isWeeklyJan01 = key === 'weekly-2027-01-01';
       const isWeeklyDec25 = key === 'weekly-2026-12-25';
       const isWeeklyDec18 = key === 'weekly-2026-12-18';
       const isWeeklyDec11 = key === 'weekly-2026-12-11';
@@ -2353,7 +2308,6 @@
       const isDec29 = key === '2026-12-29';
       const isDec28 = key === '2026-12-28';
       const isDec27 = key === '2026-12-27';
-      $('#aiTrendWeeklyJan01').hidden = !isWeeklyJan01;
       $('#aiTrendWeeklyDec25').hidden = !isWeeklyDec25;
       $('#aiTrendWeeklyDec18').hidden = !isWeeklyDec18;
       $('#aiTrendWeeklyDec11').hidden = !isWeeklyDec11;
@@ -2387,9 +2341,6 @@
       } else if (isDec27) {
         $('#issueDate').textContent = 'Sunday, December 27, 2026';
         $('#storyCount').textContent = '7 stories';
-      } else if (isWeeklyJan01) {
-        $('#issueDate').textContent = 'Week of January 1, 2027';
-        $('#storyCount').textContent = '10 stories';
       } else if (isWeeklyDec25) {
         $('#issueDate').textContent = 'Week of December 25, 2026';
         $('#storyCount').textContent = '9 stories';
@@ -2440,7 +2391,6 @@
       $('#hardwareDailyDec29').hidden = true;
       $('#hardwareDailyDec28').hidden = true;
       $('#hardwareDailyDec27').hidden = true;
-      $('#aiTrendWeeklyJan01').hidden = true;
       $('#aiTrendWeeklyDec25').hidden = true;
       $('#aiTrendWeeklyDec18').hidden = true;
       $('#aiTrendWeeklyDec11').hidden = true;
