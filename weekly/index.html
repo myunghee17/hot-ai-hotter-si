@@ -111,6 +111,19 @@
       footer{align-items:flex-start;flex-direction:column}
     }
     @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+
+    /* One-time "2026 in Si" special edition (Jan 1, 2027), scoped to avoid clashing with weekly styles */
+    .special-2026{background:#f8fafc;color:#0f172a;font-family:Georgia,serif;margin:18px 0 0;padding:24px;line-height:1.6;border:1px solid #e2e8f0}
+    .special-2026 .special-inner{max-width:860px;margin:auto}
+    .special-2026 h1{font-size:clamp(2rem,6vw,2.6rem);line-height:1.1;margin:.2em 0 .4em}
+    .special-2026 h2{margin-top:2.2em;border-bottom:3px solid #0f172a;padding-bottom:.3em}
+    .special-2026 .card{background:#fff;border:1px solid #e2e8f0;border-radius:14px;padding:20px 22px;margin:16px 0;box-shadow:0 2px 10px rgba(15,23,42,.06)}
+    .special-2026 .card h3{margin:.2em 0}
+    .special-2026 .settled{font-style:italic;color:#334155}
+    .special-2026 a{color:#1d4ed8}
+    .special-2026 .kicker{text-transform:uppercase;letter-spacing:.12em;font-family:Arial,sans-serif;font-size:.8rem;color:#475569;margin:0}
+    .special-2026 footer{display:block;text-align:center;font-style:italic;color:#64748b;margin:40px 0;border-top:0;padding-top:0}
+    @media(max-width:720px){.special-2026{padding:18px 14px}.special-2026 .card{padding:16px}}
   </style>
 </head>
 <body>
@@ -122,6 +135,114 @@
       </div>
       <div class="issue-meta"><strong>What's up in the tech world!</strong>Four beats across the AI stack — from systems and silicon to packaging and process technology.</div>
     </header>
+
+    <section class="special-2026" aria-label="2026 in Si special edition"><div class="special-inner">
+<p class="kicker">Special Edition · January 1, 2027</p>
+<h1>2026 in Si</h1>
+<p><em>An honest framing: these newsletters began in September 2026, so this is the year as covered Sep–Dec 2026 — not a full calendar-year history. Six arcs ran through it: export controls became architecture; memory is the bottleneck; power drew the line; cheap-and-open vs gated-and-unreliable; packaging and UCIe 4.0; and the foundry race. Rumor-only stories are removed; vendor claims and analyst forecasts are plainly labeled.</em></p>
+
+<h2>AI Hardware</h2>
+<div class="card"><h3>Export controls became architecture — S. 6088 is now law, unsigned</h3>
+<p>The Senate passed S. 6088 unanimously on Dec 20, 2026 and the House 331–0 on Dec 21. President Trump said Dec 27 he would not sign it but would let it become law unsigned — reversing his Dec 24 pledge to sign — and it took effect Jan 1, 2027 without his signature, barring licences for advanced AI processors to China and other countries of concern and raising maximum civil penalties to $1.2M per violation. <a href="https://reason.com/2027/01/01/congress-chip-crackdown-is-just-getting-started/">Source</a></p>
+<p class="settled">What it settled: controls moved from executive discretion to statute. What it didn't: how Commerce/BIS implements licensing, cloud-access and anti-diversion rules.</p></div>
+
+<div class="card"><h3>Licensing reached the design flow: backside power</h3>
+<p>BIS's interim final rule (FR Doc. 2026-25447), effective Dec 15, 2026, imposes worldwide licensing for backside-power-delivery design software (ECCN 3D007) and development/production technology including process recipes (3E005); finished BSPD chips' controls are unchanged. Taiwan (A:6) gets no STA exception, unlike A:5 Japan/South Korea/Netherlands/Germany, so covered exports to Taiwan generally need individual licences — relevant to TSMC A16. Comments due Feb 16, 2027. <a href="https://www.vlsi.kr/en/bspdn-export-controls-eda-worldwide-en/">Source</a></p>
+<p class="settled">What it settled: the flow, not just the chip, is controlled. What it didn't: whether the final rule moves Taiwan into STA eligibility.</p></div>
+
+<div class="card"><h3>China-plant permits lapsed to case-by-case</h3>
+<p>Annual U.S. equipment permits for Samsung's Xi'an NAND plant and SK hynix's Wuxi DRAM and Dalian NAND plants expired Dec 31, 2026 without a publicly confirmed 2027 renewal; the companies were still discussing equipment plans with BIS, so controlled shipments from Jan 1 need individual approval. Existing lines keep running; no denial was announced. <a href="https://www.mt.co.kr/en/industry/2026/12/31/2026123118030774978">Source: MoneyToday, Dec 31</a></p>
+<p class="settled">What it settled: blanket annual cover ended. What it didn't: whether/when 2027 annual terms issue, or how slow case-by-case review will be.</p></div>
+
+<div class="card"><h3>Memory is the bottleneck — and HBM4E's "first" is disputed</h3>
+<p>SK hynix announced Dec 27, 2026 it had begun mass production of 8-layer HBM4E ahead of schedule, initially for customer quality verification ahead of Nvidia's Rubin Ultra (due H2 2027). Samsung disputes the title: production for qualification tests, it argues, is not commercial volume production against orders. <a href="https://en.sedaily.com/business/2026/12/28/samsung-sk-hynix-clash-over-who-mass-produced-hbm4e-first">Source: Seoul Economic Daily</a></p>
+<p class="settled">What it settled: qualification production is running. What it didn't: commercial HBM4E volume — neither side ships it yet.</p></div>
+
+<div class="card"><h3>Power drew the line at Abilene</h3>
+<p>Oracle said Dec 14, 2026 its Abilene, Texas campus was complete, with 455,000 Nvidia GB200 GPUs across 832 MW of IT load — about 69% of the site's 1.2 GW total power capacity; no PUE was disclosed, so the cooling/headroom split is unstated. <a href="https://www.eweek.com/news/oracle-openai-abilene-stargate-campus/">Source</a></p>
+<p class="settled">What it settled: gigawatt-scale campuses are real, delivered capacity. What it didn't: utilization, efficiency, or whether grid and permitting keep pace elsewhere.</p></div>
+
+<div class="card"><h3>The Huang arc, unresolved</h3>
+<p>Jensen Huang resigned Nov 12, 2026 and was unanimously reinstated Nov 23; Nvidia's Dec 9 10-Q disclosed no restatement and controls not effective. Rep. Maxine Waters' Dec 11 letter asked the SEC for a detailed written response by Dec 23 on the reinstatement — a request, not a subpoena — and no public SEC response had been found as of Jan 1. <a href="https://democrats-financialservices.house.gov/news/documentquery.aspx?IssueID=118725">Source: House Financial Services Democrats</a></p>
+<p class="settled">What it settled: Huang is back and the filing is in. What it didn't: the SEC/DOJ/Commerce investigations, or Waters' questions.</p></div>
+
+<h2>AI Trends</h2>
+<div class="card"><h3>Flagship prices held</h3>
+<p>OpenAI released GPT-6.3 Astra Dec 11, 2026 at $8/$40 per million tokens (stepping to $16/$60 above 272K input tokens); Anthropic released Claude Opus 5.6 ($4/$20) and Sonnet 5.6 ($2/$10) on Dec 21 at flat predecessor prices. <a href="https://getnadir.com/blog/llm-api-pricing-june-2026-complete-comparison/">Source</a></p>
+<p class="settled">What it settled: a new flagship no longer means a new price. What it didn't: cost per finished task, which depends on tokens actually burned.</p></div>
+
+<div class="card"><h3>Anthropic entered the index, then the security story turned</h3>
+<p>Anthropic (ANT) entered the Nasdaq-100 before Dec 21 after a Dec 18 record close above a $2T valuation, then pulled back. By Dec 31, Reuters reported a source saying Anthropic had foiled break-in attempts like those Google disclosed for Gemini code theft on Dec 24–25, with nothing indicated stolen and a common actor unestablished; on Jan 1 Anthropic said it would audit data practices and vendor ties. <a href="https://www.reuters.com/business/anthropic-audit-data-practices-vendor-ties-after-privacy-incidents-2027-01-01/">Source: Reuters, Jan 1</a></p>
+<p class="settled">What it settled: frontier labs are index-scale companies and prime targets. What it didn't: who attacked, or what, if anything, was taken from Anthropic.</p></div>
+
+<div class="card"><h3>Huawei's parallel stack scaled — vendor claim labeled</h3>
+<p>Huawei rotating chairman Xu Zhijun said Dec 11, 2026 Ascend AI computing product shipments passed 1 million units in 2026, beating its start-of-year forecast (unit definition undisclosed). Huawei's claim that its CANN ecosystem is "basically on par" with CUDA in features and ease of use is a vendor claim, not an independent benchmark. <a href="https://news.molroo.com/en/posts/2026-12-huawei-ascend-1m-shipments-cann">Source</a></p>
+<p class="settled">What it settled: a non-Nvidia stack ships at million-unit scale in China. What it didn't: per-chip parity or software maturity.</p></div>
+
+<div class="card"><h3>Intel's reported China opening — reported, not orders</h3>
+<p>Reuters reported Dec 22, 2026 that ByteDance, Alibaba and Tencent are among Chinese customers committed in principle to more than 2 million Intel Crescent Island inference chips at a reported $8,000–$11,000 each; sources disagreed on whether firm orders exist, Intel and the buyers did not confirm, and volume production is expected Q2 2027. Whether the new S. 6088 licensing regime permits those sales is unresolved. <a href="https://www.vlsi.kr/en/intel-crescent-island-china-7-facts-en/">Source</a></p>
+<p class="settled">What it settled: Nvidia's China vacuum has suitors. What it didn't: signed orders, supply, or legality under the new law.</p></div>
+
+<div class="card"><h3>Cheap-and-open vs gated-and-unreliable</h3>
+<p>Through Sep–Dec the editions tracked open weights and falling token prices against gated flagships whose agents still finish only a minority of real company tasks fully (Scale Labs, as covered in the editions) — price per token fell faster than reliability rose. <a href="https://getnadir.com/blog/llm-api-pricing-june-2026-complete-comparison/">Source</a></p>
+<p class="settled">What it settled: access got cheaper. What it didn't: dependable autonomous work.</p></div>
+
+<h2>Packaging / Beyond Scaling</h2>
+<div class="card"><h3>UCIe 4.0 is current — and it is about systems, not speed</h3>
+<p>The UCIe Consortium released UCIe 4.0 on Nov 12, 2026, standardizing an on-package memory link (up to 93.75% data efficiency, ~2.5 TB/s/mm die-edge density, consortium figures) and trusted chiplet-state reporting. The maximum rate stayed 64 GT/s; note the bounding condition from the Dec 18 check: 64 GT/s is advanced-package only, standard package is 48 GT/s. <a href="https://www.uciexpress.org/_files/ugd/0c1418_970201e6ba294a0fa690ae864082fc46.pdf">Source: UCIe Consortium</a></p>
+<p class="settled">What it settled: memory and trust joined the chiplet standard. What it didn't: interoperable silicon at volume.</p></div>
+
+<div class="card"><h3>EMIB-T tape-out and the 9x-reticle package</h3>
+<p>Intel Foundry said Dec 4, 2026 a first customer had taped out on EMIB-T, initial production had started on a 120×120 mm, 9x-reticle package with HBM validated from all three memory makers (Intel's statement), and volume production is planned for 2027; customer and volumes were undisclosed. <a href="https://www.vlsi.kr/en/intel-9x-reticle-packaging-en/">Source</a></p>
+<p class="settled">What it settled: a second reception desk beside the CoWoS queue exists. What it didn't: disclosed yield, volume, or a named customer.</p></div>
+
+<div class="card"><h3>Substrates became strategy</h3>
+<p>As packages grew toward and beyond reticle limits, organic substrate, ABF build-up film and panel-scale manufacturing moved from commodity to constraint in the Dec editions' coverage. <a href="https://www.vlsi.kr/en/intel-9x-reticle-packaging-en/">Source</a></p>
+<p class="settled">What it settled: the package is the product. What it didn't: who supplies enough substrate, at what yield.</p></div>
+
+<div class="card"><h3>Memory moved into the package</h3>
+<p>UCIe 4.0's memory link (Nov 12, 2026) and three-maker HBM validation on Intel's 9x package (Dec 4) point the same way: bandwidth is bought with shoreline and energy, not just stacks. <a href="https://www.jonpeddie.com/news/ucie-4-0-brings-memory-into-chiplets/">Source</a></p>
+<p class="settled">What it settled: HBM is a packaging decision. What it didn't: HBM4E commercial supply (see Hardware).</p></div>
+
+<div class="card"><h3>Beyond scaling, literally</h3>
+<p>Quarter-panel 240×240 mm designs beyond 40x reticle were described as in development in Dec 2026 coverage — a roadmap claim, not production. <a href="https://wccftech.com/intel-becomes-the-only-foundry-able-to-mass-produce-9x-reticle-packages-spanning-120-x-120-mm-with-240-x-240-mm-quarter-panel-designs-in-development/">Source</a></p>
+<p class="settled">What it settled: package area is the new scaling axis. What it didn't: power delivery and yield at that area.</p></div>
+
+<h2>Foundry</h2>
+<div class="card"><h3>TSMC A14: 2028, company schedule</h3>
+<p>TSMC's 2026 AGM minutes (Jun 4, 2026) state A14, its second-generation nanosheet node, is progressing well with volume production scheduled for 2028; N2P and A16 volume production were scheduled for H2 2026. These are company schedules, not results. <a href="https://www.tsmc.com/sites/ir/shareholders-meeting/2026-06-04/2026AGM_Minutes_wmn.pdf">Source: TSMC</a></p>
+<p class="settled">What it settled: the roadmap beyond 2nm is dated. What it didn't: A14 yield, cost, or customer adoption.</p></div>
+
+<div class="card"><h3>Texas became the foundry map</h3>
+<p>Samsung announced Dec 16, 2026 an additional $96B for Texas chip manufacturing (total announced U.S. $133B, including $75B for three new Taylor logic fabs at 2nm and below; no dates given for the new fabs), a day after TSMC was reported to have chosen Brazos County for a $22.6B campus. Announced figures are not buildings. <a href="https://engineering-desk.tech/articles/samsung-taylor-133-billion-texas-fabs">Source</a></p>
+<p class="settled">What it settled: U.S. capacity commitments are enormous on paper. What it didn't: construction, utilities, workforce, or production dates.</p></div>
+
+<div class="card"><h3>Micron sold out 2027 HBM</h3>
+<p>Micron reported Dec 17, 2026 fiscal Q1 revenue of $63.61B (+366% year over year, quarter ended Dec 3) and said on its call it is sold out of HBM for calendar 2027 with pricing and volumes finalized — a company statement; its expectation that the industry HBM market roughly triples in 2027 toward $200B is a company forecast. <a href="https://pandromeda.com/hardware/micron-is-sold-out-of-hbm-for-all-of-2027-what-it-means">Source</a></p>
+<p class="settled">What it settled: 2027 HBM allocation is spoken for at Micron. What it didn't: whether supply loosens in 2028.</p></div>
+
+<div class="card"><h3>Backside power meets export control</h3>
+<p>The Dec 15, 2026 BSPD rule (above) lands directly on A16-class design flows centered in Taiwan, which lacks an STA exception. <a href="https://www.vlsi.kr/en/bspdn-export-controls-eda-worldwide-en/">Source</a></p>
+<p class="settled">What it settled: process innovation now carries a licensing step. What it didn't: licence timelines in practice.</p></div>
+
+<div class="card"><h3>The scaling era's closing lens</h3>
+<p>Nodes, nanosheets, backside power and packaging — not transistor count alone — set the roadmap the foundry editions tracked from September. <a href="https://www.tsmc.com/sites/ir/shareholders-meeting/2026-06-04/2026AGM_Minutes_wmn.pdf">Source: TSMC</a></p>
+<p class="settled">What it settled: energy per operation is the metric. What it didn't: which material innovation delivers it.</p></div>
+
+<h2>Closing ledger — dated</h2>
+<div class="card">
+<p><strong>Jan 1, 2027:</strong> S. 6088 takes effect unsigned, absent a veto (none issued); Samsung/SK hynix China-plant annual permits have lapsed to case-by-case licensing, renewal unconfirmed.</p>
+<p><strong>Jan 3, 2027:</strong> Sen. Booker's requested meeting/17 answers from Nvidia board chair Harvey C. Jones due — a request, not a subpoena.</p>
+<p><strong>Jan 4, 2027:</strong> Sen. Blumenthal response due.</p>
+<p><strong>Jan 10, 2027:</strong> China's Oct 2025 rare-earth restriction suspension expires; Reuters reported Dec 23 China was considering broad restrictions if S. 6088 became law — undetermined, none named as of Jan 1.</p>
+<p><strong>Feb 16, 2027:</strong> Comments due on the backside-power interim final rule.</p>
+</div>
+
+<p>Which returns to the thesis these editions kept circling, in the user's words:</p>
+<blockquote style="font-size:1.3rem;border-left:4px solid #0f172a;padding-left:16px">“For both data center AI and physical AI, we need material innovation toward energy efficient computing.”</blockquote>
+
+<footer>by Your Tech Sommelier</footer>
+</div></section>
 
     <nav class="tabs" role="tablist" aria-label="Newsletter sections">
       <button class="tab" role="tab" aria-selected="true" data-key="hardware">AI Hardware</button>
