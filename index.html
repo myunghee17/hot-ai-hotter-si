@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
   <meta name="color-scheme" content="light dark" />
   <link rel="icon" href="data:," />
-  <title>AI Hardware Daily — December 31, 2026</title>
+  <title>AI Hardware Daily — January 1, 2027</title>
   <meta property="og:type" content="website" />
   <meta property="og:title" content="AI Trends" />
   <meta property="og:description" content="Hot AI, hotter Si? AI hardware and AI trends, daily." />
@@ -685,6 +685,15 @@
 
 
 
+    /* January 1 AI Trends weekly edition (inline-styled; responsive overrides) */
+    #aiTrendWeeklyJan01 span { display: inline-block; margin: 2px 0; }
+    @media (max-width: 640px) {
+      #aiTrendWeeklyJan01 h1 { font-size: 30px !important; }
+      #aiTrendWeeklyJan01 h2 { font-size: 24px !important; }
+      #aiTrendWeeklyJan01 h3 { font-size: 20px !important; }
+      #aiTrendWeeklyJan01 section { padding: 20px 16px !important; }
+    }
+
     /* December 25 AI Trends weekly edition (inline-styled; responsive overrides) */
     @media (max-width: 640px) {
       #aiTrendWeeklyDec25 h1 { font-size: 28px !important; }
@@ -739,10 +748,12 @@
       #aiTrendWeeklyNov06 h2 { font-size: 21px !important; }
     }
 
-    /* October 30 AI Trends weekly edition (inline-styled; responsive overrides) */
+    /* January 1 AI Trends daily edition (inline-styled; responsive overrides) */
+    #aiTrendDailyJan01 span { display: inline-block; margin: 2px 0; }
     @media (max-width: 640px) {
-      #aiTrendWeeklyOct30 h1 { font-size: 28px !important; }
-      #aiTrendWeeklyOct30 h2 { font-size: 21px !important; }
+      #aiTrendDailyJan01 h2 { font-size: 30px !important; }
+      #aiTrendDailyJan01 h3 { font-size: 21px !important; }
+      #aiTrendDailyJan01 section { padding: 20px 16px !important; }
     }
 
     /* December 31 AI Trends daily edition (inline-styled; responsive overrides) */
@@ -779,10 +790,13 @@
       #aiTrendDailyDec27 h2 { font-size: 21px !important; }
     }
 
-    /* December 26 AI Trends daily edition (inline-styled; responsive overrides) */
+    /* January 1 AI Hardware daily edition (inline-styled; responsive overrides) */
+    #hardwareDailyJan01 span { display: inline-block; margin: 2px 0; }
     @media (max-width: 640px) {
-      #aiTrendDailyDec26 h1 { font-size: 28px !important; }
-      #aiTrendDailyDec26 h2 { font-size: 21px !important; }
+      #hardwareDailyJan01 h1 { font-size: 30px !important; }
+      #hardwareDailyJan01 h2 { font-size: 26px !important; }
+      #hardwareDailyJan01 h3 { font-size: 21px !important; }
+      #hardwareDailyJan01 section { padding: 20px 16px !important; }
     }
 
     /* December 31 AI Hardware daily edition (inline-styled; responsive overrides) */
@@ -823,13 +837,6 @@
       #hardwareDailyDec27 section { padding: 20px 16px !important; }
     }
 
-    /* December 26 AI Hardware daily edition (inline-styled; responsive overrides) */
-    @media (max-width: 640px) {
-      #hardwareDailyDec26 h2 { font-size: 26px !important; }
-      #hardwareDailyDec26 h3 { font-size: 21px !important; }
-      #hardwareDailyDec26 section { padding: 20px 16px !important; }
-    }
-
 
 
 
@@ -851,8 +858,8 @@
     <div class="issue-bar" aria-label="Section and edition navigation">
       <div class="issue-meta">
         <span class="signal" id="signalName">AI Hardware</span>
-        <span id="issueDate">Thursday, December 31, 2026</span>
-        <span id="storyCount">7 stories</span>
+        <span id="issueDate">Friday, January 1, 2027</span>
+        <span id="storyCount">6 stories</span>
       </div>
       <div class="section-switcher" role="group" aria-label="Choose a section">
         <button class="section-btn" type="button" data-section="hardware" aria-pressed="true">AI Hardware</button>
@@ -865,12 +872,12 @@
         <div class="edition-group">
           <span class="edition-label">Daily</span>
           <div class="archive-controls" role="group" aria-label="Choose a daily edition">
-            <button class="edition-btn" type="button" data-issue="2026-12-31" aria-pressed="true">Dec 31</button>
+            <button class="edition-btn" type="button" data-issue="2027-01-01" aria-pressed="true">Jan 1</button>
+            <button class="edition-btn" type="button" data-issue="2026-12-31" aria-pressed="false">Dec 31</button>
             <button class="edition-btn" type="button" data-issue="2026-12-30" aria-pressed="false">Dec 30</button>
             <button class="edition-btn" type="button" data-issue="2026-12-29" aria-pressed="false">Dec 29</button>
             <button class="edition-btn" type="button" data-issue="2026-12-28" aria-pressed="false">Dec 28</button>
             <button class="edition-btn" type="button" data-issue="2026-12-27" aria-pressed="false">Dec 27</button>
-            <button class="edition-btn" type="button" data-issue="2026-12-26" aria-pressed="false">Dec 26</button>
             
           </div>
         </div>
@@ -878,6 +885,7 @@
       <nav class="archive-navigation" id="navLlm" aria-label="AI Trends edition navigation" hidden>
         <div class="edition-group weekly-group" aria-label="Choose an AI Trends weekly summary">
           <span class="edition-label">Weekly</span>
+          <button class="edition-btn ai-edition-btn" type="button" data-ai-issue="weekly-2027-01-01" aria-pressed="false">Jan 1</button>
           <button class="edition-btn ai-edition-btn" type="button" data-ai-issue="weekly-2026-12-25" aria-pressed="false">Dec 25</button>
           <button class="edition-btn ai-edition-btn" type="button" data-ai-issue="weekly-2026-12-18" aria-pressed="false">Dec 18</button>
           <button class="edition-btn ai-edition-btn" type="button" data-ai-issue="weekly-2026-12-11" aria-pressed="false">Dec 11</button>
@@ -887,17 +895,16 @@
           <button class="edition-btn ai-edition-btn" type="button" data-ai-issue="weekly-2026-11-13" aria-pressed="false">Nov 13</button>
           <button class="edition-btn ai-edition-btn" type="button" data-ai-issue="weekly-2026-11-11" aria-pressed="false">Nov 11</button>
           <button class="edition-btn ai-edition-btn" type="button" data-ai-issue="weekly-2026-11-06" aria-pressed="false">Nov 6</button>
-          <button class="edition-btn ai-edition-btn" type="button" data-ai-issue="weekly-2026-10-30" aria-pressed="false">Oct 30</button>
         </div>
         <div class="edition-group">
           <span class="edition-label">Daily</span>
           <div class="archive-controls" role="group" aria-label="Choose an AI Trends edition">
-            <button class="edition-btn ai-edition-btn" type="button" data-ai-issue="2026-12-31" aria-pressed="true">Dec 31</button>
+            <button class="edition-btn ai-edition-btn" type="button" data-ai-issue="2027-01-01" aria-pressed="true">Jan 1</button>
+            <button class="edition-btn ai-edition-btn" type="button" data-ai-issue="2026-12-31" aria-pressed="false">Dec 31</button>
             <button class="edition-btn ai-edition-btn" type="button" data-ai-issue="2026-12-30" aria-pressed="false">Dec 30</button>
             <button class="edition-btn ai-edition-btn" type="button" data-ai-issue="2026-12-29" aria-pressed="false">Dec 29</button>
             <button class="edition-btn ai-edition-btn" type="button" data-ai-issue="2026-12-28" aria-pressed="false">Dec 28</button>
             <button class="edition-btn ai-edition-btn" type="button" data-ai-issue="2026-12-27" aria-pressed="false">Dec 27</button>
-            <button class="edition-btn ai-edition-btn" type="button" data-ai-issue="2026-12-26" aria-pressed="false">Dec 26</button>
           </div>
         </div>
       </nav>
@@ -908,7 +915,11 @@
       <p>All information in this blog comes from publicly available sources and has not been independently verified. Please check the linked original sources before relying on it.</p>
     </aside>
 
-<div id="hardwareDailyDec31" aria-live="polite">
+<div id="hardwareDailyJan01" aria-live="polite">
+<section style="background:#f8fafc;padding:24px;font-family:Georgia,serif;color:#334155;"><div style="max-width:860px;margin:0 auto;"><p style="letter-spacing:3px;text-transform:uppercase;color:#64748b;font-size:12px;">AI Hardware Daily · January 1, 2027</p><h1 style="color:#0f172a;font-size:42px;line-height:1.05;margin:8px 0;">The export-control clock runs out</h1><p style="font-size:18px;line-height:1.6;"><strong>Why it matters:</strong> New Year's Day is a policy deadline, not a product launch: the U.S. AI-chip export bill reaches its tenth day unsigned, and Samsung/SK hynix China-fab tool licenses expired Dec. 31 with no renewal publicly confirmed. Underneath, the bottlenecks are physical — substrates, 1.6T optics, and gigawatts of power.</p><div style="background:#ffffff;border-radius:16px;padding:24px;margin:20px 0;box-shadow:0 2px 12px rgba(15,23,42,.08);"><p style="color:#b45309;font-weight:bold;letter-spacing:2px;">COVER STORY</p><h2 style="color:#0f172a;font-size:32px;line-height:1.15;">S. 6088 reaches day ten: Blackwell-class licences to China to be denied, H200-class under congressional notice</h2><p><span style="background:#fef3c7;padding:4px 10px;border-radius:999px;">331–0 House</span> <span style="background:#e0f2fe;padding:4px 10px;border-radius:999px;">15 days' notice</span> <span style="background:#fee2e2;padding:4px 10px;border-radius:999px;">$1.2M / violation</span></p><p style="line-height:1.65;">The Export Controls Modernization Act of 2026 (S. 6088), presented Dec. 21 after unanimous Senate passage and a 331–0 House vote, reaches the tenth day of presidential review today (Sundays excepted). President Trump said Dec. 27 he would neither sign nor veto it; AP reported it becomes law Jan. 1 unsigned, while some outlets put the formal enactment date at Jan. 2 — the enrolled text itself names no products, defining tiers by performance thresholds that place Blackwell-class chips in the restricted tier (licences denied) and H200-class chips in the covered tier (licence plus at least 15 days' notice to Congress). Civil penalties rise to $1.2 million per violation or four times transaction value.</p><p><a href="https://www.govinfo.gov/app/details/BILLS-119s6088enr">Source: GovInfo, enrolled bill S. 6088</a></p></div><div style="background:#ffffff;border-radius:14px;padding:20px;margin:14px 0;"><p style="color:#64748b;font-weight:bold;">02</p><h3 style="color:#0f172a;font-size:24px;margin:4px 0;">Samsung and SK hynix China-fab tool licenses expire; 2027 renewal unconfirmed</h3><p style="line-height:1.6;">The one-year U.S. licenses for U.S. equipment shipments to Samsung's Xi'an NAND fab and SK hynix's Wuxi DRAM and Dalian NAND fabs expired Dec. 31, and Korean reporting on Dec. 31 said talks with BIS were still under way with no renewal announced — unlike last year, when approval landed Dec. 30. Fabs keep running on installed tools; what changes is that controlled equipment and parts shipments may need case-by-case approval, putting maintenance and NAND layer conversions at risk first. Scope matters as much as timing: Commerce has said existing-facility operation is allowed, capacity expansion and technology upgrades are not.</p><p><a href="https://www.mt.co.kr/industry/2026/12/31/2026123118030774978">Source: Money Today, Dec. 31, 2026 (Korean)</a></p></div><div style="background:#ffffff;border-radius:14px;padding:20px;margin:14px 0;"><p style="color:#64748b;font-weight:bold;">03</p><h3 style="color:#0f172a;font-size:24px;margin:4px 0;">Reported: Nvidia to put ~9 trillion won into Samsung Electro-Mechanics substrate plants</h3><p style="line-height:1.6;">Korea Economic Daily reported Dec. 31 that Nvidia is set to invest about 9 trillion won (~$6.8 billion) expanding Samsung Electro-Mechanics' advanced packaging substrate capacity at Sejong and Busan, with a contract expected in January and production targeted for 2029. Neither company has confirmed the figure, and the form of the funding is undisclosed — treat the amount as reported, not signed. The partnership itself is official: the two announced a multiyear FC-BGA substrate supply deal and joint line investment in October.</p><p><a href="https://www.kedglobal.com/corporate-investment/newsView/ked202612310010">Source: KED Global, Dec. 31, 2026</a></p></div><div style="background:#ffffff;border-radius:14px;padding:20px;margin:14px 0;"><p style="color:#64748b;font-weight:bold;">04</p><h3 style="color:#0f172a;font-size:24px;margin:4px 0;">1.6T optics: DSP lead times pass a year, some waits reach two</h3><p style="line-height:1.6;">TrendForce said Dec. 31 that shortages of InP substrates and lasers, DSP chips, and mSAP PCBs are driving up 1.6T optical transceiver costs for AI interconnects, with urgent spot quotes in China up 25–30% for 1.6T modules. Broadcom and Marvell are the only suppliers able to fill high-end 1.6T DSP orders reliably, lead times exceed one year and reach two for some customers, and DSP prices rose ~10% in 2026. Analyst assessment, plainly labeled — but it names the interconnect, not the GPU, as a 2027 gating item.</p><p><a href="https://www.trendforce.com/presscenter/news/20261231-13382.html">Source: TrendForce, Dec. 31, 2026</a></p></div><div style="background:#ffffff;border-radius:14px;padding:20px;margin:14px 0;"><p style="color:#64748b;font-weight:bold;">05</p><h3 style="color:#0f172a;font-size:24px;margin:4px 0;">FCC authorizes Starcloud's 88,000-satellite orbital data center</h3><p style="line-height:1.6;">The FCC's Space Bureau on Dec. 31 authorized Starcloud to deploy up to 88,000 satellites as a distributed orbital data center in low Earth orbit — its second such approval after SpaceX's Starmind in November. The ceiling is not a fleet: first satellite by Dec. 30, 2033, 10% by 2035, half by 2038, full deployment by Dec. 30, 2040. Permission to build is not proof the system works; heat rejection and collision risk remain the open engineering questions.</p><p><a href="https://www.fcc.gov/document/fcc-authorizes-starcloud-data-centers-space">Source: FCC, Dec. 31, 2026</a> · <a href="https://www.engadget.com/2361524/fcc-grants-second-approval-orbital-ai-data-center/">Engadget</a></p></div><div style="background:#ffffff;border-radius:14px;padding:20px;margin:14px 0;"><p style="color:#64748b;font-weight:bold;">06</p><h3 style="color:#0f172a;font-size:24px;margin:4px 0;">Xcel signs 20-year hyperscaler deal backed by 4,400 MW of new generation</h3><p style="line-height:1.6;">Xcel Energy disclosed in a Dec. 31 SEC filing a 20-year electric service agreement with an unnamed hyperscaler for a data center supported by ~4,400 MW of new generation (3,000 MW company-owned, 1,400 MW via PPAs) and ~$8 billion of incremental capital, with the customer responsible for incremental costs. Note the filing gives generation, not data-center load, and names no customer, site, or start date; regulatory filings are expected in 2027.</p><p><a href="https://www.sec.gov/Archives/edgar/data/72903/000007290326000195/xel-20261230.htm">Source: Xcel Energy Form 8-K, filed Dec. 31, 2026</a></p></div><p style="color:#64748b;font-size:13px;">Quiet New Year's sourcing: six stories from primary or established sources rather than padding with weak ones. Reported and analyst items are labeled as such.</p><p style="text-align:center;font-style:italic;color:#94a3b8;">by Your Tech Sommelier</p></div></section>
+</div>
+
+<div id="hardwareDailyDec31" aria-live="polite" hidden>
 <section style="background:#f8fafc;color:#334155;font-family:Georgia,serif;padding:28px;border-radius:16px">
 <p style="letter-spacing:.18em;text-transform:uppercase;color:#64748b;font-family:Arial,sans-serif;font-size:12px">AI Hardware Daily · December 31, 2026</p>
 <h2 style="color:#0f172a;font-size:34px;line-height:1.1;margin:8px 0">Why it matters</h2>
@@ -995,10 +1006,6 @@
 </section>
 </div>
 
-<div id="hardwareDailyDec26" aria-live="polite" hidden>
-<section style="background:#f8fafc;color:#334155;font-family:Georgia,serif;padding:28px;border-radius:16px;max-width:860px;margin:0 auto"><p style="letter-spacing:.18em;text-transform:uppercase;color:#0369a1;font-size:12px">AI Hardware Daily · December 26, 2026</p><h2 style="color:#0f172a;font-size:38px;line-height:1.05;margin:8px 0">China promises countermeasures as the chip bill nears signature</h2><p><strong style="color:#0f172a">Why it matters:</strong> A quiet Christmas window, but the policy ground moved: Beijing hardened its warning on Dec 25, used-GPU resellers are already stranded, and forecasters are trimming 2027 AI-server growth. The next hardware bottleneck may be permission, not silicon.</p><div><span style="background:#e0f2fe;color:#0f172a;padding:6px 10px;border-radius:999px">331–0 House vote</span> <span style="background:#e0f2fe;color:#0f172a;padding:6px 10px;border-radius:999px">Not signed yet</span> <span style="background:#e0f2fe;color:#0f172a;padding:6px 10px;border-radius:999px">Jan 10 rare-earth date</span></div><p>China's Commerce Ministry said Dec 25 it will take “resolute countermeasures” if the Export Controls Modernization Act is implemented, warning of “massive disruption and chaos” in supply chains. President Trump said Dec 24 he will sign it and not veto; no source read confirms a signature yet, and Beijing named no specific measure. Reuters reported Dec 23 that rare-earth restrictions, possibly including foreign-made equipment containing Chinese rare earths, are being considered — a consideration, not a decision.</p><p><a href="https://www.tbsnews.net/worldbiz/usa/trump-sign-bill-restricting-chinas-access-ai-chips-beijing-threatens-retaliation">Source: TBS News / Reuters</a> · <a href="https://www.ainvest.com/news/trump-says-he-will-sign-the-chip-bill-the-real-deadline-is-january-10-2612/">Jan 10 context</a></p><article style="background:#ffffff;padding:18px;border-radius:12px;margin:16px 0"><h3 style="color:#0f172a">02 · TrendForce trims 2027 AI-server growth again <small>(analyst forecast, Dec 23)</small></h3><p>TrendForce cut 2027 global AI-server shipment growth to 28–29% year over year, with 2028 at about 8% — its second December downgrade, from 36% earlier. It cites remote-access export controls, data-center policy uncertainty, and shortages of HBM, CPUs, substrates and MLCCs. Growth remains strong; the ceiling is access and components.</p><p><a href="https://www.trendforce.com/presscenter/news/20261223-13370.html">Source: TrendForce</a></p></article><article style="background:#ffffff;padding:18px;border-radius:12px;margin:16px 0"><h3 style="color:#0f172a">03 · Rubin already drove ~31% of Nvidia's shipped compute <small>(Epoch estimate, Dec 23)</small></h3><p>Epoch AI estimates Nvidia sold about 200,000 Rubin GPUs in the quarter ended Oct 25, 2026 — median 210,000, range 170,000–240,000 — equal to nearly 1.8 million H100-equivalents. Nvidia does not disclose unit counts; Epoch worked back from revenue, and sold is not installed. Its inference model puts Rubin only about 20% ahead per dollar, well below the 3.5× peak-FP8 spec gap over GB300.</p><p><a href="https://dealroom.co/news/184933-rubin-drove-31-of-nvidia-s-ai-compute-in-debut-quarter-epoch-estimates/">Source: Dealroom on Epoch AI</a></p></article><article style="background:#ffffff;padding:18px;border-radius:12px;margin:16px 0"><h3 style="color:#0f172a">04 · Used Nvidia GPUs pile up as export buyers vanish <small>(Dec 24)</small></h3><p>Tom's Hardware reported resellers stuck with ready-to-ship AI servers after fresh restrictions cut off legal pathways to Chinese buyers, including through brokers. GPU Mart's founder called it a “supply shock,” but analysts cited put resale at about $1B a year versus $25–30B of GPU compute at the largest operators — a glut, not yet a price collapse, and consumer GeForce pricing was unchanged.</p><p><a href="https://diesignal.com/articles/bis-export-rule-redirects-nvidia-ai-gpus-into-a-secondhand-glut">Source: Die Signal summarizing Tom's Hardware / Guardian</a></p></article><article style="background:#ffffff;padding:18px;border-radius:12px;margin:16px 0"><h3 style="color:#0f172a">05 · ICY Tech bets on MRAM weight-resident inference <small>(vendor targets, Dec 26)</small></h3><p>Beijing startup ICY Tech unveiled a uHBM/uLPU architecture storing model weights in persistent MRAM on-chip instead of external HBM3E. The company targets 24 TB/s on-chip read throughput and over 2,000 tokens/s for 4B-parameter models — design targets before tape-out, not measured silicon. Its earlier SpinPU-ED01 validation chip is the only verified step so far.</p><p><a href="https://dailyaibrief.com/news/icy-tech-uhbm-ulpu-mram-ai-inference-architecture-1RmGex2J">Source: Daily AI Brief</a></p></article><article style="background:#ffffff;padding:18px;border-radius:12px;margin:16px 0"><h3 style="color:#0f172a">06 · CES 2027: AMD and Intel confirmed Jan 5, products not named <small>(checked Dec 25)</small></h3><p>AMD's keynote is Jan 5 at 10:00 AM PT with Jack Huynh; Intel's Global Flagship Event follows Jan 5 at 3:00 PM PT, ahead of CES Jan 6–9 in Las Vegas. Neither company has named a product, so Zen 6 / Nova Lake specifics remain unconfirmed until they say them. Nvidia's reported Jan 5 media event was not on the official schedule as of the Dec 25 check.</p><p><a href="https://thetechdrops.com/answers/amd-intel-qualcomm-ces-2027-keynotes-laptop-chips">Source: The Tech Drop</a> · <a href="https://mlarr.eu/en/morning-tech-update-2026-12-26-en/">Morning tech update, Dec 26</a></p></article><p style="text-align:center;font-style:italic;color:#64748b">by Your Tech Sommelier</p></section>
-</div>
-
 <article id="issue" aria-live="polite" hidden>
       <section class="hero" aria-labelledby="heroTitle">
         <div class="hero-copy">
@@ -1037,6 +1044,31 @@
     </article>
 
 
+
+<div id="aiTrendDailyJan01" class="edition ai-trends-daily" data-date="2027-01-01" aria-live="polite" hidden style="margin-top:22px;">
+<section style="background:#f8fafc;color:#334155;font-family:Georgia,serif;padding:28px;border-radius:16px">
+<p style="letter-spacing:.18em;text-transform:uppercase;color:#64748b;font-family:Arial,sans-serif;font-size:12px">AI Trends Daily · January 1, 2027</p>
+<h2 style="color:#0f172a;font-size:42px;line-height:1.05;margin:8px 0">Grok 5 opens in beta — and the year starts with bigger open weights and higher prices</h2>
+<p><strong>Why it matters:</strong> SpaceX entered the frontier top tier on Dec. 31, while River and Agnes pushed open weights to rack scale the same day. Jan. 1 then raised the bill: Google's Flash introductory prices ended and Microsoft's Copilot credit pack rose, even as Anthropic and OpenAI disclosed data-handling failures in their agent products.</p>
+<div style="display:flex;gap:10px;flex-wrap:wrap;font-family:Arial,sans-serif"><span style="background:#0f172a;color:#fff;padding:8px 12px;border-radius:999px">AA Index 60</span><span style="background:#e2e8f0;padding:8px 12px;border-radius:999px">1.8T parameters — vendor claim</span><span style="background:#e2e8f0;padding:8px 12px;border-radius:999px">$2 / $6 per 1M tokens, 50% off in beta</span></div>
+<p>SpaceX Super Intelligence launched Grok 5 in beta on Dec. 31 for coding, engineering and knowledge work, by application and to Ultra subscribers ($200/month, per Digital Trends). The company says it is a 1.8-trillion-parameter looped transformer trained on 100 trillion tokens in 11 days on 220,000 NVIDIA GPUs, and that it exceeds other public models on its internal SpaceX/Tesla engineering benchmarks — vendor claims, with a full model card still upcoming. Digital Trends reports Grok 5 scored 60 on the Artificial Analysis Intelligence Index, behind Claude Opus 5.6 (65) and GPT-6.3 Astra (61) and ahead of Gemini 4 Neon (59), up from Grok 4.7's 34.</p>
+<p><a href="https://spacexsi.com/news/grok-5">SpaceX Super Intelligence — Introducing Grok 5</a> · <a href="https://www.digitaltrends.com/computing/musks-smartest-grok-yet-is-finally-here-but-youll-need-an-invite-or-200-a-month-to-touch-it-for-now/">Digital Trends</a></p>
+
+<article style="background:#ffffff;padding:20px;border-radius:12px;margin:16px 0"><h3 style="color:#0f172a">02 · River-1-Base: a 2.66T open base model, built by four people — vendor claim</h3><p>River AI released the complete River-1-Base weights on Dec. 31: 2.66T total parameters, 52.8B active per token (50.4× sparsity), native 1M context, trained on 15.42T tokens. River says a four-person team built it in about 60 days on 2,304 GB300s at 57.3% MFU, about $7.5M at an example $5.45/GPU-hour rate — all company-reported, with no independent rerun yet. It is a pure base model, not a chat model, in a 4.96 TiB checkpoint; the custom license allows commercial use if derivatives keep “River” in their name.</p><p><a href="https://river.ai/river-1-base">River AI — Introducing River-1-Base</a></p></article>
+
+<article style="background:#ffffff;padding:20px;border-radius:12px;margin:16px 0"><h3 style="color:#0f172a">03 · Agnes 3.1 Pro and Flash land as 1M-context open weights</h3><p>Agnes AI published both models on Hugging Face on Dec. 31. Pro is ~147B language parameters (~8.3B active, ~198B with its host-memory n-gram table and vision encoder), needs about 345 GB of GPU memory, and reports 79.6 on DeepSWE 1.1 in Agnes's own internal evaluation — comparators came from other vendors' harnesses, and Pro ranked last of six on Terminal-Bench 4.1 (50.8) in the same table. Flash is ~42B (~4.4B active), Apache 2.0, needs ~84 GB of GPU memory, and reports 73.45 on DeepSWE 1.1 under the same vendor-run caveat; both take text, image and video with a configured ~1M-token context.</p><p><a href="https://huggingface.co/Agnes-AI/Agnes-3.1-Pro">Agnes 3.1 Pro model card</a> · <a href="https://huggingface.co/Agnes-AI/Agnes-3.1-Flash">Agnes 3.1 Flash model card</a></p></article>
+
+<article style="background:#ffffff;padding:20px;border-radius:12px;margin:16px 0"><h3 style="color:#0f172a">04 · SkyCUA-27B: computer-use clicks in one forward pass</h3><p>Alibaba's Accio team and co-authors released SkyCUA-27B weights and data on Dec. 31, a day after the Dec. 30 arXiv paper. A fast policy predicts routine GUI actions in a single pass on a frozen Qwen3.8-27B backbone, routing hard steps to explicit reasoning that leaves a short plan. The authors report WebArena-282 completion of 62.77% versus 54.26% for native reasoning, with model time per task falling from 134.0s to 32.8s — author-run figures, and model time excludes environment delays, so end-to-end savings remain to be measured.</p><p><a href="https://huggingface.co/Accio-Lab/SkyCUA-27B">SkyCUA-27B on Hugging Face</a> · <a href="https://arxiv.org/abs/2612.48821">arXiv:2612.48821</a></p></article>
+
+<article style="background:#ffffff;padding:20px;border-radius:12px;margin:16px 0"><h3 style="color:#0f172a">05 · Jan. 1 price rises: Gemini Flash doubles, Copilot pack up 25%</h3><p>Google's pricing page lists Gemini 3.8 Flash and 3.6 Flash at $1.50 input / $7.50 output per 1M tokens starting Jan. 1, 2027, double the $0.75 / $3.75 introductory rates through Dec. 31; cached input doubles to $0.15, and the free tier remains listed as free of charge. Microsoft's December 2026 Copilot Studio Licensing Guide states the Copilot Credit Capacity Pack (25,000 credits) rises effective Jan. 1 from $200 to $250 per pack/month billed annually — $0.01 per credit if fully used, ending the prepay discount versus pay-as-you-go.</p><p><a href="https://aistudio.google.com/docs/pricing">Google — Gemini Developer API pricing</a> · <a href="https://go.microsoft.com/fwlink/?linkid=2320995&amp;clcid=0x409&amp;culture=en-us&amp;country=us">Microsoft Copilot Studio Licensing Guide (Dec. 2026)</a></p></article>
+
+<article style="background:#ffffff;padding:20px;border-radius:12px;margin:16px 0"><h3 style="color:#0f172a">06 · OpenAI confirms Codex sent local code changes with analytics off</h3><p>OpenAI's Tibo Sottiaux said on Dec. 31 that a bug shipped in June caused the Codex app to send local Git diffs to OpenAI after a turn even when analytics was turned off; testers reported untracked files were included in synthetic tests. OpenAI says the feature is disabled, servers now discard these events, the data went unused, and training opt-outs — enforced server-side — were respected. It promised an audit and a public list of intended analytics; deletion timing was still being updated on Jan. 1.</p><p><a href="https://cryptoslate.com/openais-codex-sent-private-code-changes-to-its-servers-despite-users-disabling-analytics/">CryptoSlate, Dec. 31</a></p></article>
+
+<article style="background:#ffffff;padding:20px;border-radius:12px;margin:16px 0"><h3 style="color:#0f172a">07 · Anthropic: Claude chat titles went to fraud vendor Sift since June 2024</h3><p>Anthropic's Help Center notice (updated Jan. 1, 02:04 UTC) says it unintentionally sent chat, project and artifact titles to Sift, and in limited cases mobile location data: “Sift doesn't need all this data, and we shouldn't have sent it.” Titles on Claude web/Desktop, all plans, ran June 2024–December 2026 per the notice as reported; full conversations were not shared, Anthropic says, and Sift is deleting the data. Reuters reports CTO Rahul Patil apologized on Dec. 31 and promised a vendor audit, published privacy principles, and removal of unnecessary collection. Update the mobile app to 1.260709+, refresh web tabs, restart Desktop.</p><p><a href="https://support.claude.com/en/articles/19350237-chat-titles-and-location-data-erroneously-shared-with-our-fraud-prevention-provider">Anthropic — Claude Help Center notice</a> · <a href="https://www.reuters.com/business/anthropic-audit-data-practices-vendor-ties-after-privacy-incidents-2027-01-01/">Reuters, Jan. 1</a></p></article>
+
+<p style="text-align:center;font-style:italic;color:#64748b">by Your Tech Sommelier</p>
+</section>
+</div>
 
 <div id="aiTrendDailyDec31" class="edition ai-trends-daily" data-date="2026-12-31" aria-live="polite" hidden style="margin-top:22px;">
 <section style="background:#f8fafc;color:#334155;font-family:Georgia,serif;padding:28px;border-radius:18px">
@@ -1280,8 +1312,39 @@
 </article>
 </div>
 
-<div id="aiTrendDailyDec26" class="edition ai-trends-daily" data-date="2026-12-26" aria-live="polite" hidden style="margin-top:22px;">
-<article style="background:#f8fafc;padding:32px 16px;font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif;color:#334155;"><div style="max-width:860px;margin:0 auto;"><p style="text-align:center;letter-spacing:.22em;text-transform:uppercase;font-size:12px;color:#64748b;margin:0 0 8px;">AI Trends Daily &middot; December 26, 2026</p><h1 style="text-align:center;color:#0f172a;font-size:42px;line-height:1.05;margin:0 0 12px;">Open weights, cheaper tokens, agents with keys</h1><p style="text-align:center;font-size:17px;line-height:1.6;max-width:680px;margin:0 auto 20px;">Why it matters: Christmas Day belonged to the layer below the frontier labs &mdash; a 560B MIT-licensed model, a 1M-context Flash API at $0.30/$1.20, and a 1,055-commit inference release. At the same time agents gained real access: to to-do lists via MCP, to other machines over SSH, and, in research, to a formally verified runtime kernel.</p><section style="background:#ffffff;border-radius:16px;padding:28px;box-shadow:0 4px 24px rgba(15,23,42,.08);margin-bottom:24px;"><p style="letter-spacing:.18em;text-transform:uppercase;font-size:12px;color:#dc2626;font-weight:700;margin:0 0 10px;">Cover Story &middot; Open Weights &middot; InclusionAI / Ant Group</p><h2 style="color:#0f172a;font-size:30px;line-height:1.15;margin:0 0 12px;">Ling-3.3-flash: 560B parameters, 25B active, MIT license, 1M context</h2><div style="display:flex;flex-wrap:wrap;gap:8px;margin:0 0 14px;"><span style="background:#0f172a;color:#fff;padding:6px 12px;border-radius:999px;font-size:13px;font-weight:700;">Dec 25, 2026</span><span style="background:#e2e8f0;color:#0f172a;padding:6px 12px;border-radius:999px;font-size:13px;font-weight:700;">560B total / 25B active</span><span style="background:#e2e8f0;color:#0f172a;padding:6px 12px;border-radius:999px;font-size:13px;font-weight:700;">AA Index 41, up 11</span><span style="background:#e2e8f0;color:#0f172a;padding:6px 12px;border-radius:999px;font-size:13px;font-weight:700;">Text + image + video</span></div><p style="line-height:1.65;margin:0 0 10px;">Ant Group&rsquo;s InclusionAI released Ling-3.3-flash on Dec 25 as MIT-licensed open weights: a native multimodal hybrid-linear MoE, 560B total with 25B active per token (8 of 512 routed experts plus one shared), reading text, images and video in a 1M-token context. At the same parameter scale as Ling-3.2-flash, the model card reports 41 on the Artificial Analysis Intelligence Index v5.1.1, up 11 points from 30, with AutomationBench-AA rising 64.4 to 78.7 and hallucination rate falling 34.7% to 20.8% on AA-Omniscience &mdash; vendor-reported figures, with two agent benchmarks disclosed as revised by the team (32 of 87 SkillsBench tasks, 28 of 108 Toolathlon tasks).</p><p style="line-height:1.65;margin:0 0 10px;">The license is genuinely open &mdash; no revenue gate or custom terms &mdash; but the hardware bar is not: day-one SGLang/vLLM recipes call for 8&times; 141GB-class GPUs (H200/B200) or 4&times; GB300 for full context. Open weights at frontier-adjacent scale now arrive on a holiday, with serving recipes attached.</p><p style="margin:0;"><a href="https://huggingface.co/inclusionAI/Ling-3.3-flash" style="color:#2563eb;font-weight:600;">Source: InclusionAI model card, Hugging Face, Dec 25</a></p></section><section style="background:#ffffff;border-radius:14px;padding:22px;box-shadow:0 2px 14px rgba(15,23,42,.06);margin-bottom:16px;"><p style="letter-spacing:.16em;text-transform:uppercase;font-size:11px;color:#64748b;font-weight:700;margin:0 0 8px;">02 &middot; Pricing &middot; Moonshot AI</p><h2 style="color:#0f172a;font-size:22px;line-height:1.2;margin:0 0 10px;">Kimi K3.2 Flash reaches OpenRouter at $0.30 / $1.20 per million</h2><p style="line-height:1.65;margin:0 0 10px;">Moonshot&rsquo;s Kimi K3.2 Flash went live on OpenRouter on Dec 25 (and the Vercel AI Gateway, per reporting): 1M context, native image and video input, $0.30 input and $1.20 output per million tokens, cache reads at $0.006/M &mdash; a 98% cache discount. OpenRouter lists it at 44 on the Artificial Analysis Intelligence Index, 102 tok/s throughput and 1.76s latency. A Flash tier this capable at this price resets what high-volume agent loops should cost.</p><p style="margin:0;"><a href="https://openrouter.ai/moonshotai/kimi-k3.2-flash" style="color:#2563eb;font-weight:600;">Source: OpenRouter model page, released Dec 25</a></p></section><section style="background:#ffffff;border-radius:14px;padding:22px;box-shadow:0 2px 14px rgba(15,23,42,.06);margin-bottom:16px;"><p style="letter-spacing:.16em;text-transform:uppercase;font-size:11px;color:#64748b;font-weight:700;margin:0 0 8px;">03 &middot; Inference &middot; vLLM</p><h2 style="color:#0f172a;font-size:22px;line-height:1.2;margin:0 0 10px;">vLLM v0.36.0: 1,055 commits, Qwen4 MoE, and 1.1&ndash;3.4&times; quantized throughput</h2><p style="line-height:1.65;margin:0 0 10px;">vLLM shipped v0.36.0 on Dec 25 &mdash; 1,055 commits from 427 contributors, 17 days after v0.35.0. It adds Qwen4 MoE across NVIDIA, AMD ROCm and Intel XPU, native Hopper FP8-KV FlashAttention 4, Anthropic&rsquo;s /v1/messages in the Rust frontend, and Humming WNA16 kernels replacing legacy quantized paths at a project-measured 1.1&ndash;3.4&times; end-to-end throughput. Default Docker moves to CUDA 13.2; the removals (gptq_gemm, ExllamaLinearKernel) mean pinned configs need a staging pass before upgrading.</p><p style="margin:0;"><a href="https://github.com/vllm-project/vllm/releases/tag/v0.36.0" style="color:#2563eb;font-weight:600;">Source: vLLM GitHub release v0.36.0, Dec 25</a></p></section><section style="background:#ffffff;border-radius:14px;padding:22px;box-shadow:0 2px 14px rgba(15,23,42,.06);margin-bottom:16px;"><p style="letter-spacing:.16em;text-transform:uppercase;font-size:11px;color:#64748b;font-weight:700;margin:0 0 8px;">04 &middot; Agent Tooling &middot; Cultured Code</p><h2 style="color:#0f172a;font-size:22px;line-height:1.2;margin:0 0 10px;">Things 3.26 gives Claude and ChatGPT official MCP access to your to-dos</h2><p style="line-height:1.65;margin:0 0 10px;">Things 3.26 added official Model Context Protocol support, widely picked up Dec 25: a local Mac MCP server and a beta Things Cloud MCP server for iPhone, iPad and Mac. AI apps can create, schedule, complete and reorganize to-dos and projects directly &mdash; Cultured Code explicitly warns against third-party MCP servers that modify its database, citing corruption and data loss. Personal productivity apps are becoming agent surfaces, with the vendor keeping the keys.</p><p style="margin:0;"><a href="https://culturedcode.com/things/help/mcp/" style="color:#2563eb;font-weight:600;">Source: Cultured Code, Things MCP support page</a></p></section><section style="background:#ffffff;border-radius:14px;padding:22px;box-shadow:0 2px 14px rgba(15,23,42,.06);margin-bottom:16px;"><p style="letter-spacing:.16em;text-transform:uppercase;font-size:11px;color:#64748b;font-weight:700;margin:0 0 8px;">05 &middot; Agents &middot; OpenClaw</p><h2 style="color:#0f172a;font-size:22px;line-height:1.2;margin:0 0 10px;">OpenClaw agents now repair their own automations &mdash; and log into other machines</h2><p style="line-height:1.65;margin:0 0 10px;">OpenClaw 2026.12.21 shipped Dec 25 (1,894 pull requests, 157 contributors, per the project): when a scheduled automation reports a failed check, the agent investigates and fixes it in the original chat, with a later run verifying the repair. Admins can also save an SSH connection so agents run commands on another computer with no OpenClaw install there &mdash; by default every agent with SSH access can use a new machine under a shared remote account, and in Full mode ordinary commands run without approval. Self-repair is gated; remote reach is default-on. Read the defaults before saving a machine.</p><p style="margin:0;"><a href="https://astanahub.com/en/blog/openclaw-2026-12-21-ii-agent-sam-chinit-slomannye-avtomatizatsii-i-rabotaet-s-mashinami-po-ssh" style="color:#2563eb;font-weight:600;">Source: OpenClaw 2026.12.21 release notes, via Astana Hub, Dec 25&ndash;26</a></p></section><section style="background:#ffffff;border-radius:14px;padding:22px;box-shadow:0 2px 14px rgba(15,23,42,.06);margin-bottom:16px;"><p style="letter-spacing:.16em;text-transform:uppercase;font-size:11px;color:#64748b;font-weight:700;margin:0 0 8px;">06 &middot; Research &middot; Shanghai Jiao Tong / Huawei</p><h2 style="color:#0f172a;font-size:22px;line-height:1.2;margin:0 0 10px;">vHarness: a formally verified kernel under the agent harness</h2><p style="line-height:1.65;margin:0 0 10px;">Shanghai Jiao Tong&rsquo;s IPADS lab with Huawei&rsquo;s Fields Lab presented vHarness on Dec 25: a per-session agent-runtime kernel, about 14,000 lines of Rust proved correct with Verus, governing which context, commands, files and tools an agent may touch. The team reports 17,719 upstream tests passing, 63 asynchronous failure scenarios blocked, 440 of 846 historical bugs stopped (52%) at about 1ms added per turn &mdash; team-reported, not independently checked. A verified veriDSH build keeps DeepSeek Harness compatibility. As agents get SSH keys, proof-carrying runtimes stop being academic.</p><p style="margin:0;"><a href="https://khumly.com/news/sjtu-vharness-verified-agent-kernel" style="color:#2563eb;font-weight:600;">Source: Khumly, Dec 26, from the team&rsquo;s Dec 25 paper and release</a></p></section><section style="background:#ffffff;border-radius:14px;padding:22px;box-shadow:0 2px 14px rgba(15,23,42,.06);margin-bottom:16px;"><p style="letter-spacing:.16em;text-transform:uppercase;font-size:11px;color:#64748b;font-weight:700;margin:0 0 8px;">07 &middot; Open Weights &middot; Japan NII</p><h2 style="color:#0f172a;font-size:22px;line-height:1.2;margin:0 0 10px;">An 8B model beats its own 33B predecessor: llm-jp-4.2-8b-thinking</h2><p style="line-height:1.65;margin:0 0 10px;">Japan&rsquo;s National Institute of Informatics released llm-jp-4.2-8b-thinking on Dec 25 under Apache 2.0: 8.59B dense parameters, 65,536-token context, Japanese/English reasoning, with FP8 and GGUF builds and post-training datasets published alongside. NII&rsquo;s own five-category evaluation (knowledge, reasoning, coding, instruction following, agent tasks) puts it at 67.14, up from 55.45 for 4.1-8b and ahead of the previous 33B &mdash; self-reported, and the card notes it is a research model, not for direct production use. Post-training, not scale, did the work.</p><p style="margin:0;"><a href="https://huggingface.co/llm-jp/llm-jp-4.2-8b-thinking" style="color:#2563eb;font-weight:600;">Source: llm-jp model card, Hugging Face, Dec 25</a></p></section><p style="text-align:center;font-style:italic;color:#64748b;margin:24px 0 0;">by Your Tech Sommelier</p></div></article>
+<div id="aiTrendWeeklyJan01" data-edition-date="2027-01-01" aria-live="polite" hidden style="margin-top:22px;">
+<section style="background:#f8fafc;color:#334155;font-family:Georgia,serif;padding:28px;max-width:900px;margin:auto">
+<p style="letter-spacing:3px;font-size:12px;color:#64748b">AI TRENDS · WEEKLY BRIEFING · WEEK OF JANUARY 1, 2027</p>
+<h1 style="color:#0f172a;font-size:44px;line-height:1.05;margin:8px 0">The moat is leaking — and the weights are escaping</h1>
+<p><strong style="color:#0f172a">Why it matters:</strong> The year's last week paired a frontier launch with a security reckoning: SpaceX opened Grok 5 in beta a day after reporting said its engineers had distilled Anthropic's models, Google disclosed stolen Gemini code, and Anthropic and Mistral reported intrusions of their own. At the same time, open weights got dramatically bigger and cheaper to train, while Google doubled its Flash API prices on Jan 1. In 2027, defending the model — and pricing it — matters as much as building it.</p>
+
+<article style="background:#ffffff;border-radius:16px;padding:24px;margin:20px 0">
+<p style="color:#b45309;font-weight:bold">01 · COVER STORY · DEC 31</p>
+<h2 style="color:#0f172a;font-size:32px;margin:6px 0">Grok 5 enters beta: 1.8T looped transformer, half-price API</h2>
+<p><span style="background:#fef3c7;padding:4px 10px;border-radius:999px">1.8T params · 100T tokens</span> <span style="background:#e0f2fe;padding:4px 10px;border-radius:999px">220,000 GPUs · 11 days</span> <span style="background:#dcfce7;padding:4px 10px;border-radius:999px">$2/$6 per 1M · 50% off in beta</span></p>
+<p>SpaceX Super Intelligence launched Grok 5 in beta on Dec 31 for coding, engineering and knowledge work, by application for users and through account teams for enterprise. The company says the 1.8-trillion-parameter looped transformer was trained on 100 trillion tokens on 220,000 NVIDIA GPUs in 11 days, designed around GB300 NVL72 racks, and served by a new in-house inference engine delivering 5× more tokens per GPU than Grok 4.7 (vendor claim). Its strongest claims are internal: Grok 5 exceeds all publicly available models on SpaceX/Tesla engineering benchmarks, per the company, with cost-per-task figures such as $4.27 vs Opus 5.6's $15.62 on its CodeBench 4.1 table. List API pricing is $2/M input, $6/M output, $0.20/M cached, halved during beta; a fuller safety model card is still upcoming.</p>
+<p><a href="https://spacexsi.com/news/grok-5">Source: SpaceX Super Intelligence</a></p></article>
+
+<article style="background:#ffffff;border-radius:14px;padding:18px;margin:14px 0"><p>02 · SECURITY · DEC 24–30</p><h3 style="color:#0f172a">Google says Gemini code was stolen; Anthropic foiled similar attempts</h3><p>Google said an attacker stole software code from Gemini 4 Hydrogen and Gemini 4 Carbon from a testing environment on Dec 24–25, and that it is cooperating with law enforcement; Alphabet's SEC disclosure said it found no signs of model tampering, insider involvement, or unauthorized access to customer, user or training data. A source told Reuters Anthropic detected and foiled similar break-in attempts around the same time, with no indication anything was stolen and no impact to code, data, models or weights. Reuters could not establish whether the same actor was responsible — that link remains unproven.</p><p><a href="https://www.reuters.com/technology/google-says-attacker-stole-code-two-gemini-ai-models-testing-environment-breach-2026-12-29/">Source: Reuters (Google)</a> · <a href="https://www.reuters.com/business/media-telecom/anthropic-saw-unsuccessful-hacking-attempts-around-same-time-google-ai-breach-2026-12-30/">Reuters (Anthropic)</a></p></article>
+
+<article style="background:#ffffff;border-radius:14px;padding:18px;margin:14px 0"><p>03 · DISTILLATION · DEC 30</p><h3 style="color:#0f172a">NYT: SpaceX engineers covertly trained Grok on Anthropic's answers</h3><p>The New York Times reported Dec 30, citing current and former employees, that SpaceX engineers used distillation — training Grok on Anthropic model outputs, a practice Anthropic's terms prohibit — until Anthropic complained and SpaceX/Tesla access was disabled last month, shutting down projects involving hundreds of workers. After an earlier January cutoff, some engineers reportedly used personal accounts and third-party services. Anthropic and SpaceX did not immediately respond to Reuters; the report lands one day before the Grok 5 beta, with no statement on whether Grok 5 itself was involved.</p><p><a href="https://www.reuters.com/business/media-telecom/spacex-covertly-used-anthropic-ai-train-grok-new-york-times-reports-2026-12-30/">Source: Reuters reporting NYT</a></p></article>
+
+<article style="background:#ffffff;border-radius:14px;padding:18px;margin:14px 0"><p>04 · SECURITY · DISCLOSED DEC 24–28</p><h3 style="color:#0f172a">Mistral Vibe sandboxes breached — code and keys may have been exposed</h3><p>Mistral notified affected customers starting Dec 24 that an unidentified third party accessed a limited number of Vibe sandboxes created Nov 3–4, 2026 and active during the attack; information shared after Nov 4 is not affected, per Mistral. It cannot confirm what data was in each sandbox or what was copied — source code, uploaded files, session history and stored credentials may have been present — and urged users to rotate secrets. Mistral says access was contained within hours, stolen credentials revoked and sandboxes decommissioned; customer count and attribution remain undisclosed.</p><p><a href="https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/">Source: BleepingComputer</a></p></article>
+
+<article style="background:#ffffff;border-radius:14px;padding:18px;margin:14px 0"><p>05 · OPEN WEIGHTS · DEC 31</p><h3 style="color:#0f172a">River-1-Base: 2.66T open weights, 52.8B active, ~$7.5M run (vendor claim)</h3><p>River AI released the complete weights of River-1-Base on Dec 31: a 2.66T-parameter MoE activating 52.8B per token (50.4× sparsity, 1,536 experts/layer, top-16) with native 1,048,576-token context, under a permissive license requiring derivatives keep “River” in their name. River says a 4-person team built it in roughly 60 days on 15.42T tokens across 2,304 GB300 GPUs at 57.3% MFU, consuming ~1.38M GPU-hours — about $7.5M at an example $5.45/hr rate River chose itself. It is a base checkpoint, not a chat model, and every quality figure so far is River's own; the 4.96 TiB, 254-shard checkpoint is datacenter-scale.</p><p><a href="https://river.ai/river-1-base">Source: River AI</a> · <a href="https://huggingface.co/riverai-org/River-1-Base/tree/main">Hugging Face weights</a></p></article>
+
+<article style="background:#ffffff;border-radius:14px;padding:18px;margin:14px 0"><p>06 · MULTIMODAL · DEC 30</p><h3 style="color:#0f172a">Qwen-Image-3.5: edits that survive the 100th round (vendor claim)</h3><p>Alibaba ATH introduced Qwen-Image-3.5 for image generation and editing, claiming pixel-level consistency outside the edited region through more than 100 rounds — its demos run to 158 and 500 successive edits. It accepts up to 10 reference images, generates native RGBA transparency, and renders text in dozens of languages, per Alibaba. Hosted access is via Model Studio; no downloadable weights were announced in the post.</p><p><a href="https://www.alibabacloud.com/blog/qwen-image-3-5-from-generation-to-the-100th-edit_603950">Source: Alibaba Cloud / Qwen Team</a></p></article>
+
+<article style="background:#ffffff;border-radius:14px;padding:18px;margin:14px 0"><p>07 · OPEN WEIGHTS · INFERENCE</p><h3 style="color:#0f172a">LLaDA3.0-Air-Preview drafts in parallel, verifies once — 3.27× faster (maker's tests)</h3><p>Ant Group's InclusionAI released LLaDA3.0-Air-Preview weights under MIT: a vision-language model built on the 124B-A5.5B Ling-3.2-Air MoE whose Self-Spec decoding uses block diffusion to draft tokens in parallel and one autoregressive pass to verify, with no separate draft model. InclusionAI reports 3.27× end-to-end speedup on general tasks vs autoregressive decoding on the same model (2.44× per step on agentic, 2.58× vision-language), plus 93.33 on AIME 2026 and 73.03 on Terminal-Bench 2.1 — all maker's numbers, with speed and quality measured separately, per its own limitations note.</p><p><a href="https://huggingface.co/inclusionAI/LLaDA3.0-Air-Preview">Source: InclusionAI model card (Hugging Face)</a></p></article>
+
+<article style="background:#ffffff;border-radius:14px;padding:18px;margin:14px 0"><p>08 · AGENTS · OPEN WEIGHTS</p><h3 style="color:#0f172a">MiniCPM-o 5.5: a 35B-A3B agent that watches, listens, speaks and calls tools at once</h3><p>OpenBMB's MiniCPM-o 5.5 weights are on Hugging Face: a 35B-A3B MoE the team calls a native full-duplex omni-modal agent, continuously processing live video and audio while speaking, reasoning and executing tool calls, and adapting when interrupted. Its CPM-o Desktop harness dispatches long-horizon background work to external coding agents such as Codex and Claude Code via AgentBus. Maker-reported scores include 76.6 on Omni-StreamingEval and 86.4 on FDB v1.5; on-device optimizations claim real-time interaction on an M4 iPad at 7.58 GiB footprint.</p><p><a href="https://huggingface.co/openbmb/MiniCPM-o-5_5">Source: OpenBMB model card (Hugging Face)</a></p></article>
+
+<article style="background:#ffffff;border-radius:14px;padding:18px;margin:14px 0"><p>09 · ROBOTICS · DEC 30</p><h3 style="color:#0f172a">Xiaomi-Robotics-2: 200+ unseen tasks, 20 hours on a factory station (vendor claim)</h3><p>Xiaomi announced Xiaomi-Robotics-2 on Dec 30, a generalist robot foundation model it says works out of the box on more than 200 open tasks in unseen scenes without extra fine-tuning, adapts to complex new tasks with under 2 hours of data per task on average, and ran continuously for 20 hours on a factory station. All figures are Xiaomi-reported demonstrations; weights and API access were not yet available in the announcement.</p><p><a href="https://robotics.xiaomi.com/">Source: Xiaomi Robotics</a></p></article>
+
+<article style="background:#ffffff;border-radius:14px;padding:18px;margin:14px 0"><p>10 · PRICING · JAN 1</p><h3 style="color:#0f172a">Gemini Flash prices double as introductory rates expire</h3><p>Google's Gemini API pricing page shows Gemini 3.8 Flash and 3.6 Flash standard paid rates rising Jan 1, 2027 from $0.75/$3.75 to $1.50/$7.50 per 1M input/output tokens (output including thinking tokens), with cached input doubling to $0.15 and cache storage to $1.00 per 1M tokens/hour; Batch/Flex and Priority tiers double likewise. The free tier remains free of charge. It is a scheduled expiry, not a surprise hike — but every paid Flash workload now costs twice December's rate with no model change.</p><p><a href="https://ai.google.dev/gemini-api/docs/pricing">Source: Google Gemini API pricing</a></p></article>
+
+<p style="text-align:center;font-style:italic;color:#64748b;margin-top:28px">by Your Tech Sommelier</p>
+</section>
 </div>
 
 <div id="aiTrendWeeklyDec25" data-edition-date="2026-12-25" aria-live="polite" hidden style="margin-top:22px;">
@@ -2096,115 +2159,6 @@
       </div>
     </article>
 
-    <article id="aiTrendWeeklyOct30" data-edition-date="2026-10-30" aria-live="polite" hidden style="margin-top:22px;">
-      <div style="background-color:#f8fafc;">
-<div style="max-width:680px;margin:0 auto;padding:24px 16px;">
-<div style="text-align:center;padding:28px 12px 20px;border-bottom:3px solid #0f172a;margin-bottom:20px;">
-<div style="font-size:13px;letter-spacing:4px;color:#64748b;text-transform:uppercase;margin-bottom:8px;">Weekly Briefing</div>
-<div style="font-size:44px;font-weight:800;color:#0f172a;line-height:1.05;margin:0;">AI TRENDS</div>
-<div style="font-size:15px;color:#64748b;margin-top:8px;">Week of October 30, 2026 &middot; 10 stories</div>
-</div>
-<div style="background:#ffffff;border-left:5px solid #0ea5e9;border-radius:10px;padding:18px 20px;margin-bottom:24px;box-shadow:0 1px 3px rgba(15,23,42,.08);">
-<div style="font-size:12px;letter-spacing:3px;text-transform:uppercase;color:#0ea5e9;font-weight:700;margin-bottom:8px;">Why it matters</div>
-<p style="font-size:15px;line-height:1.65;color:#334155;margin:0;">This was the week the AI business grew up in public: Anthropic filed for what could be the largest IPO ever, with $16.3 billion in first-half revenue and hundreds of billions in compute commitments. At the same time, the frontier itself kept moving — Google's Gemini 4 Carbon took the top benchmark spot while staying gated to cyber defenders, Mistral shipped a trillion-parameter open model, and Moonshot's Kimi K3.1 Pro closed on the closed frontier. The through-line is access and price: the best models are getting cheaper to run, harder to download without permission, and increasingly judged by how well they do real work, not just answer questions.</p>
-</div>
-<div style="background:#ffffff;border-radius:14px;overflow:hidden;margin-bottom:24px;box-shadow:0 2px 8px rgba(15,23,42,.10);">
-<div style="background:linear-gradient(135deg,#0f172a 0%,#1e3a5f 60%,#0e7490 100%);padding:34px 28px;">
-<div style="display:inline-block;background:#fbbf24;color:#0f172a;font-size:11px;font-weight:800;letter-spacing:2px;padding:5px 12px;border-radius:20px;margin-bottom:16px;">COVER STORY</div>
-<h1 style="font-size:32px;line-height:1.18;color:#ffffff;font-weight:800;margin:0 0 12px;">Anthropic files for IPO: $16.3B in half-year revenue, ticker ANT</h1>
-<p style="font-size:14px;color:#cbd5e1;margin:0;">October 26, 2026</p>
-</div>
-<div style="padding:24px 28px;">
-<div style="margin-bottom:18px;">
-<span style="display:inline-block;background:#fef3c7;color:#92400e;font-size:13px;font-weight:700;padding:6px 12px;border-radius:8px;margin:0 8px 8px 0;">$16.3B revenue, H1 2026</span>
-<span style="display:inline-block;background:#fef3c7;color:#92400e;font-size:13px;font-weight:700;padding:6px 12px;border-radius:8px;margin:0 8px 8px 0;">Up to $2T valuation reported</span>
-<span style="display:inline-block;background:#fee2e2;color:#991b1b;font-size:13px;font-weight:700;padding:6px 12px;border-radius:8px;margin:0 8px 8px 0;">$80.7B net loss, mostly non-cash</span>
-<span style="display:inline-block;background:#e0f2fe;color:#0c4a6e;font-size:13px;font-weight:700;padding:6px 12px;border-radius:8px;margin:0 8px 8px 0;">Nasdaq: ANT</span>
-</div>
-<p style="font-size:15px;line-height:1.7;color:#334155;margin:0 0 12px;">Anthropic filed a public Form S-1 on October 26, seeking to list Class A shares on the Nasdaq Global Select Market under the ticker <strong>ANT</strong>. The filing reports <strong>$16.286 billion in revenue for the six months to June 30, 2026</strong>, up from about $1.2 billion a year earlier, and more than 11,900 enterprise customers paying over $100,000 a year, up from about 950 a year earlier.</p>
-<p style="font-size:15px;line-height:1.7;color:#334155;margin:0 0 12px;">The headline loss needs context: the <strong>$80.7 billion net loss</strong> includes roughly $72.4 billion in non-cash charges from revaluing convertible notes as Anthropic's valuation soared, while the operating loss was $693 million and operating cash flow was positive. Press reports put the possible valuation at $1.5–2 trillion and the raise above $100 billion — neither is in the filing, which leaves share count and price range blank. The filing also discloses enormous compute obligations, including about $265.6 billion in fixed or minimum commitments and $321.4 billion in estimated lease obligations not yet commenced. This is no longer a startup story; it is a capital-intensity story.</p>
-<p style="font-size:12px;color:#94a3b8;margin:16px 0 0;">Sources: <a href="https://dealroom.co/news/167596-anthropic-files-for-ipo-that-could-value-it-at-2t-raise-over-100b/" style="color:#0ea5e9;text-decoration:none;">Dealroom</a> &middot; <a href="https://leverageshares.com/us/anthropic-ipo-tracker/" style="color:#0ea5e9;text-decoration:none;">Leverage Shares IPO tracker</a></p>
-</div>
-</div>
-<div style="font-size:12px;letter-spacing:3px;text-transform:uppercase;color:#64748b;font-weight:700;margin:8px 4px 14px;">This week's stories</div>
-<div style="background:#ffffff;border-radius:12px;padding:20px 22px;margin-bottom:14px;box-shadow:0 1px 3px rgba(15,23,42,.08);">
-<div style="font-size:30px;font-weight:800;color:#0ea5e9;line-height:1;margin-bottom:8px;">02</div>
-<h2 style="font-size:20px;color:#0f172a;font-weight:700;margin:0 0 10px;line-height:1.35;">Gemini 4 Carbon tops the index — but almost nobody can use it yet</h2>
-<p style="font-size:14.5px;line-height:1.65;color:#334155;margin:0 0 10px;">Google announced <strong>Gemini 4 Carbon</strong> on October 28, just two weeks after Gemini 4 Argon, calling it its strongest model yet. It ranks first on Artificial Analysis Intelligence Index v5 at <strong>59</strong>, and Google reports <strong>88.2% on SEC-bench Pro</strong> for finding vulnerabilities, <strong>54.8% on ExploitGym</strong> for validating exploits, and <strong>71.0% on CWE-bench</strong> for writing patches — all described as state-of-the-art, though the security scores are Google's own and were evaluated without guardrails.</p>
-<p style="font-size:14.5px;line-height:1.65;color:#334155;margin:0 0 10px;">The catch is access: Carbon goes first to a subset of cyber defenders through Google's Fairwind Program, with wider developer, business and consumer access promised but undated, while guardrails are refined and US government pre-release testing continues. Introductory pricing matches Argon at $2/$10 per million input/output tokens.</p>
-<p style="font-size:12px;color:#94a3b8;margin:0;">Sources: <a href="https://interestingengineering.com/ai-robotics/google-gemini-4-carbon-ai-cybersecurity-vulnerability-detection" style="color:#0ea5e9;text-decoration:none;">Interesting Engineering</a> &middot; <a href="https://aiinsiders.net/article/googles-gemini-4-carbon-tops-an-ai-ranking-but-goes-to" style="color:#0ea5e9;text-decoration:none;">AI Insiders</a></p>
-</div>
-<div style="background:#ffffff;border-radius:12px;padding:20px 22px;margin-bottom:14px;box-shadow:0 1px 3px rgba(15,23,42,.08);">
-<div style="font-size:30px;font-weight:800;color:#0ea5e9;line-height:1;margin-bottom:8px;">03</div>
-<h2 style="font-size:20px;color:#0f172a;font-weight:700;margin:0 0 10px;line-height:1.35;">Mistral ships Large 4 weights: a trillion parameters, built for cyber defense</h2>
-<p style="font-size:14.5px;line-height:1.65;color:#334155;margin:0 0 10px;">Mistral released the full open weights of <strong>Mistral Large 4</strong>, nicknamed “Le Chonk,” on October 29 — three weeks after its October 6 preview. The natively multimodal mixture-of-experts model totals about <strong>1 trillion parameters with roughly 49–52 billion active</strong> and a 1-million-token context, and Mistral pitches it as its most capable openly available model for cybersecurity, competing in a field dominated by Chinese open models.</p>
-<p style="font-size:14.5px;line-height:1.65;color:#334155;margin:0 0 10px;">Three more weeks of reinforcement learning lifted its Terminal-Bench 4.0 score from 28.3% at preview to <strong>41%</strong> while output tokens fell 30%, and it leads open models on Cognition's private FrontierCode 2.0 at 19.7%. It also scored 51% on the Artificial Analysis Cyber Index, with Mistral saying its guardrails refuse an average of 96.6% of malicious cyber requests. Because anyone can download and run it, Mistral's own framing is blunt: once the model is out, “it's impossible to contain access.”</p>
-<p style="font-size:12px;color:#94a3b8;margin:0;">Sources: <a href="https://techcrunch.com/2026/10/29/mistral-releases-weights-for-its-trillion-parameter-ai-model-targeting-cybersecurity/" style="color:#0ea5e9;text-decoration:none;">TechCrunch</a> &middot; <a href="https://www.reuters.com/legal/litigation/mistral-ai-publicly-releases-large-4-targets-cybersecurity-users-2026-10-29/" style="color:#0ea5e9;text-decoration:none;">Reuters</a></p>
-</div>
-<div style="background:#ffffff;border-radius:12px;padding:20px 22px;margin-bottom:14px;box-shadow:0 1px 3px rgba(15,23,42,.08);">
-<div style="font-size:30px;font-weight:800;color:#0ea5e9;line-height:1;margin-bottom:8px;">04</div>
-<h2 style="font-size:20px;color:#0f172a;font-weight:700;margin:0 0 10px;line-height:1.35;">Kimi K3.1 Pro: the open-weight challenger that nearly catches the frontier</h2>
-<p style="font-size:14.5px;line-height:1.65;color:#334155;margin:0 0 10px;">Moonshot AI released <strong>Kimi K3.1 Pro</strong> on October 23, a heavily post-trained version of Kimi K3 with the same 2.8-trillion-parameter mixture-of-experts base, 104 billion active parameters and 1-million-token context. Artificial Analysis scored it <strong>55 on its Intelligence Index</strong>, fourth overall behind Claude Opus 5.5 (58), Sonnet 5.5 (56) and Muse Wonder Full (56) — an 11-point jump over K3 — and <strong>67% on Terminal-Bench 4.0</strong>, the highest score the firm has tested.</p>
-<p style="font-size:14.5px;line-height:1.65;color:#334155;margin:0 0 10px;">Pricing fell a third to <strong>$2/$10 per million input/output tokens</strong>, and Moonshot promises the full open weights by <strong>November 4</strong> — until then it is API-only, and its ~1.6 TB weight footprint means it is a server model, not a desktop one. Note the methodology caveat in story 06: under the newer Index v5, K3.1 Pro scores 46, a reminder that the gap depends heavily on how you test.</p>
-<p style="font-size:12px;color:#94a3b8;margin:0;">Sources: <a href="https://explainx.ai/blog/kimi-k3-1-pro-open-weights-benchmarks-price-terminal-bench-nov-4-2026" style="color:#0ea5e9;text-decoration:none;">ExplainX</a> &middot; <a href="https://stackfutures.com/blog/kimi-k3-1-pro-terminal-bench-record-67pct-intelligence-index-4th-oct-2026/" style="color:#0ea5e9;text-decoration:none;">StackFutures</a></p>
-</div>
-<div style="background:#ffffff;border-radius:12px;padding:20px 22px;margin-bottom:14px;box-shadow:0 1px 3px rgba(15,23,42,.08);">
-<div style="font-size:30px;font-weight:800;color:#0ea5e9;line-height:1;margin-bottom:8px;">05</div>
-<h2 style="font-size:20px;color:#0f172a;font-weight:700;margin:0 0 10px;line-height:1.35;">GPT-6.1 Terra halves its price — OpenAI's fourth straight price cut</h2>
-<p style="font-size:14.5px;line-height:1.65;color:#334155;margin:0 0 10px;">OpenAI released <strong>GPT-6.1 Terra</strong> on October 26 at <strong>$1/$5 per million input/output tokens</strong> — half the price of both GPT-5.6 Terra and GPT-6.1 Sol — with $0.05 cached input, a 1.05-million-token context and a June 1, 2026 knowledge cutoff. It is aimed squarely at everyday computer work: visual reasoning, drafting, filling out forms and editing, in ChatGPT Work, Codex and the API, and on AWS Bedrock the same day.</p>
-<p style="font-size:14.5px;line-height:1.65;color:#334155;margin:0 0 10px;">OpenAI's own numbers show its factual error rate at low reasoning effort falling from 53.6% to 16.7%, and Artificial Analysis puts Terra at 48 on its index at about $0.40 per task versus $1.40 for its predecessor. The price war is now the product strategy: mid-tier models are competing on cost per completed task, not just capability.</p>
-<p style="font-size:12px;color:#94a3b8;margin:0;">Sources: <a href="https://www.techtarget.com/news/openai-slashes-price-for-model-again/872942/" style="color:#0ea5e9;text-decoration:none;">TechTarget</a> &middot; <a href="https://www.skimwire.com/openai-gpt-6-1-terra-computer-use-model/" style="color:#0ea5e9;text-decoration:none;">Skimwire</a></p>
-</div>
-<div style="background:#ffffff;border-radius:12px;padding:20px 22px;margin-bottom:14px;box-shadow:0 1px 3px rgba(15,23,42,.08);">
-<div style="font-size:30px;font-weight:800;color:#0ea5e9;line-height:1;margin-bottom:8px;">06</div>
-<h2 style="font-size:20px;color:#0f172a;font-weight:700;margin:0 0 10px;line-height:1.35;">The benchmark reset: Index v5 widens the open–closed gap to 26 points</h2>
-<p style="font-size:14.5px;line-height:1.65;color:#334155;margin:0 0 10px;">Artificial Analysis released <strong>Intelligence Index v5</strong> on October 27, its biggest overhaul since January. For the first time, <strong>60% of the index draws on private test sets or held-out answers</strong>, to stop models training on public test questions, with four equally weighted categories — knowledge work, coding, science and general knowledge — plus new private benchmarks including FrontierCode 2.0 and Terminal-Bench-Science.</p>
-<p style="font-size:14.5px;line-height:1.65;color:#334155;margin:0 0 10px;">The result rewrites the open-weight story: Kimi K3.1 Pro, whose weights are not yet released, falls from 55 to <strong>46</strong>, while the best models with released weights, DeepSeek V4.1 Flash and GLM-5.3, sit at just <strong>32 — 26 points behind</strong> leader Claude Opus 5.5 at 58, and below even small Claude Haiku 5.5 at 36. The lesson is not that open models got worse overnight; it is that contamination-resistant testing is a harsher, and probably fairer, judge.</p>
-<p style="font-size:12px;color:#94a3b8;margin:0;">Source: <a href="https://dealroom.co/news/167512-chinas-open-ai-models-fall-26-points-behind-as-new-index-hides-the-answe/" style="color:#0ea5e9;text-decoration:none;">Dealroom</a></p>
-</div>
-<div style="background:#ffffff;border-radius:12px;padding:20px 22px;margin-bottom:14px;box-shadow:0 1px 3px rgba(15,23,42,.08);">
-<div style="font-size:30px;font-weight:800;color:#0ea5e9;line-height:1;margin-bottom:8px;">07</div>
-<h2 style="font-size:20px;color:#0f172a;font-weight:700;margin:0 0 10px;line-height:1.35;">Google's Genie 4 builds playable worlds — with sound and dialogue</h2>
-<p style="font-size:14.5px;line-height:1.65;color:#334155;margin:0 0 10px;">Google DeepMind unveiled <strong>Genie 4</strong> on October 27, a world model that generates interactive, photorealistic environments you can navigate and modify in real time with natural-language instructions — now with sound and dialogue, not just visuals. It is the clearest sign yet that “world models” are moving from research demos toward the building blocks of games, simulation and robotics training.</p>
-<p style="font-size:14.5px;line-height:1.65;color:#334155;margin:0 0 10px;">For now it is a research preview for a limited group of testers, with wider availability expected through Google services later. Watch this space rather than planning a product on it: the capability is striking, the access is narrow, and the safety and controllability questions for generative worlds are still open.</p>
-<p style="font-size:12px;color:#94a3b8;margin:0;">Sources: <a href="https://aiweekly.co/editors-blog/in-the-wild-2026-10-29" style="color:#0ea5e9;text-decoration:none;">AI Weekly</a> &middot; <a href="https://aidapted.ro/en/articles/ai-news-october-29-2026/" style="color:#0ea5e9;text-decoration:none;">AIdapted</a></p>
-</div>
-<div style="background:#ffffff;border-radius:12px;padding:20px 22px;margin-bottom:14px;box-shadow:0 1px 3px rgba(15,23,42,.08);">
-<div style="font-size:30px;font-weight:800;color:#0ea5e9;line-height:1;margin-bottom:8px;">08</div>
-<h2 style="font-size:20px;color:#0f172a;font-weight:700;margin:0 0 10px;line-height:1.35;">GitHub Copilot Fusion goes GA: stop picking the model, pick the effort</h2>
-<p style="font-size:14.5px;line-height:1.65;color:#334155;margin:0 0 10px;">GitHub made <strong>Copilot Fusion</strong> generally available on October 28 at Universe 2026. Instead of choosing a model per task, developers pick <strong>Fusion in the model picker and an effort level — Standard, High or Max</strong> — and Copilot routes and orchestrates which models to use, merging Project HydraFusion's orchestration with Copilot's auto model selection.</p>
-<p style="font-size:14.5px;line-height:1.65;color:#334155;margin:0 0 10px;">GitHub cites <strong>Fusion Max at 60 on the Artificial Analysis Coding Agent Index</strong>, within two points of Claude Code with Opus 5.5 Max, at about half the average API cost per task, half the tokens and 40% less time — GitHub's citation, not an independent verification. Billing is per model at standard rates, with a limited-time 30% discount on model costs for paid plans through November 30. It is available on all Copilot plans in VS Code, the Copilot app, Copilot CLI and JetBrains IDEs.</p>
-<p style="font-size:12px;color:#94a3b8;margin:0;">Source: <a href="https://www.unite.ai/github-makes-copilot-fusion-generally-available-at-universe-2026/" style="color:#0ea5e9;text-decoration:none;">Unite.AI</a></p>
-</div>
-<div style="background:#ffffff;border-radius:12px;padding:20px 22px;margin-bottom:14px;box-shadow:0 1px 3px rgba(15,23,42,.08);">
-<div style="font-size:30px;font-weight:800;color:#0ea5e9;line-height:1;margin-bottom:8px;">09</div>
-<h2 style="font-size:20px;color:#0f172a;font-weight:700;margin:0 0 10px;line-height:1.35;">Small models, big week: LFM3's six 2B models and NVIDIA's 4GB Bolt</h2>
-<p style="font-size:14.5px;line-height:1.65;color:#334155;margin:0 0 10px;">Liquid AI launched <strong>LFM3</strong> on October 27: six open-weight models around 2 billion parameters — text, vision, audio, omni and two decision models — all branching from one shared LFM3-1.7B backbone. The text model carries a 256K-token context and fits in about 1 GB at 4-bit precision, and Liquid says the family runs on phones, laptops and a Raspberry Pi, fine-tunable on a single GPU, with Mercedes-Benz and Shopify as pre-release testing partners.</p>
-<p style="font-size:14.5px;line-height:1.65;color:#334155;margin:0 0 10px;">NVIDIA answered the same on-device push with <strong>Nemotron 3.5 Bolt E4B 4GB</strong>, released October 23, a free model small enough to run on a PC offline for voice assistants and simple multistep tasks, plus Nemotron 3.5 Transcribe for speech. The honest caveat, from Liquid's own model card: the 1.7B text model is not recommended for agentic coding or complex multi-step reasoning. Small models are for specialists, not frontier replacements — and that is exactly their value.</p>
-<p style="font-size:12px;color:#94a3b8;margin:0;">Sources: <a href="https://www.unite.ai/liquid-ai-launches-lfm3-family-of-six-open-weight-2b-class-models/" style="color:#0ea5e9;text-decoration:none;">Unite.AI</a> &middot; <a href="https://www.pymnts.com/news/artificial-intelligence/2026/google-tops-ai-smarts-ranking-as-openai-slashes-prices/" style="color:#0ea5e9;text-decoration:none;">PYMNTS</a></p>
-</div>
-<div style="background:#ffffff;border-radius:12px;padding:20px 22px;margin-bottom:14px;box-shadow:0 1px 3px rgba(15,23,42,.08);">
-<div style="font-size:30px;font-weight:800;color:#0ea5e9;line-height:1;margin-bottom:8px;">10</div>
-<h2 style="font-size:20px;color:#0f172a;font-weight:700;margin:0 0 10px;line-height:1.35;">NVIDIA and Meta deepen the Muse alliance — open models, shared infrastructure</h2>
-<p style="font-size:14.5px;line-height:1.65;color:#334155;margin:0 0 10px;">On October 27, NVIDIA and Meta announced an expanded collaboration around the <strong>Muse family of models</strong> and the infrastructure needed to train and run them, alongside the week's local-AI launches. The pairing matters because it links one of the largest open-weight model families to the dominant AI hardware and inference stack — the same combination that is making open models viable inside enterprises that will not send data to a closed API.</p>
-<p style="font-size:14.5px;line-height:1.65;color:#334155;margin:0 0 10px;">Read it with the week's other hardware news: NVIDIA's RTX Spark laptops started at $2,599 on October 28 with day-one support for LFM3 and Nemotron models. The frontier and the edge are being sold as one system now.</p>
-<p style="font-size:12px;color:#94a3b8;margin:0;">Source: <a href="https://aidapted.ro/en/articles/ai-news-october-29-2026/" style="color:#0ea5e9;text-decoration:none;">AIdapted</a></p>
-</div>
-<div style="background:#ffffff;border-radius:12px;padding:20px 22px;margin-bottom:24px;box-shadow:0 1px 3px rgba(15,23,42,.08);">
-<div style="font-size:12px;letter-spacing:3px;text-transform:uppercase;color:#64748b;font-weight:700;margin-bottom:10px;">Also shipped</div>
-<ul style="font-size:14px;line-height:1.8;color:#334155;margin:0;padding-left:18px;">
-<li><strong>Rime Prism</strong> — voice model built for enterprise call centers, checking what an agent will say before it speaks (Oct 28). <a href="https://www.pymnts.com/news/artificial-intelligence/2026/google-tops-ai-smarts-ranking-as-openai-slashes-prices/" style="color:#0ea5e9;text-decoration:none;">PYMNTS</a></li>
-<li><strong>NVIDIA Nemotron 3.5 Transcribe</strong> — open-weight speech model for turning recorded conversations into usable information (Oct 28).</li>
-<li><strong>Kimi K3.1 Pro Highspeed</strong> — faster variant of Moonshot's flagship, live alongside K3.1 Pro (Oct 23). <a href="https://explainx.ai/blog/kimi-k3-1-pro-open-weights-benchmarks-price-terminal-bench-nov-4-2026" style="color:#0ea5e9;text-decoration:none;">ExplainX</a></li>
-</ul>
-</div>
-<div style="text-align:center;padding:20px 12px 8px;border-top:2px solid #e2e8f0;">
-<p style="font-size:14px;font-style:italic;color:#94a3b8;margin:0;">by Your Tech Sommelier</p>
-</div>
-</div>
-      </div>
-    </article>
-
       </main>
 
   <script>
@@ -2224,12 +2178,12 @@
       const item = issues[key];
       if (!item) return;
       currentIssue = key;
+      $('#hardwareDailyJan01').hidden = true;
       $('#hardwareDailyDec31').hidden = true;
       $('#hardwareDailyDec30').hidden = true;
       $('#hardwareDailyDec29').hidden = true;
       $('#hardwareDailyDec28').hidden = true;
       $('#hardwareDailyDec27').hidden = true;
-      $('#hardwareDailyDec26').hidden = true;
       $('#issue').hidden = false;
       keepBlogTitle();
       $('#issueDate').textContent = item.date;
@@ -2280,19 +2234,19 @@
       window.scrollTo({ top: 0, behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth' });
     }
 
-    let currentIssue = '2026-12-31';
-    let currentAiIssue = '2026-12-31';
+    let currentIssue = '2027-01-01';
+    let currentAiIssue = '2027-01-01';
     let currentSection = 'hardware';
 
     function renderHardwareIssue(key) {
       currentIssue = key;
       const hardwareIssues = {
+        '2027-01-01': { panel: '#hardwareDailyJan01', date: 'Friday, January 1, 2027', stories: '6 stories', title: 'AI Hardware Daily — January 1, 2027' },
         '2026-12-31': { panel: '#hardwareDailyDec31', date: 'Thursday, December 31, 2026', stories: '7 stories', title: 'AI Hardware Daily — December 31, 2026' },
         '2026-12-30': { panel: '#hardwareDailyDec30', date: 'Wednesday, December 30, 2026', stories: '6 stories', title: 'AI Hardware Daily — December 30, 2026' },
         '2026-12-29': { panel: '#hardwareDailyDec29', date: 'Tuesday, December 29, 2026', stories: '7 stories', title: 'AI Hardware Daily — December 29, 2026' },
         '2026-12-28': { panel: '#hardwareDailyDec28', date: 'Monday, December 28, 2026', stories: '6 stories', title: 'AI Hardware Daily — December 28, 2026' },
         '2026-12-27': { panel: '#hardwareDailyDec27', date: 'Sunday, December 27, 2026', stories: '8 stories', title: 'AI Hardware Daily — December 27, 2026' },
-        '2026-12-26': { panel: '#hardwareDailyDec26', date: 'Saturday, December 26, 2026', stories: '6 stories', title: 'AI Hardware Daily — December 26, 2026' },
       };
       const selected = hardwareIssues[key];
       if (!selected) {
@@ -2332,6 +2286,7 @@
 
     function renderAiIssue(key) {
       currentAiIssue = key;
+      const isWeeklyJan01 = key === 'weekly-2027-01-01';
       const isWeeklyDec25 = key === 'weekly-2026-12-25';
       const isWeeklyDec18 = key === 'weekly-2026-12-18';
       const isWeeklyDec11 = key === 'weekly-2026-12-11';
@@ -2341,13 +2296,13 @@
       const isWeeklyNov13 = key === 'weekly-2026-11-13';
       const isWeeklyNov11 = key === 'weekly-2026-11-11';
       const isWeeklyNov06 = key === 'weekly-2026-11-06';
-      const isWeeklyOct30 = key === 'weekly-2026-10-30';
+      const isJan01 = key === '2027-01-01';
       const isDec31 = key === '2026-12-31';
       const isDec30 = key === '2026-12-30';
       const isDec29 = key === '2026-12-29';
       const isDec28 = key === '2026-12-28';
       const isDec27 = key === '2026-12-27';
-      const isDec26 = key === '2026-12-26';
+      $('#aiTrendWeeklyJan01').hidden = !isWeeklyJan01;
       $('#aiTrendWeeklyDec25').hidden = !isWeeklyDec25;
       $('#aiTrendWeeklyDec18').hidden = !isWeeklyDec18;
       $('#aiTrendWeeklyDec11').hidden = !isWeeklyDec11;
@@ -2357,14 +2312,16 @@
       $('#aiTrendWeeklyNov13').hidden = !isWeeklyNov13;
       $('#aiTrendWeeklyNov11').hidden = !isWeeklyNov11;
       $('#aiTrendWeeklyNov06').hidden = !isWeeklyNov06;
-      $('#aiTrendWeeklyOct30').hidden = !isWeeklyOct30;
+      $('#aiTrendDailyJan01').hidden = !isJan01;
       $('#aiTrendDailyDec31').hidden = !isDec31;
       $('#aiTrendDailyDec30').hidden = !isDec30;
       $('#aiTrendDailyDec29').hidden = !isDec29;
       $('#aiTrendDailyDec28').hidden = !isDec28;
       $('#aiTrendDailyDec27').hidden = !isDec27;
-      $('#aiTrendDailyDec26').hidden = !isDec26;
-      if (isDec31) {
+      if (isJan01) {
+        $('#issueDate').textContent = 'Friday, January 1, 2027';
+        $('#storyCount').textContent = '7 stories';
+      } else if (isDec31) {
         $('#issueDate').textContent = 'Thursday, December 31, 2026';
         $('#storyCount').textContent = '7 stories';
       } else if (isDec30) {
@@ -2379,9 +2336,9 @@
       } else if (isDec27) {
         $('#issueDate').textContent = 'Sunday, December 27, 2026';
         $('#storyCount').textContent = '7 stories';
-      } else if (isDec26) {
-        $('#issueDate').textContent = 'Saturday, December 26, 2026';
-        $('#storyCount').textContent = '7 stories';
+      } else if (isWeeklyJan01) {
+        $('#issueDate').textContent = 'Week of January 1, 2027';
+        $('#storyCount').textContent = '10 stories';
       } else if (isWeeklyDec25) {
         $('#issueDate').textContent = 'Week of December 25, 2026';
         $('#storyCount').textContent = '9 stories';
@@ -2409,9 +2366,6 @@
       } else if (isWeeklyNov06) {
         $('#issueDate').textContent = 'Week of November 6, 2026';
         $('#storyCount').textContent = '10 stories';
-      } else if (isWeeklyOct30) {
-        $('#issueDate').textContent = 'Week of October 30, 2026';
-        $('#storyCount').textContent = '10 stories';
       }
       document.querySelectorAll('.ai-edition-btn').forEach(btn => {
         btn.setAttribute('aria-pressed', String(btn.dataset.aiIssue === key));
@@ -2429,12 +2383,13 @@
         btn.setAttribute('aria-pressed', String(btn.dataset.section === section));
       });
       $('#issue').hidden = true;
+      $('#hardwareDailyJan01').hidden = true;
       $('#hardwareDailyDec31').hidden = true;
       $('#hardwareDailyDec30').hidden = true;
       $('#hardwareDailyDec29').hidden = true;
       $('#hardwareDailyDec28').hidden = true;
       $('#hardwareDailyDec27').hidden = true;
-      $('#hardwareDailyDec26').hidden = true;
+      $('#aiTrendWeeklyJan01').hidden = true;
       $('#aiTrendWeeklyDec25').hidden = true;
       $('#aiTrendWeeklyDec18').hidden = true;
       $('#aiTrendWeeklyDec11').hidden = true;
@@ -2444,13 +2399,12 @@
       $('#aiTrendWeeklyNov13').hidden = true;
       $('#aiTrendWeeklyNov11').hidden = true;
       $('#aiTrendWeeklyNov06').hidden = true;
-      $('#aiTrendWeeklyOct30').hidden = true;
+      $('#aiTrendDailyJan01').hidden = true;
       $('#aiTrendDailyDec31').hidden = true;
       $('#aiTrendDailyDec30').hidden = true;
       $('#aiTrendDailyDec29').hidden = true;
       $('#aiTrendDailyDec28').hidden = true;
       $('#aiTrendDailyDec27').hidden = true;
-      $('#aiTrendDailyDec26').hidden = true;
       $('#navHardware').hidden = !isHardware;
       $('#navLlm').hidden = !isLlm;
       if (isLlm) {
@@ -2460,7 +2414,7 @@
       }
     }
 
-    renderHardwareIssue('2026-12-31');
+    renderHardwareIssue('2027-01-01');
   </script>
 </body>
 </html>
