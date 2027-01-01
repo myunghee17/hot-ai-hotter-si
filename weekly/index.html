@@ -124,6 +124,13 @@
     .special-2026 .kicker{text-transform:uppercase;letter-spacing:.12em;font-family:Arial,sans-serif;font-size:.8rem;color:#475569;margin:0}
     .special-2026 footer{display:block;text-align:center;font-style:italic;color:#64748b;margin:40px 0;border-top:0;padding-top:0}
     @media(max-width:720px){.special-2026{padding:18px 14px}.special-2026 .card{padding:16px}}
+
+    .special-2026 .tabs{background:#0f172a;border-color:#0f172a;margin:22px 0 6px}
+    .special-2026 .tab{background:#fff;color:#0f172a;font-family:Arial,sans-serif}
+    .special-2026 .tab[aria-selected="true"]{background:#0f172a;color:#fff}
+    .special-2026 .tab-panel h2{margin-top:1.1em}
+    .special-2026 .ledger-card{background:#fff;border:1px solid #e2e8f0;border-radius:14px;padding:20px 22px;margin:16px 0;box-shadow:0 2px 10px rgba(15,23,42,.06)}
+    @media(max-width:720px){.special-2026 .ledger-card{padding:16px}}
   </style>
 </head>
 <body>
@@ -141,6 +148,14 @@
 <h1>2026 in Si</h1>
 <p><em>An honest framing: these newsletters began in September 2026, so this is the year as covered Sep–Dec 2026 — not a full calendar-year history. Six arcs ran through it: export controls became architecture; memory is the bottleneck; power drew the line; cheap-and-open vs gated-and-unreliable; packaging and UCIe 4.0; and the foundry race. Rumor-only stories are removed; vendor claims and analyst forecasts are plainly labeled.</em></p>
 
+<div class="tabs" role="tablist" aria-label="2026 in Si sections">
+<button type="button" class="tab" role="tab" id="tab-hardware" aria-controls="panel-hardware" aria-selected="true" tabindex="0" data-tab="hardware">AI Hardware</button>
+<button type="button" class="tab" role="tab" id="tab-trends" aria-controls="panel-trends" aria-selected="false" tabindex="-1" data-tab="trends">AI Trends</button>
+<button type="button" class="tab" role="tab" id="tab-packaging" aria-controls="panel-packaging" aria-selected="false" tabindex="-1" data-tab="packaging">Packaging</button>
+<button type="button" class="tab" role="tab" id="tab-foundry" aria-controls="panel-foundry" aria-selected="false" tabindex="-1" data-tab="foundry">Foundry</button>
+</div>
+
+<section class="tab-panel" role="tabpanel" id="panel-hardware" aria-labelledby="tab-hardware" tabindex="0">
 <h2>AI Hardware</h2>
 <div class="card"><h3>Export controls became architecture — S. 6088 is now law, unsigned</h3>
 <p>The Senate passed S. 6088 unanimously on Dec 20, 2026 and the House 331–0 on Dec 21. President Trump said Dec 27 he would not sign it but would let it become law unsigned — reversing his Dec 24 pledge to sign — and it took effect Jan 1, 2027 without his signature, barring licences for advanced AI processors to China and other countries of concern and raising maximum civil penalties to $1.2M per violation or four times transaction value. <a href="https://www.reuters.com/legal/government/us-chip-curbs-china-set-become-law-risking-renewed-trade-tensions-2027-01-01/">Source: Reuters, Jan 1</a> · <a href="https://www.troutman.com/insights/the-export-controls-modernization-act-is-not-just-a-chip-law-quadrupled-penalties-a-10-year-look-back-and-new-remote-access-authority/">Troutman Pepper Locke, Dec 30</a></p>
@@ -165,7 +180,8 @@
 <div class="card"><h3>The Huang arc, unresolved</h3>
 <p>Jensen Huang resigned Nov 12, 2026 and was unanimously reinstated Nov 23; Nvidia's Dec 9 10-Q disclosed no restatement and controls not effective. Rep. Maxine Waters' Dec 11 letter asked the SEC for a detailed written response by Dec 23 on the reinstatement — a request, not a subpoena — and no public SEC response had been found as of Jan 1. <a href="https://democrats-financialservices.house.gov/news/documentsingle.aspx?DocumentID=415518">Source: House Financial Services Democrats</a></p>
 <p class="settled">What it settled: Huang is back and the filing is in. What it didn't: the SEC/DOJ/Commerce investigations, or Waters' questions.</p></div>
-
+</section>
+<section class="tab-panel" role="tabpanel" id="panel-trends" aria-labelledby="tab-trends" tabindex="0" hidden>
 <h2>AI Trends</h2>
 <div class="card"><h3>Flagship prices held</h3>
 <p>OpenAI released GPT-6.3 Astra Dec 11, 2026 at $8/$40 per million tokens (stepping to $16/$60 above 272K input tokens); Anthropic released Claude Opus 5.6 ($4/$20) and Sonnet 5.6 ($2/$10) on Dec 21 at flat predecessor prices. <a href="https://developers.openai.com/api/docs/pricing">Source: OpenAI pricing</a> · <a href="https://9to5mac.com/2026/12/11/openai-gpt-6-3-astra-announcement/">9to5Mac, Dec 11</a> · <a href="https://www.macrumors.com/2026/12/21/anthropic-claude-opus-5-6/">MacRumors, Dec 21</a></p>
@@ -186,7 +202,8 @@
 <div class="card"><h3>Cheap-and-open vs gated-and-unreliable</h3>
 <p>Scale Labs' Enterprise Atlas (Dec 22, 2026), 55 tasks drawn from real U.S. startup data (2021–2025), found the best model completed 23.6% of tasks on a single attempt (pass@1) and only 5 of 55 consistently across three runs (pass^3 of 9.1%) — gated flagships whose agents still finish only a minority of real company tasks dependably. <a href="https://labs.scale.com/agentco">Source: Scale Labs, Dec 22</a></p>
 <p class="settled">What it settled: access got cheaper. What it didn't: dependable autonomous work.</p></div>
-
+</section>
+<section class="tab-panel" role="tabpanel" id="panel-packaging" aria-labelledby="tab-packaging" tabindex="0" hidden>
 <h2>Packaging / Beyond Scaling</h2>
 <div class="card"><h3>UCIe 4.0 is current — and it is about systems, not speed</h3>
 <p>The UCIe Consortium released UCIe 4.0 on Nov 12, 2026, standardizing an on-package memory link (up to 93.75% data efficiency, ~2.5 TB/s/mm die-edge density, consortium figures) and trusted chiplet-state reporting. The maximum rate stayed 64 GT/s. <a href="http://www.businesswire.com/news/home/20261112413531/en/UCIe-Consortium-Advances-from-Chiplet-Connectivity-to-System-Level-Integration-with-UCIe-4.0-Specification?feedref=JjAwJuNHiystnCoBq_hl-bV7DTIYheT0D-1vT4_bKFzt_EW40VMdK6eG-WLfRGUE1fJraLPL1g6AeUGJlCTYs7Oafol48Kkc8KJgZoTHgMu0w8LYSbRdYOj2VdwnuKwa">Source: UCIe Consortium via Business Wire, Nov 12</a> · <a href="https://www.uciexpress.org/_files/ugd/0c1418_970201e6ba294a0fa690ae864082fc46.pdf">UCIe Consortium</a></p>
@@ -203,7 +220,8 @@
 <div class="card"><h3>Memory moved into the package</h3>
 <p>UCIe 4.0's memory link (Nov 12, 2026) and three-maker HBM validation on Intel's 9x package (Dec 4) point the same way: bandwidth is bought with shoreline and energy, not just stacks. <a href="http://www.businesswire.com/news/home/20261112413531/en/UCIe-Consortium-Advances-from-Chiplet-Connectivity-to-System-Level-Integration-with-UCIe-4.0-Specification?feedref=JjAwJuNHiystnCoBq_hl-bV7DTIYheT0D-1vT4_bKFzt_EW40VMdK6eG-WLfRGUE1fJraLPL1g6AeUGJlCTYs7Oafol48Kkc8KJgZoTHgMu0w8LYSbRdYOj2VdwnuKwa">Source: UCIe Consortium, Nov 12</a> · <a href="https://en.sedaily.com/business/2026/12/04/intel-foundrys-lee-all-three-hbm-makers-chips-validated-for">Seoul Economic Daily, Dec 4</a></p>
 <p class="settled">What it settled: HBM is a packaging decision. What it didn't: HBM4E commercial supply (see Hardware).</p></div>
-
+</section>
+<section class="tab-panel" role="tabpanel" id="panel-foundry" aria-labelledby="tab-foundry" tabindex="0" hidden>
 <h2>Foundry</h2>
 <div class="card"><h3>TSMC A14: 2028, company schedule</h3>
 <p>TSMC's 2026 AGM minutes (Jun 4, 2026) state A14, its second-generation nanosheet node, is progressing well with volume production scheduled for 2028; N2P and A16 volume production were scheduled for H2 2026. These are company schedules, not results. <a href="https://www.tsmc.com/sites/ir/shareholders-meeting/2026-06-04/2026AGM_Minutes_wmn.pdf">Source: TSMC</a></p>
@@ -224,9 +242,10 @@
 <div class="card"><h3>The scaling era's closing lens</h3>
 <p>Nodes, nanosheets, backside power and packaging — not transistor count alone — set the roadmap the foundry editions tracked from September. <a href="https://www.tsmc.com/sites/ir/shareholders-meeting/2026-06-04/2026AGM_Minutes_wmn.pdf">Source: TSMC</a></p>
 <p class="settled">What it settled: energy per operation is the metric. What it didn't: which material innovation delivers it.</p></div>
+</section>
 
 <h2>Closing ledger — dated</h2>
-<div class="card">
+<div class="ledger-card">
 <p><strong>Jan 1, 2027:</strong> S. 6088 takes effect unsigned, absent a veto (none issued); Samsung/SK hynix China-plant annual permits have lapsed to case-by-case licensing, renewal unconfirmed.</p>
 <p><strong>Jan 3, 2027:</strong> Sen. Booker's requested meeting/17 answers from Nvidia board chair Harvey C. Jones due — a request, not a subpoena.</p>
 <p><strong>Jan 4, 2027:</strong> Sen. Blumenthal response due.</p>
@@ -241,5 +260,32 @@
 </div></section>
 
   </main>
+
+  <script>
+    (function () {
+      var tabs = Array.prototype.slice.call(document.querySelectorAll('.special-2026 .tab'));
+      function selectTab(tab, focus) {
+        tabs.forEach(function (t) {
+          var selected = t === tab;
+          t.setAttribute('aria-selected', selected ? 'true' : 'false');
+          t.tabIndex = selected ? 0 : -1;
+          var panel = document.getElementById(t.getAttribute('aria-controls'));
+          if (panel) { panel.hidden = !selected; }
+        });
+        if (focus) { tab.focus(); }
+      }
+      tabs.forEach(function (tab, index) {
+        tab.addEventListener('click', function () { selectTab(tab, false); });
+        tab.addEventListener('keydown', function (event) {
+          var next = null;
+          if (event.key === 'ArrowRight') { next = tabs[(index + 1) % tabs.length]; }
+          else if (event.key === 'ArrowLeft') { next = tabs[(index - 1 + tabs.length) % tabs.length]; }
+          else if (event.key === 'Home') { next = tabs[0]; }
+          else if (event.key === 'End') { next = tabs[tabs.length - 1]; }
+          if (next) { event.preventDefault(); selectTab(next, true); }
+        });
+      });
+    })();
+  </script>
 </body>
 </html>
